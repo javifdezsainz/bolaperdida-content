@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour / pain point
 - Platform(s): Instagram Reels (primary)
 - Target length: ~28 s
-- Status: idea → **brief pending owner approval**
+- Status: **in production** (brief approved by owner 2026-12-01, all 8 hook images received)
 - Backlog: #1
 
 ## Concept
@@ -51,7 +51,7 @@ Notas de edición:
 ## ChatGPT image prompts
 Cómo usarlos: **una sola conversación en ChatGPT**, en orden. Primero el bloque de personaje + estilo, luego cada escena. Pedir siempre formato vertical (ChatGPT da 1024×1536; Claude recorta a 9:16). Si la cara cambia entre escenas, responder: «Mantén exactamente la misma cara, peso, pelo y ropa que en la imagen anterior».
 
-Guardar los resultados en `assets/hook/` como `00-foto-grupo.jpg`, `01-lunes.jpg` … `07-final.png`.
+Guardar los resultados en `assets/hook/` como `00-foto-grupo.jpg`, `01-lunes.jpg` … `07-final.jpg`.
 
 ### 0 · Personaje y estilo (pegar primero)
 > Vamos a crear una serie de 7 fotografías verticales (formato 9:16) del mismo personaje, para un reel de humor sobre golf amateur. Mantén al personaje idéntico en todas.
@@ -87,7 +87,7 @@ Guardar los resultados en `assets/hook/` como `00-foto-grupo.jpg`, `01-lunes.jpg
 > Imagen 7 (vertical 9:16): El mismo tee del hoyo 1, misma luz dorada de mañana, pero ahora el personaje está feliz, riéndose, chocando el puño con tres compañeros de juego nuevos: una mujer de unos 35 años, un hombre joven de unos 28 y un señor de unos 60. Todos vestidos de golf, con sus bolsas, ambiente de buen rollo. Ninguno debe parecerse a personas reales. Sin logotipos. Plano medio-general.
 
 ## Assets needed
-- [ ] 8 imágenes ChatGPT (owner) → `assets/hook/00-foto-grupo.jpg`, `01-lunes.jpg` … `07-final.png`
+- [x] 8 imágenes ChatGPT (owner) → `assets/hook/00-foto-grupo.jpg`, `01-lunes.jpg` … `07-final.jpg`
 - [ ] Grabación de pantalla de la app con datos demo: Partidas → Proponer partida → propuesta creada → sala de espera con jugadores entrando (desde `javifdezsainz/golf-league`, `scripts/landing-screenshots/`). Fallback: capturas `brand/app-screens/guia/proponer.webp`, `propuesta.webp`, `sala-de-espera.webp`, `unirme.webp` con zoom/pan.
 - [ ] Voiceover ElevenLabs (Claude): `tools/tts.py` → `assets/voiceover.mp3` + `.words.json`
 - [ ] Overlays de chat + end card (Claude)
@@ -130,3 +130,4 @@ Y etiqueta a ese amigo que siempre tiene una comunión.
 - 2026-12-01 · `04-jueves.jpg` received. Face matches. Dark frame: bubble lower-left over the dark T-shirt/duvet (y ~60–70 %, above captions) or top-left over the pillow; avoid the golf ball on the nightstand (top-right).
 - 2026-12-01 · `05-viernes.jpg` received. Face matches (hand over eyes, beard visible). Image already has small "vibration" arcs by the phone: keep. "63 mensajes" counter top-left over the glass cabinet (y ~15–28 %); caption at 75 % sits over the tortilla, fine.
 - 2026-12-01 · `06-sabado.jpg` received. Face matches; pigeon present, no club branding. Face is small: start wide (loneliness), slow push-in ≤1.3× toward him; maybe slight pan to the pigeon on «tú solo». "SÁBADO · 9:00" top-right over the sky; caption at 75 % over the grass.
+- 2026-12-01 · `07-final.jpg` received. Face matches; 3 new partners + pigeon callback, no logos. All 8 hook images done.
