@@ -14,6 +14,7 @@ Long-term memory: what works, what doesn't, owner preferences. Newest first. Eac
 - 2026-12-01: House format = AI-generated cinematic hook scenes + ElevenLabs voiceover + word-by-word captions → real app screen recording → green end card "CADA PARTIDA, UN TORNEO. / bolaperdida.es". 22–30 s. (owner's reels 01–05)
 
 ## What performs well
+- 2026-12-01: Reel 1 «El grupo de WhatsApp» approved at v2: running gag over the days of the week (photo + chat), funny group name/photo as hook, pigeon callback. Owner reaction: «está perfecto». Add metrics after posting.
 - TODO: needs Instagram metrics per reel (views, retention, saves, shares, comments, sign-ups via UTM).
 
 ## What to avoid

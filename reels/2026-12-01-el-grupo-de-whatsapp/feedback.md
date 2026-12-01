@@ -29,4 +29,4 @@ Checked by measurement and frame sampling (Claude can't listen to the audio).
 - Check: video and audio both start at 0 and last 28.5 s; −16.3 LUFS integrated; all 15 cuts on word boundaries, 13 in VO pauses (only «Con Bola Perdida │ propones» and «Martes: │ yo» cut between words); speech onsets within 0.04–0.14 s of the timestamps (v4 timestamps are quantised to ~0.04 s), no drift. Captions regrouped so no chunk ends on «de/un/la» («DE CADA PARTIDA | UN TORNEO»).
 
 ### Owner feedback on v2
-- (pending)
+- 2026-12-01: «Está perfecto». **Approved.** Owner adds music in CapCut and posts.

@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour / pain point
 - Platform(s): Instagram Reels (primary)
 - Target length: ~28 s
-- Status: **review** (v2 delivered 2026-12-01: `output/el-grupo-de-whatsapp-v2.mp4`; see `feedback.md` and `timeline.json`)
+- Status: **approved, ready to post** (owner OK on v2, 2026-12-01; v2 delivered 2026-12-01: `output/el-grupo-de-whatsapp-v2.mp4`; see `feedback.md` and `timeline.json`)
 - Backlog: #1
 
 ## Concept
