@@ -8,6 +8,18 @@
 - Language: Spanish (Spain)
 - Stability **0.3** / similarity 0.8 (v4). Reel 1 compared 0.0 / 0.3 / 0.5: 0.0 ran sections together with no breath; 0.3 had the most regular pauses. Old v2 settings (stability 0.45, style 0.35, speed 1.05) kept in `tools/tts.py` as LEGACY_V2.
 - Script tips: no colon after a name that must flow («Grupo Los Severianos», not «Grupo: Los Severianos», which left an odd pause); «¡…!» on the punchlines and CTA; one tag per beat. Extra silence for a beat (e.g. before the closing line) goes in at edit time via `vo_pauses` in the timeline.
+- Alternative: `eleven_v3` (tested in another session on 2026-12-01, sample `tools/samples/voice-test-martin-osborne-v3-tags.mp3`; stability 0.0 "Creative"). Use with `--model eleven_v3 --stability 0.0`. v4 is the default since the owner approved it on reel 1.
 - Speed / pacing notes: TODO
 - Pronunciation notes: write the web as «bolaperdida punto es» in the voiceover text.
 - Generate with: `python3 tools/tts.py "texto" reels/<slug>/assets/voiceover` → `.mp3` + `.words.json` (word timestamps for captions).
+
+## Audio tags (always use them)
+The owner wants an expressive, acted read, never plain. Direct every line with v3 tags in square brackets, in English, before the line they affect. They are not spoken and `tools/tts.py` removes them from the caption timings.
+
+- Emotions: `[euphoric]` `[excited]` `[nervous]` `[in disbelief]` `[deflated]` `[frustrated]` `[sarcastic]` `[proud]` `[confident]` `[upbeat, energetic]`
+- Delivery: `[shouting]` `[whispers]` `[pause]` `[fast]` `[slowly]`
+- Reactions: `[sighs]` `[laughs]` `[chuckles]` `[gasps]` `[clears throat]`
+- Combine: `[euphoric, shouting]`. Use CAPITALS and «…» for emphasis and hesitation.
+
+Example (reel 01):
+`[euphoric, shouting] ¡Ha entrado! ¡HA ENTRADO! [in disbelief] No te lo puedes creer… El mejor golpe de tu vida. [pause] [deflated] Pero nadie lo ha visto. [sighs] Porque estás jugando solo. [upbeat, energetic] Crea tu cuenta gratis en bolaperdida punto es… [confident] y haz de cada partida un torneo.`
