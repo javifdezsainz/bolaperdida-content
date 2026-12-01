@@ -39,4 +39,5 @@ This repo is the shared memory for producing short-form vertical video (Instagra
 - Logo `brand/logo/`, fonts `brand/fonts/`, colours `brand/colors.md`, full style guide `brand/bola-perdida-guia-de-estilo.pdf`.
 - App screenshots `brand/app-screens/` (demo data, safe to use). Landing photos `brand/photos/` (rights TBD).
 - Owner reference reels + breakdown: `brand/references.md`, `brand/references/reels/`.
+- Post copy (captions, hashtags, CTAs): `brand/captions.md`.
 - The app source (for fresh screen recordings with demo data) is the repo `javifdezsainz/golf-league` (`scripts/landing-screenshots/`).
