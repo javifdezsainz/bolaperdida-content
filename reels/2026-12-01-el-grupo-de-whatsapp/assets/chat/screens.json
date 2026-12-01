@@ -80,8 +80,11 @@
   "avatar": "reels/2026-12-01-el-grupo-de-whatsapp/assets/chat/avatar.jpg",
   "name": "Los Severianos ⛳🍺",
   "sub": "Paco, Rubén, Toni, Tú",
-  "badge": "63 mensajes ↓",
+  "badge": "63",
   "msgs": [
+   {
+    "unread": "63 MENSAJES NO LEÍDOS"
+   },
    {
     "day": "VIERNES"
    },
