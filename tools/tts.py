@@ -2,7 +2,10 @@
 """Generate a Spanish voiceover with ElevenLabs + word-level timestamps.
 
 Usage:
-  python3 tools/tts.py "Texto del guion" out/voiceover   [--voice ID] [--model ID]
+  python3 tools/tts.py "[euphoric] ¡Ha entrado! [disbelief] No te lo puedes creer..." out/voiceover   [--voice ID] [--model ID]
+
+Use ElevenLabs v3 audio tags in square brackets to direct the tone (they are not spoken
+and are removed from the caption timings).
 
 Writes:
   out/voiceover.mp3          the audio
@@ -15,8 +18,8 @@ Defaults come from brand/voice.md.
 import argparse, base64, json, sys, urllib.request
 
 VOICE_ID = "D7dkYvH17OKLgp4SLulf"  # Martin Osborne - Polished and Energetic (es)
-MODEL_ID = "eleven_multilingual_v2"
-SETTINGS = {"stability": 0.45, "similarity_boost": 0.8, "style": 0.35, "use_speaker_boost": True, "speed": 1.05}
+MODEL_ID = "eleven_v3"  # supports audio tags: [euphoric] [nervous] [laughs] [whispers] [sighs] [sarcastic]...
+SETTINGS = {"stability": 0.0, "similarity_boost": 0.8, "use_speaker_boost": True}  # v3 stability: 0.0 Creative (most expressive), 0.5 Natural, 1.0 Robust
 
 
 def words_from_alignment(al):
@@ -34,6 +37,20 @@ def words_from_alignment(al):
     if cur:
         words.append({"word": cur, "start": round(s, 3), "end": round(e, 3)})
     return words
+
+
+def strip_tags(words):
+    """Drop audio tags like [euphoric] (possibly split over several 'words') so captions show only spoken words."""
+    out, inside = [], False
+    for w in words:
+        t = w["word"]
+        if t.startswith("["):
+            inside = True
+        if not inside:
+            out.append(w)
+        if t.endswith("]"):
+            inside = False
+    return out
 
 
 def main():
@@ -55,7 +72,7 @@ def main():
     except urllib.error.HTTPError as e:
         sys.exit(f"ElevenLabs error {e.code}: {e.read().decode()[:500]}")
     open(a.out_prefix + ".mp3", "wb").write(base64.b64decode(d["audio_base64"]))
-    words = words_from_alignment(d["alignment"])
+    words = strip_tags(words_from_alignment(d["alignment"]))
     json.dump(words, open(a.out_prefix + ".words.json", "w"), ensure_ascii=False, indent=1)
     print(f"{a.out_prefix}.mp3  ({words[-1]['end']:.1f}s, {len(words)} words)")
 
