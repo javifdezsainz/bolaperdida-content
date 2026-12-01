@@ -102,6 +102,8 @@ Guardar los resultados en `assets/hook/` como `00-foto-grupo.jpg`, `01-lunes.jpg
 Sin música (la añade el owner en CapCut). Opcional: sonido de notificación de chat genérico (royalty-free) en cada burbuja, a confirmar.
 
 ## Caption
+> Final publishing copy lives in `post.md`. This section is the draft.
+
 Todos tenemos un grupo como Los Severianos ⛳🍺
 
 ¿Cuántos mensajes llevas en el grupo para cuadrar la partida del sábado? 📱⛳
