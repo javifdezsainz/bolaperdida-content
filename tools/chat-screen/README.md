@@ -1,6 +1,6 @@
 # chat-screen
 
-Renders WhatsApp-like group-chat screens (1080×1920) so the joke reads instantly (owner request). No WhatsApp logo or name; the background pattern is our own (golf balls and flags).
+Renders iPhone WhatsApp-style group-chat screens (1080×1920) so the joke reads instantly (owner request). No WhatsApp logo or name; the background pattern is our own (golf balls and flags).
 
 ```bash
 node tools/chat-screen/render.js reels/<slug>/assets/chat/screens.json reels/<slug>/assets/chat

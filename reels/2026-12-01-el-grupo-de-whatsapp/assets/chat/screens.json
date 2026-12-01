@@ -6,7 +6,7 @@
   "sub": "Paco, Rubén, Toni, Tú",
   "msgs": [
    {
-    "day": "LUNES"
+    "day": "Lunes"
    },
    {
     "from": "Tú",
@@ -22,7 +22,7 @@
   "sub": "Paco, Rubén, Toni, Tú",
   "msgs": [
    {
-    "day": "MARTES"
+    "day": "Martes"
    },
    {
     "from": "Paco",
@@ -30,7 +30,7 @@
     "time": "8:12"
    },
    {
-    "day": "MIÉRCOLES"
+    "day": "Miércoles"
    },
    {
     "from": "Rubén",
@@ -51,7 +51,7 @@
   "sub": "Paco, Rubén, Toni, Tú",
   "msgs": [
    {
-    "day": "JUEVES"
+    "day": "Jueves"
    },
    {
     "from": "Toni",
@@ -77,16 +77,16 @@
  },
  {
   "id": "chat-4-viernes",
-  "avatar": "reels/2026-12-01-el-grupo-de-whatsapp/assets/chat/avatar.jpg",
+  "avatar": "reels/2026-12-01-el-grupo-de-whatsapp/assets/chat/avatar-paloma.jpg",
   "name": "Los Severianos ⛳🍺",
   "sub": "Paco, Rubén, Toni, Tú",
   "badge": "63",
   "msgs": [
    {
-    "unread": "63 MENSAJES NO LEÍDOS"
+    "unread": "63 mensajes no leídos"
    },
    {
-    "day": "VIERNES"
+    "day": "Viernes"
    },
    {
     "from": "Toni",
