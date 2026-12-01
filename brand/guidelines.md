@@ -56,7 +56,7 @@ Full style guide: `brand/bola-perdida-guia-de-estilo.pdf`.
 - **End card**: green background, logo + «BOLA PERDIDA / La Liga de Golf Amateur», landing photo with the app overlaid, «CADA PARTIDA, UN TORNEO.» (second line in lime) and «bolaperdida.es».
 
 ## 7. Reel format (the owner's proven template)
-1. **Hook (0–3 s)**: realistic, cinematic AI-generated scene (owner generates with **ChatGPT**) of an amateur golfer in a relatable, funny situation (camera motion, photo-real, golf course in Spain, overcast or golden-hour light). Rhetorical question or punchline in the voiceover.
+1. **Hook (0–3 s)**: realistic, cinematic AI-generated **still images** shown as a sequence, not animated (generated with **ChatGPT**; Claude adds subtle zoom/pan and cuts) of an amateur golfer in a relatable, funny situation (camera motion, photo-real, golf course in Spain, overcast or golden-hour light). Rhetorical question or punchline in the voiceover.
 2. **Story (3–12 s)**: 2–4 more scenes escalating the joke or the pain point.
 3. **Turn (≈ 10–12 s)**: «…con Bola Perdida» → cut to the app.
 4. **Product (12–20 s)**: screen recording of the real app/landing (Partidas, Proponer partida, tarjeta hoyo 6, clasificación), sometimes with a hand tapping a phone mockup.
