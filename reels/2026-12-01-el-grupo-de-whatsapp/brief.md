@@ -128,3 +128,4 @@ Y etiqueta a ese amigo que siempre tiene una comunión.
 - 2026-12-01 · `02-martes.jpg` received (941×1672). Face matches. Bubble goes top-right over the window/traffic (face is centre-left).
 - 2026-12-01 · `03-miercoles.jpg` received. Face matches, great expression. Bubble top-right over the shower glass (narrow space: keep bubble compact).
 - 2026-12-01 · `04-jueves.jpg` received. Face matches. Dark frame: bubble lower-left over the dark T-shirt/duvet (y ~60–70 %, above captions) or top-left over the pillow; avoid the golf ball on the nightstand (top-right).
+- 2026-12-01 · `05-viernes.jpg` received. Face matches (hand over eyes, beard visible). Image already has small "vibration" arcs by the phone: keep. "63 mensajes" counter top-left over the glass cabinet (y ~15–28 %); caption at 75 % sits over the tortilla, fine.
