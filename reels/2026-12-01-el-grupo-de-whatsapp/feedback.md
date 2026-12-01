@@ -32,4 +32,4 @@ Checked by measurement and frame sampling (Claude can't listen to the audio).
 - 2026-12-01: «Está perfecto». **Approved.** Owner adds music in CapCut and posts.
 
 ## Final with music (owner, 2026-12-01)
-- Owner's CapCut export saved as `output/el-grupo-de-whatsapp-final.mov`: the version to post. Checks and the voice-vs-music note are in `post.md`.
+- Owner's CapCut export checked: music too close to the voice in the CTA (+3.5…+5.5 dB) and 0.53 s of black at the end. Claude offered mix B (music −9 dB under the voice, tail trimmed). **Owner chose B** → `output/el-grupo-de-whatsapp-final.mov`. Original kept as `output/el-grupo-de-whatsapp-capcut-original.mov`.
