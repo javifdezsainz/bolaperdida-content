@@ -1,2 +1,7 @@
 # bolaperdida-content
+
 Content hub for bolaperdida: brand guidelines, reel ideas, scripts, assets and finished reels produced with Claude.
+
+- Start here: `CLAUDE.md` (how we work) and `brand/guidelines.md` (who we are).
+- Ideas pipeline: `ideas/backlog.md`
+- Each reel lives in `reels/YYYY-MM-DD-slug/`

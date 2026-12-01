@@ -1,0 +1,36 @@
+# bolaperdida: content hub
+
+This repo is the shared memory for producing short-form vertical video (Instagram Reels / TikTok / YouTube Shorts) for **bolaperdida**. Claude acts as the content creator: ideas, scripts, voiceover, editing and delivery of finished reels.
+
+## Read before any task
+1. `brand/guidelines.md`: who we are, audience, voice, pillars, do/don't. **Brand rules override general best practice.**
+2. `learnings.md`: accumulated feedback and performance lessons. Apply them.
+3. `ideas/backlog.md`: idea pipeline and status.
+4. For an existing reel, its folder in `reels/`.
+
+## Repo layout
+- `brand/`: guidelines, references, voice settings, logo, fonts, colors
+- `ideas/backlog.md`: idea list (idea → approved → in production → review → posted / discarded)
+- `reels/YYYY-MM-DD-short-slug/`: one folder per reel:
+  - `brief.md`: concept, hook, script, shot list, on-screen text, caption, hashtags (from `reels/_template/brief.md`)
+  - `assets/`: source clips/photos/audio for this reel
+  - `output/`: final MP4 (+ .srt, thumbnails)
+  - `feedback.md`: owner feedback per version and what changed
+- `tools/`: reusable scripts (ffmpeg pipelines, subtitle styles, ElevenLabs calls, intro/outro)
+- `learnings.md`: what works / what doesn't. **Update it whenever the owner gives feedback that generalizes.**
+
+## Workflow rules
+- One reel (or batch) per conversation. Always save work here and push before finishing; the container is ephemeral.
+- Never publish anything. The owner reviews and posts (until a publishing integration is explicitly approved).
+- Before production, confirm the brief (hook + script) with the owner unless told to run autonomously.
+- Update `ideas/backlog.md` status as work moves.
+- Don't use footage, music, logos or people's likeness without confirmed rights. Flag anything risky.
+- Keep files under ~50 MB in git; large raw footage is provided per session or via Git LFS (TBD).
+- Secrets (ElevenLabs, Meta, etc.) are never stored in this repo. They live in the cloud environment's network secrets.
+
+## Technical defaults (until guidelines say otherwise)
+- Format: 1080×1920, 9:16, 30 fps, H.264 + AAC, MP4. Target length 15–45 s.
+- Safe zones: keep text out of the top ~250 px and bottom ~400 px (platform UI).
+- Captions burned in, large, high contrast; hook visible within the first 1–2 s.
+- Voiceover: ElevenLabs (voice settings in `brand/voice.md`).
+- Tools in container: ffmpeg, ImageMagick, Python, Node.
