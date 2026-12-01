@@ -52,22 +52,22 @@ Full style guide: `brand/bola-perdida-guia-de-estilo.pdf`.
 - **Name**: always «BOLA PERDIDA», capitals, Barlow Condensed 800, +4% tracking. Tagline under it: «La Liga de Golf Amateur».
 - **Colours** (`brand/colors.md`): deep green `#0B3D2E`, lime `#C8F25A`, green 2 `#14563F`, mint `#CFE3D9`, dark `#07140F`. Never lime text on white.
 - **Fonts**: Barlow Condensed 700/800, CAPITALS, for titles, numbers and **captions**; Inter for body text (`brand/fonts/`, OFL).
-- **Captions** (from the owner's reels): Barlow-like condensed caps, white, centred around 75% of the frame height, 2–4 words per chunk, **active word highlighted** with a solid box (black, magenta or purple per reel). Proposed brand default: active-word box in **lime `#C8F25A` with green text** **(inferred, to confirm)**.
+- **Captions** (from the owner's reels): Barlow-like condensed caps, white, centred around 75% of the frame height, 2–4 words per chunk, **active word highlighted** with a solid box (black, magenta or purple per reel). **Brand standard (owner, 2026-12-01): active-word box in lime `#C8F25A` with deep-green `#0B3D2E` text.**
 - **End card**: green background, logo + «BOLA PERDIDA / La Liga de Golf Amateur», landing photo with the app overlaid, «CADA PARTIDA, UN TORNEO.» (second line in lime) and «bolaperdida.es».
 
 ## 7. Reel format (the owner's proven template)
-1. **Hook (0–3 s)**: realistic, cinematic AI-generated scene of an amateur golfer in a relatable, funny situation (camera motion, photo-real, golf course in Spain, overcast or golden-hour light). Rhetorical question or punchline in the voiceover.
+1. **Hook (0–3 s)**: realistic, cinematic AI-generated scene (owner generates with **ChatGPT**) of an amateur golfer in a relatable, funny situation (camera motion, photo-real, golf course in Spain, overcast or golden-hour light). Rhetorical question or punchline in the voiceover.
 2. **Story (3–12 s)**: 2–4 more scenes escalating the joke or the pain point.
 3. **Turn (≈ 10–12 s)**: «…con Bola Perdida» → cut to the app.
 4. **Product (12–20 s)**: screen recording of the real app/landing (Partidas, Proponer partida, tarjeta hoyo 6, clasificación), sometimes with a hand tapping a phone mockup.
 5. **CTA + end card (last 3–5 s)**: «Crea tu cuenta (gratis) en bolaperdida.es» + «Haz de cada partida un torneo».
 
 - Length: **22–30 s** (max ~45 s).
-- 9:16, 1080×1920. Voiceover throughout (ElevenLabs, Spanish from Spain, energetic and friendly male voice in the references).
-- Music: upbeat bed under the voiceover **(to confirm)**.
+- 9:16, 1080×1920. Voiceover throughout: ElevenLabs voice **Martin Osborne** (`brand/voice.md`).
+- Music: **added by the owner in CapCut**. Claude delivers the reel with voiceover only (no music) and leaves room for a music bed.
 - CTA variants: link in bio / bolaperdida.es; **comment keyword** («Escribe CUÑADO en los comentarios y te enviamos el enlace»).
 - Platforms: Instagram Reels (primary) **(to confirm: TikTok, YouTube Shorts)**.
-- Frequency: TODO (owner to define).
+- Frequency: **minimum 2 reels per week** (several per week).
 
 ## 8. Approval rules
 - Claude may do autonomously: ideas, scripts, storyboards, image prompts, drafts.

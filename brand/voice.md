@@ -2,7 +2,7 @@
 
 > The API key is NOT stored here. It's a network secret in the cloud environment.
 
-- Default voice name: TODO
+- Default voice name: **Martin Osborne** (ElevenLabs voice library)
 - Voice ID: TODO
 - Model: TODO (e.g. multilingual)
 - Language: TODO
