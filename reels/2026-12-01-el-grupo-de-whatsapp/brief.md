@@ -51,7 +51,7 @@ Notas de edición:
 ## ChatGPT image prompts
 Cómo usarlos: **una sola conversación en ChatGPT**, en orden. Primero el bloque de personaje + estilo, luego cada escena. Pedir siempre formato vertical (ChatGPT da 1024×1536; Claude recorta a 9:16). Si la cara cambia entre escenas, responder: «Mantén exactamente la misma cara, peso, pelo y ropa que en la imagen anterior».
 
-Guardar los resultados en `assets/hook/` como `00-foto-grupo.jpg`, `01-lunes.png` … `07-final.png`.
+Guardar los resultados en `assets/hook/` como `00-foto-grupo.jpg`, `01-lunes.jpg` … `07-final.png`.
 
 ### 0 · Personaje y estilo (pegar primero)
 > Vamos a crear una serie de 7 fotografías verticales (formato 9:16) del mismo personaje, para un reel de humor sobre golf amateur. Mantén al personaje idéntico en todas.
@@ -87,7 +87,7 @@ Guardar los resultados en `assets/hook/` como `00-foto-grupo.jpg`, `01-lunes.png
 > Imagen 7 (vertical 9:16): El mismo tee del hoyo 1, misma luz dorada de mañana, pero ahora el personaje está feliz, riéndose, chocando el puño con tres compañeros de juego nuevos: una mujer de unos 35 años, un hombre joven de unos 28 y un señor de unos 60. Todos vestidos de golf, con sus bolsas, ambiente de buen rollo. Ninguno debe parecerse a personas reales. Sin logotipos. Plano medio-general.
 
 ## Assets needed
-- [ ] 8 imágenes ChatGPT (owner) → `assets/hook/00-foto-grupo.jpg`, `01-lunes.png` … `07-final.png`
+- [ ] 8 imágenes ChatGPT (owner) → `assets/hook/00-foto-grupo.jpg`, `01-lunes.jpg` … `07-final.png`
 - [ ] Grabación de pantalla de la app con datos demo: Partidas → Proponer partida → propuesta creada → sala de espera con jugadores entrando (desde `javifdezsainz/golf-league`, `scripts/landing-screenshots/`). Fallback: capturas `brand/app-screens/guia/proponer.webp`, `propuesta.webp`, `sala-de-espera.webp`, `unirme.webp` con zoom/pan.
 - [ ] Voiceover ElevenLabs (Claude): `tools/tts.py` → `assets/voiceover.mp3` + `.words.json`
 - [ ] Overlays de chat + end card (Claude)
@@ -124,3 +124,4 @@ Y etiqueta a ese amigo que siempre tiene una comunión.
 
 ## Production notes
 - 2026-12-01 · `00-foto-grupo.jpg` received (941×1672, ≈9:16). **Protagonist = pink polo, beige cap, grey-ish beard (centre front).** All later scenes must match his face. Avatar crop: square 900×900 at (20,250) so all four heads fit in the circle.
+- 2026-12-01 · `01-lunes.jpg` received (941×1672). Face matches 0B. Face sits at ~y 25–45 % of frame: chat bubble goes top-left over the lamp (not over his face); caption at 75 % sits on his legs, fine.
