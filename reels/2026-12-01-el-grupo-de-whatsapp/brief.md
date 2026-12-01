@@ -1,0 +1,107 @@
+# Reel: El grupo de WhatsApp
+
+- Date: 2026-12-01
+- Pillar: 1 · Humour / pain point
+- Platform(s): Instagram Reels (primary)
+- Target length: ~26 s
+- Status: idea → **brief pending owner approval**
+- Backlog: #1
+
+## Concept
+Toda la semana en el grupo para cuadrar una partida: 63 mensajes, cero jugadores. El sábado, en el tee del 1, estás tú solo. Con Bola Perdida propones la partida una vez y se apuntan los que de verdad van a ir.
+
+## Hook (first 1–2 s)
+- Visual: nuestro protagonista en el sofá, de noche, escribiendo emocionado en el móvil, con la gorra de golf puesta en casa.
+- Overlay (lo pone Claude en edición, no la IA): burbuja de chat que aparece con «¿Golf el sábado? ⛳» + etiqueta «LUNES · 21:47».
+- VO: «Lunes: ¿golf el sábado?»
+
+## Script / voiceover
+Voz: ElevenLabs Martin Osborne (`brand/voice.md`). ~70 palabras ≈ 25–27 s a speed 1.05.
+
+| Time | Visual | Voiceover | On-screen text (overlay) |
+|---|---|---|---|
+| 0–2 s | **Img 1** Lunes, sofá, escribe ilusionado | «Lunes: ¿golf el sábado?» | LUNES · 21:47 · burbuja «¿Golf el sábado? ⛳» |
+| 2–4 s | **Img 2** Martes, en el coche/atasco, mira el móvil con media sonrisa que se apaga | «Martes: yo a las nueve no puedo.» | MARTES · burbuja «yo a las 9 no puedo» |
+| 4–6 s | **Img 3** Miércoles, cepillándose los dientes, móvil en la otra mano, cara de «¿en serio?» | «Miércoles: ¿y el domingo?» | MIÉRCOLES · burbuja «¿y el domingo?» |
+| 6–8 s | **Img 4** Jueves, en la cama a oscuras, cara iluminada por el móvil, agotado | «Jueves: tengo una comunión.» | JUEVES · burbuja «tengo una comunión 🙏» |
+| 8–10 s | **Img 5** Viernes, cena familiar, el móvil vibra sobre la mesa, todos le miran | «Viernes: sesenta y tres mensajes…» | VIERNES · contador «63 mensajes» que sube rápido |
+| 10–12.5 s | **Img 6** Sábado, tee del 1 al amanecer, solo con su bolsa, mira alrededor | «…y el sábado, en el tee del uno, estás tú solo.» | SÁBADO · 9:00 |
+| 12.5–20 s | App: Proponer partida → propuesta creada → jugadores apuntándose (sala de espera) | «Con Bola Perdida propones la partida una vez, y se apuntan los que de verdad van a ir. Sin encuestas. Sin audios de cuatro minutos.» | (solo captions; banda oscura bajo captions para no pisar la UI) |
+| 20–22 s | **Img 7** Mismo protagonista en el tee del 1, feliz, con 3 compañeros nuevos | (continúa / pausa breve) | — |
+| 22–26 s | End card verde | «Crea tu cuenta gratis en bolaperdida punto es. Haz de cada partida un torneo.» | CADA PARTIDA, UN TORNEO. · bolaperdida.es |
+
+**Texto VO completo (para ElevenLabs):**
+> Lunes: ¿golf el sábado? Martes: yo a las nueve no puedo. Miércoles: ¿y el domingo? Jueves: tengo una comunión. Viernes: sesenta y tres mensajes… y el sábado, en el tee del uno, estás tú solo. Con Bola Perdida propones la partida una vez, y se apuntan los que de verdad van a ir. Sin encuestas. Sin audios de cuatro minutos. Crea tu cuenta gratis en bolaperdida punto es. Haz de cada partida un torneo.
+
+Notas de edición:
+- Las burbujas de chat las monta Claude como overlay (fuentes y colores de marca, estilo chat genérico), zona superior-media (y ≈ 350–900 px), fuera de los safe zones. Las captions van al ~75 % como siempre: no se pisan.
+- La IA **no** debe dibujar texto en la pantalla del móvil (sale ilegible): en los prompts la pantalla queda de espaldas, desenfocada o solo como brillo.
+- Zoom/pan suave en cada still; corte seco en cada día (ritmo de "running gag", como reel 04).
+- Dejar hueco para la música que añade el owner en CapCut.
+
+## ChatGPT image prompts
+Cómo usarlos: **una sola conversación en ChatGPT**, en orden. Primero el bloque de personaje + estilo, luego cada escena. Pedir siempre formato vertical (ChatGPT da 1024×1536; Claude recorta a 9:16). Si la cara cambia entre escenas, responder: «Mantén exactamente la misma cara, peso, pelo y ropa que en la imagen anterior».
+
+Guardar los resultados en `assets/hook/` como `01-lunes.png` … `07-final.png`.
+
+### 0 · Personaje y estilo (pegar primero)
+> Vamos a crear una serie de 7 fotografías verticales (formato 9:16) del mismo personaje, para un reel de humor sobre golf amateur. Mantén al personaje idéntico en todas.
+>
+> PERSONAJE: hombre español de unos 45 años, golfista amateur entusiasta, ligeramente fondón, barba corta con algunas canas, pelo castaño corto, cara simpática y expresiva. Viste un polo de golf azul marino y una gorra de golf beige sin logotipos. No debe parecerse a ningún famoso ni persona real.
+>
+> ESTILO: fotografía realista y cinematográfica, como un fotograma de película, objetivo 35 mm, poca profundidad de campo, color natural y cálido, grano sutil. Expresiones exageradas pero creíbles, tono de comedia. Sin texto, sin logotipos, sin marcas, sin marcas de agua en ninguna parte. Las pantallas de móvil nunca muestran texto legible: o están de espaldas a la cámara o desenfocadas, solo se ve su brillo.
+>
+> Confírmame que lo has entendido y espera a que te pida la primera imagen.
+
+### 1 · Lunes — la ilusión
+> Imagen 1 (vertical 9:16): Lunes por la noche, salón de un piso español, luz cálida de lámpara. El personaje está sentado en el sofá, inclinado hacia delante, escribiendo con los dos pulgares en el móvil con una sonrisa enorme de ilusión. Lleva la gorra de golf puesta aunque está en casa. Al fondo, apoyada en la pared, su bolsa de palos de golf. La pantalla del móvil mira hacia él, no se ve. Plano medio, cámara ligeramente baja.
+
+### 2 · Martes — primer "no puedo"
+> Imagen 2 (vertical 9:16): Martes por la mañana, el mismo personaje (misma cara, misma ropa, sin gorra) sentado al volante de su coche en un atasco, con el móvil en la mano mirando la pantalla. Su sonrisa se está apagando: media sonrisa forzada, una ceja levantada. Luz de mañana gris entrando por el parabrisas, coches desenfocados detrás. Plano medio desde el asiento del copiloto.
+
+### 3 · Miércoles — «¿y el domingo?»
+> Imagen 3 (vertical 9:16): Miércoles por la noche, baño de casa. El mismo personaje con el cepillo de dientes en la boca y espuma, sujetando el móvil con la otra mano, mirándolo con cara de incredulidad total, ojos muy abiertos. Reflejo en el espejo. Luz fría de baño. Plano medio.
+
+### 4 · Jueves — agotado
+> Imagen 4 (vertical 9:16): Jueves, de madrugada, dormitorio a oscuras. El mismo personaje tumbado en la cama boca arriba, con el móvil sobre la cara, la cara iluminada solo por el brillo azulado de la pantalla. Expresión de agotamiento absoluto, ojeras, mirada perdida. A su lado, en la mesilla, una pelota de golf. Plano cenital ligeramente inclinado.
+
+### 5 · Viernes — 63 mensajes
+> Imagen 5 (vertical 9:16): Viernes, cena familiar en un comedor español. El móvil del personaje está boca abajo sobre la mesa, vibrando (pequeño desenfoque de movimiento). El personaje se tapa la cara con una mano, avergonzado y desesperado. A su alrededor, su pareja y dos adolescentes le miran fijamente con cara de "otra vez el grupo del golf". Plato de tortilla y pan en la mesa. Luz cálida de lámpara de techo. Plano medio-general.
+
+### 6 · Sábado — solo en el tee del 1 (punchline)
+> Imagen 6 (vertical 9:16): Sábado a las 9:00, tee del hoyo 1 de un campo de golf en España, amanecer con niebla baja y luz dorada, pinos y encinas al fondo. El mismo personaje, vestido de golf completo con la gorra beige, solo en el tee, con su bolsa de palos al hombro, mirando a un lado y a otro buscando a alguien. No hay nadie más en todo el campo. Solo una paloma a su lado. Composición amplia con mucho espacio vacío alrededor para remarcar la soledad. Tono melancólico y cómico. Sin carteles, banderas con logotipos ni nombres de club.
+
+### 7 · Final — con Bola Perdida sí se juega
+> Imagen 7 (vertical 9:16): El mismo tee del hoyo 1, misma luz dorada de mañana, pero ahora el personaje está feliz, riéndose, chocando el puño con tres compañeros de juego nuevos: una mujer de unos 35 años, un hombre joven de unos 28 y un señor de unos 60. Todos vestidos de golf, con sus bolsas, ambiente de buen rollo. Ninguno debe parecerse a personas reales. Sin logotipos. Plano medio-general.
+
+## Assets needed
+- [ ] 7 imágenes ChatGPT (owner) → `assets/hook/01-lunes.png` … `07-final.png`
+- [ ] Grabación de pantalla de la app con datos demo: Partidas → Proponer partida → propuesta creada → sala de espera con jugadores entrando (desde `javifdezsainz/golf-league`, `scripts/landing-screenshots/`). Fallback: capturas `brand/app-screens/guia/proponer.webp`, `propuesta.webp`, `sala-de-espera.webp`, `unirme.webp` con zoom/pan.
+- [ ] Voiceover ElevenLabs (Claude): `tools/tts.py` → `assets/voiceover.mp3` + `.words.json`
+- [ ] Overlays de chat + end card (Claude)
+
+## Music / sound
+Sin música (la añade el owner en CapCut). Opcional: sonido de notificación de chat genérico (royalty-free) en cada burbuja, a confirmar.
+
+## Caption
+¿Cuántos mensajes llevas en el grupo para cuadrar la partida del sábado? 📱⛳
+
+Con Bola Perdida propones la partida una vez y se apuntan los que de verdad van a ir. Sin encuestas, sin audios de cuatro minutos.
+
+Crea tu cuenta gratis (link en bio) 👉 bolaperdida.es
+Cada partida, un torneo.
+
+Etiqueta a ese amigo que siempre tiene una comunión 👇
+
+## Hashtags
+#golf #golfamateur #golfespaña #golfistas #handicap #stableford #humorgolf #golflife #bolaperdida #ligadegolf
+
+## CTA
+- Principal: «Crea tu cuenta gratis en bolaperdida.es» + end card «Haz de cada partida un torneo».
+- Engagement: «Etiqueta a ese amigo que siempre tiene una comunión» (en el copy).
+- Alternativa (variante B): comentario-keyword «Escribe GRUPO en los comentarios y te enviamos el enlace».
+- UTM: `bolaperdida.es/?utm_source=instagram&utm_medium=reel&utm_campaign=grupo-whatsapp`
+
+## Risks / rights
+- **WhatsApp es una marca registrada.** Para ir seguros: la palabra «WhatsApp» queda solo en el nombre interno del reel; en VO, captions y copy decimos «el grupo». En imagen nunca aparece su logo ni su interfaz: las burbujas de chat son genéricas, con colores de marca Bola Perdida. *(Owner: si queréis nombrarlo en el copy, decidid vosotros; es uso descriptivo y bajo riesgo, pero no lo recomiendo en pantalla.)*
+- Personajes generados con IA, sin parecido a personas reales. Sin campos ni clubes identificables.
