@@ -27,13 +27,17 @@ Voz: ElevenLabs Martin Osborne (`brand/voice.md`). ~73 palabras ≈ 27–29 s a 
 
 | Time | Visual | Voiceover | On-screen text (overlay) |
 |---|---|---|---|
-| 0–1.5 s | **Img 0B** Foto del grupo a pantalla completa → se encoge al avatar de la cabecera | «Grupo: Los Severianos.» | Cabecera «LOS SEVERIANOS ⛳🍺 · desde 2019» |
-| 1.5–3.5 s | **Img 1** Lunes, sofá, escribe ilusionado | «Lunes: ¿golf el sábado?» | LUNES · 21:47 · burbuja (Tú) «¿Golf el sábado? ⛳» |
-| 3.5–5.5 s | **Img 2** Martes, en el coche/atasco, mira el móvil con media sonrisa que se apaga | «Martes: yo a las nueve no puedo.» | MARTES · burbuja (Paco) «yo a las 9 no puedo» |
-| 5.5–7.5 s | **Img 3** Miércoles, cepillándose los dientes, móvil en la otra mano, cara de «¿en serio?» | «Miércoles: ¿y el domingo?» | MIÉRCOLES · burbuja (Rubén) «¿y el domingo?» |
-| 7.5–9.5 s | **Img 4** Jueves, en la cama a oscuras, cara iluminada por el móvil, agotado | «Jueves: tengo una comunión.» | JUEVES · burbuja (Toni) «tengo una comunión 🙏» |
-| 9.5–11.5 s | **Img 5** Viernes, cena familiar, el móvil vibra sobre la mesa, todos le miran | «Viernes: sesenta y tres mensajes…» | VIERNES · contador «63 mensajes» que sube rápido · Toni cambia la foto del grupo 😂 (opcional) |
-| 11.5–14 s | **Img 6** Sábado, tee del 1 al amanecer, solo con su bolsa, mira alrededor | «…y el sábado, en el tee del uno, estás tú solo.» | SÁBADO · 9:00 |
+| 0–1.2 s | **Img 0B** Foto del grupo a pantalla completa → se encoge al avatar | «Grupo: Los Severianos.» | — |
+| 1.2–2.4 s | **Chat 1** (lunes): «¿Golf el sábado? ⛳ A las 9 en el de siempre 💪» | «Lunes: ¿golf el sábado?» | — |
+| 2.4–3.5 s | **Img 1** Lunes, sofá, ilusionado | (sigue) | LUNES |
+| 3.5–4.6 s | **Img 2** Martes, atasco, media sonrisa | «Martes: yo a las nueve no puedo.» | MARTES |
+| 4.6–5.8 s | **Chat 2** (martes–miércoles): Paco «yo a las 9 no puedo» · Rubén «¿y el domingo?» · audio de Rubén 4:12 | «Miércoles: ¿y el domingo?» | — |
+| 5.8–7 s | **Img 3** Miércoles, cepillo de dientes, ojos como platos | (sigue) | MIÉRCOLES |
+| 7–8.2 s | **Img 4** Jueves, cama, cara azul | «Jueves: tengo una comunión.» | JUEVES |
+| 8.2–9.4 s | **Chat 3** (jueves): Toni «tengo una comunión 🙏» · Paco «el domingo tengo pádel» · encuesta ¿Sábado o domingo? 0·0·0 | (sigue) | — |
+| 9.4–10.6 s | **Img 5** Viernes, cena familiar, le miran | «Viernes: sesenta y tres mensajes…» | VIERNES |
+| 10.6–11.8 s | **Chat 4** (viernes): «¿lo dejamos para la semana que viene?» 👍 👍 · «Toni ha cambiado la foto del grupo 🙃» · botón «63 mensajes ↓» | (sigue) | — |
+| 11.8–14 s | **Img 6** Sábado, tee del 1, solo con la paloma | «…y el sábado, en el tee del uno, estás tú solo.» | SÁBADO · 9:00 |
 | 14–21 s | App: Proponer partida → propuesta creada → jugadores apuntándose (sala de espera) | «Con Bola Perdida propones la partida una vez, y se apuntan los que de verdad van a ir. Sin encuestas. Sin audios de cuatro minutos.» | (solo captions; banda oscura bajo captions para no pisar la UI) |
 | 21–23 s | **Img 7** Mismo protagonista en el tee del 1, feliz, con 3 compañeros nuevos | (continúa / pausa breve) | — |
 | 23–28 s | End card verde | «Crea tu cuenta gratis en bolaperdida punto es. Haz de cada partida un torneo.» | CADA PARTIDA, UN TORNEO. · bolaperdida.es |
@@ -131,3 +135,4 @@ Y etiqueta a ese amigo que siempre tiene una comunión.
 - 2026-12-01 · `05-viernes.jpg` received. Face matches (hand over eyes, beard visible). Image already has small "vibration" arcs by the phone: keep. "63 mensajes" counter top-left over the glass cabinet (y ~15–28 %); caption at 75 % sits over the tortilla, fine.
 - 2026-12-01 · `06-sabado.jpg` received. Face matches; pigeon present, no club branding. Face is small: start wide (loneliness), slow push-in ≤1.3× toward him; maybe slight pan to the pigeon on «tú solo». "SÁBADO · 9:00" top-right over the sky; caption at 75 % over the grass.
 - 2026-12-01 · `07-final.jpg` received. Face matches; 3 new partners + pigeon callback, no logos. All 8 hook images done.
+- 2026-12-01 · Owner wanted the group chat itself on screen → **4 full-screen chat screens** rendered by Claude (`assets/chat/chat-*.png`, source `assets/chat/screens.json`, template `tools/chat-screen/`). Generic chat UI in brand colours (no WhatsApp logo/green/wallpaper). Photos and chats now alternate (~1.2 s per shot); the photos only carry the day label, no bubbles. Chat content sits between y 470–1320 px, clear of the platform UI and of the captions at ~75 %.

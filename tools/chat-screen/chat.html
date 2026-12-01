@@ -1,0 +1,51 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:Barlow;src:url(../../brand/fonts/barlow-condensed-700.woff2);font-weight:700}
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;font-family:Inter,"Noto Color Emoji",sans-serif;background:#ECF2EE;color:#0B2A20;overflow:hidden;position:relative}
+.status{height:250px;background:#0B3D2E;color:#fff;display:flex;justify-content:space-between;align-items:flex-end;padding:0 60px 14px;font:600 34px Inter}
+.header{position:relative;z-index:2;height:190px;background:#0B3D2E;color:#fff;display:flex;align-items:center;padding:0 40px;gap:28px}
+.back{font:400 64px Inter;color:#CFE3D9;width:40px}
+.avatar{width:130px;height:130px;border-radius:50%;background-size:cover;background-position:center;border:4px solid #C8F25A;flex:none}
+.gname{font:700 60px Barlow,"Noto Color Emoji";letter-spacing:1.5px;text-transform:uppercase}
+.gsub{font:400 30px Inter;color:#CFE3D9;margin-top:4px}
+.msgs{position:absolute;left:0;right:0;top:470px;bottom:600px;display:flex;flex-direction:column;justify-content:flex-end;gap:22px;padding:0 44px;overflow:hidden}
+.day{align-self:center;background:#CFE3D9;color:#0B3D2E;font:700 30px Inter;padding:10px 26px;border-radius:18px;letter-spacing:1px}
+.sys{align-self:center;background:#fff8d6;color:#5b4a00;font:500 30px Inter,"Noto Color Emoji";padding:12px 28px;border-radius:18px;text-align:center}
+.m{max-width:78%;padding:20px 28px 16px;border-radius:30px;font:500 44px/1.25 Inter,"Noto Color Emoji";box-shadow:0 2px 0 rgba(11,61,46,.12)}
+.in{align-self:flex-start;background:#fff;border-top-left-radius:8px}
+.out{align-self:flex-end;background:#C8F25A;color:#0B3D2E;border-top-right-radius:8px}
+.who{font:700 32px Inter;margin-bottom:6px}
+.t{font:400 26px Inter;opacity:.55;text-align:right;margin-top:6px}
+.audio{display:flex;align-items:center;gap:20px;min-width:600px}
+.play{width:70px;height:70px;border-radius:50%;background:#0B3D2E;color:#C8F25A;display:flex;align-items:center;justify-content:center;font-size:34px}
+.wave{flex:1;height:50px;background:repeating-linear-gradient(90deg,#0B3D2E 0 6px,transparent 6px 14px);mask:linear-gradient(90deg,#000 0 100%);opacity:.5;clip-path:polygon(0 40%,5% 10%,10% 60%,15% 20%,20% 70%,25% 0,30% 50%,35% 25%,40% 80%,45% 15%,50% 55%,55% 5%,60% 65%,65% 30%,70% 75%,75% 10%,80% 50%,85% 30%,90% 70%,95% 20%,100% 40%,100% 100%,0 100%)}
+.dur{font:600 32px Inter;opacity:.7}
+.poll{min-width:620px}
+.poll .q{font:700 42px Inter;margin-bottom:14px}
+.opt{display:flex;justify-content:space-between;border:3px solid #CFE3D9;border-radius:18px;padding:12px 20px;margin-top:12px;font:500 38px Inter}
+.badge{position:absolute;right:44px;bottom:500px;background:#0B3D2E;color:#C8F25A;font:700 46px Barlow,Inter;letter-spacing:1px;padding:16px 30px;border-radius:40px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.input{position:absolute;left:30px;right:30px;bottom:110px;height:110px;background:#fff;border-radius:55px;display:flex;align-items:center;padding:0 40px;font:400 40px Inter;color:#9aaba3}
+</style></head><body>
+<div class="status"><span>9:41</span><span>●●●● 5G ▮</span></div>
+<div class="header"><div class="back">‹</div><div class="avatar" id="av"></div><div><div class="gname" id="gn"></div><div class="gsub" id="gs"></div></div></div>
+<div class="msgs" id="msgs"></div>
+<div class="input">Mensaje</div>
+<script>
+const d=JSON.parse(decodeURIComponent(location.hash.slice(1)));
+av.style.backgroundImage=`url(${d.avatar})`;if(d.avatarPos)av.style.backgroundPosition=d.avatarPos;if(d.avatarSize)av.style.backgroundSize=d.avatarSize;
+gn.textContent=d.name;gs.textContent=d.sub;
+const col={Paco:'#C0392B',Rubén:'#1F6FB2','Toni':'#8E44AD'};
+for(const m of d.msgs){const e=document.createElement('div');
+ if(m.day){e.className='day';e.textContent=m.day}
+ else if(m.sys){e.className='sys';e.textContent=m.sys}
+ else{e.className='m '+(m.from==='Tú'?'out':'in');let h='';
+  if(m.from!=='Tú')h+=`<div class="who" style="color:${col[m.from]||'#0B3D2E'}">${m.from}</div>`;
+  if(m.audio)h+=`<div class="audio"><div class="play">▶</div><div class="wave"></div><div class="dur">${m.audio}</div></div>`;
+  else if(m.poll)h+=`<div class="poll"><div class="q">📊 ${m.poll}</div>${m.opts.map(o=>`<div class="opt"><span>${o}</span><span>0</span></div>`).join('')}</div>`;
+  else h+=m.text;
+  h+=`<div class="t">${m.time||''}</div>`;e.innerHTML=h}
+ msgs.appendChild(e)}
+if(d.badge){const b=document.createElement('div');b.className='badge';b.textContent=d.badge;document.body.appendChild(b)}
+</script></body></html>
