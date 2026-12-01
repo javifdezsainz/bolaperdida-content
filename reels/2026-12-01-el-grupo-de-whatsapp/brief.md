@@ -127,3 +127,4 @@ Y etiqueta a ese amigo que siempre tiene una comunión.
 - 2026-12-01 · `01-lunes.jpg` received (941×1672). Face matches 0B. Face sits at ~y 25–45 % of frame: chat bubble goes top-left over the lamp (not over his face); caption at 75 % sits on his legs, fine.
 - 2026-12-01 · `02-martes.jpg` received (941×1672). Face matches. Bubble goes top-right over the window/traffic (face is centre-left).
 - 2026-12-01 · `03-miercoles.jpg` received. Face matches, great expression. Bubble top-right over the shower glass (narrow space: keep bubble compact).
+- 2026-12-01 · `04-jueves.jpg` received. Face matches. Dark frame: bubble lower-left over the dark T-shirt/duvet (y ~60–70 %, above captions) or top-left over the pillow; avoid the golf ball on the nightstand (top-right).
