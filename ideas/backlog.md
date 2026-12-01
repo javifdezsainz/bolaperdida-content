@@ -9,3 +9,14 @@ Status: `idea` → `approved` → `in production` → `review` → `posted` | `d
 | 3 | **«¿Cuántos has hecho?» «Un cinco.»** La memoria selectiva del amateur con la tarjeta | Humour / app | «¿Un cinco? Si has tirado dos al agua…» | Tarjeta doble: tú y tu marcador; si no coincide, en rojo | idea | |
 | 4 | **El rey de su grupo**: gana siempre a los mismos tres amigos… hasta que entra en la liga | Humour / league | «Invicto desde 2019. Contra los mismos tres.» | Clasificación de la liga y En racha | idea | |
 | 5 | **Sin cobertura en el hoyo 12**: golfista subido a una colina con el móvil en alto | Humour / app | «Hoyo 12. Cero barras. Y tú con el móvil en alto como si fuera el Rey León.» | Funciona sin cobertura: se envía al volver la señal | idea | |
+
+## Carousels & stories
+
+| # | Idea | Type | Hook / cover | Status | Folder |
+|---|---|---|---|---|---|
+| C1 | **Los 7 golfistas que te encuentras en cualquier partida** (el que no cuenta los golpes, el del swing de práctica infinito, el que busca la bola 10 minutos, el del «esta la cuento»…) | Carousel | «¿CUÁL ERES TÚ?» | idea | |
+| C2 | **Stableford explicado en 6 slides** (por qué con hándicap 28 puedes ganar a un 8) | Carousel | «PUEDES GANAR A UN HÁNDICAP 8. TE EXPLICAMOS CÓMO» | idea | |
+| C3 | **Excusas oficiales del amateur, ranking 2026** | Carousel | «LAS 10 EXCUSAS MÁS USADAS DEL GOLF AMATEUR» | idea | |
+| C4 | **Cómo organizar tu partida en 3 pasos** (app screens) | Carousel | «TU PRÓXIMA PARTIDA, EN 30 SEGUNDOS» | idea | |
+| S1 | **Encuesta: ¿excusa favorita?** → resultado → «en Bola Perdida compites con tu hándicap» → link | Stories | Encuesta viento / green | idea | |
+| S2 | **Quiz de modalidades** (Fourball vs Foursomes) → respuesta → link a /modalidades | Stories | «¿SABES LA DIFERENCIA?» | idea | |
