@@ -53,7 +53,7 @@ Full style guide: `brand/bola-perdida-guia-de-estilo.pdf`.
 - **Colours** (`brand/colors.md`): deep green `#0B3D2E`, lime `#C8F25A`, green 2 `#14563F`, mint `#CFE3D9`, dark `#07140F`. Never lime text on white.
 - **Fonts**: Barlow Condensed 700/800, CAPITALS, for titles, numbers and **captions**; Inter for body text (`brand/fonts/`, OFL).
 - **Captions** (from the owner's reels): Barlow-like condensed caps, white, centred around 75% of the frame height, 2–4 words per chunk, **active word highlighted** with a solid box (black, magenta or purple per reel). **Brand standard (owner, 2026-12-01): active-word box in lime `#C8F25A` with deep-green `#0B3D2E` text.**
-- **End card**: green background, logo + «BOLA PERDIDA / La Liga de Golf Amateur», landing photo with the app overlaid, «CADA PARTIDA, UN TORNEO.» (second line in lime) and «bolaperdida.es».
+- **End card**: template `tools/end-card/` → `brand/end-card/end-card.png`, laid out inside the Instagram safe area (nothing in the top 250 px, below y 1520, or in the right-hand button column x > 900 from y 1000). Green background, logo + «BOLA PERDIDA / La Liga de Golf Amateur», landing photo with the app overlaid, «CADA PARTIDA, UN TORNEO.» (second line in lime) and «bolaperdida.es».
 
 ## 7. Reel format (the owner's proven template)
 1. **Hook (0–3 s)**: realistic, cinematic AI-generated **still images** shown as a sequence, not animated (generated with **ChatGPT**; Claude adds subtle zoom/pan and cuts) of an amateur golfer in a relatable, funny situation (camera motion, photo-real, golf course in Spain, overcast or golden-hour light). Rhetorical question or punchline in the voiceover.

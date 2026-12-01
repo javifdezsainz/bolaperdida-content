@@ -14,4 +14,5 @@ Long-term memory: what works, what doesn't, owner preferences. Newest first. Eac
 - TODO: needs Instagram metrics per reel (views, retention, saves, shares, comments, sign-ups via UTM).
 
 ## What to avoid
+- End card v1 (owner's): «UN TORNEO.» and «bolaperdida.es» sat under Instagram's username/caption area, and the app card's scores sat under the like/comment buttons. Keep **every** element out of the top 250 px, below y 1520 and the right column (x > 900, y > 1000). Use `tools/end-card/`. (Claude's review, 2026-12-01)
 - Captions on top of app UI text (hard to read). (Claude's review of reel 01)
