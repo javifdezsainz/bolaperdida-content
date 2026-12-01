@@ -30,3 +30,6 @@ Checked by measurement and frame sampling (Claude can't listen to the audio).
 
 ### Owner feedback on v2
 - 2026-12-01: «Está perfecto». **Approved.** Owner adds music in CapCut and posts.
+
+## Final with music (owner, 2026-12-01)
+- Owner's CapCut export saved as `output/el-grupo-de-whatsapp-final.mov`: the version to post. Checks and the voice-vs-music note are in `post.md`.
