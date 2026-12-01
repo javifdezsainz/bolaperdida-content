@@ -1,0 +1,357 @@
+[
+ {
+  "word": "Grupo",
+  "start": 0.08,
+  "end": 0.4
+ },
+ {
+  "word": "Los",
+  "start": 0.48,
+  "end": 0.64
+ },
+ {
+  "word": "Severianos.",
+  "start": 0.72,
+  "end": 1.56
+ },
+ {
+  "word": "Lunes:",
+  "start": 1.76,
+  "end": 2.32
+ },
+ {
+  "word": "¿golf",
+  "start": 2.48,
+  "end": 2.8
+ },
+ {
+  "word": "el",
+  "start": 2.88,
+  "end": 2.96
+ },
+ {
+  "word": "sábado?",
+  "start": 3.067,
+  "end": 3.48
+ },
+ {
+  "word": "Martes:",
+  "start": 4.027,
+  "end": 4.48
+ },
+ {
+  "word": "yo",
+  "start": 4.64,
+  "end": 4.72
+ },
+ {
+  "word": "a",
+  "start": 4.76,
+  "end": 4.8
+ },
+ {
+  "word": "las",
+  "start": 4.88,
+  "end": 4.96
+ },
+ {
+  "word": "nueve",
+  "start": 5.04,
+  "end": 5.2
+ },
+ {
+  "word": "no",
+  "start": 5.28,
+  "end": 5.44
+ },
+ {
+  "word": "puedo.",
+  "start": 5.52,
+  "end": 6.0
+ },
+ {
+  "word": "Miércoles:",
+  "start": 6.24,
+  "end": 6.92
+ },
+ {
+  "word": "¿y",
+  "start": 7.04,
+  "end": 7.12
+ },
+ {
+  "word": "el",
+  "start": 7.16,
+  "end": 7.2
+ },
+ {
+  "word": "domingo?",
+  "start": 7.28,
+  "end": 7.92
+ },
+ {
+  "word": "Jueves:",
+  "start": 8.16,
+  "end": 8.72
+ },
+ {
+  "word": "tengo",
+  "start": 8.88,
+  "end": 9.12
+ },
+ {
+  "word": "una",
+  "start": 9.2,
+  "end": 9.36
+ },
+ {
+  "word": "comunión.",
+  "start": 9.44,
+  "end": 10.12
+ },
+ {
+  "word": "Viernes:",
+  "start": 10.4,
+  "end": 11.08
+ },
+ {
+  "word": "¡sesenta",
+  "start": 11.2,
+  "end": 11.76
+ },
+ {
+  "word": "y",
+  "start": 11.84,
+  "end": 11.92
+ },
+ {
+  "word": "tres",
+  "start": 12.0,
+  "end": 12.08
+ },
+ {
+  "word": "mensajes!",
+  "start": 12.24,
+  "end": 13.16
+ },
+ {
+  "word": "Y",
+  "start": 13.427,
+  "end": 13.44
+ },
+ {
+  "word": "el",
+  "start": 13.48,
+  "end": 13.52
+ },
+ {
+  "word": "sábado,",
+  "start": 13.6,
+  "end": 14.12
+ },
+ {
+  "word": "en",
+  "start": 14.16,
+  "end": 14.24
+ },
+ {
+  "word": "el",
+  "start": 14.32,
+  "end": 14.4
+ },
+ {
+  "word": "tee",
+  "start": 14.48,
+  "end": 14.56
+ },
+ {
+  "word": "del",
+  "start": 14.64,
+  "end": 14.72
+ },
+ {
+  "word": "uno…",
+  "start": 14.8,
+  "end": 15.24
+ },
+ {
+  "word": "estás",
+  "start": 15.44,
+  "end": 15.76
+ },
+ {
+  "word": "tú",
+  "start": 15.84,
+  "end": 15.92
+ },
+ {
+  "word": "solo.",
+  "start": 16.0,
+  "end": 16.48
+ },
+ {
+  "word": "Con",
+  "start": 16.853,
+  "end": 16.88
+ },
+ {
+  "word": "Bola",
+  "start": 16.96,
+  "end": 17.12
+ },
+ {
+  "word": "Perdida",
+  "start": 17.2,
+  "end": 17.6
+ },
+ {
+  "word": "propones",
+  "start": 17.68,
+  "end": 18.0
+ },
+ {
+  "word": "la",
+  "start": 18.04,
+  "end": 18.08
+ },
+ {
+  "word": "partida",
+  "start": 18.16,
+  "end": 18.48
+ },
+ {
+  "word": "una",
+  "start": 18.56,
+  "end": 18.72
+ },
+ {
+  "word": "vez…",
+  "start": 18.84,
+  "end": 19.08
+ },
+ {
+  "word": "¡y",
+  "start": 19.2,
+  "end": 19.28
+ },
+ {
+  "word": "se",
+  "start": 19.36,
+  "end": 19.44
+ },
+ {
+  "word": "apuntan",
+  "start": 19.52,
+  "end": 19.92
+ },
+ {
+  "word": "los",
+  "start": 20.0,
+  "end": 20.08
+ },
+ {
+  "word": "que",
+  "start": 20.16,
+  "end": 20.2
+ },
+ {
+  "word": "de",
+  "start": 20.24,
+  "end": 20.32
+ },
+ {
+  "word": "verdad",
+  "start": 20.4,
+  "end": 20.64
+ },
+ {
+  "word": "van",
+  "start": 20.72,
+  "end": 20.8
+ },
+ {
+  "word": "a",
+  "start": 20.88,
+  "end": 20.96
+ },
+ {
+  "word": "ir!",
+  "start": 21.04,
+  "end": 21.32
+ },
+ {
+  "word": "Crea",
+  "start": 21.59,
+  "end": 21.76
+ },
+ {
+  "word": "tu",
+  "start": 21.84,
+  "end": 21.92
+ },
+ {
+  "word": "cuenta",
+  "start": 21.96,
+  "end": 22.24
+ },
+ {
+  "word": "gratis",
+  "start": 22.44,
+  "end": 22.64
+ },
+ {
+  "word": "en",
+  "start": 22.72,
+  "end": 22.8
+ },
+ {
+  "word": "bolaperdida",
+  "start": 22.88,
+  "end": 23.44
+ },
+ {
+  "word": "punto",
+  "start": 23.52,
+  "end": 23.76
+ },
+ {
+  "word": "es.",
+  "start": 23.92,
+  "end": 24.34
+ },
+ {
+  "word": "¡Y",
+  "start": 24.36,
+  "end": 24.4
+ },
+ {
+  "word": "haz",
+  "start": 24.48,
+  "end": 24.56
+ },
+ {
+  "word": "de",
+  "start": 24.64,
+  "end": 24.72
+ },
+ {
+  "word": "cada",
+  "start": 24.76,
+  "end": 24.96
+ },
+ {
+  "word": "partida",
+  "start": 25.08,
+  "end": 25.36
+ },
+ {
+  "word": "un",
+  "start": 25.44,
+  "end": 25.6
+ },
+ {
+  "word": "torneo!",
+  "start": 25.72,
+  "end": 26.32
+ }
+]

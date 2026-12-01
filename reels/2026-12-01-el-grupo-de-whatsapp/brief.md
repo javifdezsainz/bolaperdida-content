@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour / pain point
 - Platform(s): Instagram Reels (primary)
 - Target length: ~28 s
-- Status: **review** (v1 delivered 2026-12-01: `output/el-grupo-de-whatsapp-v1.mp4`)
+- Status: **review** (v2 delivered 2026-12-01: `output/el-grupo-de-whatsapp-v2.mp4`; see `feedback.md` and `timeline.json`)
 - Backlog: #1
 
 ## Concept
@@ -42,7 +42,9 @@ Voz: ElevenLabs Martin Osborne (`brand/voice.md`). ~73 palabras ≈ 27–29 s a 
 | 21–23 s | **Img 7** Mismo protagonista en el tee del 1, feliz, con 3 compañeros nuevos | (continúa / pausa breve) | — |
 | 23–28 s | End card verde | «Crea tu cuenta gratis en bolaperdida punto es. Haz de cada partida un torneo.» | CADA PARTIDA, UN TORNEO. · bolaperdida.es |
 
-**Texto VO completo (para ElevenLabs):**
+**Texto VO v2 (eleven_v4, con etiquetas):** see `assets/vo-takes/script-v2.txt`. Order v2: grupo → lunes…sábado → app → end card «crea tu cuenta gratis» → foto celebrando «¡y haz de cada partida un torneo!». The table above is the v1 plan.
+
+**Texto VO v1 (superseded):**
 > Grupo: Los Severianos. Lunes: ¿golf el sábado? Martes: yo a las nueve no puedo. Miércoles: ¿y el domingo? Jueves: tengo una comunión. Viernes: sesenta y tres mensajes… y el sábado, en el tee del uno, estás tú solo. Con Bola Perdida propones la partida una vez, y se apuntan los que de verdad van a ir. Sin encuestas. Sin audios de cuatro minutos. Crea tu cuenta gratis en bolaperdida punto es. Haz de cada partida un torneo.
 
 Notas de edición:

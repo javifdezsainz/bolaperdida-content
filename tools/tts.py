@@ -2,7 +2,7 @@
 """Generate a Spanish voiceover with ElevenLabs + word-level timestamps.
 
 Usage:
-  python3 tools/tts.py "Texto del guion" out/voiceover   [--voice ID] [--model ID]
+  python3 tools/tts.py "[excited] Texto del guion" out/voiceover   [--voice ID] [--model ID] [--stability 0.3]
 
 Writes:
   out/voiceover.mp3          the audio
@@ -15,14 +15,22 @@ Defaults come from brand/voice.md.
 import argparse, base64, json, sys, urllib.request
 
 VOICE_ID = "D7dkYvH17OKLgp4SLulf"  # Martin Osborne - Polished and Energetic (es)
-MODEL_ID = "eleven_multilingual_v2"
-SETTINGS = {"stability": 0.45, "similarity_boost": 0.8, "style": 0.35, "use_speaker_boost": True, "speed": 1.05}
+MODEL_ID = "eleven_v4"  # most expressive; supports inline audio tags like [excited]. No speed/style settings, no SSML <break>.
+SETTINGS = {"stability": 0.3, "similarity_boost": 0.8}
+LEGACY_V2 = {"stability": 0.45, "similarity_boost": 0.8, "style": 0.35, "use_speaker_boost": True, "speed": 1.05}
 
 
 def words_from_alignment(al):
     chars, starts, ends = al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]
     words, cur, s = [], "", None
+    tag = False
     for c, a, b in zip(chars, starts, ends):
+        if c == "[":
+            tag = True
+        if tag:  # audio tags like [excited] are not spoken: keep them out of the captions
+            if c == "]":
+                tag = False
+            continue
         if c.isspace():
             if cur:
                 words.append({"word": cur, "start": round(s, 3), "end": round(e, 3)})
@@ -42,8 +50,12 @@ def main():
     p.add_argument("out_prefix")
     p.add_argument("--voice", default=VOICE_ID)
     p.add_argument("--model", default=MODEL_ID)
+    p.add_argument("--stability", type=float)
     a = p.parse_args()
-    body = json.dumps({"text": a.text, "model_id": a.model, "voice_settings": SETTINGS}).encode()
+    settings = dict(SETTINGS if a.model.startswith("eleven_v4") else LEGACY_V2)
+    if a.stability is not None:
+        settings["stability"] = a.stability
+    body = json.dumps({"text": a.text, "model_id": a.model, "voice_settings": settings}).encode()
     req = urllib.request.Request(
         f"https://api.elevenlabs.io/v1/text-to-speech/{a.voice}/with-timestamps?output_format=mp3_44100_128",
         data=body,

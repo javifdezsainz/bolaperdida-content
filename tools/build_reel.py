@@ -10,13 +10,17 @@ Timeline JSON:
   "voiceover": "reels/<slug>/assets/voiceover.mp3",
   "words": "reels/<slug>/assets/voiceover.words.json",
   "duration": 33.6,
-  "captions_until": 26.3,             # no captions after this time (end card)
+  "captions_until": 26.3,             # no captions after this time
+  "no_captions": [[21.2, 24.15]],     # optional: windows without captions (e.g. the end card)
+  "vo_pauses": [[24.0, 0.35]],        # optional: insert silence into the VO (word times shift too)
   "shots": [
     {"src": "...jpg", "start": 0, "end": 2.3, "z": [1.15, 1.0], "focus": [0.5, 0.4], "label": "LUNES"},
     {"src": "...webp", "start": 18.1, "end": 19.5, "card": {"crop_y": [0, 300]}}   # app screen on green
   ]
 }
 - Photo shots are scaled to cover 1080x1920, then zoomed from z[0] to z[1] toward focus (x, y in 0..1).
+- "screen" shots: {"screen": {"crop_y": [y0, y1]}} full-bleed phone screenshot (iPhone proportion), vertical pan; add "band": true
+  for a dark band behind the captions.
 - "card" shots show a 780-wide app screenshot on brand green, panned vertically from crop_y[0] to crop_y[1].
 - Captions: 1–3 words per chunk, Barlow caps, white, active word in a lime box (#C8F25A, text #0B3D2E), at y≈1440.
 Frames are drawn with Pillow and piped to ffmpeg (H.264 + AAC, 30 fps). The VO is loudness-normalised to -16 LUFS / -1.5 dBTP.
@@ -69,6 +73,16 @@ def photo_frame(sh, p):
     return im.resize((W, H), Image.LANCZOS, box=box)
 
 
+def screen_frame(sh, p):
+    """Full-bleed phone screenshot: keeps the iPhone proportion (width = 1080), pans vertically."""
+    im = load(sh["src"])
+    s = W / im.width
+    vis = H / s
+    y0, y1 = sh["screen"].get("crop_y", [0, 0])
+    y = min(max(y0 + (y1 - y0) * ease(p), 0), max(im.height - vis, 0))
+    return im.resize((W, H), Image.LANCZOS, box=(0, y, im.width, y + vis))
+
+
 def card_frame(sh, p):
     im = load(sh["src"])
     c = sh["card"]
@@ -98,18 +112,33 @@ def label(f, text):
 
 
 def clean(w):
-    return re.sub(r"[.,:;…!]+", "", w).upper()
+    return re.sub(r"[.,:;…!¡]+", "", w).upper()
+
+
+SMALL = {"y", "a", "de", "el", "la", "los", "las", "un", "una", "en", "que", "se", "tu", "con", "del", "al", "no"}
 
 
 def chunks(words):
+    """1-3 words per chunk; break at punctuation; never end a 3-word chunk on a small word (de, un, la...)."""
     out, cur = [], []
     for w in words:
         cur.append(w)
-        if len(cur) == 3 or re.search(r"[.,:?…]$", w["word"]):
+        if re.search(r"[.,:?!…]$", w["word"]):
             out.append(cur); cur = []
+        elif len(cur) == 3:
+            if re.sub(r"[^\wáéíóúñü]", "", cur[-1]["word"].lower()) in SMALL:
+                out.append(cur[:2]); cur = cur[2:]
+            else:
+                out.append(cur); cur = []
     if cur:
         out.append(cur)
     return out
+
+
+def band(f):
+    """Dark translucent band behind the captions, used over app UI so text never fights UI text."""
+    ov = Image.new("RGBA", (W, 200), (7, 20, 15, 190))
+    f.paste(ov, (0, CAP_Y - 100), ov)
 
 
 def captions(f, chs, t):
@@ -141,11 +170,29 @@ def main():
     ensure_font()
     tl = json.load(open(sys.argv[1]))
     words = json.load(open(tl["words"]))
+    vo_src = tl["voiceover"]
+    pauses = sorted(tl.get("vo_pauses", []))  # [[at_seconds, extra_seconds], ...] inserted silence
+    if pauses:
+        import numpy as np, wave
+        raw = tl["out"].replace(".mp4", ".raw.wav")
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", vo_src, "-ac", "1", "-ar", "48000", raw], check=True)
+        with wave.open(raw) as wv:
+            a = np.frombuffer(wv.readframes(wv.getnframes()), dtype=np.int16)
+        parts, last = [], 0
+        for at, extra in pauses:
+            k = int(at * 48000); parts += [a[last:k], np.zeros(int(extra * 48000), np.int16)]; last = k
+        parts.append(a[last:])
+        with wave.open(raw, "wb") as wv:
+            wv.setnchannels(1); wv.setsampwidth(2); wv.setframerate(48000); wv.writeframes(np.concatenate(parts).tobytes())
+        for w in words:
+            sh_ = sum(e for at, e in pauses if at <= w["start"])
+            w["start"] += sh_; w["end"] += sh_
+        vo_src = raw
     chs = chunks(words)
     dur = tl["duration"]
     n = round(dur * FPS)
     vo_norm = tl["out"].replace(".mp4", ".vo.wav")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tl["voiceover"], "-af",
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", vo_src, "-af",
                     "loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000", "-ar", "48000", vo_norm], check=True)
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                            "-r", str(FPS), "-i", "-", "-i", vo_norm, "-filter_complex", f"[1:a]apad=whole_dur={dur}[a]",
@@ -156,14 +203,18 @@ def main():
         t = i / FPS
         sh = next(s for s in tl["shots"] if s["start"] <= t < s["end"]) if t < tl["shots"][-1]["end"] else tl["shots"][-1]
         p = (t - sh["start"]) / (sh["end"] - sh["start"])
-        f = card_frame(sh, p) if "card" in sh else photo_frame(sh, min(p, 1))
+        f = card_frame(sh, p) if "card" in sh else screen_frame(sh, p) if "screen" in sh else photo_frame(sh, min(p, 1))
         if sh.get("label"):
             label(f, sh["label"])
-        if t < tl.get("captions_until", dur):
+        off = any(a <= t < b for a, b in tl.get("no_captions", []))
+        if t < tl.get("captions_until", dur) and not off:
+            if sh.get("band") and any(c[0]["start"] - 0.05 <= t < c[-1]["end"] + 0.25 for c in chs):
+                band(f)
             captions(f, chs, t)
         ff.stdin.write(f.tobytes())
     ff.stdin.close(); ff.wait()
     import os; os.remove(vo_norm)
+    if pauses: os.remove(vo_src)
     print(tl["out"])
 
 

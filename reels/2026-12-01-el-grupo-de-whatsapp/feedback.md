@@ -14,5 +14,19 @@ Checked by measurement and frame sampling (Claude can't listen to the audio).
 | Pauses | Longest pause in the VO 0.56 s (no dead air). VO ends at 31.3 s; sharp end card held 2.3 s |
 | Length | 33.6 s: over the 22–30 s target (within the 45 s max) |
 
-### Owner feedback
+### Owner feedback on v1
+1. Voice lacks emphasis/impact, no call to action; were we on Eleven v4? → **No, v1 used `eleven_multilingual_v2`.** Switched to `eleven_v4` with audio tags.
+2. Odd pause between «Grupo» and «Los Severianos» → colon removed from the script; the acoustic pause is now gone (0.08 s between words in the alignment, no silence detected).
+3. Screenshots must keep the iPhone proportion even if Instagram covers part → full-bleed screens + caption band. Saved in `learnings.md`.
+4. Celebration photo goes last, with «y haz de cada partida un torneo».
+5. Cut «Sin encuestas. Sin audios de cuatro minutos.»
+6. New ending: lonely tee → app → Bola Perdida end card with «crea tu cuenta gratis» → celebration photo with the closing line.
+
+## v2 (2026-12-01)
+- VO: `eleven_v4`, stability 0.3, tagged script (`assets/vo-takes/script-v2.txt`). 3 takes in `assets/vo-takes/` (0.0 / 0.3 / 0.5; v1 kept for comparison). Measured against v1: pitch range +36 % (24.5 vs 18 semitones, p5–p95), pitch spread 7.2 vs 6.2 st, pace 2.7 vs 2.4 words/s. No tag was read aloud (first word at 0.08 s; every tag sits in a 0.24–0.28 s pause); the words match the script exactly.
+- +0.35 s silence inserted before «¡Y haz de cada partida un torneo!» so the cut to the final photo has a beat.
+- Length 28.5 s (VO ends 26.5 s, final photo held 2 s). In the 22–30 s target.
+- Check: video and audio both start at 0 and last 28.5 s; −16.3 LUFS integrated; all 15 cuts on word boundaries, 13 in VO pauses (only «Con Bola Perdida │ propones» and «Martes: │ yo» cut between words); speech onsets within 0.04–0.14 s of the timestamps (v4 timestamps are quantised to ~0.04 s), no drift. Captions regrouped so no chunk ends on «de/un/la» («DE CADA PARTIDA | UN TORNEO»).
+
+### Owner feedback on v2
 - (pending)

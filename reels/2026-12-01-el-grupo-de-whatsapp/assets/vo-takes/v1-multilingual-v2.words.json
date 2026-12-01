@@ -1,0 +1,387 @@
+[
+ {
+  "word": "Grupo:",
+  "start": 0.0,
+  "end": 0.639
+ },
+ {
+  "word": "Los",
+  "start": 0.801,
+  "end": 1.033
+ },
+ {
+  "word": "Severianos.",
+  "start": 1.068,
+  "end": 2.067
+ },
+ {
+  "word": "Lunes:",
+  "start": 2.38,
+  "end": 3.053
+ },
+ {
+  "word": "¿golf",
+  "start": 3.216,
+  "end": 3.646
+ },
+ {
+  "word": "el",
+  "start": 3.715,
+  "end": 3.785
+ },
+ {
+  "word": "sábado?",
+  "start": 3.855,
+  "end": 4.505
+ },
+ {
+  "word": "Martes:",
+  "start": 4.865,
+  "end": 5.596
+ },
+ {
+  "word": "yo",
+  "start": 5.828,
+  "end": 5.933
+ },
+ {
+  "word": "a",
+  "start": 5.956,
+  "end": 5.979
+ },
+ {
+  "word": "las",
+  "start": 6.002,
+  "end": 6.107
+ },
+ {
+  "word": "nueve",
+  "start": 6.165,
+  "end": 6.432
+ },
+ {
+  "word": "no",
+  "start": 6.548,
+  "end": 6.687
+ },
+ {
+  "word": "puedo.",
+  "start": 6.757,
+  "end": 7.361
+ },
+ {
+  "word": "Miércoles:",
+  "start": 7.593,
+  "end": 8.429
+ },
+ {
+  "word": "¿y",
+  "start": 8.591,
+  "end": 8.812
+ },
+ {
+  "word": "el",
+  "start": 8.893,
+  "end": 8.986
+ },
+ {
+  "word": "domingo?",
+  "start": 9.044,
+  "end": 9.741
+ },
+ {
+  "word": "Jueves:",
+  "start": 9.938,
+  "end": 10.612
+ },
+ {
+  "word": "tengo",
+  "start": 10.774,
+  "end": 11.064
+ },
+ {
+  "word": "una",
+  "start": 11.099,
+  "end": 11.227
+ },
+ {
+  "word": "comunión.",
+  "start": 11.273,
+  "end": 12.016
+ },
+ {
+  "word": "Viernes:",
+  "start": 12.249,
+  "end": 12.922
+ },
+ {
+  "word": "sesenta",
+  "start": 13.038,
+  "end": 13.433
+ },
+ {
+  "word": "y",
+  "start": 13.468,
+  "end": 13.491
+ },
+ {
+  "word": "tres",
+  "start": 13.537,
+  "end": 13.735
+ },
+ {
+  "word": "mensajes…",
+  "start": 13.793,
+  "end": 14.617
+ },
+ {
+  "word": "y",
+  "start": 14.814,
+  "end": 14.884
+ },
+ {
+  "word": "el",
+  "start": 14.965,
+  "end": 15.058
+ },
+ {
+  "word": "sábado,",
+  "start": 15.128,
+  "end": 15.511
+ },
+ {
+  "word": "en",
+  "start": 15.534,
+  "end": 15.592
+ },
+ {
+  "word": "el",
+  "start": 15.65,
+  "end": 15.72
+ },
+ {
+  "word": "tee",
+  "start": 15.79,
+  "end": 15.917
+ },
+ {
+  "word": "del",
+  "start": 15.964,
+  "end": 16.08
+ },
+ {
+  "word": "uno,",
+  "start": 16.149,
+  "end": 16.44
+ },
+ {
+  "word": "estás",
+  "start": 16.533,
+  "end": 16.985
+ },
+ {
+  "word": "tú",
+  "start": 17.078,
+  "end": 17.276
+ },
+ {
+  "word": "solo.",
+  "start": 17.392,
+  "end": 18.007
+ },
+ {
+  "word": "Con",
+  "start": 18.17,
+  "end": 18.344
+ },
+ {
+  "word": "Bola",
+  "start": 18.379,
+  "end": 18.553
+ },
+ {
+  "word": "Perdida",
+  "start": 18.599,
+  "end": 18.936
+ },
+ {
+  "word": "propones",
+  "start": 18.982,
+  "end": 19.377
+ },
+ {
+  "word": "la",
+  "start": 19.424,
+  "end": 19.482
+ },
+ {
+  "word": "partida",
+  "start": 19.54,
+  "end": 19.876
+ },
+ {
+  "word": "una",
+  "start": 19.911,
+  "end": 20.039
+ },
+ {
+  "word": "vez,",
+  "start": 20.074,
+  "end": 20.422
+ },
+ {
+  "word": "y",
+  "start": 20.538,
+  "end": 20.608
+ },
+ {
+  "word": "se",
+  "start": 20.677,
+  "end": 20.747
+ },
+ {
+  "word": "apuntan",
+  "start": 20.77,
+  "end": 21.177
+ },
+ {
+  "word": "los",
+  "start": 21.246,
+  "end": 21.386
+ },
+ {
+  "word": "que",
+  "start": 21.455,
+  "end": 21.56
+ },
+ {
+  "word": "de",
+  "start": 21.653,
+  "end": 21.746
+ },
+ {
+  "word": "verdad",
+  "start": 21.804,
+  "end": 22.268
+ },
+ {
+  "word": "van",
+  "start": 22.361,
+  "end": 22.605
+ },
+ {
+  "word": "a",
+  "start": 22.686,
+  "end": 22.709
+ },
+ {
+  "word": "ir.",
+  "start": 22.825,
+  "end": 23.15
+ },
+ {
+  "word": "Sin",
+  "start": 23.348,
+  "end": 23.545
+ },
+ {
+  "word": "encuestas.",
+  "start": 23.603,
+  "end": 24.381
+ },
+ {
+  "word": "Sin",
+  "start": 24.544,
+  "end": 24.741
+ },
+ {
+  "word": "audios",
+  "start": 24.799,
+  "end": 25.101
+ },
+ {
+  "word": "de",
+  "start": 25.147,
+  "end": 25.205
+ },
+ {
+  "word": "cuatro",
+  "start": 25.252,
+  "end": 25.519
+ },
+ {
+  "word": "minutos.",
+  "start": 25.554,
+  "end": 26.192
+ },
+ {
+  "word": "Crea",
+  "start": 26.424,
+  "end": 26.668
+ },
+ {
+  "word": "tu",
+  "start": 26.715,
+  "end": 26.796
+ },
+ {
+  "word": "cuenta",
+  "start": 26.831,
+  "end": 27.086
+ },
+ {
+  "word": "gratis",
+  "start": 27.121,
+  "end": 27.469
+ },
+ {
+  "word": "en",
+  "start": 27.539,
+  "end": 27.585
+ },
+ {
+  "word": "bolaperdida",
+  "start": 27.632,
+  "end": 28.224
+ },
+ {
+  "word": "punto",
+  "start": 28.282,
+  "end": 28.735
+ },
+ {
+  "word": "es.",
+  "start": 28.851,
+  "end": 29.188
+ },
+ {
+  "word": "Haz",
+  "start": 29.42,
+  "end": 29.652
+ },
+ {
+  "word": "de",
+  "start": 29.745,
+  "end": 29.838
+ },
+ {
+  "word": "cada",
+  "start": 29.896,
+  "end": 30.093
+ },
+ {
+  "word": "partida",
+  "start": 30.151,
+  "end": 30.534
+ },
+ {
+  "word": "un",
+  "start": 30.592,
+  "end": 30.674
+ },
+ {
+  "word": "torneo.",
+  "start": 30.755,
+  "end": 31.626
+ }
+]
