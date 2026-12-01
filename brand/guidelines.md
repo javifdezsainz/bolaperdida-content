@@ -1,52 +1,82 @@
-# bolaperdida: brand guidelines
+# Bola Perdida: brand guidelines (reels)
 
-> Draft. Fill in together with the owner. Sections marked TODO are unknown.
+> Sources: the app repo `javifdezsainz/golf-league` (style guide, landing copy, league rules) + owner input (2026-12-01) + analysis of the owner's own reels (`brand/references.md`).
+> Items marked **(inferred)** are Claude's proposals and need owner confirmation.
 
-## 1. What is bolaperdida
-TODO: one or two sentences: the sport/topic, what the account/brand does.
+## 1. What is Bola Perdida
+**The free amateur golf league in Spain.** An app (PWA, web + mobile) where golfers find people to play with, propose or join rounds, keep the scorecard on their phone and compete on their official handicap.
+
+- Slogan: **«Cada partida, un torneo.»**
+- Landing headline: *«El golf es mejor cuando hay algo en juego.»*
+- Free: no fees or subscriptions. Only requirement: Spanish federation licence (handicap comes from the RFEG).
+- Rounds: league or friendly (*amistosa*), 2–4 players, planned ahead or "Jugar ahora" with a QR code. Formats: Stableford, Stroke play, Match play, Par/Bogey, Fourball, Foursomes.
+- Rankings: **Liga** (points per position: 100·70·45·30), **Regularidad**, **En racha**, **Equipos** (3–6 players).
+- Works offline on the course.
+- **Coverage: all of Spain.** Started in Madrid; already expanding (Andalucía and Cataluña announced). Never present it as Madrid-only.
+- Web: **bolaperdida.es** · Instagram: **@bolaperdida.golf**
 
 ## 2. Goal of the content
-TODO: followers / community / sales / traffic to website / other. Primary KPI.
+- Primary: **sign-ups** (create a free account at bolaperdida.es) and first round played.
+- Secondary: community / followers, newsletter.
+- Each reel can carry its own UTM link (the app records `utm_campaign` / `utm_content` per sign-up), e.g. `bolaperdida.es/?utm_source=instagram&utm_medium=reel&utm_campaign=<slug>`.
 
 ## 3. Audience
-- Who: TODO (age, country, level of interest/expertise)
-- Language & variant: TODO (e.g. Spanish from Spain, Latin American Spanish, English)
-- What they care about: TODO
+- **The amateur golfer in Spain**: licensed, any level, especially mid/high handicaps and people who play alone or always with the same group.
+- Men and women. Wide age range; core is adults 30–60 **(inferred)**.
+- Pain points (from the landing page):
+  - «No conoces a nadie con quien jugar.»
+  - «Llegas al tee y sales solo.»
+  - «Compartes partida… pero no compites.» (the round "doesn't count")
+  - Beginners who feel they are "not good enough yet" to play with others.
+  - Bored of always playing with the same people (the *cuñado*).
+- Language: **Spanish from Spain**, informal *tú* (or *vosotros* for the community), with standard golf terms (Stableford, hándicap, barras, marcador, tee, la vuelta).
 
 ## 4. Voice & tone
-- Tone: TODO (e.g. funny, ironic, technical, inspirational, close/friendly)
-- We sound like: TODO
-- We never sound like: TODO
-- Words/expressions we use: TODO
-- Words/topics to avoid: TODO
-- Edginess level (1 = safe, 5 = provocative): TODO
+- **Humour is a key factor.** We speak to the amateur, with the amateur's own jokes: the shot nobody saw, the ball lost in the rough, the *cuñado*, the round that got dark, the celebration out of all proportion.
+- Close, direct, warm: short sentences, action verbs.
+- We laugh **with** the amateur golfer, never **at** them. Never scold, never belittle beginners or high handicaps.
+- Aspirational but light: "every round can be a tournament".
+- Avoid: elitist/exclusive-club tone, unexplained technical jargon, aggressive sales tone, politics, real people/brands without permission.
+- Edginess: 2/5. Cheeky and self-deprecating, never offensive **(inferred)**.
 
 ## 5. Content pillars
-1. TODO
-2. TODO
-3. TODO
-4. TODO
+1. **Amateur golf humour / pain points**: relatable situations that end in "this is why you need Bola Perdida" (reels 01–04).
+2. **How the app works**: propose, join, QR "Jugar ahora", scorecard on the phone, result and ranking.
+3. **League and community news**: new regions, new courses, seasons, leaders, *En racha*, teams (reel 05).
+4. **Golf know-how with a smile**: formats explained, how many strokes you receive, etiquette, the marker's duties **(inferred)**.
 
 ## 6. Visual identity
-- Logo: `brand/logo/` (TODO: upload)
-- Colors: TODO (hex)
-- Fonts: TODO (`brand/fonts/`)
-- Subtitle style: TODO
-- Intro/outro: TODO (yes/no, how long)
-- Watermark: TODO
+Full style guide: `brand/bola-perdida-guia-de-estilo.pdf`.
 
-## 7. Reel format preferences
-- Length: TODO
-- Voiceover vs text-only vs music-only: TODO
-- Music style: TODO
-- Call to action: TODO (e.g. follow, comment, link in bio)
-- Platforms: TODO (Instagram / TikTok / YouTube Shorts)
-- Posting frequency: TODO
+- **Logo**: lime golf ball with 8 dimples on deep green (`brand/logo/icon.svg`, PNGs). Don't recolour, distort or put lime on lime. Clear space ≥ ball radius.
+- **Name**: always «BOLA PERDIDA», capitals, Barlow Condensed 800, +4% tracking. Tagline under it: «La Liga de Golf Amateur».
+- **Colours** (`brand/colors.md`): deep green `#0B3D2E`, lime `#C8F25A`, green 2 `#14563F`, mint `#CFE3D9`, dark `#07140F`. Never lime text on white.
+- **Fonts**: Barlow Condensed 700/800, CAPITALS, for titles, numbers and **captions**; Inter for body text (`brand/fonts/`, OFL).
+- **Captions** (from the owner's reels): Barlow-like condensed caps, white, centred around 75% of the frame height, 2–4 words per chunk, **active word highlighted** with a solid box (black, magenta or purple per reel). Proposed brand default: active-word box in **lime `#C8F25A` with green text** **(inferred, to confirm)**.
+- **End card**: green background, logo + «BOLA PERDIDA / La Liga de Golf Amateur», landing photo with the app overlaid, «CADA PARTIDA, UN TORNEO.» (second line in lime) and «bolaperdida.es».
+
+## 7. Reel format (the owner's proven template)
+1. **Hook (0–3 s)**: realistic, cinematic AI-generated scene of an amateur golfer in a relatable, funny situation (camera motion, photo-real, golf course in Spain, overcast or golden-hour light). Rhetorical question or punchline in the voiceover.
+2. **Story (3–12 s)**: 2–4 more scenes escalating the joke or the pain point.
+3. **Turn (≈ 10–12 s)**: «…con Bola Perdida» → cut to the app.
+4. **Product (12–20 s)**: screen recording of the real app/landing (Partidas, Proponer partida, tarjeta hoyo 6, clasificación), sometimes with a hand tapping a phone mockup.
+5. **CTA + end card (last 3–5 s)**: «Crea tu cuenta (gratis) en bolaperdida.es» + «Haz de cada partida un torneo».
+
+- Length: **22–30 s** (max ~45 s).
+- 9:16, 1080×1920. Voiceover throughout (ElevenLabs, Spanish from Spain, energetic and friendly male voice in the references).
+- Music: upbeat bed under the voiceover **(to confirm)**.
+- CTA variants: link in bio / bolaperdida.es; **comment keyword** («Escribe CUÑADO en los comentarios y te enviamos el enlace»).
+- Platforms: Instagram Reels (primary) **(to confirm: TikTok, YouTube Shorts)**.
+- Frequency: TODO (owner to define).
 
 ## 8. Approval rules
-- Claude may do autonomously: ideas, scripts, drafts
-- Needs owner approval: final reels, anything mentioning real people/brands/sensitive topics
-- Publishing: owner only (for now)
+- Claude may do autonomously: ideas, scripts, storyboards, image prompts, drafts.
+- Needs owner approval: final reels; anything with real people, real clubs/brands, or sensitive topics.
+- Publishing: owner only (for now).
 
 ## 9. Legal & rights
-TODO: footage sources allowed, music licensing, people's consent, brand mentions.
+- People in the hook scenes are **AI-generated**: never make them resemble a real, identifiable person (no pros, no celebrities).
+- Real golf clubs or courses: don't show their logos or name them without permission; generic scenery is fine. (Landmarks like St Andrews used as a joke location: OK, no club branding.)
+- App screenshots use demo data (pepe, ana, lola…): fine. Real beta players' names: only with consent.
+- Music: royalty-free/licensed only, or added via the platform's audio library at posting time.
+- Landing photos in `brand/photos/`: TODO, owner to confirm source/rights before reuse.

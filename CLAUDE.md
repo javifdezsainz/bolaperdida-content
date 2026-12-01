@@ -29,8 +29,14 @@ This repo is the shared memory for producing short-form vertical video (Instagra
 - Secrets (ElevenLabs, Meta, etc.) are never stored in this repo. They live in the cloud environment's network secrets.
 
 ## Technical defaults (until guidelines say otherwise)
-- Format: 1080×1920, 9:16, 30 fps, H.264 + AAC, MP4. Target length 15–45 s.
+- Format: 1080×1920, 9:16, 30 fps, H.264 + AAC, MP4. Target length 22–30 s (max 45 s). Follow the house template in `brand/guidelines.md` §7.
 - Safe zones: keep text out of the top ~250 px and bottom ~400 px (platform UI).
 - Captions burned in, large, high contrast; hook visible within the first 1–2 s.
 - Voiceover: ElevenLabs (voice settings in `brand/voice.md`).
 - Tools in container: ffmpeg, ImageMagick, Python, Node.
+
+## Assets
+- Logo `brand/logo/`, fonts `brand/fonts/`, colours `brand/colors.md`, full style guide `brand/bola-perdida-guia-de-estilo.pdf`.
+- App screenshots `brand/app-screens/` (demo data, safe to use). Landing photos `brand/photos/` (rights TBD).
+- Owner reference reels + breakdown: `brand/references.md`, `brand/references/reels/`.
+- The app source (for fresh screen recordings with demo data) is the repo `javifdezsainz/golf-league` (`scripts/landing-screenshots/`).
