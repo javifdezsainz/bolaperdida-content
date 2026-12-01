@@ -1,0 +1,171 @@
+#!/usr/bin/env python3
+"""Build a house-style reel from a timeline JSON (stills + app screens + end card + VO + captions).
+
+Usage:
+  python3 tools/build_reel.py reels/<slug>/timeline.json
+
+Timeline JSON:
+{
+  "out": "reels/<slug>/output/<name>.mp4",
+  "voiceover": "reels/<slug>/assets/voiceover.mp3",
+  "words": "reels/<slug>/assets/voiceover.words.json",
+  "duration": 33.6,
+  "captions_until": 26.3,             # no captions after this time (end card)
+  "shots": [
+    {"src": "...jpg", "start": 0, "end": 2.3, "z": [1.15, 1.0], "focus": [0.5, 0.4], "label": "LUNES"},
+    {"src": "...webp", "start": 18.1, "end": 19.5, "card": {"crop_y": [0, 300]}}   # app screen on green
+  ]
+}
+- Photo shots are scaled to cover 1080x1920, then zoomed from z[0] to z[1] toward focus (x, y in 0..1).
+- "card" shots show a 780-wide app screenshot on brand green, panned vertically from crop_y[0] to crop_y[1].
+- Captions: 1–3 words per chunk, Barlow caps, white, active word in a lime box (#C8F25A, text #0B3D2E), at y≈1440.
+Frames are drawn with Pillow and piped to ffmpeg (H.264 + AAC, 30 fps). The VO is loudness-normalised to -16 LUFS / -1.5 dBTP.
+"""
+import json, re, subprocess, sys
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+
+W, H, FPS = 1080, 1920, 30
+GREEN, LIME, DGREEN, WHITE = (11, 61, 46), (200, 242, 90), (11, 61, 46), (255, 255, 255)
+FONT = "brand/fonts/barlow-condensed-700.ttf"
+CAP_Y = 1440
+
+
+def ensure_font():
+    import os
+    if not os.path.exists(FONT):
+        from fontTools.ttLib import TTFont
+        f = TTFont("brand/fonts/barlow-condensed-700.woff2"); f.flavor = None; f.save(FONT)
+
+
+def ease(t):
+    return t * t * (3 - 2 * t)
+
+
+_cache = {}
+def load(src):
+    if src not in _cache:
+        _cache[src] = Image.open(src).convert("RGB")
+    return _cache[src]
+
+
+def photo_frame(sh, p):
+    im = load(sh["src"])
+    s = max(W / im.width, H / im.height)
+    z0, z1 = sh.get("z", [1.0, 1.06])
+    z = z0 + (z1 - z0) * ease(p)
+    cw, ch = W / (s * z), H / (s * z)
+    fx, fy = sh.get("focus", [0.5, 0.5])
+    # move the window centre from the image centre (at z=1) toward the focus as we zoom in
+    k = 0 if max(z0, z1) == 1 else (z - 1) / (max(z0, z1) - 1)
+    cx = im.width / 2 + (fx * im.width - im.width / 2) * k
+    cy = im.height / 2 + (fy * im.height - im.height / 2) * k
+    if "pan" in sh:  # explicit centre path [[x0,y0],[x1,y1]] in 0..1
+        (ax, ay), (bx, by) = sh["pan"]
+        cx = (ax + (bx - ax) * ease(p)) * im.width
+        cy = (ay + (by - ay) * ease(p)) * im.height
+    cx = min(max(cx, cw / 2), im.width - cw / 2)
+    cy = min(max(cy, ch / 2), im.height - ch / 2)
+    box = (cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2)
+    return im.resize((W, H), Image.LANCZOS, box=box)
+
+
+def card_frame(sh, p):
+    im = load(sh["src"])
+    c = sh["card"]
+    dw, dh, top = 760, 1060, 290
+    scale = dw / im.width
+    ch = dh / scale
+    y0, y1 = c.get("crop_y", [0, 0])
+    y = y0 + (y1 - y0) * ease(p)
+    crop = im.resize((dw, dh), Image.LANCZOS, box=(0, y, im.width, y + ch))
+    f = Image.new("RGB", (W, H), GREEN)
+    mask = Image.new("L", (dw, dh), 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, dw - 1, dh - 1), 44, fill=255)
+    sh_ = Image.new("L", (dw + 80, dh + 80), 0)
+    ImageDraw.Draw(sh_).rounded_rectangle((40, 50, dw + 40, dh + 50), 44, fill=120)
+    f.paste((0, 0, 0), ((W - dw) // 2 - 40, top - 40), sh_.filter(ImageFilter.GaussianBlur(18)))
+    f.paste(crop, ((W - dw) // 2, top), mask)
+    return f
+
+
+def label(f, text):
+    d = ImageDraw.Draw(f)
+    font = ImageFont.truetype(FONT, 64)
+    l, t, r, b = d.textbbox((0, 0), text, font=font)
+    x, y = 60, 290
+    d.rounded_rectangle((x, y, x + r - l + 44, y + 92), 18, fill=DGREEN)
+    d.text((x + 22 - l, y + 46 - (t + b) / 2), text, font=font, fill=LIME)
+
+
+def clean(w):
+    return re.sub(r"[.,:;…!]+", "", w).upper()
+
+
+def chunks(words):
+    out, cur = [], []
+    for w in words:
+        cur.append(w)
+        if len(cur) == 3 or re.search(r"[.,:?…]$", w["word"]):
+            out.append(cur); cur = []
+    if cur:
+        out.append(cur)
+    return out
+
+
+def captions(f, chs, t):
+    # the latest chunk that has started; hold it until 0.25 s after its last word
+    started = [c for c in chs if c[0]["start"] - 0.05 <= t]
+    if not started or t >= started[-1][-1]["end"] + 0.25:
+        return
+    ch = started[-1]
+    d = ImageDraw.Draw(f)
+    font = ImageFont.truetype(FONT, 92)
+    toks = [clean(w["word"]) for w in ch]
+    gap = 26
+    sizes = [d.textbbox((0, 0), s, font=font) for s in toks]
+    widths = [b[2] - b[0] for b in sizes]
+    total = sum(widths) + gap * (len(toks) - 1)
+    x = (W - total) / 2
+    active = max((k for k, w in enumerate(ch) if w["start"] - 0.05 <= t), default=0)
+    for k, s in enumerate(toks):
+        l, tp, r, bt = sizes[k]
+        if k == active:
+            d.rounded_rectangle((x - 16, CAP_Y - 62, x + widths[k] + 16, CAP_Y + 62), 16, fill=LIME)
+            d.text((x - l, CAP_Y - (tp + bt) / 2), s, font=font, fill=DGREEN)
+        else:
+            d.text((x - l, CAP_Y - (tp + bt) / 2), s, font=font, fill=WHITE, stroke_width=6, stroke_fill=(0, 0, 0))
+        x += widths[k] + gap
+
+
+def main():
+    ensure_font()
+    tl = json.load(open(sys.argv[1]))
+    words = json.load(open(tl["words"]))
+    chs = chunks(words)
+    dur = tl["duration"]
+    n = round(dur * FPS)
+    vo_norm = tl["out"].replace(".mp4", ".vo.wav")
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", tl["voiceover"], "-af",
+                    "loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000", "-ar", "48000", vo_norm], check=True)
+    ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
+                           "-r", str(FPS), "-i", "-", "-i", vo_norm, "-filter_complex", f"[1:a]apad=whole_dur={dur}[a]",
+                           "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
+                           "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "192k", "-ac", "2", "-t", str(dur), "-movflags", "+faststart",
+                           tl["out"]], stdin=subprocess.PIPE)
+    for i in range(n):
+        t = i / FPS
+        sh = next(s for s in tl["shots"] if s["start"] <= t < s["end"]) if t < tl["shots"][-1]["end"] else tl["shots"][-1]
+        p = (t - sh["start"]) / (sh["end"] - sh["start"])
+        f = card_frame(sh, p) if "card" in sh else photo_frame(sh, min(p, 1))
+        if sh.get("label"):
+            label(f, sh["label"])
+        if t < tl.get("captions_until", dur):
+            captions(f, chs, t)
+        ff.stdin.write(f.tobytes())
+    ff.stdin.close(); ff.wait()
+    import os; os.remove(vo_norm)
+    print(tl["out"])
+
+
+if __name__ == "__main__":
+    main()

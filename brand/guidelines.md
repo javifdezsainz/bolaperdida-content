@@ -79,4 +79,4 @@ Full style guide: `brand/bola-perdida-guia-de-estilo.pdf`.
 - Real golf clubs or courses: don't show their logos or name them without permission; generic scenery is fine. (Landmarks like St Andrews used as a joke location: OK, no club branding.)
 - App screenshots use demo data (pepe, ana, lola…): fine. Real beta players' names: only with consent.
 - Music: royalty-free/licensed only, or added via the platform's audio library at posting time.
-- Landing photos in `brand/photos/`: TODO, owner to confirm source/rights before reuse.
+- Landing photos in `brand/photos/`: `grupo.webp` **cleared by owner (2026-12-01)** for reels/end card. Others: confirm before reuse.

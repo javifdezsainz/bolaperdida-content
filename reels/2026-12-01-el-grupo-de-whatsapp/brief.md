@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour / pain point
 - Platform(s): Instagram Reels (primary)
 - Target length: ~28 s
-- Status: **in production** (brief approved by owner 2026-12-01, all 8 hook images received)
+- Status: **review** (v1 delivered 2026-12-01: `output/el-grupo-de-whatsapp-v1.mp4`)
 - Backlog: #1
 
 ## Concept
@@ -93,8 +93,8 @@ Guardar los resultados en `assets/hook/` como `00-foto-grupo.jpg`, `01-lunes.jpg
 ## Assets needed
 - [x] 8 imágenes ChatGPT (owner) → `assets/hook/00-foto-grupo.jpg`, `01-lunes.jpg` … `07-final.jpg`
 - [ ] Grabación de pantalla de la app con datos demo: Partidas → Proponer partida → propuesta creada → sala de espera con jugadores entrando (desde `javifdezsainz/golf-league`, `scripts/landing-screenshots/`). Fallback: capturas `brand/app-screens/guia/proponer.webp`, `propuesta.webp`, `sala-de-espera.webp`, `unirme.webp` con zoom/pan.
-- [ ] Voiceover ElevenLabs (Claude): `tools/tts.py` → `assets/voiceover.mp3` + `.words.json`
-- [ ] Overlays de chat + end card (Claude)
+- [x] Voiceover ElevenLabs (Claude): `tools/tts.py` → `assets/voiceover.mp3` + `.words.json`
+- [x] Overlays de chat + end card (Claude)
 
 ## Music / sound
 Sin música (la añade el owner en CapCut). Opcional: sonido de notificación de chat genérico (royalty-free) en cada burbuja, a confirmar.
@@ -138,3 +138,5 @@ Y etiqueta a ese amigo que siempre tiene una comunión.
 - 2026-12-01 · Owner wanted the group chat itself on screen → **4 full-screen chat screens** rendered by Claude (`assets/chat/chat-*.png`, source `assets/chat/screens.json`, template `tools/chat-screen/`). Generic chat UI in brand colours (no WhatsApp logo/green/wallpaper). Photos and chats now alternate (~1.2 s per shot); the photos only carry the day label, no bubbles. Chat content sits between y 470–1320 px, clear of the platform UI and of the captions at ~75 %.
 - 2026-12-01 · Owner: the first chat design "no recuerda a un WhatsApp" → restyled to a **WhatsApp-like look** (teal header with video/call icons, beige background, light-green outgoing bubbles with tails and blue ticks, voice note, poll, "63 MENSAJES NO LEÍDOS" banner, green unread badge). Still no WhatsApp logo or name on screen, and the background pattern is our own (golf balls and flags), not WhatsApp's wallpaper. **Owner decision:** the WhatsApp look is used deliberately, as a parody of everyday life.
 - 2026-12-01 · Owner: make it look even more like WhatsApp **on an iPhone** (owner shared a private screenshot as a style reference; not stored). Restyled: iOS status bar, frosted header with round back button, avatar, name + members and a call pill; large bubbles with iOS tails and blue double ticks; "+" / input / camera / green mic bar; sentence-case day pills. Friday screen: **group photo changed to the pigeon** (cropped from `06-sabado.jpg`, `assets/chat/avatar-paloma.jpg`): it follows from «Toni ha cambiado la foto del grupo» and sets up the pigeon on Saturday.
+- 2026-12-01 · Owner cleared `brand/photos/grupo.webp` (end card). End card rebuilt inside the safe area (`tools/end-card/`).
+- 2026-12-01 · **v1 built** with `tools/build_reel.py` from `timeline.json` (VO 31.6 s; video 33.6 s with 2.3 s hold on the end card). App section uses the screenshots (partidas → proponer → unirme, players 3/4) on green, so captions never sit on app UI. Day labels dropped from the photos (they repeated the captions); only «SÁBADO · 9:00» stays.
