@@ -138,6 +138,8 @@ def main():
             sys.exit(f"{it['id']} already exists")
         it.setdefault("status", "ready")
         it.setdefault("added", datetime.date.today().isoformat())
+        if it["type"] in ("reel", "carousel") and len(caption(it).strip()) < 20:
+            sys.exit(f"{it['id']}: a {it['type']} needs its caption in its post.md («### Caption» block) before it can be registered")
         items.append(it); save(items); print("added", it["id"])
     elif a[0] == "set":
         it = get(items, a[1])

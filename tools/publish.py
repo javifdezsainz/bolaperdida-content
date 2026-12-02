@@ -207,6 +207,10 @@ def owner_story_after(q, reel_id):
 def publish(item, dry=False, queue=None):
     if item.get("status") != "approved":
         raise RuntimeError(f"{item['id']} is {item.get('status')!r}, not 'approved'; refusing to publish")
+    if item["type"] in ("reel", "carousel") and len((item.get("caption") or "").strip()) < 20:
+        raise RuntimeError(f"{item['id']}: reels and carousels must have their caption (owner's rule); refusing to publish")
+    if item["type"] == "story" and (item.get("caption") or "").strip():
+        raise RuntimeError(f"{item['id']}: stories don't take a caption; remove it")
     if not dry and item.get("skip_if_shared") and owner_story_after(queue or load(), item["skip_if_shared"]):
         item.update(status="skipped", error=None,
                     note="El dueño ya compartió el reel en su story: no se publica la story automática.")
