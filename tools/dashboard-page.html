@@ -63,10 +63,14 @@
   .bp-sec h2::before { content: ""; width: 12px; height: 12px; border-radius: 50%; background: #c8f25a; box-shadow: 0 0 0 3px #0b3d2e; flex: none; }
   .bp-sec .bp-card { background: var(--color-bg); }
   .bp-pill { border: 0; padding: 3px 10px; font-weight: 600; }
-  .bp-pill.ok { background: #c8f25a; color: #0b3d2e; }
-  .bp-pill.sched { background: color-mix(in srgb, var(--color-fg) 10%, transparent); color: var(--color-fg); }
-  .bp-pill.warn { background: color-mix(in srgb, var(--color-warn) 18%, transparent); color: var(--color-warn); }
-  .bp-pill.bad { background: color-mix(in srgb, var(--color-bad) 18%, transparent); color: var(--color-bad); }
+  /* status colours: option B (pastel, one colour per status), mixed with the theme so light and dark both work */
+  .bp-pill { --h: #64748b; background: color-mix(in srgb, var(--h) 18%, var(--color-panel)); color: color-mix(in srgb, var(--h) 62%, var(--color-fg)); }
+  .bp-pill.s-ready { --h: #84cc16; background: color-mix(in srgb, var(--h) 26%, var(--color-panel)); }
+  .bp-pill.s-sched { --h: #2563eb; }
+  .bp-pill.s-pub { --h: #16a34a; }
+  .bp-pill.s-pend { --h: #d97706; }
+  .bp-pill.s-err { --h: #dc2626; }
+  .bp-pill.s-skip, .bp-pill.s-arch { --h: #64748b; }
   @media (max-width: 560px) {
     .bp-head { padding: 18px 16px 20px; border-radius: 16px; }
     .bp-sec { padding: var(--cds-pad-md); border-radius: 16px; }
@@ -204,13 +208,13 @@
     const d = dash.data('library');
     if (d.status !== 'ok') { msgRow(tbody, 7, d.status === 'error' ? 'No se ha podido cargar la biblioteca.' : 'Cargando…'); return; }
     if (!d.data.length) { msgRow(tbody, 7, 'La biblioteca está vacía.'); return; }
-    const cls = {'Lista': 'ok', 'Programada': 'sched', 'Publicada': 'sched', 'Archivada': 'warn'};
+    const cls = {'Lista': 's-ready', 'Programada': 's-sched', 'Publicada': 's-pub', 'Archivada': 's-arch'};
     const order = {'Lista': 0, 'Programada': 1, 'Publicada': 2, 'Archivada': 3};
     const rows = [...d.data].sort((a, b) => (order[a.status] ?? 9) - (order[b.status] ?? 9) || d3.ascending(a.type, b.type));
     tbody.replaceChildren(...rows.map((r) => {
       const tr = document.createElement('tr'); tr.dataset.key = r.id;
       [[r.type, 'Tipo'], [r.title, 'Pieza', 'wide'], [r.use, 'Uso / pilar']].forEach(([c, l, k]) => { const td = document.createElement('td'); td.textContent = c || ''; td.dataset.l = l; if (k) td.className = k; tr.append(td); });
-      const st = document.createElement('td'); st.dataset.l = 'Estado'; const pill = document.createElement('span'); pill.className = 'bp-pill ' + (cls[r.status] || 'sched'); pill.textContent = r.status; st.append(pill); tr.append(st);
+      const st = document.createElement('td'); st.dataset.l = 'Estado'; const pill = document.createElement('span'); pill.className = 'bp-pill ' + (cls[r.status] || 's-skip'); pill.textContent = r.status; st.append(pill); tr.append(st);
       [[r.evergreen ? '♻️ Sí' : '', 'Reutilizable'], [r.next || '', 'Próxima fecha'], [r.notes || '', 'Notas', 'wide']].forEach(([c, l, k]) => { const td = document.createElement('td'); td.textContent = c; td.dataset.l = l; if (k) td.className = k; if (!c) td.classList.add('empty'); tr.append(td); });
       return tr;
     }));
@@ -225,14 +229,14 @@
     const d = dash.data('calendar');
     if (d.status !== 'ok') { msgRow(tbody, 6, d.status === 'error' ? 'No se ha podido cargar el calendario.' : 'Cargando…'); return; }
     if (!d.data.length) { msgRow(tbody, 6, 'No hay nada en el calendario.'); return; }
-    const cls = {'Publicado': 'ok', 'Programado': 'sched', 'Pendiente de OK': 'warn', 'Error': 'bad'};
+    const cls = {'Publicado': 's-pub', 'Programado': 's-sched', 'Pendiente de OK': 's-pend', 'Error': 's-err', 'No hizo falta': 's-skip'};
     tbody.replaceChildren(...d.data.map((r) => {
       const tr = document.createElement('tr'); tr.dataset.key = r.id;
       const cells = [[r.piece, 'Pieza', 'wide'], [r.day, 'Día'], [r.time, 'Hora'], [r.type, 'Tipo']];
       const tds = {};
       cells.forEach(([c, l, k]) => { const td = document.createElement('td'); td.textContent = c; td.dataset.l = l; if (k) td.className = k; tds[l] = td; });
       [tds['Día'], tds['Hora'], tds['Tipo'], tds['Pieza']].forEach((td) => tr.append(td));
-      const st = document.createElement('td'); st.dataset.l = 'Estado'; const pill = document.createElement('span'); pill.className = 'bp-pill ' + (cls[r.status] || 'sched'); pill.textContent = r.status; st.append(pill); tr.append(st);
+      const st = document.createElement('td'); st.dataset.l = 'Estado'; const pill = document.createElement('span'); pill.className = 'bp-pill ' + (cls[r.status] || 's-skip'); pill.textContent = r.status; st.append(pill); tr.append(st);
       const lk = document.createElement('td'); lk.dataset.l = 'Enlace'; lk.append(link(r.link)); if (!r.link) lk.classList.add('empty'); tr.append(lk);
       return tr;
     }));
