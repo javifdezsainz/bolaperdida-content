@@ -77,14 +77,15 @@ ul.do{margin:0;padding-left:20px}ul.do li{margin:6px 0}
 <section class="band">
  <div class="wrap">
   <h2>The weekly round</h2>
-  <p class="sub">Nine steps, in order. Each column is who does it. Lime is you, dark green is a Claude chat, grey runs on its own.</p>
+  <p class="sub">Ten steps, in order. Each column is who does it. Lime is you, dark green is a Claude chat, grey runs on its own.</p>
   <div class="lanes" role="list">
    <div class="lanehead lh-you" style="grid-column:1">You</div>
    <div class="lanehead lh-chat" style="grid-column:2">Claude chat (one per piece)</div>
    <div class="lanehead lh-auto" style="grid-column:3">Automatic</div>
 
-   <div class="step auto" style="--c:3" role="listitem"><span class="num">1</span><span class="tag">Automatic</span><span class="when">Monday 07:36</span><h3>Weekly report</h3><p>Last week's results, the plan for this week (what's approved and what's missing) and 3 new ideas. Arrives as a phone notification.</p></div>
-   <div class="step you" style="--c:1" role="listitem"><span class="num">2</span><span class="tag">You</span><h3>Pick a piece, open a new chat</h3><p>Environment <b>Bola Perdida content</b>, repository <b>bolaperdida-content</b>, and one line:</p><span class="say">«Reel #3 del backlog»</span></div>
+   <div class="step auto" style="--c:3" role="listitem"><span class="num">1</span><span class="tag">Automatic</span><span class="when">Monday 07:36</span><h3>Report and weekly plan</h3><p>Last week's results, 3 new ideas and the <b>plan for the week</b>: every slot filled with the feed pieces (approved or still to make), their support stories, the weekly stories and what gets re-published. Story drafts already rendered.</p></div>
+   <div class="step you" style="--c:1" role="listitem"><span class="num">1b</span><span class="tag">You</span><h3>Approve the plan</h3><p>Reply in that same session. Stories and re-publications get scheduled at once.</p><span class="say">«Plan aprobado»</span></div>
+   <div class="step you" style="--c:1" role="listitem"><span class="num">2</span><span class="tag">You</span><h3>Make the gaps: open a new chat</h3><p>Environment <b>Bola Perdida content</b>, repository <b>bolaperdida-content</b>, and one line:</p><span class="say">«Reel #3 del backlog»</span></div>
    <div class="step chat" style="--c:2" role="listitem"><span class="num">3</span><span class="tag">Claude chat</span><h3>Brief</h3><p>Hook, script, image prompts and caption, written to the rules in the repo. Then it asks for your OK.</p></div>
    <div class="step you" style="--c:1" role="listitem"><span class="num">4</span><span class="tag">You</span><h3>OK the brief, make the photos</h3><p>Change anything you like. Generate the images in ChatGPT with the prompts given and upload them to the chat.</p></div>
    <div class="step chat" style="--c:2" role="listitem"><span class="num">5</span><span class="tag">Claude chat</span><h3>Production</h3><p>Voiceover with Martin Osborne, captions, app screens, end card, music, or the carousel and story frames. Sends you a preview.</p></div>
@@ -145,7 +146,8 @@ ul.do{margin:0;padding-left:20px}ul.do li{margin:6px 0}
   <div>
    <h2>Your part, in short</h2>
    <ul class="do">
-    <li>Read the Monday notification and pick what to make.</li>
+    <li>Read the Monday notification and reply «plan aprobado» (or what to change).</li>
+    <li>Pick which gaps to make.</li>
     <li>Open one chat per piece and approve the brief.</li>
     <li>Make the photos in ChatGPT and upload them.</li>
     <li>Pick one of the publication slots Claude offers.</li>

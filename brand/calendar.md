@@ -13,12 +13,12 @@ Times are Spain (Europe/Madrid). Version 1.1, 2026-12-02 (evening slot moved fro
 |---|---|---|---|
 | Mon | — | (no post; Monday report 07:36 → plan the week) | |
 | **Tue** | **13:30** | **Reel A** (humour / pain point) | Lunch-break scroll, start of the week |
-| Tue | 20:30 | Stories: teaser of the reel / poll | Push the reel to followers |
+| Tue | 14:00 | Story: «Nuevo reel» frame (30 min after Reel A) | Push the reel to followers |
 | **Wed** | **20:00** | **Carousel** (list / "¿cuál eres tú?" / guide) | Evening, time to swipe and read |
 | **Thu** | **20:00** | **Reel B** (app as punchline: find people for the weekend) | Weekend planning starts |
 | **Fri** | **14:00** | Stories: «¿Juegas este finde? Partidas abiertas» + **link sticker** | Highest intent to play |
-| Sat | 18:00 | Stories (optional): light poll / quiz | After the round, on the sofa |
-| **Sun** | **20:30** | Stories or optional 3rd post (carousel/reel) when cadence grows | Relaxed Sunday-evening scroll |
+| Sat | 18:00 | Story (optional): light question «respóndenos con el número» | After the round, on the sofa |
+| **Sun** | **20:30** | Story: recycled content («por si te lo perdiste») or interactive question; optional 3rd feed post when cadence grows | Relaxed Sunday-evening scroll |
 
 ## Slot test (first 4 weeks: until ~2027-01-03)
 - Reels alternate between **13:30** and **20:00** (Tue A at 13:30 / Thu B at 20:00, then swap the following week).
@@ -29,3 +29,22 @@ Times are Spain (Europe/Madrid). Version 1.1, 2026-12-02 (evening slot moved fro
 - Avoid Saturday/Sunday 8:00–14:00 for feed posts.
 - Reply to comments in the first hour after posting (boosts distribution).
 - Holidays/events (Ryder Cup, majors, Christmas): adapt with topical content; plan them in `ideas/backlog.md`.
+
+## Weekly plan (proposed every Monday, approved by the owner in one go)
+The Monday report includes a **plan for the next 7 days** in `schedule/plans/YYYY-MM-DD.md` (date = that Monday), filling every slot above:
+
+| Kind | Who decides | How it's produced |
+|---|---|---|
+| **New feed pieces** (reels, carousels) | Owner picks the slot when the piece is final (see CLAUDE.md) | Own chat per piece. The plan shows them as *approved* (already queued) or *gap* (needs producing) |
+| **Support stories** for each feed post («Nuevo reel/carrusel» 30 min after it) | Plan approval | Claude renders them from the piece's cover with `tools/carousel/` (story format) |
+| **Weekly stories** (Fri «¿Juegas este finde?» + app; Sat/Sun interactive question) | Plan approval | Claude renders them; copy varies week to week |
+| **Re-publication** (see below) | Plan approval | Claude prepares from existing final files |
+
+Re-publication rules:
+- **Story re-share:** the best feed post of the last 2–4 weeks (by views, and saves/shares) goes back as a Sunday story «Por si te lo perdiste» (cover or a 15 s cut of the reel as a video story).
+- **Remix, not repost:** a reel or carousel in the top third by views can return to the **feed after ≥ 6 weeks** only as a remix (new hook in the first 2 s, new caption, or carousel→reel / reel→carousel). Never the identical file (Instagram treats it as unoriginal and limits reach).
+- **Evergreen app content** (how it works, formats explained) can be re-shared as stories every ~4 weeks.
+- **Highlights** (Cómo funciona, Liga, Modalidades) are not available via API: the plan lists the stories worth adding and the owner adds them in the app (optional).
+- At most **1 re-publication in the feed per week**, and never in a test slot that would distort the 13:30 vs 20:00 comparison.
+
+The owner approves the plan by replying in the Monday report's session («plan aprobado», or with changes). That approval covers stories and re-publications: Claude then renders them, queues them as approved, validates them (`publish.py check`) and schedules one task per time. New feed pieces still follow their own chats.
