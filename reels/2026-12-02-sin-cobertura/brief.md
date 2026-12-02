@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour / pain point (+ 2 · how the app works)
 - Platform(s): Instagram Reels (primary)
 - Target length: **~22 s** (VO ≈ 21–23 s)
-- Status: **brief for owner approval** (hook + script)
+- Status: **approved brief** (owner, 2026-12-02: hook + script OK; cast younger, ~25–38) · in production
 - Backlog: #5
 
 ## Concept
@@ -47,9 +47,9 @@ Una sola conversación en ChatGPT, en orden: bloque 0 y luego cada imagen. Si ca
 ### 0 · Personaje y estilo (pegar primero)
 > Vamos a crear una serie de 4 fotografías verticales (formato 9:16) para un reel de humor sobre golf amateur. Mantén a los personajes idénticos en todas.
 >
-> PROTAGONISTA: hombre español de unos 40 años, golfista amateur entusiasta, delgado, barba corta oscura, gafas de pasta, cara muy expresiva. Polo de golf azul celeste, pantalón gris, gorra blanca, guante de golf en la mano izquierda. Sin logotipos.
+> PROTAGONISTA: hombre español de unos 30 años, golfista amateur entusiasta, delgado, barba corta oscura, gafas de pasta, cara muy expresiva. Polo de golf azul celeste, pantalón gris, gorra blanca, guante de golf en la mano izquierda. Sin logotipos.
 >
-> SUS COMPAÑEROS DE PARTIDA (imágenes 3 y 4): una mujer de unos 45 años con coleta rubia y visera, un hombre de unos 60 con pelo blanco y chaleco verde, y un hombre de unos 35, corpulento, con polo negro.
+> SUS COMPAÑEROS DE PARTIDA (imágenes 3 y 4): una mujer de unos 28 años con coleta rubia y visera, un hombre de unos 38 con barba arreglada y chaleco verde, y un chico de unos 25, corpulento, con polo negro.
 >
 > Ninguno debe parecerse a ningún famoso ni persona real.
 >
@@ -64,10 +64,10 @@ Una sola conversación en ChatGPT, en orden: bloque 0 y luego cada imagen. Si ca
 > Imagen 2 (vertical 9:16): plano contrapicado muy épico. El protagonista de pie en lo alto de una pequeña loma rocosa junto a la calle de un campo de golf, con los dos brazos totalmente estirados hacia el cielo sujetando el móvil en alto, como si ofreciera algo al cielo, buscando cobertura. Cara de concentración y esperanza. Contraluz de sol dorado detrás de él, rayos de luz, cielo amplio y dramático. Su bolsa de palos tirada al pie de la loma. Composición solemne, como la escena de una película épica, pero es un golfista con un móvil. Sin animales.
 
 ### 3 · ¡Que te toca!
-> Imagen 3 (vertical 9:16): tee de salida de un campo de golf. En primer plano, la compañera de la coleta grita hacia arriba con las manos junto a la boca, impaciente. A su lado, el señor del chaleco verde y el chico del polo negro, con los brazos cruzados y cara de paciencia agotada. Al fondo y desenfocado, en lo alto de una loma, se ve pequeña la silueta del protagonista con el móvil en alto. Detrás del tee, otro grupo de cuatro golfistas espera con sus carritos, uno mirando el reloj. Luz de mañana. Plano medio-general.
+> Imagen 3 (vertical 9:16): tee de salida de un campo de golf. En primer plano, la compañera de la coleta grita hacia arriba con las manos junto a la boca, impaciente. A su lado, el hombre del chaleco verde y el chico del polo negro, con los brazos cruzados y cara de paciencia agotada. Al fondo y desenfocado, en lo alto de una loma, se ve pequeña la silueta del protagonista con el móvil en alto. Detrás del tee, otro grupo de cuatro golfistas espera con sus carritos, uno mirando el reloj. Luz de mañana. Plano medio-general.
 
 ### 4 · Celebración (cierre)
-> Imagen 4 (vertical 9:16): green de un campo de golf, luz dorada de tarde. El protagonista y sus tres compañeros celebran a lo grande: él con los brazos en alto y el móvil en una mano (pantalla sin texto legible), la mujer chocándole la mano, el señor del chaleco y el chico riéndose y aplaudiendo. Ambiente de euforia y buen rollo. Bandera sin logotipos. Plano medio-general.
+> Imagen 4 (vertical 9:16): green de un campo de golf, luz dorada de tarde. El protagonista y sus tres compañeros celebran a lo grande: él con los brazos en alto y el móvil en una mano (pantalla sin texto legible), la mujer chocándole la mano, el del chaleco y el chico riéndose y aplaudiendo. Ambiente de euforia y buen rollo. Bandera sin logotipos. Plano medio-general.
 
 ## Assets needed
 - [ ] 4 imágenes ChatGPT (owner) → `assets/hook/01-sin-barras.jpg` … `04-celebracion.jpg`
