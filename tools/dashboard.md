@@ -13,3 +13,6 @@ They are copies, so they must be refreshed: every Monday report, after every aut
    (Do it as one `batch` of four updates, each with its `if_version`.)
 4. Optionally delete the previous blob: Artifact `delete` with `url` and `path` = old blob id (only if no dataset still names it).
 Never change `files/index.html` during a refresh. Never write `dash/certification` or `dash/settings`.
+
+## The page itself
+A copy of the page's HTML is kept in `tools/dashboard-page.html` (the live one is the store document `files/index.html`). To change the page: read `files/index.html` (note its `version`), edit, write it back with `if_version`, and update this copy.
