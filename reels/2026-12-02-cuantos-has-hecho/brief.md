@@ -8,7 +8,7 @@
 - Backlog: #3
 
 ## Concept
-La memoria selectiva del amateur con la tarjeta: «¿Cuántos has hecho? —Un cuatro.» …sin contar el del búnker, que como no salió, no cuenta. En Bola Perdida tu tarjeta la apunta también tu marcador, y si no coincide, sale en rojo.
+La memoria selectiva del amateur con la tarjeta: «¿Cuántos has hecho? —Un cuatro.» …sin contar el del búnker, que «era un swing de práctica». En Bola Perdida tu tarjeta la apunta también tu marcador, y si no coincide, sale en rojo.
 
 Tono: nos reímos **con** él (todos hemos «olvidado» un golpe), nunca le llamamos tramposo. Termina riéndose con su marcadora: pillado, pero con buen rollo.
 
@@ -26,7 +26,7 @@ Voz: ElevenLabs Martin Osborne, `eleven_v4`, stability 0.3 (`brand/voice.md`). ~
 |---|---|---|---|
 | 0–2.5 s | **Img 1** Green: ana pregunta, él levanta 4 dedos muy digno (push-in) | «¿Cuántos has hecho? —Un cuatro.» | ¿CUÁNTOS HAS HECHO? → UN 4. |
 | 2.5–4.5 s | **Img 2** Flashback búnker: explosión de arena, la bola sigue ahí (zoom rápido a la bola) | «Un cuatro… sin contar el del búnker.» | — |
-| 4.5–7 s | **Img 3** Él rastrillando el búnker a toda prisa, silbando, mirando a otro lado | «Que como no salió… no cuenta.» | — |
+| 4.5–7 s | **Img 3** Él rastrillando el búnker a toda prisa, silbando, mirando a otro lado | «Era un swing de práctica.» | — |
 | 7–9.5 s | **App** Jugadores de la partida: «marcador: ana» (pan) | «Pero en Bola Perdida, tu tarjeta también la apunta tu marcador.» | — |
 | 9.5–12 s | **App** Tarjeta en rojo: «Diferencia: tu marcador anotó 5» + hoyo con «!» (pantalla completa) | «Y si no coincide…» | — |
 | 12–14 s | **Img 4** Ana le enseña el móvil con una ceja levantada; él, sonrisa de pillado | «…sale en rojo.» | EN ROJO |
@@ -35,7 +35,7 @@ Voz: ElevenLabs Martin Osborne, `eleven_v4`, stability 0.3 (`brand/voice.md`). ~
 | 19–21 s | **Img 5** Los dos se ríen chocando los cinco en el green | «¡Y haz de cada partida un torneo!» | — |
 
 **Texto VO (eleven_v4, con etiquetas):**
-> [curious] ¿Cuántos has hecho? [proud, confident] Un cuatro. [pause] [sarcastic] Un cuatro… sin contar el del búnker. [deadpan] Que como no salió… no cuenta. [excited] Pero en Bola Perdida, tu tarjeta también la apunta tu marcador. [playful] Y si no coincide… [dramatic] ¡sale en rojo! [upbeat, energetic] Compite con tu hándicap. De verdad. Crea tu cuenta gratis en bolaperdida punto es… [confident] ¡y haz de cada partida un torneo!
+> [curious] ¿Cuántos has hecho? [proud, confident] Un cuatro. [pause] [sarcastic] Un cuatro… sin contar el del búnker. [deadpan] Era un swing de práctica. [excited] Pero en Bola Perdida, tu tarjeta también la apunta tu marcador. [playful] Y si no coincide… [dramatic] ¡sale en rojo! [upbeat, energetic] Compite con tu hándicap. De verdad. Crea tu cuenta gratis en bolaperdida punto es… [confident] ¡y haz de cada partida un torneo!
 
 Notas:
 - Las cuentas cuadran con la pantalla real de la app: él apunta **4**, su marcadora anota **5** (el golpe del búnker). Pantalla `brand/app-screens/guia/diferencia.webp` (tal cual, datos demo). Ojo: en esa pantalla él «marca a luis», no a ana; no se lee en el reel si mostramos solo la parte de arriba (TU TARJETA en rojo + hoyo 3 con «!»).
@@ -88,7 +88,7 @@ Sin música (la añade el owner en CapCut). Al recibir el export: `tools/duck_mu
 ## Caption (draft; final copy goes to `post.md`)
 «¿Cuántos has hecho?» «Un cuatro.» 🤥⛳
 
-…sin contar el del búnker, claro. Ese no salió, así que no cuenta. 😅
+…sin contar el del búnker, claro. Ese era un swing de práctica. 😅
 
 En Bola Perdida tu tarjeta la apunta también tu marcador. Si no coincide, sale en rojo. Compites con tu hándicap, de verdad.
 
@@ -113,3 +113,4 @@ Cada partida, un torneo.
 
 ## Production notes
 - 2026-12-02 · Owner chose this idea from 4 options (excusas, sin cobertura, 7 golfistas reel, this one).
+- 2026-12-02 · Owner: «como no salió, no cuenta» is not something golfers say → line changed to «Era un swing de práctica.»
