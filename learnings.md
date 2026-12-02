@@ -3,6 +3,8 @@
 Long-term memory: what works, what doesn't, owner preferences. Newest first. Each entry: date, lesson, source (owner feedback / metrics / reel).
 
 ## Style & preferences
+- 2026-12-02: **Show player photos in app screens** (ranking, players list, results): the profile photo is a social feature worth showing. `brand/app-screens/` re-shot with photos for 4 demo players (`tools/app-screens.md`); prefer screens with faces over faceless ones (e.g. result over scorecard). (owner, reel 2)
+- 2026-12-02: **Image workflow:** paste the ChatGPT image prompts directly in the chat (ready to copy, one block each), not only in the brief; the owner generates them and sends the images back. Keep doing this until there is an OpenAI image integration. (owner, reel 2)
 - 2026-12-02: On story/cover frames with a photo, **headline and labels must not cover faces**: faces sit below the text block (shift the photo down with a blurred extension if needed). (owner, stories week 1)
 - 2026-12-01: **App screenshots full-bleed in iPhone proportion** (full width, vertical pan like a screen recording), even if Instagram's UI covers part of them. A small rounded screenshot on green looked like "a weird device". Captions over app screens go on a dark translucent band. (owner, reel 1)
 - 2026-12-01: Voice needs **energy and a clear call to action**: use ElevenLabs `eleven_v4` with audio tags, never the flat multilingual v2 read. (owner, reel 1)
@@ -26,6 +28,8 @@ Long-term memory: what works, what doesn't, owner preferences. Newest first. Eac
 - 2026-12-01: Reel 1 «El grupo de WhatsApp» approved at v2: running gag over the days of the week (photo + chat), funny group name/photo as hook, pigeon callback. Owner reaction: «está perfecto». Add metrics after posting.
 
 ## What to avoid
+- Inserting silence into the VO **inside a word** sounds like an audio dropout (owner heard «small interruptions», reel 2 v1). `build_reel.py` now snaps `vo_pauses` to the quietest point and fades; after any VO edit, check for hard onsets/offsets. (2026-12-02)
+- 2026-12-02 (reel 2): the CapCut music again sat too close to the voice, worst in the **hook** (median 9.7 dB). Use `tools/duck_music.py check|fix` on every music export (side-chain + extra dip in the hook).
 - Music masking the CTA: keep the voice **≥ 10 dB over the music** (speech band) while it speaks, especially in the CTA; and **no black frames at the end** (the reel loops). Claude checks every music export from CapCut and can re-duck the music itself (the original VO is subtracted from the mix). Owner chose the ducked mix on reel 1. (2026-12-01)
 - End card v1 (owner's): «UN TORNEO.» and «bolaperdida.es» sat under Instagram's username/caption area, and the app card's scores sat under the like/comment buttons. Keep **every** element out of the top 250 px, below y 1520 and the right column (x > 900, y > 1000). Use `tools/end-card/`. (Claude's review, 2026-12-01)
 - Captions on top of app UI text (hard to read). (Claude's review of reel 01)

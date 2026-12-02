@@ -1,0 +1,19 @@
+diff --git a/scripts/landing-screenshots/seed.demo.ts b/scripts/landing-screenshots/seed.demo.ts
+index 45e4530..92e82e6 100644
+--- a/scripts/landing-screenshots/seed.demo.ts
++++ b/scripts/landing-screenshots/seed.demo.ts
+@@ -80,6 +80,14 @@ it("seeds the landing demo", async () => {
+   for (const [name, key] of [["lola", "flag"], ["pepe", "ball"], ["marta", "tee"]] as const) {
+     await images.chooseAvatar(users[name]!, key).catch(() => undefined);
+   }
++  // Optional profile photos (fictional AI-generated faces): DEMO_PHOTOS=<dir> with <name>.jpg.
++  if (process.env.DEMO_PHOTOS) {
++    const { existsSync } = await import("node:fs");
++    for (const p of PLAYERS) {
++      const f = join(process.env.DEMO_PHOTOS, `${p.name}.jpg`);
++      if (existsSync(f)) await images.uploadPhoto(users[p.name]!, new Uint8Array(readFileSync(f)));
++    }
++  }
+ 
+   // A fictional course: a real rated layout under an invented name.
+   const doc = JSON.parse(readFileSync(join(__dirname, "..", "..", "data", "courses", "cm07-1-lomas-bosque.json"), "utf8"));
