@@ -92,6 +92,8 @@ def sync(items):
                 it["status"] = "published"
         elif qi["status"] == "approved" and it["status"] == "ready":
             it["status"] = "scheduled"
+        elif qi["status"] == "skipped" and it["status"] == "scheduled":
+            it["status"] = "ready"  # not used (owner shared the reel himself): back to the library
         if qi["status"] == "approved":
             it["next"] = qi["when"]
         elif it.get("next") == qi["when"]:

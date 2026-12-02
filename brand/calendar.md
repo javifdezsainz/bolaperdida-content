@@ -36,7 +36,7 @@ The Monday report includes a **plan for the next 7 days** in `schedule/plans/YYY
 | Kind | Who decides | How it's produced |
 |---|---|---|
 | **New feed pieces: 3 a week** (Tue reel, Wed carousel, Thu reel) | Plan approval | Produced beforehand in their own chats and registered `ready` in the content library (`library/`); the plan assigns them to slots (best fit for the slot test and the week). *Gap* if none is ready |
-| **Support stories** for each feed post («Nuevo reel/carrusel» 30 min after it) | Plan approval | Claude renders them from the piece's cover with `tools/carousel/` (story format) |
+| **Support stories** for each feed post («Nuevo reel/carrusel» 30 min after it) | Plan approval | Claude renders them from the piece's cover with `tools/carousel/` (story format). **Reels (owner's choice, option C):** the owner shares the reel to their story from the app when the «Publicado» notification arrives (tappable reel card, best result); the automatic support story carries `"skip_if_shared": "<reel queue id>"` and is skipped if a story was already posted after the reel |
 | **Weekly stories** (Fri «¿Juegas este finde?» + app; Sat/Sun interactive question) | Plan approval | Claude renders them; copy varies week to week |
 | **Re-publication** (see below) | Plan approval | Claude prepares from existing final files |
 

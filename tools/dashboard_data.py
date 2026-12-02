@@ -18,7 +18,7 @@ TZ = ZoneInfo("Europe/Madrid")
 DAYS = ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"]
 TYPES = {"REELS": "Reel", "CAROUSEL_ALBUM": "Carrusel", "IMAGE": "Imagen", "VIDEO": "Vídeo",
          "reel": "Reel", "carousel": "Carrusel", "story": "Story"}
-STATUS = {"published": "Publicado", "approved": "Programado", "draft": "Pendiente de OK", "failed": "Error"}
+STATUS = {"published": "Publicado", "approved": "Programado", "draft": "Pendiente de OK", "failed": "Error", "skipped": "No hizo falta"}
 
 
 def main():

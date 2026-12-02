@@ -16,6 +16,8 @@ Item fields:
   files     list of repo paths (reel: 1 video; carousel: 2–10 images; story: 1 image or video)
   caption   text (reel / carousel; stories have no caption)
   cover_ms  (reel, optional) frame used as cover, in ms
+  skip_if_shared  (support stories) queue id of the reel: if the owner already shared that reel to
+            their story (any story posted after the reel that isn't ours), this item is skipped
   library   id of the piece in library/library.json (keeps the library's status in step)
   status    "draft" | "approved" | "published" | "failed"
   (filled by the tool: media_id, permalink, published_at, error)
@@ -76,7 +78,7 @@ def save(q):
     write_schedule_page(q)
 
 
-STATUS = {"published": "✅ Publicado", "approved": "⏳ Programado", "draft": "📝 Pendiente de tu OK", "failed": "❌ Error"}
+STATUS = {"published": "✅ Publicado", "approved": "⏳ Programado", "draft": "📝 Pendiente de tu OK", "failed": "❌ Error", "skipped": "⏭️ No hizo falta (lo compartiste tú)"}
 TYPE = {"reel": "🎬 Reel", "carousel": "📸 Carrusel", "story": "📱 Story"}
 DAYS = ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"]
 
@@ -188,9 +190,28 @@ def build_container(item, urls):
     raise RuntimeError(f"unknown type {t}")
 
 
-def publish(item, dry=False):
+def owner_story_after(q, reel_id):
+    """True if the account already has a live story posted after the reel (e.g. the owner shared the reel to their story)."""
+    reel = next((x for x in q if x["id"] == reel_id), None)
+    if not reel or reel.get("status") != "published" or not reel.get("published_at"):
+        return False
+    t0 = datetime.datetime.strptime(reel["published_at"][:19], "%Y-%m-%dT%H:%M:%S")
+    ours = {x.get("media_id") for x in q if x.get("type") == "story"}
+    for st in api("GET", f"{IG_ID}/stories", fields="id,timestamp").get("data", []):
+        ts = datetime.datetime.strptime(st["timestamp"][:19], "%Y-%m-%dT%H:%M:%S")
+        if ts >= t0 and st["id"] not in ours:
+            return True
+    return False
+
+
+def publish(item, dry=False, queue=None):
     if item.get("status") != "approved":
         raise RuntimeError(f"{item['id']} is {item.get('status')!r}, not 'approved'; refusing to publish")
+    if not dry and item.get("skip_if_shared") and owner_story_after(queue or load(), item["skip_if_shared"]):
+        item.update(status="skipped", error=None,
+                    note="El dueño ya compartió el reel en su story: no se publica la story automática.")
+        print(f"SKIPPED {item['id']}: the owner already shared the reel to their story")
+        return
     urls = stage(item)
     c = build_container(item, urls)
     if dry:
@@ -229,7 +250,7 @@ def main():
     elif a[0] == "publish":
         it = find(q, a[1])
         try:
-            publish(it)
+            publish(it, queue=q)
         except Exception as e:
             it.update(status="failed", error=str(e)[:500]); save(q); commit_queue(f"Publish failed: {it['id']}"); raise
         save(q); commit_queue(f"Published {it['id']}")
@@ -242,7 +263,7 @@ def main():
             print("Nothing due.")
         for it in sorted(due, key=lambda x: x["when"]):
             try:
-                publish(it)
+                publish(it, queue=q)
             except Exception as e:
                 it.update(status="failed", error=str(e)[:500])
                 print(f"FAILED {it['id']}: {e}")

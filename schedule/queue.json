@@ -39,7 +39,8 @@
    "posts/2026-12-03-stories-semana/output/01.png"
   ],
   "status": "approved",
-  "library": "story-nuevo-reel-grupo-whatsapp"
+  "library": "story-nuevo-reel-grupo-whatsapp",
+  "skip_if_shared": "2026-12-03-reel-grupo-whatsapp"
  },
  {
   "id": "2026-12-04-story-finde-1",
