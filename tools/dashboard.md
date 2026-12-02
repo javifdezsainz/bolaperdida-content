@@ -3,7 +3,7 @@
 URL: https://claude.ai/artifact/94MV7CGvSNiGa2eJHoujze  ("Bola Perdida Instagram", Data/Dashboard type)
 
 The page draws four attached JSON files (datasets in its store): `posts`, `followers`, `calendar`, `library`.
-They are copies, so they must be refreshed: every Monday report and after every automatic publication.
+They are copies, so they must be refreshed: every Monday report, after every automatic publication, **and whenever a chat registers a piece as ready or approves/schedules something** (CLAUDE.md rule).
 
 ## Refresh (Claude, with the Artifact + ArtifactData tools)
 1. `python3 tools/dashboard_data.py` → `metrics/dashboard/{posts,followers,calendar,library}.json`
