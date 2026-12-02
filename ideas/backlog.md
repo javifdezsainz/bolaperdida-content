@@ -16,7 +16,7 @@ Status: `idea` → `approved` → `in production` → `review` → **`ready`** (
 | # | Idea | Type | Hook / cover | Status | Folder |
 |---|---|---|---|---|---|
 | C1 | **Los 7 golfistas que te encuentras en cualquier partida** (el que no cuenta los golpes, el del swing de práctica infinito, el que busca la bola 10 minutos, el del «esta la cuento»…) | Carousel | «¿CUÁL ERES TÚ?» | approved, scheduled Wed 2 Dec 20:00 | posts/2026-12-02-7-golfistas |
-| C2 | **Stableford explicado** (por qué con hándicap 24 puedes ganar a un 6; no 28: la liga topa el índice en 26,4) | Carousel | «CON HÁNDICAP 24 PUEDES GANAR A UN HÁNDICAP 6» | in production (brief pending OK) | posts/2026-12-02-stableford-explicado |
+| C2 | **Stableford explicado** (por qué con hándicap 36 puedes ganar a un 6; nota: la app topa el índice en 26,4) | Carousel | «CON HÁNDICAP 36 PUEDES GANAR A UN HÁNDICAP 6» | in production (v1, cover photo pending) | posts/2026-12-02-stableford-explicado |
 | C3 | **Excusas oficiales del amateur, ranking 2026** (candidate for a Sunday 20:00 slot) | Carousel | «LAS 10 EXCUSAS MÁS USADAS DEL GOLF AMATEUR» | idea | |
 | C4 | **Cómo organizar tu partida en 3 pasos** (app screens) | Carousel | «TU PRÓXIMA PARTIDA, EN 30 SEGUNDOS» | idea | |
 | S1 | **Encuesta: ¿excusa favorita?** → resultado → «en Bola Perdida compites con tu hándicap» → link | Stories | Encuesta viento / green | idea | |

@@ -1,0 +1,79 @@
+{
+  "format": "feed",
+  "theme": "dark",
+  "slides": [
+    {
+      "layout": "cover",
+      "title": "Con hándicap **36** puedes ganar a un hándicap 6",
+      "kicker": "[[Te explicamos cómo]]",
+      "flag": false
+    },
+    {
+      "layout": "item",
+      "num": "1",
+      "of": "5",
+      "icon": "calculator",
+      "title": "El Stableford [[en 10 segundos]]",
+      "card": "No cuentas golpes. Cuentas **puntos.**\nGana quien suma más.",
+      "punch": "¿Un hoyo de terror? 0 puntos, recoges y al siguiente. Sin dramas."
+    },
+    {
+      "layout": "item",
+      "num": "2",
+      "of": "5",
+      "icon": "bookmark",
+      "title": "La tabla [[(guárdala)]]",
+      "card": "Doble bogey neto o peor → **0**\nBogey neto → **1**\nPar neto → **2**\nBirdie neto → **3**\nEagle neto → **4**",
+      "punch": "Spoiler: con 2 puntos por hoyo ya vas fenomenal."
+    },
+    {
+      "layout": "item",
+      "num": "3",
+      "of": "5",
+      "icon": "star",
+      "title": "¿Y qué es eso de [[«neto»]]?",
+      "card": "Tu hándicap te da **golpes de ventaja.** Con hándicap 36: **2 golpes en cada hoyo.**\nNeto = tus golpes − los que recibes.",
+      "punch": "El hándicap no es una vergüenza. Es tu superpoder."
+    },
+    {
+      "layout": "item",
+      "num": "4",
+      "of": "5",
+      "icon": "flag",
+      "title": "Hoyo 1, par 4, [[el más difícil]]",
+      "card": "**Ana (hándicap 36)** hace 6.\nRecibe 2 → neto 4 → **2 puntos.**\n**Luis (hándicap 6)** hace 5.\nRecibe 1 → neto 4 → **2 puntos.**",
+      "punch": "Un golpe más… y empate."
+    },
+    {
+      "layout": "item",
+      "num": "5",
+      "of": "5",
+      "icon": "trophy",
+      "title": "Al final de la vuelta [[(par 72)]]",
+      "card": "**Ana:** 105 golpes → **39 puntos.**\n**Luis:** 82 golpes → **32 puntos.**",
+      "punch": "Gana Ana. Con 23 golpes más. 😏"
+    },
+    {
+      "layout": "app",
+      "theme": "light",
+      "title": "En Bola Perdida, las cuentas [[las hace la app]]",
+      "text": [
+        "Pone tus golpes de ventaja y suma los puntos hoyo a hoyo.",
+        "Aquí, pepe (hcp 22) gana con **36 puntos.**",
+        "Índice máximo 26,4: según el campo, unos 28–30 golpes de ventaja."
+      ],
+      "sticker": "GRATIS",
+      "screen": "brand/app-screens/guia/resultado.webp"
+    },
+    {
+      "layout": "cta",
+      "title": "Guárdalo y mándaselo al que dice que [[«con hándicap no vale»]] 👇",
+      "comment": {
+        "user": "@luis",
+        "text": "→ toma, para que lo entiendas 😂"
+      },
+      "slogan": "Cada partida, **un torneo.**",
+      "url": "bolaperdida.es"
+    }
+  ]
+}
