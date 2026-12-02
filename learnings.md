@@ -3,6 +3,7 @@
 Long-term memory: what works, what doesn't, owner preferences. Newest first. Each entry: date, lesson, source (owner feedback / metrics / reel).
 
 ## Style & preferences
+- 2026-12-02: **Images the owner sends in the chat may not land on disk** (no file in `/mnt/user-data/uploads`). Don't ask them to re-send: extract them from the session transcript (`~/.claude/projects/<project>/<session>.jsonl`, base64 `"media_type":"image/jpeg","data":"…"`). (carrusel C2)
 - 2026-12-02: **Show player photos in app screens** (ranking, players list, results): the profile photo is a social feature worth showing. `brand/app-screens/` re-shot with photos for 4 demo players (`tools/app-screens.md`); prefer screens with faces over faceless ones (e.g. result over scorecard). (owner, reel 2)
 - 2026-12-02: **Image workflow:** paste the ChatGPT image prompts directly in the chat (ready to copy, one block each), not only in the brief; the owner generates them and sends the images back. Keep doing this until there is an OpenAI image integration. (owner, reel 2)
 - 2026-12-02: On story/cover frames with a photo, **headline and labels must not cover faces**: faces sit below the text block (shift the photo down with a blurred extension if needed). (owner, stories week 1)
