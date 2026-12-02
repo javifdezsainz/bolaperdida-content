@@ -48,3 +48,5 @@ Files: `brand/references/carousels/`. Generated as full images in ChatGPT (photo
 1. ChatGPT generates **only the photo**, with no text or logos, leaving empty sky/space for the headline (Claude writes the prompt).
 2. Claude composes each slide with real fonts, the official logo, real app screenshots and brand shapes (HTML → PNG at exact size), so text is always correct and editable.
 3. Slides without photos (green/lime graphic slides) are 100 % Claude.
+
+**Template**: `tools/carousel/` (JSON spec → PNG; layouts cover / item / app / cta). See `tools/carousel/README.md`. First used on C1 `posts/2026-12-02-7-golfistas/`.

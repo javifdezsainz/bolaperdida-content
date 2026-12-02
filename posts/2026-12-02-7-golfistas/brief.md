@@ -2,7 +2,7 @@
 
 - Tipo: carousel (feed) · 1080×1350 · 10 slides
 - Pilar: humor amateur
-- Estado: approved (texto) → in production
+- Estado: approved (texto) → **review** (v1 montada 2026-12-02, sin fotos)
 
 ## Slides
 1. **Portada**: «LOS 7 GOLFISTAS QUE TE ENCUENTRAS EN CUALQUIER PARTIDA» + caja lima «¿CUÁL ERES TÚ?»
@@ -33,3 +33,8 @@ Cada partida, un torneo. Crea tu cuenta GRATIS: enlace en la bio.
 
 ## Caption (TikTok)
 Los 7 golfistas que te encuentras en cualquier partida 😅 ¿Cuál es tu amigo? #golf #golfamateur #golfespaña #bolaperdida
+
+## Producción
+- v1 (2026-12-02): 10 slides 1080×1350 en `output/01.png … 10.png` (+ `contact-sheet.jpg` solo para revisar). Fondos gráficos verde/lima, sin fotos. Slide 9 con la captura real `brand/app-screens/guia/tarjeta.webp` (datos demo).
+- Fuente: `slides.json` → `node tools/carousel/render.js posts/2026-12-02-7-golfistas/slides.json`.
+- Texto: el aprobado; solo se ha partido en tarjeta + remate (caja lima) para dar ritmo, sin cambiar palabras.
