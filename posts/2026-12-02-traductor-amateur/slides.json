@@ -4,9 +4,12 @@
   "slides": [
     {
       "layout": "cover",
-      "title": "Lo que dice el golfista **amateur**…",
+      "title": "Lo que dice el **amateur**…",
       "kicker": "[[…y lo que significa]]",
-      "flag": false
+      "flag": false,
+      "bg": "posts/2026-12-02-traductor-amateur/assets/cover.jpg",
+      "bgPos": "50% 50%",
+      "bgFade": "sky"
     },
     {
       "layout": "item",
