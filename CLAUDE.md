@@ -15,6 +15,7 @@ This repo is the shared memory for producing short-form vertical video (Instagra
   - `brief.md`: concept, hook, script, shot list, on-screen text, caption, hashtags (from `reels/_template/brief.md`)
   - `assets/`: source clips/photos/audio for this reel
   - `output/`: final MP4 (+ .srt, thumbnails)
+  - `post.md`: **publishing copy**, ready to paste (caption, hashtags, first comment, cover, UTM link, TikTok/Shorts variants) + what was actually published and the metrics (from `reels/_template/post.md`)
   - `feedback.md`: owner feedback per version and what changed
 - `tools/`: reusable scripts (ffmpeg pipelines, subtitle styles, ElevenLabs calls, intro/outro)
 - `learnings.md`: what works / what doesn't. **Update it whenever the owner gives feedback that generalizes.**
@@ -24,6 +25,7 @@ This repo is the shared memory for producing short-form vertical video (Instagra
 - Never publish anything. The owner reviews and posts (until a publishing integration is explicitly approved).
 - Before production, confirm the brief (hook + script) with the owner unless told to run autonomously.
 - Update `ideas/backlog.md` status as work moves.
+- Every reel ships with its `post.md`. When the owner posts, record the date, link and any text changes there, then the metrics at 48 h and 7 days.
 - Don't use footage, music, logos or people's likeness without confirmed rights. Flag anything risky.
 - Keep files under ~50 MB in git; large raw footage is provided per session or via Git LFS (TBD).
 - Secrets (ElevenLabs, Meta, etc.) are never stored in this repo. They live in the cloud environment's network secrets.

@@ -1,0 +1,100 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<!-- iPhone-style group chat (WhatsApp-like look, no logo or name). Data comes in location.hash as JSON; see README.md -->
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;font-family:Inter,"Noto Color Emoji",sans-serif;background:#EFE7DE;color:#000;overflow:hidden;position:relative;-webkit-font-smoothing:antialiased}
+body::before{content:"";position:absolute;inset:0;opacity:.06;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cg fill='none' stroke='%23000' stroke-width='3'%3E%3Ccircle cx='40' cy='40' r='14'/%3E%3Cpath d='M160 20v50M160 20l28 10-28 10'/%3E%3Cpath d='M30 170l40-30M70 140l8 10'/%3E%3Ccircle cx='185' cy='185' r='10'/%3E%3Cpath d='M100 110c10-10 20 10 30 0'/%3E%3C/g%3E%3C/svg%3E")}
+/* top glass area: status bar + header */
+.top{position:absolute;left:0;right:0;top:0;height:345px;z-index:3;background:linear-gradient(#F7F4EFee 70%,#F7F4EF00);backdrop-filter:blur(20px)}
+.status{position:absolute;top:120px;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:0 90px 0 118px;font:700 44px Inter}
+.sig{display:flex;align-items:center;gap:14px;font:600 34px Inter}
+.bars{display:flex;align-items:flex-end;gap:5px}.bars i{display:block;width:9px;background:#000;border-radius:2px}
+.batt{background:#000;color:#fff;font:700 26px Inter;border-radius:10px;padding:3px 10px;position:relative}
+.batt::after{content:"";position:absolute;right:-8px;top:12px;width:4px;height:12px;background:#999;border-radius:2px}
+.header{position:absolute;top:200px;left:0;right:0;height:120px;display:flex;align-items:center;padding:0 40px;gap:22px}
+.pill{background:rgba(255,255,255,.75);border:1px solid rgba(0,0,0,.06);box-shadow:0 2px 10px rgba(0,0,0,.08),inset 0 1px 0 #fff;border-radius:60px;height:110px;display:flex;align-items:center;justify-content:center}
+.backb{width:110px}.backb svg{width:44px;height:44px}
+.avatar{width:104px;height:104px;border-radius:50%;background-size:cover;background-position:center;flex:none}
+.titles{flex:1;min-width:0}
+.gname{font:600 40px Inter,"Noto Color Emoji";white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gsub{font:400 28px Inter;color:#6b6b6b;margin-top:2px}
+.calls{width:250px;gap:56px}.calls svg{width:60px;height:60px}
+/* messages */
+.msgs{position:absolute;left:0;right:0;top:350px;bottom:600px;display:flex;flex-direction:column;justify-content:flex-end;gap:10px;padding:0 30px;overflow:hidden;z-index:1}
+.day{align-self:center;background:rgba(255,255,255,.9);color:#3b3b3b;font:600 30px Inter;padding:10px 26px;border-radius:30px;margin:14px 0}
+.sys{align-self:center;background:rgba(255,255,255,.9);color:#3b3b3b;font:400 30px Inter,"Noto Color Emoji";padding:12px 28px;border-radius:30px;text-align:center;margin:10px 0}
+.unread{align-self:center;background:rgba(255,255,255,.9);color:#3b3b3b;font:600 30px Inter;padding:10px 30px;border-radius:30px;margin:10px 0}
+.m{position:relative;max-width:82%;padding:18px 30px 12px;border-radius:40px;font:400 52px/1.22 Inter,"Noto Color Emoji"}
+.in{align-self:flex-start;background:#fff}
+.out{align-self:flex-end;background:#D9FDD3}
+.in.tail{border-bottom-left-radius:10px}.out.tail{border-bottom-right-radius:10px}
+.in.tail::after{content:"";position:absolute;left:-14px;bottom:0;width:34px;height:34px;background:radial-gradient(circle at 0 0,transparent 33px,#fff 34px)}
+.out.tail::after{content:"";position:absolute;right:-14px;bottom:0;width:34px;height:34px;background:radial-gradient(circle at 100% 0,transparent 33px,#D9FDD3 34px)}
+.who{font:600 36px Inter;margin-bottom:2px}
+.row{display:flex;align-items:flex-end;gap:22px;flex-wrap:wrap}
+.t{margin-left:auto;font:400 30px Inter;color:#7a7a7a;white-space:nowrap;padding-top:6px}
+.tick{display:inline-block;margin-left:8px;vertical-align:-4px}
+.audio{display:flex;align-items:center;gap:24px;min-width:680px;padding:10px 0 4px}
+.play{font-size:50px;color:#5f6b72}
+.wave{flex:1;height:56px;background:repeating-linear-gradient(90deg,#9aa3a8 0 6px,transparent 6px 13px);clip-path:polygon(0 40%,5% 10%,10% 60%,15% 20%,20% 70%,25% 0,30% 50%,35% 25%,40% 80%,45% 15%,50% 55%,55% 5%,60% 65%,65% 30%,70% 75%,75% 10%,80% 50%,85% 30%,90% 70%,95% 20%,100% 40%,100% 100%,0 100%)}
+.aav{width:96px;height:96px;border-radius:50%;background:#cfd8dc;flex:none;position:relative}
+.aav::after{content:"🎙️";position:absolute;right:-10px;bottom:-6px;font-size:32px}
+.dur{font:400 30px Inter;color:#7a7a7a}
+.poll{min-width:700px}
+.poll .q{font:600 48px Inter;margin-bottom:6px}
+.opt{display:flex;align-items:center;gap:20px;margin-top:20px;font:400 44px Inter}
+.opt .rad{width:46px;height:46px;border:3px solid #9aa3a8;border-radius:50%;flex:none}
+.opt .n{margin-left:auto;color:#7a7a7a}
+.bar{height:8px;border-radius:4px;background:#c4dcbf;margin:10px 0 0 66px}
+.votes{border-top:1px solid #c4dcbf;margin-top:22px;padding-top:16px;text-align:center;color:#1DAA61;font:600 40px Inter}
+.badge{position:absolute;right:40px;bottom:470px;z-index:3;width:104px;height:104px;border-radius:50%;background:rgba(255,255,255,.95);box-shadow:0 3px 10px rgba(0,0,0,.2);display:flex;align-items:center;justify-content:center}
+.badge svg{width:46px;height:46px}
+.badge span{position:absolute;top:-24px;right:-10px;background:#25D366;color:#fff;font:700 32px Inter;border-radius:30px;padding:6px 16px}
+/* bottom bar */
+.bottom{position:absolute;left:0;right:0;bottom:0;height:300px;background:linear-gradient(#e9e6e100,#E9E6E1 30%);z-index:2}
+.plus{position:absolute;left:40px;top:110px}.plus svg{width:72px;height:72px}
+.inp{position:absolute;left:140px;right:250px;top:90px;height:110px;background:#fff;border-radius:60px;display:flex;align-items:center;justify-content:flex-end;padding:0 30px}
+.inp svg{width:56px;height:56px}
+.cam{position:absolute;right:140px;top:110px}.cam svg{width:72px;height:72px}
+.mic{position:absolute;right:30px;top:92px;width:106px;height:106px;border-radius:50%;background:#1DAA61;display:flex;align-items:center;justify-content:center}
+.mic svg{width:52px;height:52px;fill:#fff}
+</style></head><body>
+<div class="top">
+ <div class="status"><span>9:41</span><span class="sig"><span class="bars"><i style="height:14px"></i><i style="height:20px"></i><i style="height:26px"></i><i style="height:32px"></i></span>5G+<span class="batt">82</span></span></div>
+ <div class="header">
+  <div class="pill backb"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 4l-8 8 8 8"/></svg></div>
+  <div class="avatar" id="av"></div>
+  <div class="titles"><div class="gname" id="gn"></div><div class="gsub" id="gs"></div></div>
+  <div class="pill calls"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.8" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="3"/><path d="M16 10.5l6-3.5v10l-6-3.5z"/></svg><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.8" stroke-linejoin="round"><path d="M6.6 3.5l2.6 4-1.8 2.2a12 12 0 0 0 6.9 6.9l2.2-1.8 4 2.6-1.3 3.3c-.3.7-1 1.1-1.8 1A18 18 0 0 1 2.3 6.6c-.1-.8.3-1.5 1-1.8z"/></svg></div>
+ </div>
+</div>
+<div class="msgs" id="msgs"></div>
+<div class="bottom">
+ <div class="plus"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.8" stroke-linecap="round"><path d="M12 3v18M3 12h18"/></svg></div>
+ <div class="inp"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.7" stroke-linejoin="round"><path d="M20 13V7a3 3 0 0 0-3-3H7a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h6z"/><path d="M13 20a7 7 0 0 1 7-7"/></svg></div>
+ <div class="cam"><svg viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="1.7" stroke-linejoin="round"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.6"/></svg></div>
+ <div class="mic"><svg viewBox="0 0 24 24"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg></div>
+</div>
+<script>
+const d=JSON.parse(decodeURIComponent(location.hash.slice(1)));
+av.style.backgroundImage=`url(${d.avatar})`;
+gn.textContent=d.name;gs.textContent=d.sub;
+const col={Paco:'#D1294B',Rubén:'#1E7FD6',Toni:'#9C3FD1'};
+const tick='<svg class="tick" width="44" height="30" viewBox="0 0 30 20" fill="none" stroke="#3497F9" stroke-width="2.4" stroke-linecap="round"><path d="M2 11l5 5L19 3"/><path d="M11 15l1 1L24 3"/></svg>';
+const ms=d.msgs;
+ms.forEach((m,i)=>{const e=document.createElement('div');
+ if(m.day){e.className='day';e.textContent=m.day}
+ else if(m.sys){e.className='sys';e.textContent=m.sys}
+ else if(m.unread){e.className='unread';e.textContent=m.unread}
+ else{const out=m.from==='Tú';const nx=ms[i+1];const last=!nx||nx.from!==m.from;
+  e.className='m '+(out?'out':'in')+(last?' tail':'');let h='';
+  const prev=ms[i-1];if(!out&&(!prev||prev.from!==m.from))h+=`<div class="who" style="color:${col[m.from]||'#1DAA61'}">${m.from}</div>`;
+  const t=`<span class="t">${m.time||''}${out?tick:''}</span>`;
+  if(m.audio)h+=`<div class="audio"><div class="play">▶</div><div class="wave"></div><div class="aav"></div></div><div class="row"><span class="dur">${m.audio}</span>${t}</div>`;
+  else if(m.poll)h+=`<div class="poll"><div class="q">${m.poll}</div>${m.opts.map(o=>`<div class="opt"><div class="rad"></div><span>${o}</span><span class="n">0</span></div><div class="bar"></div>`).join('')}<div class="votes">Ver votos</div></div><div class="row">${t}</div>`;
+  else h+=`<div class="row"><span>${m.text}</span>${t}</div>`;
+  e.innerHTML=h}
+ msgs.appendChild(e)});
+if(d.badge){const b=document.createElement('div');b.className='badge';b.innerHTML=`<svg viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9l7 7 7-7"/></svg><span>${d.badge}</span>`;document.body.appendChild(b)}
+</script></body></html>

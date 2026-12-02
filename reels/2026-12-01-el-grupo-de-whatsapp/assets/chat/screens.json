@@ -1,0 +1,111 @@
+[
+ {
+  "id": "chat-1-lunes",
+  "avatar": "reels/2026-12-01-el-grupo-de-whatsapp/assets/chat/avatar.jpg",
+  "name": "Los Severianos ⛳🍺",
+  "sub": "Paco, Rubén, Toni, Tú",
+  "msgs": [
+   {
+    "day": "Lunes"
+   },
+   {
+    "from": "Tú",
+    "text": "¿Golf el sábado? ⛳<br>A las 9 en el de siempre 💪",
+    "time": "21:47"
+   }
+  ]
+ },
+ {
+  "id": "chat-2-martes-miercoles",
+  "avatar": "reels/2026-12-01-el-grupo-de-whatsapp/assets/chat/avatar.jpg",
+  "name": "Los Severianos ⛳🍺",
+  "sub": "Paco, Rubén, Toni, Tú",
+  "msgs": [
+   {
+    "day": "Martes"
+   },
+   {
+    "from": "Paco",
+    "text": "yo a las 9 no puedo",
+    "time": "8:12"
+   },
+   {
+    "day": "Miércoles"
+   },
+   {
+    "from": "Rubén",
+    "text": "¿y el domingo?",
+    "time": "23:05"
+   },
+   {
+    "from": "Rubén",
+    "audio": "4:12",
+    "time": "23:06"
+   }
+  ]
+ },
+ {
+  "id": "chat-3-jueves",
+  "avatar": "reels/2026-12-01-el-grupo-de-whatsapp/assets/chat/avatar.jpg",
+  "name": "Los Severianos ⛳🍺",
+  "sub": "Paco, Rubén, Toni, Tú",
+  "msgs": [
+   {
+    "day": "Jueves"
+   },
+   {
+    "from": "Toni",
+    "text": "tengo una comunión 🙏",
+    "time": "0:41"
+   },
+   {
+    "from": "Paco",
+    "text": "el domingo tengo pádel",
+    "time": "0:43"
+   },
+   {
+    "from": "Tú",
+    "poll": "¿Sábado o domingo?",
+    "opts": [
+     "Sábado 9:00",
+     "Domingo 11:00",
+     "Me da igual"
+    ],
+    "time": "0:45"
+   }
+  ]
+ },
+ {
+  "id": "chat-4-viernes",
+  "avatar": "reels/2026-12-01-el-grupo-de-whatsapp/assets/chat/avatar-paloma.jpg",
+  "name": "Los Severianos ⛳🍺",
+  "sub": "Paco, Rubén, Toni, Tú",
+  "badge": "63",
+  "msgs": [
+   {
+    "unread": "63 mensajes no leídos"
+   },
+   {
+    "day": "Viernes"
+   },
+   {
+    "from": "Toni",
+    "text": "bueno, ¿lo dejamos para la semana que viene?",
+    "time": "21:58"
+   },
+   {
+    "from": "Paco",
+    "text": "👍",
+    "time": "21:58"
+   },
+   {
+    "from": "Rubén",
+    "text": "👍",
+    "time": "21:59"
+   },
+   {
+    "sys": "Toni ha cambiado la foto del grupo 🙃"
+   }
+  ]
+ }
+]
