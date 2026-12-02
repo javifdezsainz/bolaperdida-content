@@ -1,6 +1,6 @@
 # Ideas backlog
 
-Status: `idea` → `approved` → `in production` → `review` → `posted` | `discarded`
+Status: `idea` → `approved` → `in production` → `review` → **`ready`** (final, merged to main, waiting for Monday's plan) → `scheduled` → `posted` | `discarded`
 
 | # | Idea | Pillar | Hook | App feature shown | Status | Reel folder |
 |---|---|---|---|---|---|---|

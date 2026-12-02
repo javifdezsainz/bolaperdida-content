@@ -35,7 +35,7 @@ The Monday report includes a **plan for the next 7 days** in `schedule/plans/YYY
 
 | Kind | Who decides | How it's produced |
 |---|---|---|
-| **New feed pieces** (reels, carousels) | Owner picks the slot when the piece is final (see CLAUDE.md) | Own chat per piece. The plan shows them as *approved* (already queued) or *gap* (needs producing) |
+| **New feed pieces: 3 a week** (Tue reel, Wed carousel, Thu reel) | Plan approval | Produced beforehand in their own chats and left `ready` in the backlog; the plan assigns them to slots (best fit for the slot test and the week). *Gap* if none is ready |
 | **Support stories** for each feed post («Nuevo reel/carrusel» 30 min after it) | Plan approval | Claude renders them from the piece's cover with `tools/carousel/` (story format) |
 | **Weekly stories** (Fri «¿Juegas este finde?» + app; Sat/Sun interactive question) | Plan approval | Claude renders them; copy varies week to week |
 | **Re-publication** (see below) | Plan approval | Claude prepares from existing final files |
@@ -47,4 +47,6 @@ Re-publication rules:
 - **Highlights** (Cómo funciona, Liga, Modalidades) are not available via API: the plan lists the stories worth adding and the owner adds them in the app (optional).
 - At most **1 re-publication in the feed per week**, and never in a test slot that would distort the 13:30 vs 20:00 comparison.
 
-The owner approves the plan by replying in the Monday report's session («plan aprobado», or with changes). That approval covers stories and re-publications: Claude then renders them, queues them as approved, validates them (`publish.py check`) and schedules one task per time. New feed pieces still follow their own chats.
+Days without new content (Mon, Fri, Sat, Sun) get stories built from existing content (support, weekly and re-publication stories). A feed remix counts as the 1 weekly feed re-publication and only appears once there are pieces ≥ 6 weeks old (from mid-January 2027).
+
+The owner approves the plan by replying in the Monday report's session («plan aprobado», or with changes). That approval covers everything in it: ready feed pieces, stories and re-publications. Claude then renders what's missing, queues them as approved, validates them (`publish.py check`) and schedules one task per time.
