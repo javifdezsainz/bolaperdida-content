@@ -48,7 +48,7 @@
   "type": "carousel",
   "title": "Los 7 golfistas que te encuentras en cualquier partida",
   "pillar": "humour",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-02-7-golfistas",
   "files": [
    "posts/2026-12-02-7-golfistas/output/01.png",
@@ -67,7 +67,12 @@
   "queue": [
    "2026-12-02-c1-7-golfistas"
   ],
-  "next": "2026-12-02 20:00"
+  "published": [
+   {
+    "date": "2026-12-02T19:07:06+0000",
+    "link": "https://www.instagram.com/p/DgdRI9Hl_1R/"
+   }
+  ]
  },
  {
   "id": "story-nuevo-reel-grupo-whatsapp",
