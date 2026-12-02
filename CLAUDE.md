@@ -41,5 +41,6 @@ This repo is the shared memory for producing short-form vertical video (Instagra
 - App screenshots `brand/app-screens/` (demo data, safe to use). Landing photos `brand/photos/` (rights TBD).
 - Owner reference reels + breakdown: `brand/references.md`, `brand/references/reels/`.
 - Post copy (captions, hashtags, CTAs): `brand/captions.md`.
+- Weekly publishing calendar + time-slot test: `brand/calendar.md`. TikTok: manual for now (owner posts; weekly TikTok Studio screenshot/export for the report).
 - Carousels & stories (formats, structure, cadence): `brand/carousels-stories.md`. They live in `posts/YYYY-MM-DD-slug/`.
 - The app source (for fresh screen recordings with demo data) is the repo `javifdezsainz/golf-league` (`scripts/landing-screenshots/`).
