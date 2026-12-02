@@ -201,5 +201,19 @@
   "evergreen": true,
   "notes": "Publicar después del reel «El grupo de WhatsApp» (mismo chat)",
   "added": "2026-12-02"
+ },
+ {
+  "id": "reel-sin-cobertura",
+  "type": "reel",
+  "title": "Sin cobertura en el hoyo 12",
+  "pillar": "humour",
+  "folder": "reels/2026-12-02-sin-cobertura",
+  "files": [
+   "reels/2026-12-02-sin-cobertura/output/sin-cobertura-final.mov"
+  ],
+  "post": "reels/2026-12-02-sin-cobertura/post.md",
+  "evergreen": true,
+  "status": "ready",
+  "added": "2026-12-02"
  }
 ]

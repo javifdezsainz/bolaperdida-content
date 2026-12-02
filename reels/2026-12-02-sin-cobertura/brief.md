@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour / pain point (+ 2 · how the app works)
 - Platform(s): Instagram Reels (primary)
 - Target length: **~22 s** (VO ≈ 21–23 s)
-- Status: **approved brief** (owner, 2026-12-02: hook + script OK; cast younger, ~25–38) · in production
+- Status: **ready** (owner approved final video + copy, 2026-12-02; for Monday's plan) · `output/sin-cobertura-final.mov`
 - Backlog: #5
 
 ## Concept

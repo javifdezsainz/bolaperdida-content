@@ -109,6 +109,16 @@
    "evergreen": "Sí",
    "next": "",
    "notes": "Publicar después del reel «El grupo de WhatsApp» (mismo chat)"
+  },
+  {
+   "id": "reel-sin-cobertura",
+   "type": "Reel",
+   "title": "Sin cobertura en el hoyo 12",
+   "use": "humour",
+   "status": "Lista",
+   "evergreen": "Sí",
+   "next": "",
+   "notes": ""
   }
  ],
  "meta": [
