@@ -1,7 +1,7 @@
 [
  {
   "id": "2026-12-02-c1-7-golfistas",
-  "when": "2026-12-02 20:30",
+  "when": "2026-12-02 20:00",
   "type": "carousel",
   "files": [
    "posts/2026-12-02-7-golfistas/output/01.png",
@@ -20,7 +20,7 @@
  },
  {
   "id": "2026-12-03-reel-grupo-whatsapp",
-  "when": "2026-12-03 21:00",
+  "when": "2026-12-03 20:00",
   "type": "reel",
   "files": [
    "reels/2026-12-01-el-grupo-de-whatsapp/output/el-grupo-de-whatsapp-final.mov"
@@ -31,12 +31,12 @@
  },
  {
   "id": "2026-12-03-story-nuevo-reel",
-  "when": "2026-12-03 21:30",
+  "when": "2026-12-03 20:30",
   "type": "story",
   "files": [
    "posts/2026-12-03-stories-semana/output/01.png"
   ],
-  "status": "draft"
+  "status": "approved"
  },
  {
   "id": "2026-12-04-story-finde-1",
@@ -45,7 +45,7 @@
   "files": [
    "posts/2026-12-03-stories-semana/output/02.png"
   ],
-  "status": "draft"
+  "status": "approved"
  },
  {
   "id": "2026-12-04-story-finde-2",
@@ -54,7 +54,7 @@
   "files": [
    "posts/2026-12-03-stories-semana/output/03.png"
   ],
-  "status": "draft"
+  "status": "approved"
  },
  {
   "id": "2026-12-06-story-cual-eres",

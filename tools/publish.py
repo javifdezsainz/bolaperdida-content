@@ -99,12 +99,12 @@ def stage(item):
         if ext in (".png", ".jpg", ".jpeg", ".webp"):
             name = f"{i:02d}.jpg"
             dst = os.path.join(folder, name)
-            if not os.path.exists(dst):
+            if not os.path.exists(dst) or os.path.getmtime(src) > os.path.getmtime(dst):
                 sh("convert", src, "-background", "white", "-flatten", "-quality", "93", "-strip", dst)
         else:
             name = f"{i:02d}.mp4"
             dst = os.path.join(folder, name)
-            if not os.path.exists(dst):
+            if not os.path.exists(dst) or os.path.getmtime(src) > os.path.getmtime(dst):
                 sh("ffmpeg", "-v", "error", "-y", "-i", src, "-c:v", "libx264", "-preset", "slow", "-crf", "18",
                    "-pix_fmt", "yuv420p", "-r", "30", "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
                    "-movflags", "+faststart", dst)
