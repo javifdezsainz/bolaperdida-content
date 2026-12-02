@@ -1,0 +1,32 @@
+[
+ {
+  "word": "¿Cuántos",
+  "start": 0.231,
+  "end": 0.56
+ },
+ {
+  "word": "has",
+  "start": 0.64,
+  "end": 0.8
+ },
+ {
+  "word": "hecho?",
+  "start": 0.88,
+  "end": 1.16
+ },
+ {
+  "word": "¿Un",
+  "start": 1.76,
+  "end": 2.0
+ },
+ {
+  "word": "cuatro?",
+  "start": 2.08,
+  "end": 2.68
+ },
+ {
+  "word": "¿Seguro?",
+  "start": 2.88,
+  "end": 3.84
+ }
+]
