@@ -1,0 +1,9 @@
+<!-- Inverted emblem for light backgrounds (style guide p.2: "Versión invertida, una tinta"). Same geometry as icon.svg. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="88 88 336 336">
+  <circle cx="256" cy="256" r="168" fill="#0B3D2E"/>
+  <g fill="#C8F25A">
+    <circle cx="206" cy="214" r="17"/><circle cx="270" cy="186" r="17"/><circle cx="318" cy="248" r="17"/>
+    <circle cx="232" cy="280" r="17"/><circle cx="286" cy="320" r="17"/><circle cx="182" cy="300" r="13"/>
+    <circle cx="338" cy="310" r="13"/><circle cx="240" cy="346" r="13"/>
+  </g>
+</svg>

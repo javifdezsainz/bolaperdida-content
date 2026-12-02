@@ -1,0 +1,102 @@
+{
+  "format": "feed",
+  "theme": "dark",
+  "slides": [
+    {
+      "layout": "cover",
+      "title": "Los **7** golfistas que te encuentras en cualquier partida",
+      "kicker": "[[¿Cuál eres tú?]]",
+      "flag": false,
+      "bg": "posts/2026-12-02-7-golfistas/assets/cover.jpg",
+      "bgPos": "50% 50%",
+      "bgFade": "sky"
+    },
+    {
+      "layout": "item",
+      "num": "1",
+      "of": "7",
+      "icon": "calculator",
+      "title": "El contable [[creativo]]",
+      "card": "**«¿Un 7? No, no, un 5. El del agua no cuenta, que había viento.»**"
+    },
+    {
+      "layout": "item",
+      "num": "2",
+      "of": "7",
+      "icon": "infinity",
+      "title": "El del swing de práctica [[infinito]]",
+      "card": "Cinco swings de prueba, **perfectos.** El de verdad… otra historia.",
+      "punch": "Y el grupo de detrás, esperando."
+    },
+    {
+      "layout": "item",
+      "num": "3",
+      "of": "7",
+      "icon": "search",
+      "title": "El buscador [[profesional]]",
+      "card": "**«Dadme dos minutos, que la he visto caer aquí.»**",
+      "punch": "Diez minutos después sigue entre las zarzas."
+    },
+    {
+      "layout": "item",
+      "num": "4",
+      "of": "7",
+      "icon": "wind",
+      "title": "El que tiene una excusa [[para cada hoyo]]",
+      "card": "El viento, el green recién pinchado, las zapatillas nuevas…",
+      "punch": "…y el pájaro que cantó en su backswing."
+    },
+    {
+      "layout": "item",
+      "num": "5",
+      "of": "7",
+      "icon": "hand",
+      "title": "El de [[«esta la dejo»]]",
+      "card": "Bola a metro y medio: **«Esta me la das, ¿no?»**",
+      "punch": "Y la recoge antes de que contestes."
+    },
+    {
+      "layout": "item",
+      "num": "6",
+      "of": "7",
+      "icon": "mic",
+      "title": "El comentarista [[de la tele]]",
+      "card": "Narra cada golpe del grupo como si fuera el Open. Incluidos los tuyos.",
+      "punch": "Sobre todo los malos."
+    },
+    {
+      "layout": "item",
+      "num": "7",
+      "of": "7",
+      "icon": "user-round",
+      "title": "El que juega [[siempre solo]]",
+      "card": "Golpes espectaculares **que nadie ve.**",
+      "punch": "Partidas que no cuentan para nada.",
+      "bg": "posts/2026-12-02-7-golfistas/assets/solo.jpg",
+      "bgPos": "50% 50%",
+      "bgFade": "sky",
+      "stack": "top"
+    },
+    {
+      "layout": "app",
+      "theme": "light",
+      "title": "En Bola Perdida juegas [[con todos ellos…]]",
+      "text": [
+        "…y la tarjeta la apuntáis los dos: **tú y tu marcador.**",
+        "Encuentra partida y compite con tu hándicap."
+      ],
+      "sticker": "GRATIS",
+      "screen": "brand/app-screens/guia/tarjeta.webp"
+    },
+    {
+      "layout": "cta",
+      "title": "Etiqueta a tu amigo y dinos [[qué tipo es]] 👇",
+      "comment": {
+        "user": "@pepe",
+        "text": "→ el 3. Sin ninguna duda."
+      },
+      "slogan": "Cada partida, **un torneo.**",
+      "url": "bolaperdida.es"
+    }
+  ]
+}

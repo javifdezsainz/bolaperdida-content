@@ -49,7 +49,8 @@
 Full style guide: `brand/bola-perdida-guia-de-estilo.pdf`.
 
 - **Logo**: lime golf ball with 8 dimples on deep green (`brand/logo/icon.svg`, PNGs). Don't recolour, distort or put lime on lime. Clear space ≥ ball radius.
-- **Name**: always «BOLA PERDIDA», capitals, Barlow Condensed 800, +4% tracking. Tagline under it: «La Liga de Golf Amateur».
+- **Full logo = emblem + «BOLA PERDIDA» on ONE line** (style guide p. 2). Only two versions: lime ball + white name on green (`brand/logo/emblem.svg`), inverted green ball + green name on light (`brand/logo/emblem-inverse.svg`). **Never** stack the ball above the name, add outlines/frames, or build new lockups (e.g. with the tagline). The app icon (`icon.svg`, rounded square) is for app contexts, not as the logo in content. (owner, 2026-12-02)
+- **Name**: always «BOLA PERDIDA», capitals, Barlow Condensed 800, +4% tracking. The tagline «La Liga de Golf Amateur» is used as separate text, never as part of the logo lockup.
 - **Colours** (`brand/colors.md`): deep green `#0B3D2E`, lime `#C8F25A`, green 2 `#14563F`, mint `#CFE3D9`, dark `#07140F`. Never lime text on white.
 - **Fonts**: Barlow Condensed 700/800, CAPITALS, for titles, numbers and **captions**; Inter for body text (`brand/fonts/`, OFL).
 - **Captions** (from the owner's reels): Barlow-like condensed caps, white, centred around 75% of the frame height, 2–4 words per chunk, **active word highlighted** with a solid box (black, magenta or purple per reel). **Brand standard (owner, 2026-12-01): active-word box in lime `#C8F25A` with deep-green `#0B3D2E` text.**

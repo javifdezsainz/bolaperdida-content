@@ -31,7 +31,7 @@ Files: `brand/references/carousels/`. Generated as full images in ChatGPT (photo
 
 ### Keep (the house look)
 - Deep green / lime palette, condensed **italic** heavy caps (Barlow Condensed 800 italic feel), key phrase in a **slightly skewed lime box** with a dark brush-stroke underline.
-- Logo + «BOLA PERDIDA» (and «LIGA DE GOLF AMATEUR» in spaced small caps) top-left on every slide.
+- Official full logo (emblem + «BOLA PERDIDA», one line, as in the style guide) top-left on every slide. No stacked versions, frames or tagline inside the lockup.
 - Photo-real golf scenes (golden hour, sunny course) with clean sky area for text.
 - Icon lists: lime rounded-square icons + short Inter text, thin divider lines.
 - Diagonal green/lime corner shapes, small lime «burst» lines (///) as accent.
@@ -48,3 +48,5 @@ Files: `brand/references/carousels/`. Generated as full images in ChatGPT (photo
 1. ChatGPT generates **only the photo**, with no text or logos, leaving empty sky/space for the headline (Claude writes the prompt).
 2. Claude composes each slide with real fonts, the official logo, real app screenshots and brand shapes (HTML → PNG at exact size), so text is always correct and editable.
 3. Slides without photos (green/lime graphic slides) are 100 % Claude.
+
+**Template**: `tools/carousel/` (JSON spec → PNG; layouts cover / item / app / cta). See `tools/carousel/README.md`. First used on C1 `posts/2026-12-02-7-golfistas/`.
