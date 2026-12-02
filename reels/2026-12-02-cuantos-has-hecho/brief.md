@@ -112,3 +112,4 @@ Cada partida, un torneo.
 - Solapa con el reel #6 (7 golfistas, «el que no cuenta los golpes») y el carrusel C1: si sale este, en #6 ese tipo puede cambiarse.
 
 ## Production notes
+- 2026-12-02 · Owner chose this idea from 4 options (excusas, sin cobertura, 7 golfistas reel, this one).
