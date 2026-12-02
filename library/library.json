@@ -153,5 +153,28 @@
   "post": "posts/2026-12-02-stableford-explicado/post.md",
   "evergreen": true,
   "added": "2026-12-02"
+ },
+ {
+  "id": "carousel-traductor-amateur",
+  "type": "carousel",
+  "title": "Lo que dice el amateur… y lo que significa",
+  "pillar": "humour",
+  "status": "ready",
+  "folder": "posts/2026-12-02-traductor-amateur",
+  "files": [
+   "posts/2026-12-02-traductor-amateur/output/01.png",
+   "posts/2026-12-02-traductor-amateur/output/02.png",
+   "posts/2026-12-02-traductor-amateur/output/03.png",
+   "posts/2026-12-02-traductor-amateur/output/04.png",
+   "posts/2026-12-02-traductor-amateur/output/05.png",
+   "posts/2026-12-02-traductor-amateur/output/06.png",
+   "posts/2026-12-02-traductor-amateur/output/07.png",
+   "posts/2026-12-02-traductor-amateur/output/08.png",
+   "posts/2026-12-02-traductor-amateur/output/09.png",
+   "posts/2026-12-02-traductor-amateur/output/10.png"
+  ],
+  "post": "posts/2026-12-02-traductor-amateur/post.md",
+  "evergreen": true,
+  "added": "2026-12-02"
  }
 ]

@@ -3,7 +3,7 @@
 - Tipo: carousel (feed) · 1080×1350 · 10 slides
 - Pilar: humor amateur (1) + app como remate (2)
 - Objetivo: **compartidos y etiquetas** («etiqueta al que dice la n.º 1»)
-- Estado: v1 en revisión (2026-12-02). Elegido por el owner entre 4 opciones, con sus frases (¿Está dada?, rapidito/5 swings, entrenar el putt).
+- Estado: **aprobado por el owner (v4, 2026-12-02), ready para el plan del lunes.** Elegido por el owner entre 4 opciones, con sus frases (¿Está dada?, rapidito/5 swings, entrenar el putt).
 
 ## Slides (texto en `slides.json`)
 1. **Portada**: «LO QUE DICE EL **AMATEUR**…» + caja lima «…Y LO QUE SIGNIFICA» + foto del owner (v4: título a 2 líneas para no tapar caras).

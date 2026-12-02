@@ -2,7 +2,7 @@
 
 Ready-to-paste copy for publishing. **Source of truth for the published text**.
 
-- Status: v1 in review
+- Status: approved (owner, 2026-12-02) · **ready** for Monday's plan
 - Slides: `output/01.png … 10.png` in order (not `contact-sheet.jpg`)
 - Planned date: (assigned in the weekly plan)
 - Posted:

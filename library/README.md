@@ -12,11 +12,12 @@ Todo lo **producido**: lo que está listo para el plan del lunes, lo programado 
 | 🎬 Reel | El rey de su grupo ♻️ | league | 🟢 Lista |  |  | [reels/2026-12-02-el-rey-de-su-grupo](../reels/2026-12-02-el-rey-de-su-grupo) | Texto del post en borrador: revisar antes de programar |
 | 🎬 Reel | El grupo de WhatsApp ♻️ | humour | ⏳ Programada | 2026-12-03 20:00 |  | [reels/2026-12-01-el-grupo-de-whatsapp](../reels/2026-12-01-el-grupo-de-whatsapp) |  |
 
-## Carruseles · 1 listos
+## Carruseles · 2 listos
 
 | Tipo | Pieza | Uso / pilar | Estado | Fecha | Enlace | Carpeta | Notas |
 |---|---|---|---|---|---|---|---|
 | 📸 Carrusel | Stableford explicado: con hándicap 36 puedes ganar a un 6 ♻️ | know-how | 🟢 Lista |  |  | [posts/2026-12-02-stableford-explicado](../posts/2026-12-02-stableford-explicado) |  |
+| 📸 Carrusel | Lo que dice el amateur… y lo que significa ♻️ | humour | 🟢 Lista |  |  | [posts/2026-12-02-traductor-amateur](../posts/2026-12-02-traductor-amateur) |  |
 | 📸 Carrusel | Los 7 golfistas que te encuentras en cualquier partida ♻️ | humour | ⏳ Programada | 2026-12-02 20:00 |  | [posts/2026-12-02-7-golfistas](../posts/2026-12-02-7-golfistas) |  |
 
 ## Stories · 0 listos
