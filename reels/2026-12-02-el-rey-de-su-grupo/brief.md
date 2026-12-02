@@ -113,3 +113,4 @@ Cada partida, un torneo.
 
 ## Production notes
 - 2026-12-02 · Owner: the €5 bet in image 3 is fine (keep it). Publication slot to be decided later (owner is batching several pieces to plan the coming weeks; note Tue 8 Dec is a public holiday).
+- 2026-12-02 · `01-trofeo.jpg` received (941×1672). **Protagonist reference = red polo, white visor, thick moustache, curly grey-brown hair (not slicked back: this image is now the reference).** Friends: bald + glasses (phone, left), short bearded green polo (clapping), slim navy V-neck (yawning). Top ~28 % is clear sky → «INVICTO DESDE 2019» goes there (y ≈ 300–520 px, above the trophy). Caption at 75 % sits on his polo. No logos.
