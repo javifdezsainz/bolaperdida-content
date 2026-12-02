@@ -2,7 +2,7 @@
 
 Ready-to-paste copy for publishing. **Source of truth for the published text**: the brief holds drafts, this file holds what goes out (and, after posting, what actually went out).
 
-- Status: video **approved** (owner, 2026-12-02: re-ducked mix). **Copy pending owner validation.** Slot TBD at the Monday planning meeting (7 Dec; Tue 8 Dec is a public holiday).
+- Status: video **approved** (owner, 2026-12-02: re-ducked mix). **Copy validated** (owner, 2026-12-02). Slot TBD at the Monday planning meeting (7 Dec; Tue 8 Dec is a public holiday).
 - **Video to upload: `output/el-rey-de-su-grupo-final.mov`** (owner's CapCut music, re-ducked by Claude with `tools/duck_music.py`; 25.8 s, −14.7 LUFS; picture = owner's export, stream copy).
 - `output/el-rey-de-su-grupo-capcut-original.mov`: owner's original export. `output/el-rey-de-su-grupo-v3.mp4`: voice-only edit master.
 - Posted: —
