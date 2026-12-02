@@ -8,3 +8,11 @@
 - App: Clasificación (Liga) on «hasta que se apuntó a la liga…», tarjeta (recibe 1 golpe) on «compite con tu hándicap», En racha on «golfistas de toda España»; full-bleed with caption band.
 - Length 25.8 s: longer than the ~20 s target (the VO alone is 24 s). If the owner wants it shorter, cut «Mismo campo, mismas apuestas… el mismo trofeo de plástico» (−4.4 s) or the «Compite…» line (−3.2 s).
 - `tools/build_reel.py` gained per-shot `crop` (collage quadrants), `cap_y` and `title`.
+
+### Owner feedback on v1
+- 2026-12-02: «Everything is ok, but the audio has small interruptions».
+- Cause (measured): the 0.3 s pause before «¡y haz…» was inserted at 22.04 s, 15 ms after the «y» had started → a fragment of the word, a hard cut to silence, then the rest of the word (hard edges at 22.045 / 22.33 s). The raw ElevenLabs take itself has no hard edges.
+
+## v2 (2026-12-02)
+- `tools/build_reel.py`: each `vo_pauses` point now snaps to the quietest 20 ms within ±0.2 s and gets 10 ms fades either side (applies to all future reels). Here: 22.04 → 21.98 s.
+- Check: no hard onsets/offsets anywhere; the speech envelope matches the raw take frame by frame (0 frames off by > 6 dB); −16.0 LUFS. Picture unchanged.

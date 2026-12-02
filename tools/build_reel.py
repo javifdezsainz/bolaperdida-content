@@ -206,12 +206,27 @@ def main():
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", vo_src, "-ac", "1", "-ar", "48000", raw], check=True)
         with wave.open(raw) as wv:
             a = np.frombuffer(wv.readframes(wv.getnframes()), dtype=np.int16)
-        parts, last = [], 0
+        # Snap each insertion point to the quietest 20 ms within ±0.2 s (never split a word) and fade 10 ms
+        # either side, so the inserted silence can't chop a word onset or click.
+        sr, win, fade = 48000, 960, 480
+        e = np.convolve(a.astype(float) ** 2, np.ones(win) / win, "same")
+        snapped = []
         for at, extra in pauses:
-            k = int(at * 48000); parts += [a[last:k], np.zeros(int(extra * 48000), np.int16)]; last = k
-        parts.append(a[last:])
+            lo, hi = max(int((at - 0.2) * sr), 0), min(int((at + 0.2) * sr), len(a) - 1)
+            k = lo + int(np.argmin(e[lo:hi]))
+            snapped.append((k, extra))
+            words_at = k / sr
+            print(f"vo pause {at:.2f}s -> {words_at:.3f}s (+{extra}s)")
+        a = a.astype(float)
+        parts, last = [], 0
+        for k, extra in snapped:
+            seg = a[last:k].copy(); seg[-fade:] *= np.linspace(1, 0, fade)
+            if last: seg[:fade] *= np.linspace(0, 1, fade)
+            parts += [seg, np.zeros(int(extra * sr))]; last = k
+        seg = a[last:].copy(); seg[:fade] *= np.linspace(0, 1, fade); parts.append(seg)
+        pauses = [[k / sr, extra] for k, extra in snapped]
         with wave.open(raw, "wb") as wv:
-            wv.setnchannels(1); wv.setsampwidth(2); wv.setframerate(48000); wv.writeframes(np.concatenate(parts).tobytes())
+            wv.setnchannels(1); wv.setsampwidth(2); wv.setframerate(48000); wv.writeframes(np.concatenate(parts).astype(np.int16).tobytes())
         for w in words:
             sh_ = sum(e for at, e in pauses if at <= w["start"])
             w["start"] += sh_; w["end"] += sh_

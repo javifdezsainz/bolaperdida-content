@@ -1,7 +1,7 @@
 # Post: El rey de su grupo
 
 - Status: draft
-- Video: `output/el-rey-de-su-grupo-v1.mp4` (owner adds music in CapCut)
+- Video: `output/el-rey-de-su-grupo-v2.mp4` (owner adds music in CapCut)
 - Planned date: TBD (owner batching; note Tue 8 Dec is a public holiday)
 - Posted:
 

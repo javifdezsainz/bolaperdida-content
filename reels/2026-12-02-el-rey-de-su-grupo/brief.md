@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour / pain point (+ 3 · league)
 - Platform(s): Instagram Reels (primary)
 - Target length: **~20 s** (testing shorter reels: reel 1 lasted 28 s and avg watch time is 3–8 s, see `learnings.md`)
-- Status: **review: v1 delivered 2026-12-02** (`output/el-rey-de-su-grupo-v1.mp4`)
+- Status: **review: v2 delivered 2026-12-02 (audio fix); owner OK on content** (`output/el-rey-de-su-grupo-v2.mp4`)
 - Backlog: #4
 
 ## Concept
