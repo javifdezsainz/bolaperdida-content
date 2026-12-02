@@ -40,8 +40,7 @@
    "reels/2026-12-02-el-rey-de-su-grupo/output/el-rey-de-su-grupo-final.mov"
   ],
   "post": "reels/2026-12-02-el-rey-de-su-grupo/post.md",
-  "evergreen": true,
-  "notes": "Texto del post en borrador: revisar antes de programar"
+  "evergreen": true
  },
  {
   "id": "carousel-7-golfistas",

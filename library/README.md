@@ -9,7 +9,7 @@ Todo lo **producido**: lo que está listo para el plan del lunes, lo programado 
 | Tipo | Pieza | Uso / pilar | Estado | Fecha | Enlace | Carpeta | Notas |
 |---|---|---|---|---|---|---|---|
 | 🎬 Reel | ¿Cuántos has hecho? «Un cuatro» ♻️ | humour | 🟢 Lista |  |  | [reels/2026-12-02-cuantos-has-hecho](../reels/2026-12-02-cuantos-has-hecho) |  |
-| 🎬 Reel | El rey de su grupo ♻️ | league | 🟢 Lista |  |  | [reels/2026-12-02-el-rey-de-su-grupo](../reels/2026-12-02-el-rey-de-su-grupo) | Texto del post en borrador: revisar antes de programar |
+| 🎬 Reel | El rey de su grupo ♻️ | league | 🟢 Lista |  |  | [reels/2026-12-02-el-rey-de-su-grupo](../reels/2026-12-02-el-rey-de-su-grupo) |  |
 | 🎬 Reel | El grupo de WhatsApp ♻️ | humour | ⏳ Programada | 2026-12-03 20:00 |  | [reels/2026-12-01-el-grupo-de-whatsapp](../reels/2026-12-01-el-grupo-de-whatsapp) |  |
 
 ## Carruseles · 3 listos

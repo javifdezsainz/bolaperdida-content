@@ -21,6 +21,27 @@ TYPES = {"REELS": "Reel", "CAROUSEL_ALBUM": "Carrusel", "IMAGE": "Imagen", "VIDE
 STATUS = {"published": "Publicado", "approved": "Programado", "draft": "Pendiente de OK", "failed": "Error", "skipped": "No hizo falta"}
 
 
+def calendar_rows():
+    q = json.load(open(os.path.join(ROOT, "schedule", "queue.json")))
+    cal = []
+    for it in sorted(q, key=lambda x: x["when"]):
+        d = datetime.datetime.strptime(it["when"], "%Y-%m-%d %H:%M")
+        cal.append({"id": it["id"], "when": it["when"], "day": f"{DAYS[d.weekday()]} {d:%d/%m}", "time": f"{d:%H:%M}",
+                    "type": TYPES.get(it["type"], it["type"]), "piece": it["id"].split("-", 3)[-1].replace("-", " "),
+                    "status": STATUS.get(it["status"], it["status"]), "link": it.get("permalink") or ""})
+    return cal
+
+
+def library_rows():
+    lib = json.load(open(os.path.join(ROOT, "library", "library.json")))
+    LST = {"ready": "Lista", "scheduled": "Programada", "published": "Publicada", "archived": "Archivada"}
+    USE = {"support": "apoyo", "weekly": "semanal", "question": "pregunta", "recycle": "re-publicación", "app": "app"}
+    return [{"id": i["id"], "type": TYPES.get(i["type"], i["type"]), "title": i["title"],
+             "use": USE.get(i.get("use"), "") if i["type"] == "story" else i.get("pillar", ""),
+             "status": LST.get(i["status"], i["status"]), "evergreen": "Sí" if i.get("evergreen") else "",
+             "next": i.get("next", ""), "notes": i.get("notes", "")} for i in lib]
+
+
 def main():
     os.makedirs(OUT, exist_ok=True)
     now = datetime.datetime.now(TZ).isoformat(timespec="minutes")
@@ -50,22 +71,10 @@ def main():
                "meta": [{"label": "Fuente", "value": "metrics/*-instagram.json + lectura actual"}]},
               open(os.path.join(OUT, "followers.json"), "w"), ensure_ascii=False, indent=1)
 
-    q = json.load(open(os.path.join(ROOT, "schedule", "queue.json")))
-    cal = []
-    for it in sorted(q, key=lambda x: x["when"]):
-        d = datetime.datetime.strptime(it["when"], "%Y-%m-%d %H:%M")
-        cal.append({"id": it["id"], "when": it["when"], "day": f"{DAYS[d.weekday()]} {d:%d/%m}", "time": f"{d:%H:%M}",
-                    "type": TYPES.get(it["type"], it["type"]), "piece": it["id"].split("-", 3)[-1].replace("-", " "),
-                    "status": STATUS.get(it["status"], it["status"]), "link": it.get("permalink") or ""})
+    cal = calendar_rows()
     json.dump({"rows": cal, "meta": [{"label": "Fuente", "value": "schedule/queue.json"}]},
               open(os.path.join(OUT, "calendar.json"), "w"), ensure_ascii=False, indent=1)
-    lib = json.load(open(os.path.join(ROOT, "library", "library.json")))
-    LST = {"ready": "Lista", "scheduled": "Programada", "published": "Publicada", "archived": "Archivada"}
-    USE = {"support": "apoyo", "weekly": "semanal", "question": "pregunta", "recycle": "re-publicación", "app": "app"}
-    librows = [{"id": i["id"], "type": TYPES.get(i["type"], i["type"]), "title": i["title"],
-                "use": USE.get(i.get("use"), "") if i["type"] == "story" else i.get("pillar", ""),
-                "status": LST.get(i["status"], i["status"]), "evergreen": "Sí" if i.get("evergreen") else "",
-                "next": i.get("next", ""), "notes": i.get("notes", "")} for i in lib]
+    librows = library_rows()
     json.dump({"rows": librows, "meta": [{"label": "Fuente", "value": "library/library.json"}]},
               open(os.path.join(OUT, "library.json"), "w"), ensure_ascii=False, indent=1)
     print(f"library {len(librows)} · posts {len(posts)} · followers {len(fol)} · calendar {len(cal)} → {OUT}")

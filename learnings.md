@@ -24,6 +24,8 @@ Long-term memory: what works, what doesn't, owner preferences. Newest first. Eac
 - 2026-12-01: Bola Perdida operates in **all of Spain**, not only Madrid. Never say or imply Madrid-only. (owner)
 - 2026-12-01: House format = AI-generated cinematic hook scenes + ElevenLabs voiceover + word-by-word captions → real app screen recording → green end card "CADA PARTIDA, UN TORNEO. / bolaperdida.es". 22–30 s. (owner's reels 01–05)
 
+- **No loose ends** (owner, 2026-12-02): reel 2 was approved (video + copy) but the backlog still said «slot TBD» and the library «texto en borrador»; reel 1 and C1 were also stale. When something is approved, update every place that describes it in the same turn; `python3 tools/library.py check` (also a Stop hook) catches what was missed.
+
 ## What performs well
 - 2026-12-02 (first metrics, 50 followers, `metrics/2026-12-02-instagram.json`):
   - Best reels = **humour / relatable pain point**: «¿Estás empezando… prefieres ir por tu cuenta?» 413 views (avg watch 7.2 s), «El mejor golpe de tu vida» 335 views. The feature-list ad reel («¿Quieres jugar al golf? Organiza…») was the worst: 52 views, 3.2 s avg watch. → humour first, product as punchline.

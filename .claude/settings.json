@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "cd \"$CLAUDE_PROJECT_DIR\" && python3 tools/library.py check --hook",
+            "timeout": 60
+          }
+        ]
+      }
+    ]
+  }
+}
