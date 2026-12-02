@@ -1,7 +1,7 @@
 # Post: El rey de su grupo
 
 - Status: draft
-- Video: `output/el-rey-de-su-grupo-v3.mp4` (owner adds music in CapCut)
+- Video: `output/el-rey-de-su-grupo-final.mov` (owner music, re-ducked by Claude; original CapCut export kept as `-capcut-original.mov`)
 - Planned date: TBD (owner batching; note Tue 8 Dec is a public holiday)
 - Posted:
 
