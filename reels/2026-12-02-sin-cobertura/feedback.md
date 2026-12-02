@@ -23,3 +23,9 @@
 - Img 3: no zoom-out; framed on her (×1.5→1.62 on her face) for the whole line.
 - App screens static (no pans inside a shot) + new `spot` in `tools/build_reel.py`: lime outline on the element, rest dimmed 60 %, gentle zoom capped so the element always fits: banner «Sin conexión · 3 cambios pendientes» (from «con Bola Perdida»), the card «3 · guardado en el móvil, sin enviar» (cut, offset so it sits above the captions), banner «Todo enviado» (on «se envía sola»).
 - 25.0 s, −15.8 LUFS.
+
+### Owner feedback on v2 (2026-12-02)
+- Remove «0 BARRAS / DE COBERTURA»: redundant with the subtitle.
+
+## v3 (2026-12-02)
+- Hook title removed; captions run from the first word («HOYO DOCE» from 0.07 s), so there's still text on screen from frame 1. Everything else = v2. → `output/sin-cobertura-v3.mp4`

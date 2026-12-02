@@ -1,5 +1,5 @@
 {
- "out": "reels/2026-12-02-sin-cobertura/output/sin-cobertura-v2.mp4",
+ "out": "reels/2026-12-02-sin-cobertura/output/sin-cobertura-v3.mp4",
  "voiceover": "reels/2026-12-02-sin-cobertura/assets/voiceover.mp3",
  "words": "reels/2026-12-02-sin-cobertura/assets/voiceover.words.json",
  "duration": 25.0,
@@ -10,10 +10,6 @@
   ]
  ],
  "no_captions": [
-  [
-   2.75,
-   4.8
-  ],
   [
    19.45,
    22.35
@@ -31,15 +27,7 @@
    "focus": [
     0.42,
     0.45
-   ],
-   "title": {
-    "lines": [
-     "*0 BARRAS*",
-     "DE COBERTURA"
-    ],
-    "y": 290,
-    "size": 135
-   }
+   ]
   },
   {
    "src": "reels/2026-12-02-sin-cobertura/assets/hook/02-rey-leon-edit.jpg",
