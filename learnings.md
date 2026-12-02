@@ -3,6 +3,7 @@
 Long-term memory: what works, what doesn't, owner preferences. Newest first. Each entry: date, lesson, source (owner feedback / metrics / reel).
 
 ## Style & preferences
+- 2026-12-02: **Image workflow:** paste the ChatGPT image prompts directly in the chat (ready to copy, one block each), not only in the brief; the owner generates them and sends the images back. Keep doing this until there is an OpenAI image integration. (owner, reel 2)
 - 2026-12-02: On story/cover frames with a photo, **headline and labels must not cover faces**: faces sit below the text block (shift the photo down with a blurred extension if needed). (owner, stories week 1)
 - 2026-12-01: **App screenshots full-bleed in iPhone proportion** (full width, vertical pan like a screen recording), even if Instagram's UI covers part of them. A small rounded screenshot on green looked like "a weird device". Captions over app screens go on a dark translucent band. (owner, reel 1)
 - 2026-12-01: Voice needs **energy and a clear call to action**: use ElevenLabs `eleven_v4` with audio tags, never the flat multilingual v2 read. (owner, reel 1)
