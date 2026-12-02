@@ -2,7 +2,7 @@
 
 - Tipo: carousel (feed) · 1080×1350 · 10 slides
 - Pilar: humor amateur
-- Estado: approved (texto) → **review** (v2 2026-12-02, con fotos en slides 1 y 8)
+- Estado: **aprobado por el owner (v3, 2026-12-02)**, listo para publicar. Publica el owner: subir `output/01.png … 10.png` en orden (no la contact sheet) con el caption de abajo.
 
 ## Slides
 1. **Portada**: «LOS 7 GOLFISTAS QUE TE ENCUENTRAS EN CUALQUIER PARTIDA» + caja lima «¿CUÁL ERES TÚ?»
