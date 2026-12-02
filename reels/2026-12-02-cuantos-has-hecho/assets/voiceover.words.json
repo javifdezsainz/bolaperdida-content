@@ -1,0 +1,282 @@
+[
+ {
+  "word": "¿Cuántos",
+  "start": 0.067,
+  "end": 0.4
+ },
+ {
+  "word": "has",
+  "start": 0.48,
+  "end": 0.64
+ },
+ {
+  "word": "hecho?",
+  "start": 0.72,
+  "end": 1.16
+ },
+ {
+  "word": "Un",
+  "start": 1.44,
+  "end": 1.52
+ },
+ {
+  "word": "cuatro.",
+  "start": 1.68,
+  "end": 2.12
+ },
+ {
+  "word": "Un",
+  "start": 2.72,
+  "end": 2.8
+ },
+ {
+  "word": "cuatro…",
+  "start": 2.96,
+  "end": 3.64
+ },
+ {
+  "word": "sin",
+  "start": 3.84,
+  "end": 4.0
+ },
+ {
+  "word": "contar",
+  "start": 4.08,
+  "end": 4.4
+ },
+ {
+  "word": "el",
+  "start": 4.48,
+  "end": 4.56
+ },
+ {
+  "word": "del",
+  "start": 4.64,
+  "end": 4.72
+ },
+ {
+  "word": "búnker.",
+  "start": 4.76,
+  "end": 5.4
+ },
+ {
+  "word": "Era",
+  "start": 5.68,
+  "end": 5.84
+ },
+ {
+  "word": "un",
+  "start": 5.92,
+  "end": 6.0
+ },
+ {
+  "word": "swing",
+  "start": 6.08,
+  "end": 6.32
+ },
+ {
+  "word": "de",
+  "start": 6.4,
+  "end": 6.48
+ },
+ {
+  "word": "práctica.",
+  "start": 6.52,
+  "end": 7.16
+ },
+ {
+  "word": "Pero",
+  "start": 7.427,
+  "end": 7.52
+ },
+ {
+  "word": "en",
+  "start": 7.6,
+  "end": 7.68
+ },
+ {
+  "word": "Bola",
+  "start": 7.76,
+  "end": 7.92
+ },
+ {
+  "word": "Perdida,",
+  "start": 8.0,
+  "end": 8.52
+ },
+ {
+  "word": "tu",
+  "start": 8.64,
+  "end": 8.72
+ },
+ {
+  "word": "tarjeta",
+  "start": 8.8,
+  "end": 9.2
+ },
+ {
+  "word": "también",
+  "start": 9.24,
+  "end": 9.6
+ },
+ {
+  "word": "la",
+  "start": 9.64,
+  "end": 9.68
+ },
+ {
+  "word": "apunta",
+  "start": 9.76,
+  "end": 10.08
+ },
+ {
+  "word": "tu",
+  "start": 10.16,
+  "end": 10.24
+ },
+ {
+  "word": "marcador.",
+  "start": 10.32,
+  "end": 10.88
+ },
+ {
+  "word": "Y",
+  "start": 11.12,
+  "end": 11.2
+ },
+ {
+  "word": "si",
+  "start": 11.28,
+  "end": 11.32
+ },
+ {
+  "word": "no",
+  "start": 11.36,
+  "end": 11.52
+ },
+ {
+  "word": "coincide…",
+  "start": 11.56,
+  "end": 12.24
+ },
+ {
+  "word": "¡sale",
+  "start": 12.629,
+  "end": 12.72
+ },
+ {
+  "word": "en",
+  "start": 12.8,
+  "end": 12.88
+ },
+ {
+  "word": "rojo!",
+  "start": 12.96,
+  "end": 13.56
+ },
+ {
+  "word": "Compite",
+  "start": 13.84,
+  "end": 14.32
+ },
+ {
+  "word": "con",
+  "start": 14.4,
+  "end": 14.48
+ },
+ {
+  "word": "tu",
+  "start": 14.56,
+  "end": 14.64
+ },
+ {
+  "word": "hándicap.",
+  "start": 14.68,
+  "end": 15.4
+ },
+ {
+  "word": "De",
+  "start": 15.44,
+  "end": 15.52
+ },
+ {
+  "word": "verdad.",
+  "start": 15.6,
+  "end": 16.267
+ },
+ {
+  "word": "Crea",
+  "start": 16.293,
+  "end": 16.48
+ },
+ {
+  "word": "tu",
+  "start": 16.56,
+  "end": 16.64
+ },
+ {
+  "word": "cuenta",
+  "start": 16.72,
+  "end": 16.88
+ },
+ {
+  "word": "gratis",
+  "start": 16.96,
+  "end": 17.28
+ },
+ {
+  "word": "en",
+  "start": 17.36,
+  "end": 17.44
+ },
+ {
+  "word": "bolaperdida",
+  "start": 17.52,
+  "end": 18.16
+ },
+ {
+  "word": "punto",
+  "start": 18.24,
+  "end": 18.4
+ },
+ {
+  "word": "es…",
+  "start": 18.56,
+  "end": 18.89
+ },
+ {
+  "word": "¡y",
+  "start": 18.95,
+  "end": 19.04
+ },
+ {
+  "word": "haz",
+  "start": 19.093,
+  "end": 19.2
+ },
+ {
+  "word": "de",
+  "start": 19.28,
+  "end": 19.36
+ },
+ {
+  "word": "cada",
+  "start": 19.4,
+  "end": 19.6
+ },
+ {
+  "word": "partida",
+  "start": 19.72,
+  "end": 20.16
+ },
+ {
+  "word": "un",
+  "start": 20.24,
+  "end": 20.4
+ },
+ {
+  "word": "torneo!",
+  "start": 20.48,
+  "end": 21.2
+ }
+]

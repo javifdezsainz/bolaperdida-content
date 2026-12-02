@@ -24,7 +24,8 @@ Timeline JSON:
 - "card" shots show a 780-wide app screenshot on brand green, panned vertically from crop_y[0] to crop_y[1].
 - Optional per shot: "crop": [x0, y0, x1, y1] (0..1) uses only that part of the image (e.g. one photo of a collage);
   "cap_y": caption centre y for this shot (default 1440); "title": {"lines": ["INVICTO DESDE *2019*"], "y": 330, "size": 150,
-  "from": 12.4} big Barlow 800 on-screen text (words in *stars* in lime), shown from "from" (absolute s, default shot start).
+  "from": 12.4, "until": 13.0, "accent": "#E5484D"} big Barlow 800 on-screen text (words in *stars* in lime, or in "accent"),
+  shown from "from" to "until" (absolute s, default whole shot); "title" may also be a list of such specs.
 - Captions: 1–3 words per chunk, Barlow caps, white, active word in a lime box (#C8F25A, text #0B3D2E), at y≈1440.
 Frames are drawn with Pillow and piped to ffmpeg (H.264 + AAC, 30 fps). The VO is loudness-normalised to -16 LUFS / -1.5 dBTP.
 """
@@ -129,7 +130,8 @@ def title(f, spec):
     y = spec.get("y", 330)
     for line in spec["lines"]:
         toks = line.split(" ")
-        segs = [(t.strip("*"), LIME if t.startswith("*") else WHITE) for t in toks]
+        acc = tuple(int(spec["accent"].lstrip("#")[i:i + 2], 16) for i in (0, 2, 4)) if spec.get("accent") else LIME
+        segs = [(t.strip("*"), acc if t.startswith("*") else WHITE) for t in toks]
         space = d.textlength(" ", font=font)
         widths = [d.textlength(t, font=font) for t, _ in segs]
         x = (W - (sum(widths) + space * (len(segs) - 1))) / 2
@@ -249,8 +251,10 @@ def main():
         f = card_frame(sh, p) if "card" in sh else screen_frame(sh, p) if "screen" in sh else photo_frame(sh, min(p, 1))
         if sh.get("label"):
             label(f, sh["label"])
-        if sh.get("title") and t >= sh["title"].get("from", sh["start"]):
-            title(f, sh["title"])
+        tts = sh.get("title") or []
+        for tt in (tts if isinstance(tts, list) else [tts]):
+            if tt.get("from", sh["start"]) <= t < tt.get("until", 1e9):
+                title(f, tt)
         cy = sh.get("cap_y", CAP_Y)
         off = any(a <= t < b for a, b in tl.get("no_captions", []))
         if t < tl.get("captions_until", dur) and not off:

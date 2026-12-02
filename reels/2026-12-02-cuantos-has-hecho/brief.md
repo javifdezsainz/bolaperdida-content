@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour / pain point (+ 2 · how the app works)
 - Platform(s): Instagram Reels (primary)
 - Target length: **~20 s** (still testing shorter reels: avg watch time is 3–8 s, see `learnings.md`)
-- Status: **brief draft: waiting for owner OK on hook + script**
+- Status: **review: v1 sent to owner** (`output/cuantos-has-hecho-v1.mp4`)
 - Backlog: #3
 
 ## Concept
@@ -118,3 +118,4 @@ Cada partida, un torneo.
 - 2026-12-02 · `02-bunker.jpg` received (941×1672). Face matches (moustache, curly hair, visor, red polo); great sand explosion, grimace, ball still in the sand. **The ball sits low (y ≈ 88 %, under the platform UI zone)** → edit: start wide on the explosion, then quick zoom ×1.6 toward the ball so it ends at y ≈ 55–65 %; captions for this shot raised (~45 %) or off so they don't cover the ball. Logo check: glove tab has a generic illegible emblem; flag plain. Sand on his polo → continuity for image 3.
 - 2026-12-02 · `03-rastrillo.jpg` received (941×1672). Face matches, sand on polo and moustache (continuity with img 2); whistling lips, side-eye, raking fast. Ana in the background with arms crossed watching (in focus enough to read: good, she's the witness). Faces at y ≈ 15–30 %; caption at 75 % sits on his legs/sand. Edit: slight pan right→left following the rake, or punch-in to his face on «práctica». No logos.
 - 2026-12-02 · `04-pillado.jpg` received (941×1672). Both faces match img 1; sand still on his polo (continuity). Ana holds the phone toward him with a knowing half-smile; he grins forced, hand on the back of his neck. Screen not visible (we see the back). Top ~38 % clear sky → «EN ROJO» there (y ≈ 300–600 px, red/white). Faces at y ≈ 40–55 %. Edit: slow push-in toward his face on «¡sale en rojo!». No logos.
+- 2026-12-02 · `05-choca.jpg` received (941×1672). Both laughing, high five, sand still on his polo, golden light. Closing shot. No logos.

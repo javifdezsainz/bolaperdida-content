@@ -1,0 +1,23 @@
+{
+ "out": "reels/2026-12-02-cuantos-has-hecho/output/cuantos-has-hecho-v1.mp4",
+ "voiceover": "reels/2026-12-02-cuantos-has-hecho/assets/voiceover.mp3",
+ "words": "reels/2026-12-02-cuantos-has-hecho/assets/voiceover.words.json",
+ "duration": 22.7,
+ "vo_pauses": [[16.28, 0.25], [18.92, 0.3]],
+ "no_captions": [[0, 2.45], [12.5, 13.75], [16.3, 19.47]],
+ "shots": [
+  {"src": "reels/2026-12-02-cuantos-has-hecho/assets/hook/01-un-cuatro.jpg", "start": 0, "end": 2.45, "z": [1.0, 1.07], "focus": [0.6, 0.45],
+   "title": [{"lines": ["¿CUÁNTOS", "HAS HECHO?"], "y": 290, "size": 150, "until": 1.42},
+             {"lines": ["UN *4*"], "y": 290, "size": 280, "from": 1.42}]},
+  {"src": "reels/2026-12-02-cuantos-has-hecho/assets/hook/02-bunker.jpg", "start": 2.45, "end": 4.4, "z": [1.0, 1.08], "focus": [0.5, 0.3], "cap_y": 1440},
+  {"src": "reels/2026-12-02-cuantos-has-hecho/assets/hook/02-bunker.jpg", "start": 4.4, "end": 5.55, "z": [1.7, 2.0], "focus": [0.36, 0.88], "cap_y": 700},
+  {"src": "reels/2026-12-02-cuantos-has-hecho/assets/hook/03-rastrillo.jpg", "start": 5.55, "end": 7.3, "z": [1.0, 1.12], "focus": [0.5, 0.2]},
+  {"src": "brand/app-screens/guia/marcadores.webp", "start": 7.3, "end": 10.1, "screen": {"crop_y": [0, 90]}, "band": true},
+  {"src": "brand/app-screens/guia/diferencia.webp", "start": 10.1, "end": 12.5, "screen": {"crop_y": [0, 40]}, "band": true},
+  {"src": "reels/2026-12-02-cuantos-has-hecho/assets/hook/04-pillado.jpg", "start": 12.5, "end": 13.75, "z": [1.0, 1.15], "focus": [0.7, 0.45],
+   "title": {"lines": ["EN *ROJO*"], "y": 300, "size": 220, "accent": "#E5484D", "from": 12.6}},
+  {"src": "brand/app-screens/guia/resultado.webp", "start": 13.75, "end": 16.3, "screen": {"crop_y": [0, 120]}, "band": true},
+  {"src": "brand/end-card/end-card.png", "start": 16.3, "end": 19.47, "z": [1.0, 1.0]},
+  {"src": "reels/2026-12-02-cuantos-has-hecho/assets/hook/05-choca.jpg", "start": 19.47, "end": 22.7, "z": [1.0, 1.08], "focus": [0.5, 0.4]}
+ ]
+}
