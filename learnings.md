@@ -11,7 +11,12 @@ Long-term memory: what works, what doesn't, owner preferences. Newest first. Eac
 - 2026-12-01: House format = AI-generated cinematic hook scenes + ElevenLabs voiceover + word-by-word captions → real app screen recording → green end card "CADA PARTIDA, UN TORNEO. / bolaperdida.es". 22–30 s. (owner's reels 01–05)
 
 ## What performs well
-- TODO: needs Instagram metrics per reel (views, retention, saves, shares, comments, sign-ups via UTM).
+- 2026-12-02 (first metrics, 50 followers, `metrics/2026-12-02-instagram.json`):
+  - Best reels = **humour / relatable pain point**: «¿Estás empezando… prefieres ir por tu cuenta?» 413 views (avg watch 7.2 s), «El mejor golpe de tu vida» 335 views. The feature-list ad reel («¿Quieres jugar al golf? Organiza…») was the worst: 52 views, 3.2 s avg watch. → humour first, product as punchline.
+  - Avg watch time is 3–8 s on 22–45 s reels (≈ 20–30 % of the length): people leave early. → test 15–20 s reels, stronger first 2 s (on-screen hook text + punchline sooner), reach the app part faster.
+  - «Cuñado» (45 s) had the best avg watch (7.7 s) but only 151 views: long reels get less distribution.
+  - Carousel got ~3 views per person reached (95 views / 31 reach): people swipe through → carousels worth alternating.
+  - **0 comments and 0 saves on every post**, including the CUÑADO keyword CTA; only 2 shares total. → engagement CTAs need to be easier/funnier (tag a friend, poll-style questions) and the account needs reach first.
 
 ## What to avoid
 - Captions on top of app UI text (hard to read). (Claude's review of reel 01)
