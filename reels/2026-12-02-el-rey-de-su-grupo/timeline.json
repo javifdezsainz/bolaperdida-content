@@ -1,0 +1,225 @@
+{
+ "out": "reels/2026-12-02-el-rey-de-su-grupo/output/el-rey-de-su-grupo-v1.mp4",
+ "voiceover": "reels/2026-12-02-el-rey-de-su-grupo/assets/voiceover.mp3",
+ "words": "reels/2026-12-02-el-rey-de-su-grupo/assets/voiceover.words.json",
+ "duration": 25.8,
+ "vo_pauses": [
+  [
+   22.04,
+   0.3
+  ]
+ ],
+ "no_captions": [
+  [
+   0,
+   2.55
+  ],
+  [
+   12.4,
+   13.75
+  ],
+  [
+   19.35,
+   22.3
+  ]
+ ],
+ "shots": [
+  {
+   "src": "reels/2026-12-02-el-rey-de-su-grupo/assets/hook/01-trofeo.jpg",
+   "start": 0,
+   "end": 2.6,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "title": {
+    "lines": [
+     "INVICTO DESDE",
+     "*2019*"
+    ],
+    "y": 262,
+    "size": 122
+   }
+  },
+  {
+   "src": "reels/2026-12-02-el-rey-de-su-grupo/assets/hook/02-collage.jpg",
+   "start": 2.6,
+   "end": 4.4,
+   "z": [
+    1.0,
+    1.04
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "src": "reels/2026-12-02-el-rey-de-su-grupo/assets/hook/02-collage.jpg",
+   "crop": [
+    0.505,
+    0.005,
+    0.99,
+    0.495
+   ],
+   "start": 4.4,
+   "end": 5.4,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "src": "reels/2026-12-02-el-rey-de-su-grupo/assets/hook/03-bar.jpg",
+   "start": 5.4,
+   "end": 6.85,
+   "z": [
+    1.0,
+    1.04
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "cap_y": 1400
+  },
+  {
+   "src": "reels/2026-12-02-el-rey-de-su-grupo/assets/hook/02-collage.jpg",
+   "crop": [
+    0.01,
+    0.505,
+    0.495,
+    0.995
+   ],
+   "start": 6.85,
+   "end": 7.75,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "src": "reels/2026-12-02-el-rey-de-su-grupo/assets/hook/02-collage.jpg",
+   "crop": [
+    0.505,
+    0.505,
+    0.99,
+    0.995
+   ],
+   "start": 7.75,
+   "end": 8.85,
+   "z": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    0.48,
+    0.42
+   ]
+  },
+  {
+   "src": "brand/app-screens/guia/clasificacion.webp",
+   "start": 8.85,
+   "end": 11.55,
+   "screen": {
+    "crop_y": [
+     0,
+     180
+    ]
+   },
+   "band": true
+  },
+  {
+   "src": "reels/2026-12-02-el-rey-de-su-grupo/assets/hook/04-puesto-47.jpg",
+   "start": 11.55,
+   "end": 13.75,
+   "z": [
+    1.0,
+    1.22
+   ],
+   "focus": [
+    0.52,
+    0.56
+   ],
+   "title": {
+    "lines": [
+     "PUESTO *47*"
+    ],
+    "y": 300,
+    "size": 200,
+    "from": 12.43
+   }
+  },
+  {
+   "src": "reels/2026-12-02-el-rey-de-su-grupo/assets/hook/05-tee-nuevos.jpg",
+   "start": 13.75,
+   "end": 16.1,
+   "z": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.4,
+    0.38
+   ]
+  },
+  {
+   "src": "brand/app-screens/guia/tarjeta.webp",
+   "start": 16.1,
+   "end": 17.6,
+   "screen": {
+    "crop_y": [
+     60,
+     160
+    ]
+   },
+   "band": true
+  },
+  {
+   "src": "brand/app-screens/guia/en-racha.webp",
+   "start": 17.6,
+   "end": 19.35,
+   "screen": {
+    "crop_y": [
+     0,
+     150
+    ]
+   },
+   "band": true
+  },
+  {
+   "src": "brand/end-card/end-card.png",
+   "start": 19.35,
+   "end": 22.3,
+   "z": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "src": "reels/2026-12-02-el-rey-de-su-grupo/assets/hook/06-celebracion.jpg",
+   "start": 22.3,
+   "end": 25.8,
+   "z": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.4,
+    0.4
+   ]
+  }
+ ]
+}

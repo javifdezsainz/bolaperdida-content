@@ -22,6 +22,9 @@ Timeline JSON:
 - "screen" shots: {"screen": {"crop_y": [y0, y1]}} full-bleed phone screenshot (iPhone proportion), vertical pan; add "band": true
   for a dark band behind the captions.
 - "card" shots show a 780-wide app screenshot on brand green, panned vertically from crop_y[0] to crop_y[1].
+- Optional per shot: "crop": [x0, y0, x1, y1] (0..1) uses only that part of the image (e.g. one photo of a collage);
+  "cap_y": caption centre y for this shot (default 1440); "title": {"lines": ["INVICTO DESDE *2019*"], "y": 330, "size": 150,
+  "from": 12.4} big Barlow 800 on-screen text (words in *stars* in lime), shown from "from" (absolute s, default shot start).
 - Captions: 1–3 words per chunk, Barlow caps, white, active word in a lime box (#C8F25A, text #0B3D2E), at y≈1440.
 Frames are drawn with Pillow and piped to ffmpeg (H.264 + AAC, 30 fps). The VO is loudness-normalised to -16 LUFS / -1.5 dBTP.
 """
@@ -31,14 +34,16 @@ from PIL import Image, ImageDraw, ImageFont, ImageFilter
 W, H, FPS = 1080, 1920, 30
 GREEN, LIME, DGREEN, WHITE = (11, 61, 46), (200, 242, 90), (11, 61, 46), (255, 255, 255)
 FONT = "brand/fonts/barlow-condensed-700.ttf"
+FONT800 = "brand/fonts/barlow-condensed-800.ttf"
 CAP_Y = 1440
 
 
 def ensure_font():
     import os
-    if not os.path.exists(FONT):
-        from fontTools.ttLib import TTFont
-        f = TTFont("brand/fonts/barlow-condensed-700.woff2"); f.flavor = None; f.save(FONT)
+    from fontTools.ttLib import TTFont
+    for ttf in (FONT, FONT800):
+        if not os.path.exists(ttf):
+            f = TTFont(ttf.replace(".ttf", ".woff2")); f.flavor = None; f.save(ttf)
 
 
 def ease(t):
@@ -46,14 +51,19 @@ def ease(t):
 
 
 _cache = {}
-def load(src):
-    if src not in _cache:
-        _cache[src] = Image.open(src).convert("RGB")
-    return _cache[src]
+def load(src, crop=None):
+    key = (src, tuple(crop) if crop else None)
+    if key not in _cache:
+        im = Image.open(src).convert("RGB")
+        if crop:
+            x0, y0, x1, y1 = crop
+            im = im.crop((round(x0 * im.width), round(y0 * im.height), round(x1 * im.width), round(y1 * im.height)))
+        _cache[key] = im
+    return _cache[key]
 
 
 def photo_frame(sh, p):
-    im = load(sh["src"])
+    im = load(sh["src"], sh.get("crop"))
     s = max(W / im.width, H / im.height)
     z0, z1 = sh.get("z", [1.0, 1.06])
     z = z0 + (z1 - z0) * ease(p)
@@ -69,7 +79,7 @@ def photo_frame(sh, p):
         cy = (ay + (by - ay) * ease(p)) * im.height
     cx = min(max(cx, cw / 2), im.width - cw / 2)
     cy = min(max(cy, ch / 2), im.height - ch / 2)
-    box = (cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2)
+    box = (max(cx - cw / 2, 0), max(cy - ch / 2, 0), min(cx + cw / 2, im.width), min(cy + ch / 2, im.height))
     return im.resize((W, H), Image.LANCZOS, box=box)
 
 
@@ -111,6 +121,24 @@ def label(f, text):
     d.text((x + 22 - l, y + 46 - (t + b) / 2), text, font=font, fill=LIME)
 
 
+def title(f, spec):
+    """Big on-screen text (hook / punchline). Words wrapped in *stars* are lime. Lines centred."""
+    d = ImageDraw.Draw(f)
+    size = spec.get("size", 150)
+    font = ImageFont.truetype(FONT800, size)
+    y = spec.get("y", 330)
+    for line in spec["lines"]:
+        toks = line.split(" ")
+        segs = [(t.strip("*"), LIME if t.startswith("*") else WHITE) for t in toks]
+        space = d.textlength(" ", font=font)
+        widths = [d.textlength(t, font=font) for t, _ in segs]
+        x = (W - (sum(widths) + space * (len(segs) - 1))) / 2
+        for (t, col), w in zip(segs, widths):
+            d.text((x, y), t, font=font, fill=col, stroke_width=max(4, size // 22), stroke_fill=(7, 20, 15))
+            x += w + space
+        y += int(size * 1.0)
+
+
 def clean(w):
     return re.sub(r"[.,:;…!¡]+", "", w).upper()
 
@@ -135,13 +163,13 @@ def chunks(words):
     return out
 
 
-def band(f):
+def band(f, cy=CAP_Y):
     """Dark translucent band behind the captions, used over app UI so text never fights UI text."""
     ov = Image.new("RGBA", (W, 200), (7, 20, 15, 190))
-    f.paste(ov, (0, CAP_Y - 100), ov)
+    f.paste(ov, (0, cy - 100), ov)
 
 
-def captions(f, chs, t):
+def captions(f, chs, t, CAP_Y=CAP_Y):
     # the latest chunk that has started; hold it until 0.25 s after its last word
     started = [c for c in chs if c[0]["start"] - 0.05 <= t]
     if not started or t >= started[-1][-1]["end"] + 0.25:
@@ -206,11 +234,14 @@ def main():
         f = card_frame(sh, p) if "card" in sh else screen_frame(sh, p) if "screen" in sh else photo_frame(sh, min(p, 1))
         if sh.get("label"):
             label(f, sh["label"])
+        if sh.get("title") and t >= sh["title"].get("from", sh["start"]):
+            title(f, sh["title"])
+        cy = sh.get("cap_y", CAP_Y)
         off = any(a <= t < b for a, b in tl.get("no_captions", []))
         if t < tl.get("captions_until", dur) and not off:
             if sh.get("band") and any(c[0]["start"] - 0.05 <= t < c[-1]["end"] + 0.25 for c in chs):
-                band(f)
-            captions(f, chs, t)
+                band(f, cy)
+            captions(f, chs, t, cy)
         ff.stdin.write(f.tobytes())
     ff.stdin.close(); ff.wait()
     import os; os.remove(vo_norm)

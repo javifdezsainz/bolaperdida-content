@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour / pain point (+ 3 · league)
 - Platform(s): Instagram Reels (primary)
 - Target length: **~20 s** (testing shorter reels: reel 1 lasted 28 s and avg watch time is 3–8 s, see `learnings.md`)
-- Status: **brief OK (owner, 2026-12-02): waiting for the 6 ChatGPT images**
+- Status: **review: v1 delivered 2026-12-02** (`output/el-rey-de-su-grupo-v1.mp4`)
 - Backlog: #4
 
 ## Concept
