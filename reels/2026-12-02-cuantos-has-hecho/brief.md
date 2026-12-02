@@ -114,3 +114,4 @@ Cada partida, un torneo.
 ## Production notes
 - 2026-12-02 · Owner chose this idea from 4 options (excusas, sin cobertura, 7 golfistas reel, this one).
 - 2026-12-02 · Owner: «como no salió, no cuenta» is not something golfers say → line changed to «Era un swing de práctica.»
+- 2026-12-02 · `01-un-cuatro.jpg` received (941×1672). Owner: protagonist «quite similar» to reel 2 (moustache, curly grey hair, white visor, red polo, beige trousers): accepted. Four fingers clearly shown, eyes closed, chin up; ana with phone and «¿seguro?» look. Top ~38 % clear sky → «¿CUÁNTOS HAS HECHO?» / «UN 4.» at y ≈ 300–600 px. Faces at y ≈ 35–50 %, caption at 75 % sits on his polo. Logo check (zoomed): both visors have tiny illegible marks only; yellow flag plain. Edit: slow push-in toward the hand.
