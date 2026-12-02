@@ -4,6 +4,7 @@
 Queue: schedule/queue.json (list of items). Only items with "status": "approved" are ever published.
 
   python3 tools/publish.py list                 # show the queue
+  python3 tools/publish.py page                 # regenerate schedule/README.md (calendar view on GitHub)
   python3 tools/publish.py check <id>           # stage media + create the Instagram containers WITHOUT publishing (validation)
   python3 tools/publish.py publish <id>         # publish one item now (must be approved)
   python3 tools/publish.py due [--window 180]   # publish every approved item whose time has come (within the last N minutes)
@@ -71,6 +72,30 @@ def save(q):
     os.makedirs(os.path.dirname(QUEUE), exist_ok=True)
     json.dump(q, open(QUEUE, "w"), ensure_ascii=False, indent=1)
     open(QUEUE, "a").write("\n")
+    write_schedule_page(q)
+
+
+STATUS = {"published": "✅ Publicado", "approved": "⏳ Programado", "draft": "📝 Pendiente de tu OK", "failed": "❌ Error"}
+TYPE = {"reel": "🎬 Reel", "carousel": "📸 Carrusel", "story": "📱 Story"}
+DAYS = ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"]
+
+
+def write_schedule_page(q):
+    """schedule/README.md: the publishing calendar as GitHub shows it (regenerated on every queue change)."""
+    rows = []
+    for it in sorted(q, key=lambda x: x["when"]):
+        d = datetime.datetime.strptime(it["when"], "%Y-%m-%d %H:%M")
+        name = it["id"].split("-", 3)[-1].replace("-", " ")
+        link = f"[ver]({it['permalink']})" if it.get("permalink") else ""
+        err = (it.get("error") or "")[:120].replace("|", "/")
+        src = os.path.dirname(it["files"][0]).replace("/output", "")
+        rows.append(f"| {DAYS[d.weekday()]} {d:%d/%m %H:%M} | {TYPE.get(it['type'], it['type'])} | {name} | "
+                    f"{STATUS.get(it['status'], it['status'])} {err} | {link} | [{src}](../{src}) |")
+    page = ("# Calendario de publicaciones · Instagram\n\n"
+            "Se actualiza solo cada vez que se aprueba o publica algo (`tools/publish.py`). Horas de España.\n\n"
+            "✅ Publicado · ⏳ Programado (aprobado, se publicará solo) · 📝 Pendiente de tu OK · ❌ Error\n\n"
+            "| Cuándo | Tipo | Pieza | Estado | Enlace | Archivos |\n|---|---|---|---|---|---|\n" + "\n".join(rows) + "\n")
+    open(os.path.join(os.path.dirname(QUEUE), "README.md"), "w").write(page)
 
 
 def find(q, item_id):
@@ -178,7 +203,7 @@ def publish(item, dry=False):
 
 
 def commit_queue(msg):
-    sh("git", "add", "schedule/queue.json", cwd=ROOT)
+    sh("git", "add", "schedule/queue.json", "schedule/README.md", cwd=ROOT)
     if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT).returncode:
         sh("git", "commit", "-q", "-m", msg, cwd=ROOT)
         sh("git", "-c", "push.negotiate=true", "push", "-q", "origin", "main", cwd=ROOT)
@@ -187,7 +212,9 @@ def commit_queue(msg):
 def main():
     a = sys.argv[1:] or ["list"]
     q = load()
-    if a[0] == "list":
+    if a[0] == "page":
+        write_schedule_page(q); print("schedule/README.md updated")
+    elif a[0] == "list":
         for it in sorted(q, key=lambda x: x["when"]):
             print(f"{it['when']}  {it['type']:8} {it['status']:9} {it['id']}  {it.get('permalink') or ''}")
     elif a[0] == "check":
