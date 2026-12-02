@@ -19,13 +19,13 @@ body { font-family: "Inter", "Noto Color Emoji", sans-serif; -webkit-font-smooth
 .story { --top: 250px; --bottom: 340px; }
 
 /* ---------- header (logo on every slide) ---------- */
-.brand { position: absolute; left: var(--pad); top: var(--top); display: flex; align-items: center; gap: 20px; z-index: 5; }
-.brand img { width: 78px; height: 78px; border-radius: 18px; box-shadow: 0 0 0 3px var(--mint); }
-.light .brand img { box-shadow: none; }
-.brand .name { font: 800 46px/1 "Barlow Condensed"; letter-spacing: .04em; }
-.brand .tag { font: 600 15px/1 "Inter"; letter-spacing: .34em; color: var(--mint); margin-top: 8px; }
-.light .brand .name { color: var(--green); }
-.light .brand .tag { color: var(--green2); }
+.brand { position: absolute; left: var(--pad); top: var(--top); z-index: 5; }
+/* Full logo, proportions measured on the style guide: ball = --b, gap .38 b, name .82 b, 800, +4 % tracking */
+.logo { --b: 64px; display: flex; align-items: center; gap: calc(var(--b) * .38); }
+.logo img { width: var(--b); height: var(--b); display: block; }
+.logo span { font: 800 calc(var(--b) * .82)/1 "Barlow Condensed"; letter-spacing: .04em; color: var(--white); padding-top: .06em; }
+.light .logo span { color: var(--green); }
+.logo.big { --b: 104px; }
 .counter { position: absolute; right: var(--pad); top: calc(var(--top) + 18px); font: 800 38px/1 "Barlow Condensed"; font-style: italic; color: var(--mint); letter-spacing: .03em; z-index: 5; }
 .counter b { color: var(--lime); }
 .light .counter { color: var(--green2); } .light .counter b { color: var(--green); }
@@ -117,10 +117,7 @@ mark { display: inline-block; position: relative; background: var(--lime); color
 .comment .t { font-size: 42px; line-height: 1.2; }
 .comment .t strong { color: var(--green); }
 .sign { margin-top: auto; display: flex; flex-direction: column; align-items: center; text-align: center; }
-.sign img { width: 150px; height: 150px; border-radius: 34px; box-shadow: 0 0 0 4px var(--mint); }
-.sign .name { font: 800 64px/1 "Barlow Condensed"; letter-spacing: .04em; margin-top: 22px; }
-.sign .tag { font: 600 17px/1 "Inter"; letter-spacing: .34em; color: var(--mint); margin-top: 10px; }
-.sign .slogan { font-size: 92px; margin-top: 40px; }
+.sign .slogan { font-size: 92px; margin-top: 64px; }
 .sign .url { font: 700 44px/1 "Inter"; color: var(--lime); margin-top: 22px; letter-spacing: .01em; }
 .light .sign .url { color: var(--green); }
 

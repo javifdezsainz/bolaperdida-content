@@ -37,6 +37,7 @@ Los 7 golfistas que te encuentras en cualquier partida 😅 ¿Cuál es tu amigo?
 ## Producción
 - v1 (2026-12-02): 10 slides 1080×1350 en `output/01.png … 10.png` (+ `contact-sheet.jpg` solo para revisar). Fondos gráficos verde/lima, sin fotos. Slide 9 con la captura real `brand/app-screens/guia/tarjeta.webp` (datos demo).
 - v2 (2026-12-02): portada y slide 8 con fotos generadas por el owner en ChatGPT (`assets/cover.jpg`, `assets/solo.jpg`, IA, sin personas reales). Portada sin la fila de iconos ni la bandera; slide 8 con la tarjeta pegada al título (`"stack": "top"`) para que se vea el golfista solo.
+- v3 (2026-12-02): logo corregido según la guía (owner): en todas las slides, logotipo completo en una línea (bola + «BOLA PERDIDA»), versión invertida en la slide 9; fuera el logo apilado de la slide 10, el marco del icono y «Liga de Golf Amateur» pegado al logo.
 - Fuente: `slides.json` → `node tools/carousel/render.js posts/2026-12-02-7-golfistas/slides.json`.
 - Texto: el aprobado; solo se ha partido en tarjeta + remate (caja lima) para dar ritmo, sin cambiar palabras.
 

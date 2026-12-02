@@ -32,7 +32,7 @@ Text mini-markup (all text fields): `[[texto]]` skewed lime box · `**texto**` l
 | `app` | `title`, `text` (list of paragraphs), `sticker` (e.g. «GRATIS»), `screen` (path to a real screenshot, shown in a phone) |
 | `cta` | `title`, `comment` (`{user, text}`, example comment bubble), `slogan`, `url` |
 
-Every slide: logo + «BOLA PERDIDA / LIGA DE GOLF AMATEUR» top-left and `NN/NN` counter top-right (`"counter": false` to hide). The `cta` layout shows the big logo block instead of the header.
+Every slide: the official full logo (emblem + «BOLA PERDIDA», one line; inverted emblem on light slides) top-left and `NN/NN` counter top-right (`"counter": false` to hide). The `cta` layout shows a bigger copy of the same one-line logo instead of the header. Don't build other logo lockups (style guide p. 2).
 
 ## Photos (hybrid method)
 Any slide accepts a background photo:

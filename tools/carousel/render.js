@@ -36,9 +36,12 @@ function icon(name) {
   return fs.readFileSync(f, "utf8").replace(/<!--.*?-->/gs, "").replace(/\s(width|height)="24"/g, "");
 }
 
-const LOGO = url("brand/logo/icon.svg");
+// Official full logo (style guide p.2): emblem + «BOLA PERDIDA» on ONE line, nothing else in the lockup.
+// Never stack it, outline it, or add the tagline to it. Light backgrounds use the inverted emblem.
+const logo = (theme, cls = "") =>
+  `<div class="logo ${cls}"><img src="${url(theme === "light" ? "brand/logo/emblem-inverse.svg" : "brand/logo/emblem.svg")}"><span>BOLA PERDIDA</span></div>`;
 const header = (s, i, n) =>
-  `<div class="brand"><img src="${LOGO}"><div><div class="name">BOLA PERDIDA</div><div class="tag">LIGA DE GOLF AMATEUR</div></div></div>` +
+  `<div class="brand">${logo(s._theme)}</div>` +
   (s.counter === false ? "" : `<div class="counter"><b>${String(i + 1).padStart(2, "0")}</b>/${String(n).padStart(2, "0")}</div>`);
 const flagDeco = `<div class="corner"></div><div class="flag"><div class="hole"></div><div class="pole"></div><div class="cloth"></div></div>`;
 
@@ -91,8 +94,7 @@ const LAYOUTS = {
       ${s.comment ? `<div class="comment"><div class="av">${esc(s.comment.avatar || s.comment.user.replace("@", "")[0].toUpperCase())}</div>
         <div class="t"><strong>${esc(s.comment.user)}</strong> ${mdText(s.comment.text)}</div></div>` : ""}
       <div class="sign">
-        <img src="${LOGO}">
-        <div class="name">BOLA PERDIDA</div><div class="tag">LIGA DE GOLF AMATEUR</div>
+        ${logo(s._theme, "big")}
         <div class="h slogan">${md(s.slogan || "Cada partida, **un torneo.**")}</div>
         <div class="url">${esc(s.url || "bolaperdida.es")}</div>
       </div>
@@ -117,6 +119,7 @@ function page(spec, s, i, n) {
   const lay = LAYOUTS[s.layout];
   if (!lay) throw new Error(`slide ${i + 1}: unknown layout "${s.layout}" (${Object.keys(LAYOUTS).join(", ")})`);
   const theme = s.theme || spec.theme || "dark";
+  s = { ...s, _theme: theme };
   const showHeader = s.layout !== "cta" || s.header === true;
   return `<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body>
     <div class="slide ${theme} ${s.layout} ${spec.format === "story" ? "story" : ""} ${s.punch ? "has-punch" : ""} ${s.bg ? "has-photo" : ""} ${s.stack === "top" ? "stack-top" : ""}" style="--w:${w}px; --h:${h}px">
