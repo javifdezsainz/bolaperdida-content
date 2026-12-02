@@ -50,11 +50,35 @@
     .bp-table td.wide::before { display: none; }
     .bp-table td.empty { display: none; }
   }
+  /* look: brand header, each part in its own panel */
+  .bp-head { background: #0b3d2e; color: #fff; border-radius: 18px; padding: 22px 22px 24px; }
+  .bp-head h1 { color: #fff; }
+  .bp-head p { color: #cfe3d9; }
+  .bp-head p [data-draw] { color: #c8f25a; font-weight: 600; }
+  .bp-brand { display: flex; align-items: center; gap: 8px; font-weight: 800; font-size: 13px; letter-spacing: .05em; color: #c8f25a; margin-bottom: 12px; }
+  .bp-brand svg { width: 22px; height: 22px; flex: none; }
+  #cifras .bp-card { background: color-mix(in srgb, #c8f25a 16%, var(--color-panel)); border-color: color-mix(in srgb, #c8f25a 50%, var(--color-border-line)); }
+  .bp-sec { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: 18px; padding: var(--cds-pad-lg); }
+  .bp-sec h2 { display: flex; align-items: center; gap: 10px; }
+  .bp-sec h2::before { content: ""; width: 12px; height: 12px; border-radius: 50%; background: #c8f25a; box-shadow: 0 0 0 3px #0b3d2e; flex: none; }
+  .bp-sec .bp-card { background: var(--color-bg); }
+  .bp-pill { border: 0; padding: 3px 10px; font-weight: 600; }
+  .bp-pill.ok { background: #c8f25a; color: #0b3d2e; }
+  .bp-pill.sched { background: color-mix(in srgb, var(--color-fg) 10%, transparent); color: var(--color-fg); }
+  .bp-pill.warn { background: color-mix(in srgb, var(--color-warn) 18%, transparent); color: var(--color-warn); }
+  .bp-pill.bad { background: color-mix(in srgb, var(--color-bad) 18%, transparent); color: var(--color-bad); }
+  @media (max-width: 560px) {
+    .bp-head { padding: 18px 16px 20px; border-radius: 16px; }
+    .bp-sec { padding: var(--cds-pad-md); border-radius: 16px; }
+    .bp-table tbody { display: grid; gap: 10px; }
+    .bp-table tr { background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: 12px; padding: 12px; }
+  }
 </style>
 
 <div class="bp">
   <header class="bp-head" id="resumen">
-    <h1>Bola Perdida · Instagram</h1>
+    <div class="bp-brand"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#c8f25a"/><g fill="#0b3d2e"><circle cx="17" cy="9" r="2"/><circle cx="11" cy="12" r="2"/><circle cx="21" cy="15" r="2"/><circle cx="14" cy="18" r="2"/><circle cx="19" cy="21" r="2"/><circle cx="9" cy="20" r="1.4"/><circle cx="24" cy="20" r="1.4"/><circle cx="14" cy="24" r="1.4"/></g></svg>BOLA PERDIDA</div>
+    <h1>Instagram</h1>
     <p>La publicación más vista es «<span data-draw="top-title" data-source="top" data-field="title" data-row="0">—</span>», con <span data-draw="top-views" data-source="top" data-field="views" data-row="0">—</span> visualizaciones. Datos de @bolaperdida.golf, actualizados cada lunes y tras cada publicación.</p>
   </header>
 
