@@ -1,0 +1,77 @@
+{
+  "format": "feed",
+  "theme": "dark",
+  "slides": [
+    {
+      "layout": "cover",
+      "title": "Organizar una partida: antes, **63 mensajes**",
+      "kicker": "[[Ahora, 3 pasos]]",
+      "icons": [
+        "message-circle",
+        "flag",
+        "users",
+        "trophy"
+      ]
+    },
+    {
+      "layout": "app",
+      "theme": "light",
+      "title": "Antes: [[4 días de grupo]]",
+      "text": [
+        "**Lunes:** «¿Golf el sábado?»",
+        "**Martes a jueves:** «yo a las 9 no puedo», «¿y el domingo?», un audio de 4 minutos…",
+        "**Viernes:** «¿lo dejamos para la semana que viene?»",
+        "**Partidas jugadas: 0.**"
+      ],
+      "screen": "posts/2026-12-02-organiza-tu-partida/assets/antes-chat-crop.png"
+    },
+    {
+      "layout": "app",
+      "title": "Paso 1: [[propón]]",
+      "text": [
+        "Club, día y hora. **Ya está.**",
+        "De liga o amistosa, de 2 a 4 jugadores."
+      ],
+      "screen": "brand/app-screens/guia/proponer.webp"
+    },
+    {
+      "layout": "app",
+      "title": "Paso 2: [[se apuntan solos]]",
+      "text": [
+        "Les sale a los golfistas que suelen jugar ese día, y se apuntan **con un toque**.",
+        "¿Prefieres a los tuyos? Invítalos y les llega un aviso.",
+        "**Sin encuestas. Sin «¿quién falta?».**"
+      ],
+      "screen": "posts/2026-12-02-organiza-tu-partida/assets/jugadores.png"
+    },
+    {
+      "layout": "app",
+      "title": "Paso 3: [[a jugar]]",
+      "text": [
+        "En el campo, el organizador **abre la tarjeta para todos**.",
+        "Cada uno apunta en el móvil su tarjeta y la de su marcador.",
+        "¿Sin cobertura en el 12? **Se envía sola al volver la señal.**"
+      ],
+      "screen": "brand/app-screens/guia/tarjeta.webp"
+    },
+    {
+      "layout": "app",
+      "theme": "light",
+      "title": "Y al acabar: [[resultado y liga]]",
+      "text": [
+        "Puntos Stableford **con tu hándicap** y puntos para la clasificación.",
+        "Sin calculadora: tú, directo al hoyo 19."
+      ],
+      "sticker": "GRATIS",
+      "screen": "brand/app-screens/guia/resultado.webp"
+    },
+    {
+      "layout": "cta",
+      "title": "Mándaselo al que **organiza siempre** las partidas 👇",
+      "comment": {
+        "user": "@toni",
+        "text": "¿lo dejamos para la semana que viene? 😂"
+      }
+    }
+  ]
+}
