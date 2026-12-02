@@ -5,6 +5,7 @@
 - Default voice name: **Martin Osborne** (ElevenLabs voice library)
 - Voice ID: `D7dkYvH17OKLgp4SLulf` ("Martin Osborne - Polished and Energetic", professional, es)
 - Model: **`eleven_v4`** (since 2026-12-01; owner found `eleven_multilingual_v2` flat, with no call to action). v4 has no speed/style settings and no SSML `<break>`; delivery is steered with inline audio tags in brackets, e.g. `[excited]`, `[sarcastic]`, `[exasperated]`, `[deadpan]`, `[enthusiastic]`. Tags are not spoken; `tools/tts.py` keeps them out of the captions.
+- **Character voices for dialogue** (owner, reel 3, 2026-12-02): when characters talk to each other, give them their own voices and keep Martin Osborne as narrator. Woman: **Marta** `F0l0zg5A8H7I6s7HBQb9` (Warm & Clear, Spain). Man / protagonist: **Gaspar** `nMvZRihyU408YNgNXHuX` (Raspy, Grumpy, Spain; comes out ~5 dB quieter: add gain). Generate each line separately with `tts.py --voice`, normalise and stitch (see `reels/2026-12-02-cuantos-has-hecho/feedback.md` v2).
 - Language: Spanish (Spain)
 - Stability **0.3** / similarity 0.8 (v4). Reel 1 compared 0.0 / 0.3 / 0.5: 0.0 ran sections together with no breath; 0.3 had the most regular pauses. Old v2 settings (stability 0.45, style 0.35, speed 1.05) kept in `tools/tts.py` as LEGACY_V2.
 - Script tips: no colon after a name that must flow («Grupo Los Severianos», not «Grupo: Los Severianos», which left an odd pause); «¡…!» on the punchlines and CTA; one tag per beat. Extra silence for a beat (e.g. before the closing line) goes in at edit time via `vo_pauses` in the timeline.

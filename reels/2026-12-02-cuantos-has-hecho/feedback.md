@@ -7,3 +7,11 @@
 - Bunker: wide explosion, then snap zoom to the ball (ends at y ≈ 73 %, above the UI zone) with captions raised to y 700.
 - App: Jugadores (marcador: ana) on «tu tarjeta también la apunta tu marcador», red scorecard (Diferencia: tu marcador anotó 5) on «Y si no coincide…», result with photos on «Compite con tu hándicap».
 - `tools/build_reel.py`: `title` can now be a list, with `until` and an `accent` colour.
+
+### Owner feedback on v1
+- 2026-12-02: it's a conversation, so one voice for everything sounds strange → a woman's voice for Ana. Owner picked **Marta** (ElevenLabs `F0l0zg5A8H7I6s7HBQb9`, "Warm & Clear", Spain) for Ana and **Gaspar** (`nMvZRihyU408YNgNXHuX`, "Raspy, Grumpy Spanish Man", Spain) for him; narrator stays Martin Osborne.
+
+## v2 (2026-12-02)
+- Dialogue: Ana «¿Cuántos has hecho?» · Gaspar «Un cuatro.» · Ana «Un cuatro… ¿sin contar el del búnker?» · Gaspar «Era un swing de práctica.» · narrator from «Pero en Bola Perdida…» unchanged.
+- Each line generated separately (`assets/vo-takes/v2/`), each normalised to −16 LUFS, Gaspar +5.5–6 dB and Ana's first line +3.5 dB to match (speech medians now −20.6 to −24.6 dB), stitched with 0.15–0.35 s gaps → `assets/voiceover.mp3` + merged `.words.json`.
+- Pauses 0.25 s before «Crea tu cuenta», 0.3 s before «¡y haz…» (clean fades). Video 23.1 s, −15.7 LUFS. Shots retimed to the new VO.

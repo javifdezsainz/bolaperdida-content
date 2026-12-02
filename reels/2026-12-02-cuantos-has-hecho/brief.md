@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour / pain point (+ 2 · how the app works)
 - Platform(s): Instagram Reels (primary)
 - Target length: **~20 s** (still testing shorter reels: avg watch time is 3–8 s, see `learnings.md`)
-- Status: **review: v1 sent to owner** (`output/cuantos-has-hecho-v1.mp4`)
+- Status: **review: v2 sent to owner** (`output/cuantos-has-hecho-v2.mp4`, voices Marta / Gaspar / Martin)
 - Backlog: #3
 
 ## Concept

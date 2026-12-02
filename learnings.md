@@ -3,6 +3,7 @@
 Long-term memory: what works, what doesn't, owner preferences. Newest first. Each entry: date, lesson, source (owner feedback / metrics / reel).
 
 ## Style & preferences
+- 2026-12-02: **Dialogue scenes need different voices** per character (one voice for a conversation sounds strange). Woman Marta, man Gaspar, narrator Martin Osborne (`brand/voice.md`). (owner, reel 3)
 - 2026-12-02: **Before starting a piece, propose 3–4 options** (from the backlog + new ideas, each with hook and a short beat outline, recommended one first) as a multiple-choice question and let the owner pick; only then write the brief. Don't jump straight into the next backlog number. (owner, reel 3)
 - 2026-12-02: **Images the owner sends in the chat may not land on disk** (no file in `/mnt/user-data/uploads`). Don't ask them to re-send: extract them from the session transcript (`~/.claude/projects/<project>/<session>.jsonl`, base64 `"media_type":"image/jpeg","data":"…"`). (carrusel C2)
 - 2026-12-02: **Show player photos in app screens** (ranking, players list, results): the profile photo is a social feature worth showing. `brand/app-screens/` re-shot with photos for 4 demo players (`tools/app-screens.md`); prefer screens with faces over faceless ones (e.g. result over scorecard). (owner, reel 2)
