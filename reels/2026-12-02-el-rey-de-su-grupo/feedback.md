@@ -29,3 +29,4 @@
 - Owner's export kept as `output/el-rey-de-su-grupo-capcut-original.mov` (HEVC, 25.82 s). Picture = v3 (frame diff ~1.5 %), no black frames at the end.
 - Check (speech band, windows where the voice is within 15 dB of its peak): VO over music **median 13.2 dB but 49/154 windows under 10 dB**, worst in the hook (median 9.7 dB, 27/51 under 10 dB: the music's hits at 0–3 s sit on «¡Invicto desde 2019!»). CTA 8/21 under.
 - Re-ducked by Claude with the new `tools/duck_music.py` (VO subtracted from the mix → music side-chained by the voice + −5 dB during the hook): median 23.3 dB, p10 12.9 dB, 9/154 windows under 10 dB (syllable edges only). Music back to full level after the voice ends (24.7 s). −14.7 LUFS. → `output/el-rey-de-su-grupo-final.mov`.
+- 2026-12-02: Owner approved the re-ducked final (`output/el-rey-de-su-grupo-final.mov`). Publication slot: Monday planning meeting.

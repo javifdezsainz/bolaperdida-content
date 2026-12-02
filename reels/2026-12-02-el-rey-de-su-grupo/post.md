@@ -1,6 +1,6 @@
 # Post: El rey de su grupo
 
-- Status: draft
+- Status: approved (video + copy draft); slot TBD at Monday planning
 - Video: `output/el-rey-de-su-grupo-final.mov` (owner music, re-ducked by Claude; original CapCut export kept as `-capcut-original.mov`)
 - Planned date: TBD (owner batching; note Tue 8 Dec is a public holiday)
 - Posted:
