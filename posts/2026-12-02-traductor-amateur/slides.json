@@ -1,0 +1,96 @@
+{
+  "format": "feed",
+  "theme": "dark",
+  "slides": [
+    {
+      "layout": "cover",
+      "title": "Lo que dice el golfista **amateur**…",
+      "kicker": "[[…y lo que significa]]",
+      "flag": false
+    },
+    {
+      "layout": "item",
+      "num": "1",
+      "of": "7",
+      "icon": "star",
+      "title": "«Hoy solo vengo [[a disfrutar»]]",
+      "card": "**Traducción:** voy a apuntar cada golpe.",
+      "punch": "Y a sufrir cada uno."
+    },
+    {
+      "layout": "item",
+      "num": "2",
+      "of": "7",
+      "icon": "hand",
+      "title": "[[«¿Está dada?»]]",
+      "card": "**Traducción:** dámela.",
+      "punch": "Por favor. Te lo suplico."
+    },
+    {
+      "layout": "item",
+      "num": "3",
+      "of": "7",
+      "icon": "search",
+      "title": "«Voy a tirar una [[provisional»]]",
+      "card": "**Traducción:** voy a perder dos bolas.",
+      "punch": "En el mismo sitio."
+    },
+    {
+      "layout": "item",
+      "num": "4",
+      "of": "7",
+      "icon": "clock",
+      "title": "«Vamos rapidito, que nos cogen [[los de atrás»]]",
+      "card": "**Traducción:** acelera tú…",
+      "punch": "…que yo sigo con mis 5 swings de práctica."
+    },
+    {
+      "layout": "item",
+      "num": "5",
+      "of": "7",
+      "icon": "flag",
+      "title": "«Voy a entrenar el putt [[toda la semana»]]",
+      "card": "**Traducción:** no lo toco hasta el finde siguiente.",
+      "punch": "Y otra vez tres putts en el 1."
+    },
+    {
+      "layout": "item",
+      "num": "6",
+      "of": "7",
+      "icon": "message-circle",
+      "title": "«En el hoyo 19, una caña [[y me voy»]]",
+      "card": "**Traducción:** que no me esperen a comer.",
+      "punch": "Ni a cenar."
+    },
+    {
+      "layout": "item",
+      "num": "7",
+      "of": "7",
+      "icon": "calculator",
+      "title": "«¿Cuántos [[has hecho?»]]",
+      "card": "**Traducción:** no me fío de ti. Ni de tu tarjeta.",
+      "punch": "Y con razón."
+    },
+    {
+      "layout": "app",
+      "theme": "light",
+      "title": "En Bola Perdida, la tarjeta [[no se traduce]]",
+      "text": [
+        "La apuntáis los dos: **tú y tu marcador.**",
+        "¿Tú pones un 4 y él un 5? Sale **en rojo.**"
+      ],
+      "sticker": "GRATIS",
+      "screen": "brand/app-screens/guia/diferencia.webp"
+    },
+    {
+      "layout": "cta",
+      "title": "Etiqueta al que dice [[la n.º 1]] cada sábado 👇",
+      "comment": {
+        "user": "@pepe",
+        "text": "→ «solo vengo a disfrutar»… y discute cada golpe 😂"
+      },
+      "slogan": "Cada partida, **un torneo.**",
+      "url": "bolaperdida.es"
+    }
+  ]
+}
