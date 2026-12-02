@@ -74,10 +74,10 @@
     {
       "layout": "app",
       "theme": "light",
-      "title": "En Bola Perdida no hace falta [[preguntar «¿cuántos?»]]",
+      "title": "En Bola Perdida, cuentas claras y [[amistades largas]]",
       "text": [
         "La apuntáis los dos: **tú y tu marcador.**",
-        "¿Tú pones un 4 y él un 5? Sale **en rojo.**"
+        "Si algo no cuadra, **la app te avisa.**"
       ],
       "sticker": "GRATIS",
       "screen": "brand/app-screens/guia/diferencia.webp"

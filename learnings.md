@@ -3,6 +3,7 @@
 Long-term memory: what works, what doesn't, owner preferences. Newest first. Each entry: date, lesson, source (owner feedback / metrics / reel).
 
 ## Style & preferences
+- 2026-12-02: **The app punchline must be friendly, never suspicious or accusatory** («no hace falta preguntar ¿cuántos?», «tu marcador también apunta», «el 4 se comprueba» felt aggressive) and **plain, not a clever wordplay** («la tarjeta no se traduce» wasn't understood). What worked: a known saying with a good-vibes tone («cuentas claras y amistades largas»). (owner, carrusel C5)
 - 2026-12-02: Humour must be **recognisably golf**: references only a real amateur golfer lives (búnker, swing de práctica, bola perdida, marcador, tee del 1). Generic jokes («viento», «alguien tosió» as a story poll) didn't ring true to the owner. Also discarded: «¿Mejor golpe del finde? que nadie lo vio» as a story. (owner, story bank)
 - 2026-12-02: **Dialogue scenes need different voices** per character (one voice for a conversation sounds strange). Woman Marta, man Gaspar, narrator Martin Osborne (`brand/voice.md`). (owner, reel 3)
 - 2026-12-02: **Before starting a piece, propose 3–4 options** (from the backlog + new ideas, each with hook and a short beat outline, recommended one first) as a multiple-choice question and let the owner pick; only then write the brief. Don't jump straight into the next backlog number. (owner, reel 3)

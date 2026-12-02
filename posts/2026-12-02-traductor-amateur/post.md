@@ -18,7 +18,7 @@ Ready-to-paste copy for publishing. **Source of truth for the published text**.
 
 Desliza, que hay 7 y todos los hemos dicho alguna vez. 😅
 
-En Bola Perdida no hace falta preguntar «¿cuántos has hecho?»: la tarjeta la apuntáis tú y tu marcador, y si no coincide, sale en rojo.
+En Bola Perdida, cuentas claras y amistades largas: la tarjeta la apuntáis tú y tu marcador, y si algo no cuadra, la app te avisa. 🤝
 
 Etiqueta al que dice la n.º 1 cada sábado 👇
 

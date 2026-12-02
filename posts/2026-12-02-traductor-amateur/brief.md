@@ -14,7 +14,7 @@
 6. 5/7 «Voy a entrenar el putt toda la semana» → no lo toco hasta el finde siguiente. *Y otra vez tres putts en el 1.*
 7. 6/7 «En el hoyo 19, una caña y me voy» → que no me esperen a comer. *Ni a cenar.*
 8. 7/7 «¿Cuántos has hecho?» → no me fío de ti. Ni de tu tarjeta. *Y con razón.*
-9. **App** (`brand/app-screens/guia/diferencia.webp`, datos demo): «En Bola Perdida no hace falta preguntar «¿cuántos?»» (v2: «la tarjeta no se traduce» no se entendía, owner). La apuntáis los dos: tú y tu marcador. ¿Tú pones un 4 y él un 5? Sale en rojo. Sticker GRATIS.
+9. **App** (`brand/app-screens/guia/diferencia.webp`, datos demo): «En Bola Perdida, cuentas claras y amistades largas». La apuntáis los dos: tú y tu marcador. Si algo no cuadra, la app te avisa. Sticker GRATIS. (v3, owner: «la tarjeta no se traduce» no se entendía y «no hace falta preguntar ¿cuántos?» sonaba agresivo.)
 10. **CTA**: «Etiqueta al que dice la n.º 1 cada sábado 👇» + comentario «@pepe → «solo vengo a disfrutar»… y discute cada golpe 😂» + logo + «Cada partida, un torneo.» + bolaperdida.es
 
 Nota: la frase 5 del owner decía «no lo tocas»; puesta en 1.ª persona («no lo toco») para que todas las traducciones hablen igual.
@@ -25,4 +25,5 @@ Foto vertical 4:5, fotorrealista, campo de golf en España a última hora de la 
 ```
 
 ## Producción
+- v3 (2026-12-02): título de la slide 9 más amable, elegido por el owner.
 - v1 (2026-12-02): `node tools/carousel/render.js posts/2026-12-02-traductor-amateur/slides.json` → `output/01–10.png`.
