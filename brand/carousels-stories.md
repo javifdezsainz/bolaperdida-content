@@ -25,3 +25,26 @@ Alternate with reels. Both are images + text, so Claude can produce them almost 
 
 ## Cadence (proposal)
 - Reels: 2/week · Carousels: 1–2/week · Stories: 3–5 days/week (short sequences).
+
+## Owner's published carousels & stories (reference, 2026-12-02)
+Files: `brand/references/carousels/`. Generated as full images in ChatGPT (photo + text + app mockups in one image).
+
+### Keep (the house look)
+- Deep green / lime palette, condensed **italic** heavy caps (Barlow Condensed 800 italic feel), key phrase in a **slightly skewed lime box** with a dark brush-stroke underline.
+- Logo + «BOLA PERDIDA» (and «LIGA DE GOLF AMATEUR» in spaced small caps) top-left on every slide.
+- Photo-real golf scenes (golden hour, sunny course) with clean sky area for text.
+- Icon lists: lime rounded-square icons + short Inter text, thin divider lines.
+- Diagonal green/lime corner shapes, small lime «burst» lines (///) as accent.
+- Cover → problem → solution in the app → steps 1-2-3 → CTA («Únete hoy», QR, bolaperdida.es).
+
+### Fix (artefacts of generating text inside the image)
+- **Typos in AI-drawn app screens**: «PROPUEETA», «cabilelores Amarlitas», «escansa», «mózit», «Temporada 2028», «19 hoyos». → Use the **real app screenshots** (`brand/app-screens/`) placed in a phone frame instead of AI mockups.
+- **Logo varies** from slide to slide (rounded-square app icon vs. circle, different dimple patterns, logo invented on a golf ball). → Always the official `brand/logo/icon.svg`.
+- Prompt leftovers in the image («3 · VALOR» label).
+- **Mixed sizes** (928×1152, 1024×1024, 1024×1536, 1199×1312, 941×1672). → Feed carousels all **1080×1350**; stories **1080×1920**; render at full resolution (no upscaled JPGs).
+- Tone is mostly ad-like («La app de golf que te ayuda a jugar más y competir mejor»). → Add the **humour** of the reels: a joke on the cover, the app as the punchline.
+
+### Production method (hybrid)
+1. ChatGPT generates **only the photo**, with no text or logos, leaving empty sky/space for the headline (Claude writes the prompt).
+2. Claude composes each slide with real fonts, the official logo, real app screenshots and brand shapes (HTML → PNG at exact size), so text is always correct and editable.
+3. Slides without photos (green/lime graphic slides) are 100 % Claude.
