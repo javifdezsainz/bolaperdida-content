@@ -9,7 +9,7 @@
       "swipe": false,
       "flag": false,
       "counter": false,
-      "bg": "posts/2026-12-03-stories-semana/assets/grupo.jpg",
+      "bg": "posts/2026-12-03-stories-semana/assets/grupo-low.jpg",
       "bgPos": "50% 40%",
       "bgFade": "sky"
     },
@@ -19,7 +19,7 @@
       "kicker": "[[¿O aún lo cuadráis?]]",
       "swipe": false,
       "counter": false,
-      "bg": "posts/2026-12-03-stories-semana/assets/final.jpg",
+      "bg": "posts/2026-12-03-stories-semana/assets/final-low.jpg",
       "bgPos": "50% 40%",
       "bgFade": "sky"
     },

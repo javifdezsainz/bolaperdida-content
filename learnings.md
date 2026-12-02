@@ -3,6 +3,7 @@
 Long-term memory: what works, what doesn't, owner preferences. Newest first. Each entry: date, lesson, source (owner feedback / metrics / reel).
 
 ## Style & preferences
+- 2026-12-02: On story/cover frames with a photo, **headline and labels must not cover faces**: faces sit below the text block (shift the photo down with a blurred extension if needed). (owner, stories week 1)
 - 2026-12-01: **App screenshots full-bleed in iPhone proportion** (full width, vertical pan like a screen recording), even if Instagram's UI covers part of them. A small rounded screenshot on green looked like "a weird device". Captions over app screens go on a dark translucent band. (owner, reel 1)
 - 2026-12-01: Voice needs **energy and a clear call to action**: use ElevenLabs `eleven_v4` with audio tags, never the flat multilingual v2 read. (owner, reel 1)
 - 2026-12-01: Ending order that works for the owner: problem → app → Bola Perdida end card with «Crea tu cuenta gratis en bolaperdida.es» → **final image of people celebrating** with «¡Y haz de cada partida un torneo!» as the closing line. Keep the CTA script tight (no extra lines like «sin encuestas…»). (owner, reel 1)
