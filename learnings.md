@@ -3,6 +3,7 @@
 Long-term memory: what works, what doesn't, owner preferences. Newest first. Each entry: date, lesson, source (owner feedback / metrics / reel).
 
 ## Style & preferences
+- 2026-12-02: **Phone screens in carousels/stories always in real phone proportion (iPhone 19.5:9, e.g. 780×1688 / 1080×2338), the whole screen, never a crop** (a squat crop inside the phone frame doesn't look like a phone). Use the full `brand/app-screens/` images; chats via `tools/chat-screen` with `"phone": true`. If the needed content isn't on an existing screen, pick another full screen or re-shoot (`tools/app-screens.md`). (owner, carrusel C4)
 - 2026-12-02: **The app punchline must be friendly, never suspicious or accusatory** («no hace falta preguntar ¿cuántos?», «tu marcador también apunta», «el 4 se comprueba» felt aggressive) and **plain, not a clever wordplay** («la tarjeta no se traduce» wasn't understood). What worked: a known saying with a good-vibes tone («cuentas claras y amistades largas»). (owner, carrusel C5)
 - 2026-12-02: Humour must be **recognisably golf**: references only a real amateur golfer lives (búnker, swing de práctica, bola perdida, marcador, tee del 1). Generic jokes («viento», «alguien tosió» as a story poll) didn't ring true to the owner. Also discarded: «¿Mejor golpe del finde? que nadie lo vio» as a story. (owner, story bank)
 - 2026-12-02: **Dialogue scenes need different voices** per character (one voice for a conversation sounds strange). Woman Marta, man Gaspar, narrator Martin Osborne (`brand/voice.md`). (owner, reel 3)

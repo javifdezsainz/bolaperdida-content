@@ -29,7 +29,7 @@ Text mini-markup (all text fields): `[[texto]]` skewed lime box · `**texto**` l
 |---|---|
 | `cover` | `title`, `kicker` (usually `[[…]]`), `icons` (row of icon tiles, optional), `swipe` (default «Desliza», `false` to hide), `flag` (`false` hides the corner + flag) |
 | `item` | `num`, `of` (shows `1/7`), `icon`, `title`, `card` (speech-bubble card), `punch` (lime box under the card, the joke) |
-| `app` | `title`, `text` (list of paragraphs), `sticker` (e.g. «GRATIS»), `screen` (path to a real screenshot, shown in a phone) |
+| `app` | `title`, `text` (list of paragraphs), `sticker` (e.g. «GRATIS»), `screen` (path to a real screenshot, shown in a phone; **always a full screen in phone proportion ~19.5:9, never a crop**) |
 | `cta` | `title`, `comment` (`{user, text}`, example comment bubble), `slogan`, `url` |
 
 Every slide: the official full logo (emblem + «BOLA PERDIDA», one line; inverted emblem on light slides) top-left and `NN/NN` counter top-right (`"counter": false` to hide). The `cta` layout shows a bigger copy of the same one-line logo instead of the header. Don't build other logo lockups (style guide p. 2).

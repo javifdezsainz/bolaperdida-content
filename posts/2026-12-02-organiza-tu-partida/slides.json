@@ -23,7 +23,7 @@
         "**Viernes:** «¿lo dejamos para la semana que viene?»",
         "**Partidas jugadas: 0.**"
       ],
-      "screen": "posts/2026-12-02-organiza-tu-partida/assets/antes-chat-crop.png"
+      "screen": "posts/2026-12-02-organiza-tu-partida/assets/antes-chat.png"
     },
     {
       "layout": "app",
@@ -38,11 +38,11 @@
       "layout": "app",
       "title": "Paso 2: [[se apuntan solos]]",
       "text": [
-        "Les sale a los golfistas que suelen jugar ese día, y se apuntan **con un toque**.",
+        "Tu partida sale en **Propuestas abiertas** a los que suelen jugar ese día, y se apuntan **con un toque**.",
         "¿Prefieres a los tuyos? Invítalos y les llega un aviso.",
         "**Sin encuestas. Sin «¿quién falta?».**"
       ],
-      "screen": "posts/2026-12-02-organiza-tu-partida/assets/jugadores.png"
+      "screen": "brand/app-screens/guia/partidas.webp"
     },
     {
       "layout": "app",

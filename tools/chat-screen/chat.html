@@ -82,6 +82,7 @@ av.style.backgroundImage=`url(${d.avatar})`;
 gn.textContent=d.name;gs.textContent=d.sub;
 const col={Paco:'#D1294B',Rubén:'#1E7FD6',Toni:'#9C3FD1'};
 const tick='<svg class="tick" width="44" height="30" viewBox="0 0 30 20" fill="none" stroke="#3497F9" stroke-width="2.4" stroke-linecap="round"><path d="M2 11l5 5L19 3"/><path d="M11 15l1 1L24 3"/></svg>';
+if(d.phone){document.body.style.height='2338px';msgs.style.bottom='330px';}
 const ms=d.msgs;
 ms.forEach((m,i)=>{const e=document.createElement('div');
  if(m.day){e.className='day';e.textContent=m.day}
@@ -96,5 +97,5 @@ ms.forEach((m,i)=>{const e=document.createElement('div');
   else h+=`<div class="row"><span>${m.text}</span>${t}</div>`;
   e.innerHTML=h}
  msgs.appendChild(e)});
-if(d.badge){const b=document.createElement('div');b.className='badge';b.innerHTML=`<svg viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9l7 7 7-7"/></svg><span>${d.badge}</span>`;document.body.appendChild(b)}
+if(d.badge){const b=document.createElement('div');b.className='badge';b.innerHTML=`<svg viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9l7 7 7-7"/></svg><span>${d.badge}</span>`;if(d.phone)b.style.bottom='360px';document.body.appendChild(b)}
 </script></body></html>
