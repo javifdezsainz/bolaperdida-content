@@ -1,0 +1,35 @@
+# Carrusel C1: Los 7 golfistas que te encuentras en cualquier partida
+
+- Tipo: carousel (feed) · 1080×1350 · 10 slides
+- Pilar: humor amateur
+- Estado: approved (texto) → in production
+
+## Slides
+1. **Portada**: «LOS 7 GOLFISTAS QUE TE ENCUENTRAS EN CUALQUIER PARTIDA» + caja lima «¿CUÁL ERES TÚ?»
+2. **1 · EL CONTABLE CREATIVO**: «¿Un 7? No, no, un 5. El del agua no cuenta, que había viento.»
+3. **2 · EL DEL SWING DE PRÁCTICA INFINITO**: Cinco swings de prueba, perfectos. El de verdad… otra historia. Y el grupo de detrás, esperando.
+4. **3 · EL BUSCADOR PROFESIONAL**: «Dadme dos minutos, que la he visto caer aquí.» Diez minutos después sigue entre las zarzas.
+5. **4 · EL QUE TIENE UNA EXCUSA PARA CADA HOYO**: El viento, el green recién pinchado, las zapatillas nuevas… y el pájaro que cantó en su backswing.
+6. **5 · EL DE «ESTA LA DEJO»**: Bola a metro y medio: «Esta me la das, ¿no?». Y la recoge antes de que contestes.
+7. **6 · EL COMENTARISTA DE LA TELE**: Narra cada golpe del grupo como si fuera el Open. Incluidos los tuyos. Sobre todo los malos.
+8. **7 · EL QUE JUEGA SIEMPRE SOLO**: Golpes espectaculares que nadie ve. Partidas que no cuentan para nada.
+9. **Remate**: «En Bola Perdida juegas con todos ellos… y la tarjeta la apuntáis los dos: tú y tu marcador.» Encuentra partida y compite con tu hándicap. GRATIS. (captura real de la tarjeta)
+10. **CTA**: «ETIQUETA A TU AMIGO Y DINOS QUÉ TIPO ES 👇» + ejemplo «@pepe → el 3. Sin ninguna duda.» + logo + «Cada partida, un torneo.» + bolaperdida.es
+
+## Caption (Instagram)
+⛳ LOS 7 GOLFISTAS QUE TE ENCUENTRAS EN CUALQUIER PARTIDA
+
+Todos tenemos uno en el grupo. Algunos, los siete. 😅
+
+¿El contable creativo? ¿El buscador profesional? ¿El de «esta me la das»?
+
+En Bola Perdida juegas con golfistas de toda España, compites con tu hándicap… y la tarjeta la apunta también tu marcador. 😏
+
+👇 Etiqueta a tu amigo y dinos qué tipo es.
+
+Cada partida, un torneo. Crea tu cuenta GRATIS: enlace en la bio.
+
+#BolaPerdida #GolfAmateur #GolfEspaña #HumorGolf
+
+## Caption (TikTok)
+Los 7 golfistas que te encuentras en cualquier partida 😅 ¿Cuál es tu amigo? #golf #golfamateur #golfespaña #bolaperdida

@@ -14,7 +14,7 @@ Status: `idea` → `approved` → `in production` → `review` → `posted` | `d
 
 | # | Idea | Type | Hook / cover | Status | Folder |
 |---|---|---|---|---|---|
-| C1 | **Los 7 golfistas que te encuentras en cualquier partida** (el que no cuenta los golpes, el del swing de práctica infinito, el que busca la bola 10 minutos, el del «esta la cuento»…) | Carousel | «¿CUÁL ERES TÚ?» | idea | |
+| C1 | **Los 7 golfistas que te encuentras en cualquier partida** (el que no cuenta los golpes, el del swing de práctica infinito, el que busca la bola 10 minutos, el del «esta la cuento»…) | Carousel | «¿CUÁL ERES TÚ?» | in production | posts/2026-12-02-7-golfistas |
 | C2 | **Stableford explicado en 6 slides** (por qué con hándicap 28 puedes ganar a un 8) | Carousel | «PUEDES GANAR A UN HÁNDICAP 8. TE EXPLICAMOS CÓMO» | idea | |
 | C3 | **Excusas oficiales del amateur, ranking 2026** | Carousel | «LAS 10 EXCUSAS MÁS USADAS DEL GOLF AMATEUR» | idea | |
 | C4 | **Cómo organizar tu partida en 3 pasos** (app screens) | Carousel | «TU PRÓXIMA PARTIDA, EN 30 SEGUNDOS» | idea | |
