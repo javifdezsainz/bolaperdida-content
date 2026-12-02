@@ -21,3 +21,8 @@
 
 ## v3 (2026-12-02)
 - Ana's line regenerated with «bánker» in the TTS text; caption word kept as «BÚNKER». Same timing (offsets unchanged), rest identical to v2. Pronunciation note added to `brand/voice.md`.
+
+## Final with music (owner's CapCut export, 2026-12-02)
+- Owner's export kept as `output/cuantos-has-hecho-capcut-original.mov` (HEVC, 23.1 s). Picture = v3 (SSIM 0.998), no black frames at the end.
+- Check (speech band): VO over music median 15.0 dB, p10 6.9 dB, **31/140 windows under 10 dB** (hook, the app part 10–12.4 s and the CTA 17.4–21.2 s).
+- Re-ducked with `tools/duck_music.py fix` → median 24.1 dB, p10 16.1 dB, 4/140 under 10 dB (syllable edges only). −15.0 LUFS. → `output/cuantos-has-hecho-final.mov`.
