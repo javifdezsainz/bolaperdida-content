@@ -88,7 +88,7 @@ ul.do{margin:0;padding-left:20px}ul.do li{margin:6px 0}
    <div class="step chat" style="--c:2" role="listitem"><span class="num">3</span><span class="tag">Claude chat</span><h3>Brief</h3><p>Hook, script, image prompts and caption, written to the rules in the repo. Then it asks for your OK.</p></div>
    <div class="step you" style="--c:1" role="listitem"><span class="num">4</span><span class="tag">You</span><h3>OK the brief, make the photos</h3><p>Change anything you like. Generate the images in ChatGPT with the prompts given and upload them to the chat.</p></div>
    <div class="step chat" style="--c:2" role="listitem"><span class="num">5</span><span class="tag">Claude chat</span><h3>Production</h3><p>Voiceover with Martin Osborne, captions, app screens, end card, music, or the carousel and story frames. Sends you a preview.</p></div>
-   <div class="step you" style="--c:1" role="listitem"><span class="num">6</span><span class="tag">You</span><h3>Approve with a date</h3><p>Ask for changes until it's right, then:</p><span class="say">«Aprobado para el jueves 20:00»</span></div>
+   <div class="step you" style="--c:1" role="listitem"><span class="num">6</span><span class="tag">You</span><h3>Pick the slot</h3><p>Ask for changes until it's right. Claude then offers 2 or 3 free slots from the calendar, the best one first. Choosing one is your approval.</p><span class="say">«Jueves 20:00»</span></div>
    <div class="step chat" style="--c:2" role="listitem"><span class="num">7</span><span class="tag">Claude chat</span><h3>Schedule</h3><p>Merges the work into <b>main</b>, adds it to the queue, has Instagram validate it without publishing, and sets the publication time.</p></div>
    <div class="step auto" style="--c:3" role="listitem"><span class="num">8</span><span class="tag">Automatic</span><span class="when">At the set time</span><h3>Publish</h3><p>Posts it, notifies you with the link (or the error), and updates the calendar and the dashboard.</p></div>
    <div class="step auto" style="--c:3" role="listitem"><span class="num">9</span><span class="tag">Automatic</span><span class="when">09:35 and 21:35 daily</span><h3>Measure</h3><p>Saves story metrics before they expire. Everything feeds next Monday's report, and the round starts again.</p></div>
@@ -104,7 +104,7 @@ ul.do{margin:0;padding-left:20px}ul.do li{margin:6px 0}
    <p class="sub" style="margin-bottom:12px"><b>main</b> is the official copy. The automatic tasks only read main.</p>
    <ul class="do">
     <li>Each chat works on its <b>own branch</b>, a private copy, so drafts from different pieces never mix.</li>
-    <li>When you approve a piece, <b>that chat merges its branch into main</b> (step 7). From then on the automatic tasks can see it.</li>
+    <li>When you pick a slot, <b>that chat merges its branch into main</b> (step 7). From then on the automatic tasks can see it.</li>
     <li>A branch that's never approved stays aside and changes nothing.</li>
     <li>You never need to do anything with branches. If a chat ever says its work is "on a branch" after you approved it, tell it: <span class="say">«Merge a main»</span></li>
    </ul>
@@ -148,7 +148,7 @@ ul.do{margin:0;padding-left:20px}ul.do li{margin:6px 0}
     <li>Read the Monday notification and pick what to make.</li>
     <li>Open one chat per piece and approve the brief.</li>
     <li>Make the photos in ChatGPT and upload them.</li>
-    <li>Say «aprobado para…» with a day and time.</li>
+    <li>Pick one of the publication slots Claude offers.</li>
    </ul>
   </div>
   <div>
