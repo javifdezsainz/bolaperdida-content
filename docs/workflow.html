@@ -1,0 +1,164 @@
+<title>Bola Perdida workflow</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,800;1,800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday work explainer for one owner
+   IDEA a golf scorecard: holes in order, who plays each one
+   PICTURE the round: 9 holes laid out as a swimlane (You / Claude chat / Automatic), a route running through them
+   COLOUR deep green ground band, lime accent, white cards; night deeper green
+   TYPE Barlow Condensed 800 + Inter
+   LAYOUT laptop: title band, then the 3-lane round full width; phone: one column, each hole tagged with its lane */
+:root{color-scheme:light dark;--bg:light-dark(#f2f6f3,#07140f);--ink:light-dark(#0b2a20,#eef5f1);--mut:light-dark(#3d5a4d,#a7bdb2);--card:light-dark(#ffffff,#0f2219);--line:light-dark(#d3ded7,#24443a);--green:#0b3d2e;--green2:#14563f;--lime:#c8f25a;--mint:#cfe3d9;--you:light-dark(#c8f25a,#c8f25a);--auto:light-dark(#e6efe9,#163326)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:var(--green);color:#fff;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 2.6rem)}
+.brand{display:flex;align-items:center;gap:10px;font:800 18px/1 "Barlow Condensed",sans-serif;letter-spacing:.04em;margin-bottom:22px}
+.brand svg{width:28px;height:28px}
+h1{font:800 clamp(34px,5vw,52px)/1.02 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:0 0 12px;letter-spacing:.01em}
+h1 em{font-style:italic;background:var(--lime);color:var(--green);padding:0 .18em;border-radius:6px;display:inline-block;transform:skew(-6deg)}
+.lead{max-width:62ch;color:var(--mint);margin:0;font-size:17px}
+h2{font:800 30px/1.05 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:0 0 6px}
+.sub{color:var(--mut);margin:0 0 22px;max-width:70ch}
+.lanes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 18px;position:relative}
+.lanehead{font:800 18px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;padding:12px 14px;border-radius:10px 10px 0 0;display:flex;gap:8px;align-items:center}
+.lh-you{background:var(--lime);color:var(--green)}
+.lh-chat{background:var(--green2);color:#fff}
+.lh-auto{background:var(--auto);color:var(--ink);border:1px solid var(--line);border-bottom:0}
+.col{border-left:2px dashed var(--line);border-right:2px dashed var(--line)}
+.step{grid-column:var(--c);position:relative;margin:14px 0;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px 14px 58px;box-shadow:0 1px 0 var(--line)}
+.step.you{border:2px solid var(--lime)}
+.step.chat{border:2px solid var(--green2)}
+.step.auto{background:var(--auto)}
+.num{position:absolute;left:14px;top:14px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;font:800 18px/1 "Barlow Condensed",sans-serif;background:var(--green);color:var(--lime)}
+.step.you .num{background:var(--lime);color:var(--green)}
+.step h3{margin:0 0 4px;font-size:16px}
+.step p{margin:0;color:var(--mut);font-size:14.5px}
+.step code,.say{font:600 13.5px/1.4 Inter,sans-serif;background:light-dark(#eef5e0,#1d3a2c);color:var(--ink);padding:2px 7px;border-radius:6px;display:inline-block;margin-top:6px}
+.when{display:inline-block;font:700 12px/1 Inter;color:var(--green);background:var(--lime);border-radius:99px;padding:4px 9px;margin-bottom:6px}
+.tag{display:none}
+.arrow{grid-column:1/-1;height:0}
+.loop{margin-top:6px;text-align:center;color:var(--mut);font-size:14px}
+.loop b{color:var(--ink)}
+.two{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.fig{position:relative;min-height:240px}
+.fig svg{width:100%;height:auto;display:block}
+.fig text{font:600 13px Inter,sans-serif;fill:var(--ink)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.card h3{margin:0 0 4px;font-size:16px}
+.card p{margin:0;color:var(--mut);font-size:14.5px}
+.card a{color:inherit;font-weight:600}
+ul.do{margin:0;padding-left:20px}ul.do li{margin:6px 0}
+.alt{background:var(--card);border-block:1px solid var(--line)}
+@media(max-width:760px){
+ .lanes{grid-template-columns:minmax(0,1fr)}
+ .lanehead,.col{display:none}
+ .step{grid-column:1}
+ .tag{display:inline-block;font:700 11.5px/1 Inter;border-radius:99px;padding:4px 8px;margin:0 6px 6px 0}
+ .step.you .tag{background:var(--lime);color:var(--green)}
+ .step.chat .tag{background:var(--green2);color:#fff}
+ .step.auto .tag{background:var(--card);border:1px solid var(--line)}
+ .two{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+
+<header class="band hero">
+ <div class="wrap">
+  <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="#c8f25a"/><g fill="#0b3d2e"><circle cx="17" cy="9" r="2"/><circle cx="11" cy="12" r="2"/><circle cx="21" cy="15" r="2"/><circle cx="14" cy="18" r="2"/><circle cx="19" cy="21" r="2"/><circle cx="9" cy="20" r="1.4"/><circle cx="24" cy="20" r="1.4"/><circle cx="14" cy="24" r="1.4"/></g></svg>BOLA PERDIDA</div>
+  <h1>How a post goes from idea <em>to Instagram</em></h1>
+  <p class="lead">You decide and approve. Claude writes, produces and schedules in one chat per piece. Everything else runs on its own. You never publish by hand and never touch branches.</p>
+ </div>
+</header>
+
+<section class="band">
+ <div class="wrap">
+  <h2>The weekly round</h2>
+  <p class="sub">Nine steps, in order. Each column is who does it. Lime is you, dark green is a Claude chat, grey runs on its own.</p>
+  <div class="lanes" role="list">
+   <div class="lanehead lh-you" style="grid-column:1">You</div>
+   <div class="lanehead lh-chat" style="grid-column:2">Claude chat (one per piece)</div>
+   <div class="lanehead lh-auto" style="grid-column:3">Automatic</div>
+
+   <div class="step auto" style="--c:3" role="listitem"><span class="num">1</span><span class="tag">Automatic</span><span class="when">Monday 07:36</span><h3>Weekly report</h3><p>Last week's results, the plan for this week (what's approved and what's missing) and 3 new ideas. Arrives as a phone notification.</p></div>
+   <div class="step you" style="--c:1" role="listitem"><span class="num">2</span><span class="tag">You</span><h3>Pick a piece, open a new chat</h3><p>Environment <b>Bola Perdida content</b>, repository <b>bolaperdida-content</b>, and one line:</p><span class="say">«Reel #3 del backlog»</span></div>
+   <div class="step chat" style="--c:2" role="listitem"><span class="num">3</span><span class="tag">Claude chat</span><h3>Brief</h3><p>Hook, script, image prompts and caption, written to the rules in the repo. Then it asks for your OK.</p></div>
+   <div class="step you" style="--c:1" role="listitem"><span class="num">4</span><span class="tag">You</span><h3>OK the brief, make the photos</h3><p>Change anything you like. Generate the images in ChatGPT with the prompts given and upload them to the chat.</p></div>
+   <div class="step chat" style="--c:2" role="listitem"><span class="num">5</span><span class="tag">Claude chat</span><h3>Production</h3><p>Voiceover with Martin Osborne, captions, app screens, end card, music, or the carousel and story frames. Sends you a preview.</p></div>
+   <div class="step you" style="--c:1" role="listitem"><span class="num">6</span><span class="tag">You</span><h3>Approve with a date</h3><p>Ask for changes until it's right, then:</p><span class="say">«Aprobado para el jueves 20:00»</span></div>
+   <div class="step chat" style="--c:2" role="listitem"><span class="num">7</span><span class="tag">Claude chat</span><h3>Schedule</h3><p>Merges the work into <b>main</b>, adds it to the queue, has Instagram validate it without publishing, and sets the publication time.</p></div>
+   <div class="step auto" style="--c:3" role="listitem"><span class="num">8</span><span class="tag">Automatic</span><span class="when">At the set time</span><h3>Publish</h3><p>Posts it, notifies you with the link (or the error), and updates the calendar and the dashboard.</p></div>
+   <div class="step auto" style="--c:3" role="listitem"><span class="num">9</span><span class="tag">Automatic</span><span class="when">09:35 and 21:35 daily</span><h3>Measure</h3><p>Saves story metrics before they expire. Everything feeds next Monday's report, and the round starts again.</p></div>
+  </div>
+  <p class="loop">Steps 2 to 7 repeat for each piece: <b>2 reels, 1 carousel and stories a week</b>. Several pieces can be in progress at once, each in its own chat.</p>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap two">
+  <div>
+   <h2>What the branches are</h2>
+   <p class="sub" style="margin-bottom:12px"><b>main</b> is the official copy. The automatic tasks only read main.</p>
+   <ul class="do">
+    <li>Each chat works on its <b>own branch</b>, a private copy, so drafts from different pieces never mix.</li>
+    <li>When you approve a piece, <b>that chat merges its branch into main</b> (step 7). From then on the automatic tasks can see it.</li>
+    <li>A branch that's never approved stays aside and changes nothing.</li>
+    <li>You never need to do anything with branches. If a chat ever says its work is "on a branch" after you approved it, tell it: <span class="say">«Merge a main»</span></li>
+   </ul>
+  </div>
+  <div class="fig" role="img" aria-label="Diagram: the main line runs left to right; two chat branches split off it and merge back into main when approved; a third branch is still a draft.">
+   <svg viewBox="0 0 520 250">
+    <line x1="20" y1="125" x2="500" y2="125" stroke="var(--green2)" stroke-width="8" stroke-linecap="round"/>
+    <text x="20" y="152">main</text>
+    <path d="M70 125 C110 125 110 50 150 50 L250 50 C290 50 290 125 330 125" fill="none" stroke="var(--lime)" stroke-width="6"/>
+    <text x="150" y="38">chat: reel #1</text>
+    <path d="M150 125 C190 125 190 200 230 200 L330 200 C370 200 370 125 410 125" fill="none" stroke="var(--lime)" stroke-width="6"/>
+    <text x="232" y="228">chat: carousel C1</text>
+    <path d="M380 125 C410 125 410 60 440 60 L480 60" fill="none" stroke="var(--mut)" stroke-width="5" stroke-dasharray="7 6"/>
+    <text x="392" y="46">draft</text>
+    <g fill="var(--lime)" stroke="var(--green)" stroke-width="3"><circle cx="330" cy="125" r="10"/><circle cx="410" cy="125" r="10"/></g>
+    <text x="300" y="98">approved</text>
+    <text x="388" y="168">approved</text>
+   </svg>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Where to look</h2>
+  <p class="sub">Four places, depending on what you want to know.</p>
+  <div class="cards">
+   <div class="card"><h3>Phone notifications</h3><p>After every publication and every Monday morning. Tap one to open that session and reply there.</p></div>
+   <div class="card"><h3>Calendar</h3><p>Every piece with its day, time and status (published, scheduled, waiting for your OK, error). <a href="https://github.com/javifdezsainz/bolaperdida-content/tree/main/schedule">schedule on GitHub</a></p></div>
+   <div class="card"><h3>Dashboard</h3><p>Followers, views per post, watch time and the calendar, updated after each publication. <a href="https://claude.ai/artifact/94MV7CGvSNiGa2eJHoujze">Bola Perdida Instagram</a></p></div>
+   <div class="card"><h3>Weekly reports</h3><p>The full Monday report with recommendations, one file per week. <a href="https://github.com/javifdezsainz/bolaperdida-content/tree/main/metrics">metrics on GitHub</a></p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap two">
+  <div>
+   <h2>Your part, in short</h2>
+   <ul class="do">
+    <li>Read the Monday notification and pick what to make.</li>
+    <li>Open one chat per piece and approve the brief.</li>
+    <li>Make the photos in ChatGPT and upload them.</li>
+    <li>Say «aprobado para…» with a day and time.</li>
+   </ul>
+  </div>
+  <div>
+   <h2>Never needed</h2>
+   <ul class="do">
+    <li>Publishing on Instagram or adding stickers.</li>
+    <li>Branches, merges or the queue file.</li>
+    <li>Copying captions, hashtags or links.</li>
+    <li>Collecting metrics: they arrive on Monday.</li>
+   </ul>
+  </div>
+ </div>
+</section>
