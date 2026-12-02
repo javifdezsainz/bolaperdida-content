@@ -8,7 +8,7 @@
 ## Datos comprobados en la app (`javifdezsainz/golf-league`)
 - Puntos Stableford = máx(0, 2 + par + golpes recibidos − golpes): doble bogey neto o peor 0 · bogey neto 1 · par neto 2 · birdie neto 3 · eagle neto 4 (`packages/scoring-engine/src/engine.ts`).
 - Golpes recibidos: hándicap de juego (índice × Slope/113 + CR − Par) × **95 %** en Stableford, repartidos por el índice de dificultad de cada hoyo (`/modalidades`).
-- **Ojo: en la liga el índice tiene un tope de 26,4.** Owner (2026-12-02): el ejemplo usa **36** (el hándicap de entrada; un 24 ya sabe cómo funciona) y la slide de la app lleva una nota honesta con el tope.
+- **Ojo: en la liga el índice tiene un tope de 26,4.** Owner (2026-12-02): el ejemplo usa **36** (el hándicap de entrada; un 24 ya sabe cómo funciona) sin nota del tope (owner: «lía mucho el tema»).
 - Captura real `brand/app-screens/guia/resultado.webp` (datos demo, con fotos): pepe (hcp 22) gana con **36 puntos**; lola (hcp 12.1) queda 4.ª con 26. Prueba perfecta de la tesis.
 
 ## Slides (texto en `slides.json`)
@@ -18,10 +18,10 @@
 4. **3/5 ¿Y qué es eso de «neto»?**: con hándicap 36, 2 golpes en cada hoyo; neto = tus golpes − los que recibes. Remate: «El hándicap no es una vergüenza. Es tu superpoder.»
 5. **4/5 Hoyo 1, par 4, el más difícil**: Ana (36) hace 6, recibe 2 → neto 4 → 2 puntos. Luis (6) hace 5, recibe 1 → neto 4 → 2 puntos. Remate: «Un golpe más… y empate.»
 6. **5/5 Al final de la vuelta (par 72)**: Ana 105 golpes → 39 puntos. Luis 82 → 32. Remate: «Gana Ana. Con 23 golpes más. 😏»
-7. **App** (`resultado.webp`, con fotos): «En Bola Perdida, las cuentas las hace la app». Pone tus golpes de ventaja y suma los puntos hoyo a hoyo · pepe (hcp 22) gana con 36 puntos · **Índice máximo 26,4: según el campo, unos 28–30 golpes de ventaja.** Sticker GRATIS.
+7. **App** (`resultado.webp`, con fotos): «En Bola Perdida, las cuentas las hace la app». Pone tus golpes de ventaja y suma los puntos hoyo a hoyo · pepe (hcp 22) gana con 36 puntos Sticker GRATIS.
 8. **CTA**: «Guárdalo y mándaselo al que dice que "con hándicap no vale" 👇» + comentario «@luis → toma, para que lo entiendas 😂» + logo + «Cada partida, un torneo.» + bolaperdida.es
 
-Nota de cálculo: simplificación divulgativa (36 → 2 golpes por hoyo; sin el 95 % ni el slope, que se explican en la slide 7). Sin hoyos a 0 puntos, puntos = 36 − (neto − par): Ana 105 − 36 = 69 → 39; Luis 82 − 6 = 76 → 32. 28–30 golpes = índice 26,4 × slope 125–135 / 113 × 95 %.
+Nota de cálculo: simplificación divulgativa (36 → 2 golpes por hoyo; sin el 95 %, el slope ni el tope de 26,4: decisión del owner, para no liar). Sin hoyos a 0 puntos, puntos = 36 − (neto − par): Ana 105 − 36 = 69 → 39; Luis 82 − 6 = 76 → 32.
 
 ## Caption (Instagram), borrador
 📌 ¿CON HÁNDICAP 36 GANARLE A UN 6? SÍ. ASÍ FUNCIONA EL STABLEFORD
