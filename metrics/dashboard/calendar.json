@@ -1,0 +1,70 @@
+{
+ "rows": [
+  {
+   "id": "2026-12-02-c1-7-golfistas",
+   "when": "2026-12-02 20:00",
+   "day": "Mié 02/12",
+   "time": "20:00",
+   "type": "Carrusel",
+   "piece": "c1 7 golfistas",
+   "status": "Programado",
+   "link": ""
+  },
+  {
+   "id": "2026-12-03-reel-grupo-whatsapp",
+   "when": "2026-12-03 20:00",
+   "day": "Jue 03/12",
+   "time": "20:00",
+   "type": "Reel",
+   "piece": "reel grupo whatsapp",
+   "status": "Programado",
+   "link": ""
+  },
+  {
+   "id": "2026-12-03-story-nuevo-reel",
+   "when": "2026-12-03 20:30",
+   "day": "Jue 03/12",
+   "time": "20:30",
+   "type": "Story",
+   "piece": "story nuevo reel",
+   "status": "Programado",
+   "link": ""
+  },
+  {
+   "id": "2026-12-04-story-finde-1",
+   "when": "2026-12-04 14:00",
+   "day": "Vie 04/12",
+   "time": "14:00",
+   "type": "Story",
+   "piece": "story finde 1",
+   "status": "Programado",
+   "link": ""
+  },
+  {
+   "id": "2026-12-04-story-finde-2",
+   "when": "2026-12-04 14:01",
+   "day": "Vie 04/12",
+   "time": "14:01",
+   "type": "Story",
+   "piece": "story finde 2",
+   "status": "Programado",
+   "link": ""
+  },
+  {
+   "id": "2026-12-06-story-cual-eres",
+   "when": "2026-12-06 20:30",
+   "day": "Dom 06/12",
+   "time": "20:30",
+   "type": "Story",
+   "piece": "story cual eres",
+   "status": "Programado",
+   "link": ""
+  }
+ ],
+ "meta": [
+  {
+   "label": "Fuente",
+   "value": "schedule/queue.json"
+  }
+ ]
+}

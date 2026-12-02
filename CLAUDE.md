@@ -35,7 +35,7 @@ This repo is the shared memory for producing short-form vertical video (Instagra
 - Safe zones: keep text out of the top ~250 px and bottom ~400 px (platform UI).
 - Captions burned in, large, high contrast; hook visible within the first 1–2 s.
 - Voiceover: ElevenLabs (voice settings in `brand/voice.md`).
-- Instagram metrics/comments: `python3 tools/instagram.py report` / `comments` (system user token, never expires, injected by the environment proxy for graph.facebook.com). Save snapshots in `metrics/`. Publishing: see Workflow rules (`tools/publish.py`, `schedule/queue.json`).
+- Instagram metrics/comments: `python3 tools/instagram.py report` / `comments` (system user token, never expires, injected by the environment proxy for graph.facebook.com). Save snapshots in `metrics/`. Publishing: see Workflow rules (`tools/publish.py`, `schedule/queue.json`). Visual dashboard for the owner: https://claude.ai/artifact/94MV7CGvSNiGa2eJHoujze, refresh its data with `tools/dashboard.md` after publishing and in the Monday report.
 - Tools in container: ffmpeg, ImageMagick, Python, Node.
 
 ## Assets

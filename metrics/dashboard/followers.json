@@ -1,0 +1,14 @@
+{
+ "rows": [
+  {
+   "date": "2026-12-02",
+   "followers": 50
+  }
+ ],
+ "meta": [
+  {
+   "label": "Fuente",
+   "value": "metrics/*-instagram.json + lectura actual"
+  }
+ ]
+}
