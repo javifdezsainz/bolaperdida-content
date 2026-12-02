@@ -79,6 +79,16 @@
    "evergreen": "",
    "next": "2026-12-06 20:30",
    "notes": ""
+  },
+  {
+   "id": "carousel-stableford-explicado",
+   "type": "Carrusel",
+   "title": "Stableford explicado: con hándicap 36 puedes ganar a un 6",
+   "use": "know-how",
+   "status": "Lista",
+   "evergreen": "Sí",
+   "next": "",
+   "notes": ""
   }
  ],
  "meta": [

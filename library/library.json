@@ -132,5 +132,26 @@
    "2026-12-06-story-cual-eres"
   ],
   "next": "2026-12-06 20:30"
+ },
+ {
+  "id": "carousel-stableford-explicado",
+  "type": "carousel",
+  "title": "Stableford explicado: con hándicap 36 puedes ganar a un 6",
+  "pillar": "know-how",
+  "status": "ready",
+  "folder": "posts/2026-12-02-stableford-explicado",
+  "files": [
+   "posts/2026-12-02-stableford-explicado/output/01.png",
+   "posts/2026-12-02-stableford-explicado/output/02.png",
+   "posts/2026-12-02-stableford-explicado/output/03.png",
+   "posts/2026-12-02-stableford-explicado/output/04.png",
+   "posts/2026-12-02-stableford-explicado/output/05.png",
+   "posts/2026-12-02-stableford-explicado/output/06.png",
+   "posts/2026-12-02-stableford-explicado/output/07.png",
+   "posts/2026-12-02-stableford-explicado/output/08.png"
+  ],
+  "post": "posts/2026-12-02-stableford-explicado/post.md",
+  "evergreen": true,
+  "added": "2026-12-02"
  }
 ]
