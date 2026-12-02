@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour / pain point (+ 3 · league)
 - Platform(s): Instagram Reels (primary)
 - Target length: **~20 s** (testing shorter reels: reel 1 lasted 28 s and avg watch time is 3–8 s, see `learnings.md`)
-- Status: **brief: waiting for owner OK**
+- Status: **brief OK (owner, 2026-12-02): waiting for the 6 ChatGPT images**
 - Backlog: #4
 
 ## Concept
@@ -112,3 +112,4 @@ Cada partida, un torneo.
 - Apuestas: billetes de 5 € entre amigos, tono costumbrista; no se menciona ni se promueve el juego con dinero. Si prefieres evitarlo, la imagen 3 puede ser «paga las cañas el que pierde».
 
 ## Production notes
+- 2026-12-02 · Owner: the €5 bet in image 3 is fine (keep it). Publication slot to be decided later (owner is batching several pieces to plan the coming weeks; note Tue 8 Dec is a public holiday).
