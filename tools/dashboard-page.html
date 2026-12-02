@@ -1,6 +1,9 @@
 <meta name="dash-one-writer">
 <meta name="dash-form" content="dashboard">
 <style>
+  @font-face { font-family: "BP Barlow"; font-weight: 800; font-style: normal; font-display: swap; src: url("/_blob/d062d281b78e7c0c8cbb2b9ca94d6c8c") format("woff2"); }
+  @font-face { font-family: "BP Barlow"; font-weight: 700; font-style: normal; font-display: swap; src: url("/_blob/b4b1a993d39c5c0241c0af2183136e77") format("woff2"); }
+  @font-face { font-family: "BP Inter"; font-weight: 100 900; font-display: swap; src: url("/_blob/4f5fd31349b73d7c961b6c5930e33874") format("woff2"); }
   .bp { display: grid; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
   .bp-head h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0 0 var(--cds-gap-xs); }
   .bp-head p { margin: 0; color: var(--color-fg-muted); max-width: 70ch; }
@@ -77,6 +80,15 @@
     .bp-table tbody { display: grid; gap: 10px; }
     .bp-table tr { background: var(--color-bg); border: 1px solid var(--color-border-line); border-radius: 12px; padding: 12px; }
   }
+  /* official typography (style guide): Barlow Condensed 800 caps for titles and figures, Inter for text */
+  .bp { font-family: "BP Inter", var(--font-anthropic-sans); }
+  .bp-head h1, .bp-sec h2, .bp-big, .bp-brand, .bp-card h3 { font-family: "BP Barlow", var(--font-anthropic-sans); font-weight: 800; text-transform: uppercase; letter-spacing: .01em; }
+  .bp-head h1 { font-size: 40px; line-height: 1.02; }
+  .bp-sec h2 { font-size: 26px; line-height: 1.05; }
+  .bp-big { font-size: 40px; line-height: 1.05; font-variant-numeric: tabular-nums; }
+  .bp-card h3 { font-size: 15px; font-weight: 700; letter-spacing: .02em; }
+  .bp-pill { font-family: "BP Inter", var(--font-anthropic-sans); }
+  @media (max-width: 560px) { .bp-head h1 { font-size: 32px; } .bp-sec h2 { font-size: 22px; } .bp-big { font-size: 30px; } }
 </style>
 
 <div class="bp">
