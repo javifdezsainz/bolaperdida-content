@@ -29,3 +29,8 @@
 
 ## v3 (2026-12-02)
 - Hook title removed; captions run from the first word («HOYO DOCE» from 0.07 s), so there's still text on screen from frame 1. Everything else = v2. → `output/sin-cobertura-v3.mp4`
+
+## Final with music (owner's CapCut export, 2026-12-02)
+- Owner's export kept as `output/sin-cobertura-capcut-original.mov` (HEVC, 25.07 s, −12.6 LUFS). Picture = v3 (frames compared), no black frames.
+- Check: VO over music **median 1.6 dB, 123/158 windows under 10 dB**: the music bed itself is loud, not just the hook.
+- Standard re-duck (side-chain + −5 dB hook to 4.8 s) only reached median 11.3 dB, 69/158 under. Added `--music-db` to `tools/duck_music.py` (overall music gain before ducking): −8 dB → **median 19.3 dB, p10 10.4 dB, 16/158 under 10 dB** (syllable edges). −14.5 LUFS, peak −2.7 dBFS. → `output/sin-cobertura-final.mov`.

@@ -3,7 +3,8 @@
 
 Usage:
   python3 tools/duck_music.py check <capcut.mov> <vo-only.mp4>
-  python3 tools/duck_music.py fix   <capcut.mov> <vo-only.mp4> <out.mov> [--hook-end 4.2] [--hook-db -5]
+  python3 tools/duck_music.py fix   <capcut.mov> <vo-only.mp4> <out.mov> [--hook-end 4.2] [--hook-db -5] [--music-db 0]
+  (--music-db: overall music gain before ducking, for exports where the music bed itself is too loud)
 
 How: the VO-only render is aligned to the CapCut mix (cross-correlation) and subtracted, which leaves the music.
 The music is then side-chain compressed by the voice (threshold 0.05, ratio 3, attack 15 ms, release 350 ms),
@@ -70,8 +71,10 @@ def main():
     hook_end = float(args[args.index("--hook-end") + 1]) if "--hook-end" in args else 4.2
     hook_db = float(args[args.index("--hook-db") + 1]) if "--hook-db" in args else -5.0
     mp, vp, dp = (os.path.join(tmp, x) for x in ("mus.wav", "vost.wav", "duck.wav"))
-    wr(mp, music); wr(vp, np.stack([v, v], 1))
+    music_db = float(args[args.index("--music-db") + 1]) if "--music-db" in args else 0.0
+    music = music * 10 ** (music_db / 20)
     hg = 10 ** (hook_db / 20)
+    wr(mp, music); wr(vp, np.stack([v, v], 1))
     vol = f"if(lt(t,{hook_end}),{hg:.3f},if(lt(t,{hook_end + 0.3}),{hg:.3f}+(t-{hook_end})/0.3*{1 - hg:.3f},1))"
     subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", mp, "-i", vp, "-filter_complex",
                     f"[0:a]volume='{vol}':eval=frame[m];[1:a]asplit[sc][vo];"

@@ -40,6 +40,7 @@ Long-term memory: what works, what doesn't, owner preferences. Newest first. Eac
 
 ## What to avoid
 - Inserting silence into the VO **inside a word** sounds like an audio dropout (owner heard «small interruptions», reel 2 v1). `build_reel.py` now snaps `vo_pauses` to the quietest point and fades; after any VO edit, check for hard onsets/offsets. (2026-12-02)
+- 2026-12-02 (reel 4): CapCut music was even louder (VO only 1.6 dB over it): side-chain alone wasn't enough; `duck_music.py fix --music-db -8` (whole bed −8 dB, then ducked) reached 19 dB. Tip for the owner: in CapCut, music around 20–30 % volume.
 - 2026-12-02 (reel 2): the CapCut music again sat too close to the voice, worst in the **hook** (median 9.7 dB). Use `tools/duck_music.py check|fix` on every music export (side-chain + extra dip in the hook).
 - Music masking the CTA: keep the voice **≥ 10 dB over the music** (speech band) while it speaks, especially in the CTA; and **no black frames at the end** (the reel loops). Claude checks every music export from CapCut and can re-duck the music itself (the original VO is subtracted from the mix). Owner chose the ducked mix on reel 1. (2026-12-01)
 - End card v1 (owner's): «UN TORNEO.» and «bolaperdida.es» sat under Instagram's username/caption area, and the app card's scores sat under the like/comment buttons. Keep **every** element out of the top 250 px, below y 1520 and the right column (x > 900, y > 1000). Use `tools/end-card/`. (Claude's review, 2026-12-01)
