@@ -67,6 +67,8 @@ mark { display: inline-block; position: relative; background: var(--lime); color
 
 /* ---------- layout: cover ---------- */
 .cover .title { font-size: 134px; margin-top: 40px; }
+.has-photo.cover .title { font-size: 118px; }
+.has-photo.cover .kicker { font-size: 108px; }
 .cover .title em { font-size: 1.32em; line-height: .7; }
 .cover .kicker { font-size: 128px; margin-top: 40px; display: flex; align-items: flex-start; }
 .cover .kicker .burst { position: relative; flex: none; margin: -50px 0 0 -4px; }
@@ -131,3 +133,12 @@ mark { display: inline-block; position: relative; background: var(--lime); color
 .has-photo .hill { display: none; }
 .has-photo .h { text-shadow: 0 4px 24px rgba(7,20,15,.45); }
 .has-photo mark { text-shadow: none; }
+.stack-top .card { margin-top: 56px; }
+.fade-sky { background: linear-gradient(180deg, rgba(7,20,15,.88) 0%, rgba(11,61,46,.72) 25%, rgba(11,61,46,.4) 48%, rgba(11,61,46,0) 64%, rgba(7,20,15,0) 85%, rgba(7,20,15,.5) 100%); }
+.stack-top .num { font-size: 200px; }
+.stack-top .top .tile { width: 130px; height: 130px; }
+.stack-top .title { font-size: 100px; margin-top: 36px; }
+.stack-top .card { margin-top: 48px; padding: 34px 44px 60px; }
+.stack-top .card .t { font-size: 42px; }
+.stack-top .punch { font-size: 52px; }
+.stack-top .top .burst { right: -56px; top: -56px; }

@@ -2,7 +2,7 @@
 
 - Tipo: carousel (feed) · 1080×1350 · 10 slides
 - Pilar: humor amateur
-- Estado: approved (texto) → **review** (v1 montada 2026-12-02, sin fotos)
+- Estado: approved (texto) → **review** (v2 2026-12-02, con fotos en slides 1 y 8)
 
 ## Slides
 1. **Portada**: «LOS 7 GOLFISTAS QUE TE ENCUENTRAS EN CUALQUIER PARTIDA» + caja lima «¿CUÁL ERES TÚ?»
@@ -36,6 +36,7 @@ Los 7 golfistas que te encuentras en cualquier partida 😅 ¿Cuál es tu amigo?
 
 ## Producción
 - v1 (2026-12-02): 10 slides 1080×1350 en `output/01.png … 10.png` (+ `contact-sheet.jpg` solo para revisar). Fondos gráficos verde/lima, sin fotos. Slide 9 con la captura real `brand/app-screens/guia/tarjeta.webp` (datos demo).
+- v2 (2026-12-02): portada y slide 8 con fotos generadas por el owner en ChatGPT (`assets/cover.jpg`, `assets/solo.jpg`, IA, sin personas reales). Portada sin la fila de iconos ni la bandera; slide 8 con la tarjeta pegada al título (`"stack": "top"`) para que se vea el golfista solo.
 - Fuente: `slides.json` → `node tools/carousel/render.js posts/2026-12-02-7-golfistas/slides.json`.
 - Texto: el aprobado; solo se ha partido en tarjeta + remate (caja lima) para dar ritmo, sin cambiar palabras.
 

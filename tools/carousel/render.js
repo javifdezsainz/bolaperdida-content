@@ -43,6 +43,7 @@ const header = (s, i, n) =>
 const flagDeco = `<div class="corner"></div><div class="flag"><div class="hole"></div><div class="pole"></div><div class="cloth"></div></div>`;
 
 // Optional background photo: "bg": "path", "bgPos": "x% y%" (focal point), "bgFade": "top" | "left" | "none"
+// "stack": "top" keeps the item card right under the title (leaves the bottom of the photo visible)
 const photo = (s) => !s.bg ? "" :
   `<div class="photo" style="background-image:url('${url(s.bg)}'); background-position:${s.bgPos || "50% 50%"}"></div>` +
   `<div class="fade fade-${s.bgFade || "top"}"></div>`;
@@ -118,7 +119,7 @@ function page(spec, s, i, n) {
   const theme = s.theme || spec.theme || "dark";
   const showHeader = s.layout !== "cta" || s.header === true;
   return `<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body>
-    <div class="slide ${theme} ${s.layout} ${spec.format === "story" ? "story" : ""} ${s.punch ? "has-punch" : ""} ${s.bg ? "has-photo" : ""}" style="--w:${w}px; --h:${h}px">
+    <div class="slide ${theme} ${s.layout} ${spec.format === "story" ? "story" : ""} ${s.punch ? "has-punch" : ""} ${s.bg ? "has-photo" : ""} ${s.stack === "top" ? "stack-top" : ""}" style="--w:${w}px; --h:${h}px">
       ${photo(s)}${showHeader ? header(s, i, n) : ""}${lay(s)}
     </div></body></html>`;
 }

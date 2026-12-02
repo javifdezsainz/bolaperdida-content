@@ -39,6 +39,8 @@ Any slide accepts a background photo:
 ```json
 "bg": "posts/<slug>/assets/cover.jpg", "bgPos": "60% 30%", "bgFade": "top"
 ```
-- `bgPos`: focal point (CSS background-position). `bgFade`: `top` (green gradient behind text at the top, default), `left`, or `none`.
+- `bgPos`: focal point (CSS background-position). `bgFade`: `top` (green gradient behind text at the top, default), `sky` (lighter, keeps the sky colour: best with golden-hour photos), `left`, or `none`.
+- `"stack": "top"` (item layout): card + punch right under a smaller title, so the bottom of the photo (the subject) stays visible.
+- Example: C1 slides 1 and 8 (`posts/2026-12-02-7-golfistas/`).
 - Use **vertical photos (4:5 or 9:16, ≥ 1080 px wide)** with clean sky/space where the text goes. The landing photos in `brand/photos/` are 16:9 at 1600×900: cropped to 4:5 the subject ends up behind the headline and the image is upscaled (soft). Their rights are also still TBD.
 - Photos come from ChatGPT (owner generates; Claude writes the prompt in the post's `brief.md`): no text, no logos, no recognisable real people.
