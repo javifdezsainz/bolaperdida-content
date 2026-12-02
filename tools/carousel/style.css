@@ -139,3 +139,9 @@ mark { display: inline-block; position: relative; background: var(--lime); color
 .stack-top .card .t { font-size: 42px; }
 .stack-top .punch { font-size: 52px; }
 .stack-top .top .burst { right: -56px; top: -56px; }
+
+/* cta with a photo: "stack": "top" + "header": true → small logo in the header, text block at the top, people visible below */
+.cta.stack-top .sign { margin-top: 36px; align-items: flex-start; text-align: left; }
+.cta.stack-top .sign .logo.big { display: none; }
+.cta.stack-top .sign .slogan { margin-top: 0; font-size: 76px; }
+.cta.stack-top .title { font-size: 104px; }

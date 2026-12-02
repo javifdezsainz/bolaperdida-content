@@ -6,12 +6,10 @@
       "layout": "cover",
       "title": "Organizar una partida: antes, **63 mensajes**",
       "kicker": "[[Ahora, 3 pasos]]",
-      "icons": [
-        "message-circle",
-        "flag",
-        "users",
-        "trophy"
-      ]
+      "bg": "posts/2026-12-02-organiza-tu-partida/assets/cover.jpg",
+      "bgPos": "50% 100%",
+      "bgFade": "sky",
+      "flag": false
     },
     {
       "layout": "app",
@@ -71,7 +69,13 @@
       "comment": {
         "user": "@toni",
         "text": "¿lo dejamos para la semana que viene? 😂"
-      }
+      },
+      "bg": "posts/2026-12-02-organiza-tu-partida/assets/final.jpg",
+      "bgPos": "50% 100%",
+      "bgFade": "sky",
+      "stack": "top",
+      "header": true,
+      "counter": false
     }
   ]
 }
