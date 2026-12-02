@@ -20,7 +20,7 @@ Timeline JSON:
 }
 - Photo shots are scaled to cover 1080x1920, then zoomed from z[0] to z[1] toward focus (x, y in 0..1).
 - "screen" shots: {"screen": {"crop_y": [y0, y1]}} full-bleed phone screenshot (iPhone proportion), vertical pan; add "band": true
-  for a dark band behind the captions.
+  for a dark band behind the captions; "spot" zooms toward one part of the screen and dims the rest (see spotlight()).
 - "card" shots show a 780-wide app screenshot on brand green, panned vertically from crop_y[0] to crop_y[1].
 - Optional per shot: "crop": [x0, y0, x1, y1] (0..1) uses only that part of the image (e.g. one photo of a collage);
   "cap_y": caption centre y for this shot (default 1440); "title": {"lines": ["INVICTO DESDE *2019*"], "y": 330, "size": 150,
@@ -92,6 +92,36 @@ def screen_frame(sh, p):
     y0, y1 = sh["screen"].get("crop_y", [0, 0])
     y = min(max(y0 + (y1 - y0) * ease(p), 0), max(im.height - vis, 0))
     return im.resize((W, H), Image.LANCZOS, box=(0, y, im.width, y + vis))
+
+
+def spotlight(f, sh, t):
+    """Point the viewer at one part of an app screen: zoom toward it, dim the rest, lime outline.
+    "spot": {"rect": [x0, y0, x1, y1] (px of the source screenshot), "from": abs s, "ramp": 0.4,
+             "zoom": 1.2 (capped so the rect fits the width), "dim": 0.6}. Hold shots static (no crop_y pan) when using it."""
+    sp = sh["spot"]
+    k = ease(min(max((t - sp.get("from", sh["start"])) / sp.get("ramp", 0.4), 0), 1))
+    if k <= 0:
+        return f
+    im = load(sh["src"])
+    sc = W / im.width
+    ycrop = sh["screen"].get("crop_y", [0, 0])[0]
+    x0, y0, x1, y1 = sp["rect"]
+    r = [x0 * sc, (y0 - ycrop) * sc, x1 * sc, (y1 - ycrop) * sc]
+    cx, cy = (r[0] + r[2]) / 2, (r[1] + r[3]) / 2
+    zmax = max(1.0, min(sp.get("zoom", 1.2), (W - 40) / (r[2] - r[0] + 20)))  # the rect always fits the width
+    z = 1 + (zmax - 1) * k
+    tx, ty = cx, cy  # zoom in place: scaling about a point inside the frame never exposes an edge
+    # new = (old - c) * z + t  →  old = new / z + (c - t / z)
+    f = f.transform((W, H), Image.AFFINE, (1 / z, 0, cx - tx / z, 0, 1 / z, cy - ty / z), Image.BICUBIC)
+    nr = [(r[0] - cx) * z + tx, (r[1] - cy) * z + ty, (r[2] - cx) * z + tx, (r[3] - cy) * z + ty]
+    pad, rad = 10, 34
+    nr = [nr[0] - pad, nr[1] - pad, nr[2] + pad, nr[3] + pad]
+    shade = Image.new("L", (W, H), int(255 * sp.get("dim", 0.6) * k))
+    ImageDraw.Draw(shade).rounded_rectangle(nr, rad, fill=0)
+    f.paste((0, 0, 0), (0, 0), shade)
+    if k > 0.5:
+        ImageDraw.Draw(f).rounded_rectangle(nr, rad, outline=LIME, width=8)
+    return f
 
 
 def card_frame(sh, p):
@@ -249,6 +279,8 @@ def main():
         sh = next(s for s in tl["shots"] if s["start"] <= t < s["end"]) if t < tl["shots"][-1]["end"] else tl["shots"][-1]
         p = (t - sh["start"]) / (sh["end"] - sh["start"])
         f = card_frame(sh, p) if "card" in sh else screen_frame(sh, p) if "screen" in sh else photo_frame(sh, min(p, 1))
+        if "spot" in sh and "screen" in sh:
+            f = spotlight(f, sh, t)
         if sh.get("label"):
             label(f, sh["label"])
         tts = sh.get("title") or []
