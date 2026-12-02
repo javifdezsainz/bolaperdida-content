@@ -1,0 +1,21 @@
+# Monday: report + weekly plan (procedure for the scheduled task)
+
+The Monday scheduled task follows this file. Edit this file to change what Monday does; the task itself only points here.
+
+1. Make sure `javifdezsainz/bolaperdida-content` (`/home/user/bolaperdida-content`) and `javifdezsainz/bolaperdida-media` (`/home/user/bolaperdida-media`) are present with push access (if missing: `add_repo`, then `git clone --depth 1`). `git pull` both. Read `CLAUDE.md`, `brand/guidelines.md`, `brand/captions.md`, `brand/carousels-stories.md`, `brand/calendar.md` (incl. "Weekly plan" and re-publication rules), `learnings.md`, `ideas/backlog.md`, `library/library.json` and `schedule/queue.json`.
+2. `python3 tools/instagram.py report --json > metrics/YYYY-MM-DD-instagram.json` (today). Also read `metrics/stories.jsonl` (last 7 days) and the previous snapshot in `metrics/`.
+3. Write `metrics/YYYY-MM-DD-informe.md` in Spanish: followers (and change), top 3 and worst posts of the week with views, reach, avg watch time, saves, shares and comments; stories (reach, navigation: exits/taps); what worked and why; 3 concrete recommendations.
+4. Time-slot test (`brand/calendar.md`): compare reach/views of reels posted at 13:30 vs 20:00 (and by day), using the real publication time in `schedule/queue.json`, noting content type. After 4 weeks of data or >100 followers, propose the final slots in the report and update `brand/calendar.md`.
+5. Update `learnings.md` only with new, data-backed lessons (dated). Add 3 new ideas to `ideas/backlog.md` (2 reels + 1 carousel or stories), status `idea`.
+6. **Weekly plan** `schedule/plans/YYYY-MM-DD.md` (today) from `schedule/plans/_template.md`, for the next 7 days per `brand/calendar.md`, **picking from the content library first** (`python3 tools/library.py list --status ready`, plus evergreen ♻️ stories not used in ~4 weeks):
+   - 3 new feed pieces (2 reels + 1 carousel) from `ready` library items, each assigned to a slot with a one-line reason; if not enough are ready, mark a **gap** and suggest which idea to produce. A piece with a note like "copy pending review" is flagged in the plan.
+   - Support stories for each feed piece, weekly stories (Fri «¿Juegas este finde?» + app; Sat/Sun question) and re-publications for the other days (rules in `brand/calendar.md`, chosen with data).
+   - Only what the library can't cover is produced new: render it as a draft with `tools/carousel/` (story format) in `posts/YYYY-MM-DD-plan-semana/` and register it in the library (`tools/library.py add`, status `ready`).
+   - Contact sheet of every story in the plan. Plan status: proposed. **Don't queue or schedule anything yet.**
+7. Commit ("Weekly report + plan YYYY-MM-DD") and push `main`.
+8. Refresh the dashboard (https://claude.ai/artifact/94MV7CGvSNiGa2eJHoujze) exactly as in `tools/dashboard.md`. Don't touch the page (`files/index.html`).
+9. End with a summary in Spanish (8–12 lines): key numbers, slot-test result, the plan day by day (library piece / story / re-publication / gap), how many ready pieces remain in the library after this week, the 3 new ideas, the dashboard link, and the closing question: «¿Apruebas el plan? Responde "plan aprobado" o dime qué cambiar». Remind the owner they can send the TikTok Studio screenshot.
+
+**If the owner replies in this session approving the plan** (or with changes they then approve): apply the changes; mark the plan approved (date); add everything approved to `schedule/queue.json` with `"status": "approved"`, its time and `"library": "<id>"` (captions from `python3 tools/library.py caption <id>`; stories have none); run `python3 tools/publish.py check <id>` for each; `python3 tools/library.py sync`; `python3 tools/publish.py page`; mark the ideas `scheduled` in `ideas/backlog.md`; commit and push `main`; create one one-shot scheduled task per distinct time (git pull both repos, `python3 tools/publish.py due --window 30`, refresh the dashboard with `tools/dashboard.md`, 1–3 line summary; push notification on); refresh the dashboard. Gaps without a ready piece are not scheduled.
+
+Never publish anything directly, never reply to comments, and never mark anything approved without the owner's explicit OK.

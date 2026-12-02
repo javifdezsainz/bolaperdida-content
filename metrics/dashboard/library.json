@@ -1,0 +1,90 @@
+{
+ "rows": [
+  {
+   "id": "reel-grupo-whatsapp",
+   "type": "Reel",
+   "title": "El grupo de WhatsApp",
+   "use": "humour",
+   "status": "Programada",
+   "evergreen": "Sí",
+   "next": "2026-12-03 20:00",
+   "notes": ""
+  },
+  {
+   "id": "reel-cuantos-has-hecho",
+   "type": "Reel",
+   "title": "¿Cuántos has hecho? «Un cuatro»",
+   "use": "humour",
+   "status": "Lista",
+   "evergreen": "Sí",
+   "next": "",
+   "notes": ""
+  },
+  {
+   "id": "reel-el-rey-de-su-grupo",
+   "type": "Reel",
+   "title": "El rey de su grupo",
+   "use": "league",
+   "status": "Lista",
+   "evergreen": "Sí",
+   "next": "",
+   "notes": "Texto del post en borrador: revisar antes de programar"
+  },
+  {
+   "id": "carousel-7-golfistas",
+   "type": "Carrusel",
+   "title": "Los 7 golfistas que te encuentras en cualquier partida",
+   "use": "humour",
+   "status": "Programada",
+   "evergreen": "Sí",
+   "next": "2026-12-02 20:00",
+   "notes": ""
+  },
+  {
+   "id": "story-nuevo-reel-grupo-whatsapp",
+   "type": "Story",
+   "title": "«63 mensajes… Nuevo reel en el perfil»",
+   "use": "apoyo",
+   "status": "Programada",
+   "evergreen": "",
+   "next": "2026-12-03 20:30",
+   "notes": ""
+  },
+  {
+   "id": "story-juegas-este-finde",
+   "type": "Story",
+   "title": "«¿Juegas este finde? ¿O aún lo cuadráis?»",
+   "use": "semanal",
+   "status": "Programada",
+   "evergreen": "Sí",
+   "next": "2026-12-04 14:00",
+   "notes": ""
+  },
+  {
+   "id": "story-propon-tu-partida",
+   "type": "Story",
+   "title": "«Propón tu partida en 30 segundos» (app, enlace en la bio)",
+   "use": "app",
+   "status": "Programada",
+   "evergreen": "Sí",
+   "next": "2026-12-04 14:01",
+   "notes": ""
+  },
+  {
+   "id": "story-cual-de-los-7",
+   "type": "Story",
+   "title": "«¿Cuál de los 7 golfistas eres tú? Respóndenos 1-7»",
+   "use": "pregunta",
+   "status": "Programada",
+   "evergreen": "",
+   "next": "2026-12-06 20:30",
+   "notes": ""
+  }
+ ],
+ "meta": [
+  {
+   "label": "Fuente",
+   "value": "library/library.json"
+  }
+ ]
+}

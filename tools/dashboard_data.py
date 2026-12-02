@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Build the data files for the Instagram dashboard (claude.ai artifact "Bola Perdida Instagram").
 
-  python3 tools/dashboard_data.py      # → metrics/dashboard/{posts,followers,calendar}.json
+  python3 tools/dashboard_data.py      # → metrics/dashboard/{posts,followers,calendar,library}.json
 
 posts.json      one row per published post, latest metrics (from tools/instagram.py report --json, live)
 followers.json  one row per snapshot in metrics/*-instagram.json (date, followers)
 calendar.json   one row per item in schedule/queue.json (status: published / scheduled / pending / failed)
+library.json    one row per produced piece in library/library.json (ready / scheduled / published)
 Each file is JSON {"rows": [...], "meta": [...]}. Upload them to the dashboard afterwards (see CLAUDE.md).
 """
 import datetime, glob, json, os, subprocess, sys
@@ -58,7 +59,16 @@ def main():
                     "status": STATUS.get(it["status"], it["status"]), "link": it.get("permalink") or ""})
     json.dump({"rows": cal, "meta": [{"label": "Fuente", "value": "schedule/queue.json"}]},
               open(os.path.join(OUT, "calendar.json"), "w"), ensure_ascii=False, indent=1)
-    print(f"posts {len(posts)} · followers {len(fol)} · calendar {len(cal)} → {OUT}")
+    lib = json.load(open(os.path.join(ROOT, "library", "library.json")))
+    LST = {"ready": "Lista", "scheduled": "Programada", "published": "Publicada", "archived": "Archivada"}
+    USE = {"support": "apoyo", "weekly": "semanal", "question": "pregunta", "recycle": "re-publicación", "app": "app"}
+    librows = [{"id": i["id"], "type": TYPES.get(i["type"], i["type"]), "title": i["title"],
+                "use": USE.get(i.get("use"), "") if i["type"] == "story" else i.get("pillar", ""),
+                "status": LST.get(i["status"], i["status"]), "evergreen": "Sí" if i.get("evergreen") else "",
+                "next": i.get("next", ""), "notes": i.get("notes", "")} for i in lib]
+    json.dump({"rows": librows, "meta": [{"label": "Fuente", "value": "library/library.json"}]},
+              open(os.path.join(OUT, "library.json"), "w"), ensure_ascii=False, indent=1)
+    print(f"library {len(librows)} · posts {len(posts)} · followers {len(fol)} · calendar {len(cal)} → {OUT}")
 
 
 if __name__ == "__main__":

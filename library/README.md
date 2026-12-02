@@ -1,0 +1,28 @@
+# Biblioteca de contenido
+
+Todo lo **producido**: lo que está listo para el plan del lunes, lo programado y lo publicado. Las ideas sin producir están en [`ideas/backlog.md`](../ideas/backlog.md). Se actualiza sola (`tools/library.py`).
+
+🟢 Lista (esperando plan) · ⏳ Programada · ✅ Publicada · ♻️ Reutilizable
+
+## Reels · 2 listos
+
+| Tipo | Pieza | Uso / pilar | Estado | Fecha | Enlace | Carpeta | Notas |
+|---|---|---|---|---|---|---|---|
+| 🎬 Reel | ¿Cuántos has hecho? «Un cuatro» ♻️ | humour | 🟢 Lista |  |  | [reels/2026-12-02-cuantos-has-hecho](../reels/2026-12-02-cuantos-has-hecho) |  |
+| 🎬 Reel | El rey de su grupo ♻️ | league | 🟢 Lista |  |  | [reels/2026-12-02-el-rey-de-su-grupo](../reels/2026-12-02-el-rey-de-su-grupo) | Texto del post en borrador: revisar antes de programar |
+| 🎬 Reel | El grupo de WhatsApp ♻️ | humour | ⏳ Programada | 2026-12-03 20:00 |  | [reels/2026-12-01-el-grupo-de-whatsapp](../reels/2026-12-01-el-grupo-de-whatsapp) |  |
+
+## Carruseles · 0 listos
+
+| Tipo | Pieza | Uso / pilar | Estado | Fecha | Enlace | Carpeta | Notas |
+|---|---|---|---|---|---|---|---|
+| 📸 Carrusel | Los 7 golfistas que te encuentras en cualquier partida ♻️ | humour | ⏳ Programada | 2026-12-02 20:00 |  | [posts/2026-12-02-7-golfistas](../posts/2026-12-02-7-golfistas) |  |
+
+## Stories · 0 listos
+
+| Tipo | Pieza | Uso / pilar | Estado | Fecha | Enlace | Carpeta | Notas |
+|---|---|---|---|---|---|---|---|
+| 📱 Story | «¿Cuál de los 7 golfistas eres tú? Respóndenos 1-7»  | pregunta | ⏳ Programada | 2026-12-06 20:30 |  | [posts/2026-12-03-stories-semana](../posts/2026-12-03-stories-semana) |  |
+| 📱 Story | «¿Juegas este finde? ¿O aún lo cuadráis?» ♻️ | semanal | ⏳ Programada | 2026-12-04 14:00 |  | [posts/2026-12-03-stories-semana](../posts/2026-12-03-stories-semana) |  |
+| 📱 Story | «63 mensajes… Nuevo reel en el perfil»  | apoyo | ⏳ Programada | 2026-12-03 20:30 |  | [posts/2026-12-03-stories-semana](../posts/2026-12-03-stories-semana) |  |
+| 📱 Story | «Propón tu partida en 30 segundos» (app, enlace en la bio) ♻️ | app | ⏳ Programada | 2026-12-04 14:01 |  | [posts/2026-12-03-stories-semana](../posts/2026-12-03-stories-semana) |  |

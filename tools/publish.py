@@ -16,6 +16,7 @@ Item fields:
   files     list of repo paths (reel: 1 video; carousel: 2–10 images; story: 1 image or video)
   caption   text (reel / carousel; stories have no caption)
   cover_ms  (reel, optional) frame used as cover, in ms
+  library   id of the piece in library/library.json (keeps the library's status in step)
   status    "draft" | "approved" | "published" | "failed"
   (filled by the tool: media_id, permalink, published_at, error)
 
@@ -203,7 +204,13 @@ def publish(item, dry=False):
 
 
 def commit_queue(msg):
-    sh("git", "add", "schedule/queue.json", "schedule/README.md", cwd=ROOT)
+    try:  # keep the content library in step with the queue
+        sys.path.insert(0, os.path.join(ROOT, "tools"))
+        import library
+        library.save(library.sync(library.load()))
+    except Exception as e:
+        print(f"(library sync skipped: {e})")
+    sh("git", "add", "schedule/queue.json", "schedule/README.md", "library", cwd=ROOT)
     if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT).returncode:
         sh("git", "commit", "-q", "-m", msg, cwd=ROOT)
         sh("git", "-c", "push.negotiate=true", "push", "-q", "origin", "main", cwd=ROOT)

@@ -1,0 +1,136 @@
+[
+ {
+  "id": "reel-grupo-whatsapp",
+  "type": "reel",
+  "title": "El grupo de WhatsApp",
+  "pillar": "humour",
+  "status": "scheduled",
+  "folder": "reels/2026-12-01-el-grupo-de-whatsapp",
+  "files": [
+   "reels/2026-12-01-el-grupo-de-whatsapp/output/el-grupo-de-whatsapp-final.mov"
+  ],
+  "post": "reels/2026-12-01-el-grupo-de-whatsapp/post.md",
+  "evergreen": true,
+  "queue": [
+   "2026-12-03-reel-grupo-whatsapp"
+  ],
+  "next": "2026-12-03 20:00"
+ },
+ {
+  "id": "reel-cuantos-has-hecho",
+  "type": "reel",
+  "title": "¿Cuántos has hecho? «Un cuatro»",
+  "pillar": "humour",
+  "status": "ready",
+  "folder": "reels/2026-12-02-cuantos-has-hecho",
+  "files": [
+   "reels/2026-12-02-cuantos-has-hecho/output/cuantos-has-hecho-final.mov"
+  ],
+  "post": "reels/2026-12-02-cuantos-has-hecho/post.md",
+  "evergreen": true
+ },
+ {
+  "id": "reel-el-rey-de-su-grupo",
+  "type": "reel",
+  "title": "El rey de su grupo",
+  "pillar": "league",
+  "status": "ready",
+  "folder": "reels/2026-12-02-el-rey-de-su-grupo",
+  "files": [
+   "reels/2026-12-02-el-rey-de-su-grupo/output/el-rey-de-su-grupo-final.mov"
+  ],
+  "post": "reels/2026-12-02-el-rey-de-su-grupo/post.md",
+  "evergreen": true,
+  "notes": "Texto del post en borrador: revisar antes de programar"
+ },
+ {
+  "id": "carousel-7-golfistas",
+  "type": "carousel",
+  "title": "Los 7 golfistas que te encuentras en cualquier partida",
+  "pillar": "humour",
+  "status": "scheduled",
+  "folder": "posts/2026-12-02-7-golfistas",
+  "files": [
+   "posts/2026-12-02-7-golfistas/output/01.png",
+   "posts/2026-12-02-7-golfistas/output/02.png",
+   "posts/2026-12-02-7-golfistas/output/03.png",
+   "posts/2026-12-02-7-golfistas/output/04.png",
+   "posts/2026-12-02-7-golfistas/output/05.png",
+   "posts/2026-12-02-7-golfistas/output/06.png",
+   "posts/2026-12-02-7-golfistas/output/07.png",
+   "posts/2026-12-02-7-golfistas/output/08.png",
+   "posts/2026-12-02-7-golfistas/output/09.png",
+   "posts/2026-12-02-7-golfistas/output/10.png"
+  ],
+  "post": "posts/2026-12-02-7-golfistas/brief.md",
+  "evergreen": true,
+  "queue": [
+   "2026-12-02-c1-7-golfistas"
+  ],
+  "next": "2026-12-02 20:00"
+ },
+ {
+  "id": "story-nuevo-reel-grupo-whatsapp",
+  "type": "story",
+  "title": "«63 mensajes… Nuevo reel en el perfil»",
+  "use": "support",
+  "for": "reel-grupo-whatsapp",
+  "status": "scheduled",
+  "folder": "posts/2026-12-03-stories-semana",
+  "files": [
+   "posts/2026-12-03-stories-semana/output/01.png"
+  ],
+  "queue": [
+   "2026-12-03-story-nuevo-reel"
+  ],
+  "next": "2026-12-03 20:30"
+ },
+ {
+  "id": "story-juegas-este-finde",
+  "type": "story",
+  "title": "«¿Juegas este finde? ¿O aún lo cuadráis?»",
+  "use": "weekly",
+  "status": "scheduled",
+  "folder": "posts/2026-12-03-stories-semana",
+  "files": [
+   "posts/2026-12-03-stories-semana/output/02.png"
+  ],
+  "evergreen": true,
+  "queue": [
+   "2026-12-04-story-finde-1"
+  ],
+  "next": "2026-12-04 14:00"
+ },
+ {
+  "id": "story-propon-tu-partida",
+  "type": "story",
+  "title": "«Propón tu partida en 30 segundos» (app, enlace en la bio)",
+  "use": "app",
+  "status": "scheduled",
+  "folder": "posts/2026-12-03-stories-semana",
+  "files": [
+   "posts/2026-12-03-stories-semana/output/03.png"
+  ],
+  "evergreen": true,
+  "queue": [
+   "2026-12-04-story-finde-2"
+  ],
+  "next": "2026-12-04 14:01"
+ },
+ {
+  "id": "story-cual-de-los-7",
+  "type": "story",
+  "title": "«¿Cuál de los 7 golfistas eres tú? Respóndenos 1-7»",
+  "use": "question",
+  "for": "carousel-7-golfistas",
+  "status": "scheduled",
+  "folder": "posts/2026-12-03-stories-semana",
+  "files": [
+   "posts/2026-12-03-stories-semana/output/04.png"
+  ],
+  "queue": [
+   "2026-12-06-story-cual-eres"
+  ],
+  "next": "2026-12-06 20:30"
+ }
+]

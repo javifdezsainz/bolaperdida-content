@@ -16,7 +16,8 @@
    "posts/2026-12-02-7-golfistas/output/10.png"
   ],
   "caption": "⛳ LOS 7 GOLFISTAS QUE TE ENCUENTRAS EN CUALQUIER PARTIDA\n\nTodos tenemos uno en el grupo. Algunos, los siete. 😅\n\n¿El contable creativo? ¿El buscador profesional? ¿El de «esta me la das»?\n\nEn Bola Perdida juegas con golfistas de toda España, compites con tu hándicap… y la tarjeta la apunta también tu marcador. 😏\n\n👇 Etiqueta a tu amigo y dinos qué tipo es.\n\nCada partida, un torneo. Crea tu cuenta GRATIS: enlace en la bio.\n\n#BolaPerdida #GolfAmateur #GolfEspaña #HumorGolf",
-  "status": "approved"
+  "status": "approved",
+  "library": "carousel-7-golfistas"
  },
  {
   "id": "2026-12-03-reel-grupo-whatsapp",
@@ -27,7 +28,8 @@
   ],
   "caption": "Todos tenemos un grupo como Los Severianos ⛳🍺\n\n¿Cuántos mensajes llevas para cuadrar la partida del sábado? 📱\n\nCon Bola Perdida propones la partida una vez y se apuntan los que de verdad van a ir. Sin encuestas, sin audios de cuatro minutos.\n\nCrea tu cuenta gratis 👉 bolaperdida.es (link en la bio)\nCada partida, un torneo.\n\n¿Cómo se llama tu grupo de golf? Te leemos 👇\nY etiqueta a ese amigo que siempre tiene una comunión 😅\n\n#golf #golfamateur #golfespaña #humorgolf #bolaperdida",
   "cover_ms": 300,
-  "status": "approved"
+  "status": "approved",
+  "library": "reel-grupo-whatsapp"
  },
  {
   "id": "2026-12-03-story-nuevo-reel",
@@ -36,7 +38,8 @@
   "files": [
    "posts/2026-12-03-stories-semana/output/01.png"
   ],
-  "status": "approved"
+  "status": "approved",
+  "library": "story-nuevo-reel-grupo-whatsapp"
  },
  {
   "id": "2026-12-04-story-finde-1",
@@ -45,7 +48,8 @@
   "files": [
    "posts/2026-12-03-stories-semana/output/02.png"
   ],
-  "status": "approved"
+  "status": "approved",
+  "library": "story-juegas-este-finde"
  },
  {
   "id": "2026-12-04-story-finde-2",
@@ -54,7 +58,8 @@
   "files": [
    "posts/2026-12-03-stories-semana/output/03.png"
   ],
-  "status": "approved"
+  "status": "approved",
+  "library": "story-propon-tu-partida"
  },
  {
   "id": "2026-12-06-story-cual-eres",
@@ -63,6 +68,7 @@
   "files": [
    "posts/2026-12-03-stories-semana/output/04.png"
   ],
-  "status": "approved"
+  "status": "approved",
+  "library": "story-cual-de-los-7"
  }
 ]
