@@ -1,47 +1,36 @@
-# Post: TITLE
+# Post: ¿Cuántos has hecho?
 
-Ready-to-paste copy for publishing. **Source of truth for the published text**: the brief holds drafts, this file holds what goes out (and, after posting, what actually went out).
-
-- Status: draft | approved | posted
-- Video: `output/<file>.mp4`
-- Planned date:
-- Posted: (date, time, link to the post)
+- Status: **ready** (owner approved final, 2026-12-02); slot TBD at Monday planning
+- Video: `output/cuantos-has-hecho-final.mov` (owner music, re-ducked by Claude; original CapCut export kept as `-capcut-original.mov`)
+- Planned date: TBD
+- Posted:
 
 ## Instagram Reels
 ### Caption
 ```
-(caption, ready to paste; Instagram limit 2,200 characters)
-```
+«¿Cuántos has hecho?» «Un cuatro.» 🤥⛳
 
-### Hashtags
-```
-(5–10 hashtags; at the end of the caption or in the first comment)
-```
+…sin contar el del búnker, claro. Ese era un swing de práctica. 😅
 
-### First comment (optional)
-```
+En Bola Perdida tu tarjeta la apunta también tu marcador. Si no coincide, sale en rojo. Compites con tu hándicap, de verdad. Gratis.
+
+Crea tu cuenta 👉 bolaperdida.es (enlace en la bio)
+Cada partida, un torneo.
+
+👇 Etiqueta a ese amigo que siempre «se olvida» de un golpe.
+
+#golf #golfamateur #golfespaña #humorgolf #bolaperdida #handicap #stableford
 ```
 
 ### Cover
-- Frame / time:
-- Cover text (if any):
+- Frame: ~2.0 s («UN 4» + him showing four fingers, Ana sceptical) → `cover_ms: 2000`
 
 ### Link
-- Bio / stories: `bolaperdida.es/?utm_source=instagram&utm_medium=reel&utm_campaign=<slug>`
+- Bio / stories: `bolaperdida.es/?utm_source=instagram&utm_medium=reel&utm_campaign=cuantos-has-hecho`
 
-## TikTok (if published)
-```
-(short description + 3–5 hashtags)
-```
+## TikTok / Shorts variant
+«¿Cuántos has hecho? —Un cuatro. 🤥 (sin contar el del búnker) Etiqueta a ese amigo que siempre se olvida de un golpe ⛳ #golf #golfamateur #humorgolf»
 
-## YouTube Shorts (if published)
-- Title (≤ 100 characters):
-- Description:
-
-## After posting
-- Changes made at publish time (paste the final text if it differs):
-- Metrics (fill in at 48 h and at 7 days):
-
-| Date | Views | Avg. watch time | % watched in full | Likes | Comments | Saves | Shares | Sign-ups (UTM) |
-|---|---|---|---|---|---|---|---|---|
-| | | | | | | | | |
+## Published / metrics
+- 48 h:
+- 7 days:
