@@ -15,3 +15,9 @@
 - Dialogue: Ana «¿Cuántos has hecho?» · Gaspar «Un cuatro.» · Ana «Un cuatro… ¿sin contar el del búnker?» · Gaspar «Era un swing de práctica.» · narrator from «Pero en Bola Perdida…» unchanged.
 - Each line generated separately (`assets/vo-takes/v2/`), each normalised to −16 LUFS, Gaspar +5.5–6 dB and Ana's first line +3.5 dB to match (speech medians now −20.6 to −24.6 dB), stitched with 0.15–0.35 s gaps → `assets/voiceover.mp3` + merged `.words.json`.
 - Pauses 0.25 s before «Crea tu cuenta», 0.3 s before «¡y haz…» (clean fades). Video 23.1 s, −15.7 LUFS. Shots retimed to the new VO.
+
+### Owner feedback on v2
+- 2026-12-02: «búnker se pronuncia bánker».
+
+## v3 (2026-12-02)
+- Ana's line regenerated with «bánker» in the TTS text; caption word kept as «BÚNKER». Same timing (offsets unchanged), rest identical to v2. Pronunciation note added to `brand/voice.md`.

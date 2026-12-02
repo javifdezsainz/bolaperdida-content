@@ -11,7 +11,7 @@
 - Script tips: no colon after a name that must flow («Grupo Los Severianos», not «Grupo: Los Severianos», which left an odd pause); «¡…!» on the punchlines and CTA; one tag per beat. Extra silence for a beat (e.g. before the closing line) goes in at edit time via `vo_pauses` in the timeline.
 - Alternative: `eleven_v3` (tested in another session on 2026-12-01, sample `tools/samples/voice-test-martin-osborne-v3-tags.mp3`; stability 0.0 "Creative"). Use with `--model eleven_v3 --stability 0.0`. v4 is the default since the owner approved it on reel 1.
 - Speed / pacing notes: TODO
-- Pronunciation notes: write the web as «bolaperdida punto es» in the voiceover text.
+- Pronunciation notes: write the web as «bolaperdida punto es» in the voiceover text. Write **«bánker»** for «búnker» (golfers say «bánker»; owner, reel 3); restore «búnker» in the `.words.json` so captions keep the normal spelling.
 - Generate with: `python3 tools/tts.py "texto" reels/<slug>/assets/voiceover` → `.mp3` + `.words.json` (word timestamps for captions).
 
 ## Audio tags (always use them)
