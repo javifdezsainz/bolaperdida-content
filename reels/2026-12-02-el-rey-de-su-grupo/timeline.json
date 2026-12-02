@@ -1,5 +1,5 @@
 {
- "out": "reels/2026-12-02-el-rey-de-su-grupo/output/el-rey-de-su-grupo-v2.mp4",
+ "out": "reels/2026-12-02-el-rey-de-su-grupo/output/el-rey-de-su-grupo-v3.mp4",
  "voiceover": "reels/2026-12-02-el-rey-de-su-grupo/assets/voiceover.mp3",
  "words": "reels/2026-12-02-el-rey-de-su-grupo/assets/voiceover.words.json",
  "duration": 25.8,
@@ -176,13 +176,13 @@
    ]
   },
   {
-   "src": "brand/app-screens/guia/tarjeta.webp",
+   "src": "brand/app-screens/guia/resultado.webp",
    "start": 16.1,
    "end": 17.6,
    "screen": {
     "crop_y": [
-     60,
-     160
+     0,
+     120
     ]
    },
    "band": true

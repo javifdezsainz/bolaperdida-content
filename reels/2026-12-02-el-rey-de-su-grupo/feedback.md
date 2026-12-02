@@ -16,3 +16,11 @@
 ## v2 (2026-12-02)
 - `tools/build_reel.py`: each `vo_pauses` point now snaps to the quietest 20 ms within ±0.2 s and gets 10 ms fades either side (applies to all future reels). Here: 22.04 → 21.98 s.
 - Check: no hard onsets/offsets anywhere; the speech envelope matches the raw take frame by frame (0 frames off by > 6 dB); −16.0 LUFS. Picture unchanged.
+
+### Owner feedback on v2
+- 2026-12-02: «me gusta», but we're wasting a social feature: screens with players should show **profile photos**, not only initials (e.g. the ranking).
+
+## v3 (2026-12-02)
+- Re-shot all app screenshots from the real app (golf-league demo build) with photos for javi, ana, luis, pepe (AI faces from this reel: the protagonist is «javi (tú)», his new partners are ana, luis and pepe). Procedure: `tools/app-screens.md`. All `brand/app-screens/` updated.
+- Reel: «Compite con tu hándicap» now plays on the round result (Jugadores 4/4 with photos, points and «1.º · 100 de liga») instead of the scorecard (which has no faces). Liga and En racha podiums now show faces.
+- Audio identical to v2.
