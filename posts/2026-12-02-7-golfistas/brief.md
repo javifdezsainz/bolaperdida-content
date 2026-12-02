@@ -38,3 +38,12 @@ Los 7 golfistas que te encuentras en cualquier partida 😅 ¿Cuál es tu amigo?
 - v1 (2026-12-02): 10 slides 1080×1350 en `output/01.png … 10.png` (+ `contact-sheet.jpg` solo para revisar). Fondos gráficos verde/lima, sin fotos. Slide 9 con la captura real `brand/app-screens/guia/tarjeta.webp` (datos demo).
 - Fuente: `slides.json` → `node tools/carousel/render.js posts/2026-12-02-7-golfistas/slides.json`.
 - Texto: el aprobado; solo se ha partido en tarjeta + remate (caja lima) para dar ritmo, sin cambiar palabras.
+
+## Fotos (opcional, v2): prompts para ChatGPT
+Guardar como `assets/cover.jpg` y `assets/solo.jpg`; luego añadir `"bg"` a las slides 1 y 8 en `slides.json` (ver `tools/carousel/README.md`).
+
+**Portada (slide 1)**, vertical 4:5 (1080×1350 o mayor):
+> Fotografía realista y cinematográfica, formato vertical 4:5. Un golfista amateur de unos 45 años, polo verde oscuro y gorra blanca, en un tee de un campo de golf en España a la hora dorada, en plena pose exagerada de swing de práctica, con cara de concentración total. El golfista ocupa solo el TERCIO INFERIOR derecho de la imagen; los dos tercios superiores son cielo limpio y suave, sin nubes marcadas, para poner texto encima. Profundidad de campo corta, luz cálida lateral. Sin texto, sin logotipos, sin marcas, sin personas reconocibles.
+
+**El que juega siempre solo (slide 8)**, vertical 4:5:
+> Fotografía realista, formato vertical 4:5. Un golfista amateur solo, visto de espaldas y pequeño en el encuadre, caminando con su bolsa por una calle de golf completamente vacía al atardecer en España, sombra alargada. Mitad superior de la imagen: cielo limpio, sin elementos. Ambiente algo melancólico pero bonito. Sin texto, sin logotipos, sin marcas, sin personas reconocibles.

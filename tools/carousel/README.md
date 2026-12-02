@@ -35,4 +35,10 @@ Text mini-markup (all text fields): `[[texto]]` skewed lime box · `**texto**` l
 Every slide: logo + «BOLA PERDIDA / LIGA DE GOLF AMATEUR» top-left and `NN/NN` counter top-right (`"counter": false` to hide). The `cta` layout shows the big logo block instead of the header.
 
 ## Photos (hybrid method)
-Not wired yet: when a slide needs a ChatGPT photo, add a `bg` image field + a dark gradient overlay for text legibility in `style.css` (planned).
+Any slide accepts a background photo:
+```json
+"bg": "posts/<slug>/assets/cover.jpg", "bgPos": "60% 30%", "bgFade": "top"
+```
+- `bgPos`: focal point (CSS background-position). `bgFade`: `top` (green gradient behind text at the top, default), `left`, or `none`.
+- Use **vertical photos (4:5 or 9:16, ≥ 1080 px wide)** with clean sky/space where the text goes. The landing photos in `brand/photos/` are 16:9 at 1600×900: cropped to 4:5 the subject ends up behind the headline and the image is upscaled (soft). Their rights are also still TBD.
+- Photos come from ChatGPT (owner generates; Claude writes the prompt in the post's `brief.md`): no text, no logos, no recognisable real people.

@@ -121,3 +121,13 @@ mark { display: inline-block; position: relative; background: var(--lime); color
 .sign .slogan { font-size: 92px; margin-top: 40px; }
 .sign .url { font: 700 44px/1 "Inter"; color: var(--lime); margin-top: 22px; letter-spacing: .01em; }
 .light .sign .url { color: var(--green); }
+
+/* ---------- background photo (slide field "bg") ---------- */
+.photo { position: absolute; inset: 0; background-size: cover; background-repeat: no-repeat; z-index: 0; }
+.fade { position: absolute; inset: 0; z-index: 0; }
+.fade-top  { background: linear-gradient(180deg, rgba(7,20,15,.92) 0%, rgba(11,61,46,.82) 30%, rgba(11,61,46,.35) 55%, rgba(11,61,46,0) 70%, rgba(7,20,15,.55) 100%); }
+.fade-left { background: linear-gradient(90deg, rgba(7,20,15,.92) 0%, rgba(11,61,46,.75) 45%, rgba(11,61,46,0) 75%), linear-gradient(0deg, rgba(7,20,15,.6), transparent 30%); }
+.light .fade-top { background: linear-gradient(180deg, rgba(242,246,243,.95) 0%, rgba(242,246,243,.85) 35%, rgba(242,246,243,0) 65%); }
+.has-photo .hill { display: none; }
+.has-photo .h { text-shadow: 0 4px 24px rgba(7,20,15,.45); }
+.has-photo mark { text-shadow: none; }
