@@ -103,3 +103,6 @@ Cada partida, un torneo.
 - «Como si fuera el Rey León»: solo una referencia hablada; la imagen es un golfista con un móvil a contraluz, sin leones, personajes ni música de la película.
 - Precisión de producto (verificado en `golf-league`, decisiones OFF-1…3): la tarjeta hay que **abrirla con conexión antes de salir** (pasa al empezar la partida); sin cobertura se apunta y los puntos se ven al momento; se envía sola al recuperar la señal con la app abierta (en iPhone, al volver a abrirla). «Completar la tarjeta» sí requiere conexión: el guion no lo menciona.
 - Personajes IA sin parecido a personas reales; sin campos ni marcas identificables.
+
+## Production notes
+- 2026-12-02 · `01-sin-barras.jpg` received (941×1672). **Protagonist reference**: ~30, short dark beard, tortoiseshell glasses, white cap, light-blue polo, grey trousers, white glove (on the right hand, holding the ball). Perfect «no signal» face, phone seen from the side. Top ~40 % is overcast sky → «HOYO 12 · 0 BARRAS» there (y ≈ 300–560 px). Logo check (zoomed): putter head has only blurred pseudo-engraving, the flag a faint blurred mark: nothing readable. Face at y ≈ 35–55 %: caption at ~75 % sits on the polo.
