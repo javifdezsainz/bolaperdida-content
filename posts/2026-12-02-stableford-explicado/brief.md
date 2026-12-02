@@ -3,7 +3,7 @@
 - Tipo: carousel (feed) · 1080×1350 · 8 slides
 - Pilar: golf know-how con humor (4) + cómo funciona la app (2)
 - Objetivo: **guardados y compartidos** (guía útil + «mándaselo al que dice que con hándicap no vale»)
-- Estado: **v2 (2026-12-02), con foto de portada, en revisión del owner.**
+- Estado: **aprobado por el owner (v2, 2026-12-02), ready para el plan del lunes.** Copy de publicación en `post.md`.
 
 ## Datos comprobados en la app (`javifdezsainz/golf-league`)
 - Puntos Stableford = máx(0, 2 + par + golpes recibidos − golpes): doble bogey neto o peor 0 · bogey neto 1 · par neto 2 · birdie neto 3 · eagle neto 4 (`packages/scoring-engine/src/engine.ts`).
