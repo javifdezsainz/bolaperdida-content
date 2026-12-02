@@ -1,0 +1,68 @@
+[
+ {
+  "id": "2026-12-02-c1-7-golfistas",
+  "when": "2026-12-02 20:30",
+  "type": "carousel",
+  "files": [
+   "posts/2026-12-02-7-golfistas/output/01.png",
+   "posts/2026-12-02-7-golfistas/output/02.png",
+   "posts/2026-12-02-7-golfistas/output/03.png",
+   "posts/2026-12-02-7-golfistas/output/04.png",
+   "posts/2026-12-02-7-golfistas/output/05.png",
+   "posts/2026-12-02-7-golfistas/output/06.png",
+   "posts/2026-12-02-7-golfistas/output/07.png",
+   "posts/2026-12-02-7-golfistas/output/08.png",
+   "posts/2026-12-02-7-golfistas/output/09.png",
+   "posts/2026-12-02-7-golfistas/output/10.png"
+  ],
+  "caption": "⛳ LOS 7 GOLFISTAS QUE TE ENCUENTRAS EN CUALQUIER PARTIDA\n\nTodos tenemos uno en el grupo. Algunos, los siete. 😅\n\n¿El contable creativo? ¿El buscador profesional? ¿El de «esta me la das»?\n\nEn Bola Perdida juegas con golfistas de toda España, compites con tu hándicap… y la tarjeta la apunta también tu marcador. 😏\n\n👇 Etiqueta a tu amigo y dinos qué tipo es.\n\nCada partida, un torneo. Crea tu cuenta GRATIS: enlace en la bio.\n\n#BolaPerdida #GolfAmateur #GolfEspaña #HumorGolf",
+  "status": "approved"
+ },
+ {
+  "id": "2026-12-03-reel-grupo-whatsapp",
+  "when": "2026-12-03 21:00",
+  "type": "reel",
+  "files": [
+   "reels/2026-12-01-el-grupo-de-whatsapp/output/el-grupo-de-whatsapp-final.mov"
+  ],
+  "caption": "Todos tenemos un grupo como Los Severianos ⛳🍺\n\n¿Cuántos mensajes llevas para cuadrar la partida del sábado? 📱\n\nCon Bola Perdida propones la partida una vez y se apuntan los que de verdad van a ir. Sin encuestas, sin audios de cuatro minutos.\n\nCrea tu cuenta gratis 👉 bolaperdida.es (link en la bio)\nCada partida, un torneo.\n\n¿Cómo se llama tu grupo de golf? Te leemos 👇\nY etiqueta a ese amigo que siempre tiene una comunión 😅\n\n#golf #golfamateur #golfespaña #humorgolf #bolaperdida",
+  "cover_ms": 300,
+  "status": "approved"
+ },
+ {
+  "id": "2026-12-03-story-nuevo-reel",
+  "when": "2026-12-03 21:30",
+  "type": "story",
+  "files": [
+   "posts/2026-12-03-stories-semana/output/01.png"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "2026-12-04-story-finde-1",
+  "when": "2026-12-04 14:00",
+  "type": "story",
+  "files": [
+   "posts/2026-12-03-stories-semana/output/02.png"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "2026-12-04-story-finde-2",
+  "when": "2026-12-04 14:01",
+  "type": "story",
+  "files": [
+   "posts/2026-12-03-stories-semana/output/03.png"
+  ],
+  "status": "draft"
+ },
+ {
+  "id": "2026-12-06-story-cual-eres",
+  "when": "2026-12-06 20:30",
+  "type": "story",
+  "files": [
+   "posts/2026-12-03-stories-semana/output/04.png"
+  ],
+  "status": "draft"
+ }
+]

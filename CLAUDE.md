@@ -22,7 +22,7 @@ This repo is the shared memory for producing short-form vertical video (Instagra
 
 ## Workflow rules
 - One reel (or batch) per conversation. Always save work here and push before finishing; the container is ephemeral.
-- Never publish anything. The owner reviews and posts (until a publishing integration is explicitly approved).
+- **Publishing is automatic, but only what the owner approved.** Approved pieces go into `schedule/queue.json` with `"status": "approved"` and a time from `brand/calendar.md`; `tools/publish.py` publishes them (reels, carousels, stories; final media is copied to the PUBLIC repo `javifdezsainz/bolaperdida-media`). When the owner approves a piece: add it to the queue, run `python3 tools/publish.py check <id>` (validates without publishing) and create a one-shot scheduled task at its time that runs `python3 tools/publish.py due --window 30`. Never set an item to approved without the owner's explicit OK. Stickers (link, poll) and trending music are not possible via API: stories say «Enlace en la bio»; music is mixed into the MP4.
 - Before production, confirm the brief (hook + script) with the owner unless told to run autonomously.
 - Update `ideas/backlog.md` status as work moves.
 - Every reel ships with its `post.md`. When the owner posts, record the date, link and any text changes there, then the metrics at 48 h and 7 days.
@@ -35,7 +35,7 @@ This repo is the shared memory for producing short-form vertical video (Instagra
 - Safe zones: keep text out of the top ~250 px and bottom ~400 px (platform UI).
 - Captions burned in, large, high contrast; hook visible within the first 1–2 s.
 - Voiceover: ElevenLabs (voice settings in `brand/voice.md`).
-- Instagram metrics/comments: `python3 tools/instagram.py report` / `comments` (system user token, never expires, injected by the environment proxy for graph.facebook.com). Save snapshots in `metrics/`. Publishing via API is NOT approved yet.
+- Instagram metrics/comments: `python3 tools/instagram.py report` / `comments` (system user token, never expires, injected by the environment proxy for graph.facebook.com). Save snapshots in `metrics/`. Publishing: see Workflow rules (`tools/publish.py`, `schedule/queue.json`).
 - Tools in container: ffmpeg, ImageMagick, Python, Node.
 
 ## Assets

@@ -1,0 +1,45 @@
+{
+  "format": "story",
+  "theme": "dark",
+  "slides": [
+    {
+      "layout": "cover",
+      "title": "63 mensajes para cuadrar **la partida del sábado**",
+      "kicker": "[[Nuevo reel en el perfil]]",
+      "swipe": false,
+      "flag": false,
+      "counter": false,
+      "bg": "posts/2026-12-03-stories-semana/assets/grupo.jpg",
+      "bgPos": "50% 40%",
+      "bgFade": "sky"
+    },
+    {
+      "layout": "cover",
+      "title": "¿Juegas **este finde?**",
+      "kicker": "[[¿O aún lo cuadráis?]]",
+      "swipe": false,
+      "counter": false,
+      "bg": "posts/2026-12-03-stories-semana/assets/final.jpg",
+      "bgPos": "50% 40%",
+      "bgFade": "sky"
+    },
+    {
+      "layout": "app",
+      "title": "Propón tu partida [[en 30 segundos]]",
+      "text": ["Elige campo, día y modalidad.", "Se apuntan golfistas de tu nivel.", "**Gratis.** Enlace en la bio 👆"],
+      "sticker": "GRATIS",
+      "screen": "brand/app-screens/landing/partidas.webp",
+      "counter": false
+    },
+    {
+      "layout": "cover",
+      "title": "¿Cuál de los **7 golfistas** eres tú?",
+      "kicker": "[[Respóndenos: 1-7]]",
+      "swipe": false,
+      "counter": false,
+      "bg": "posts/2026-12-02-7-golfistas/assets/cover.jpg",
+      "bgPos": "50% 50%",
+      "bgFade": "sky"
+    }
+  ]
+}
