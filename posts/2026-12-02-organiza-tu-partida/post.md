@@ -2,7 +2,7 @@
 
 Ready-to-paste copy for publishing. **Source of truth for the published text**.
 
-- Status: draft (v1, en revisión)
+- Status: approved (owner, 2026-12-02, v3) · **ready** for Monday's plan
 - Slides: `output/01.png … 07.png` in order (not `contact-sheet.jpg`)
 - Planned date: (assigned in the weekly plan; mejor después del reel «El grupo de WhatsApp»)
 - Posted:

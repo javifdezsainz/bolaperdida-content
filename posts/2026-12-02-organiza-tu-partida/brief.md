@@ -3,7 +3,7 @@
 - Tipo: carousel (feed) · 1080×1350 · 7 slides
 - Pilar: cómo funciona la app (2) con el chiste del grupo de WhatsApp (1) como gancho
 - Objetivo: **compartidos** («mándaselo al que organiza siempre») + guardados
-- Estado: **v3 en revisión** (2026-12-02). Enfoque «Antes vs ahora» elegido por el owner entre 3 opciones. Corrección del owner: el QR es solo para «Jugar ahora», no para una partida propuesta → el paso 3 es «el organizador abre la tarjeta para todos».
+- Estado: **aprobado por el owner (v3, 2026-12-02), ready para el plan del lunes**. Enfoque «Antes vs ahora» elegido por el owner entre 3 opciones. Corrección del owner: el QR es solo para «Jugar ahora», no para una partida propuesta → el paso 3 es «el organizador abre la tarjeta para todos».
 - Enlaza con el reel 1 «El grupo de WhatsApp» (mismo chat «Los Severianos», mismos 63 mensajes): mejor publicarlo después del reel.
 
 ## Slides (texto en `slides.json`)

@@ -176,5 +176,26 @@
   "post": "posts/2026-12-02-traductor-amateur/post.md",
   "evergreen": true,
   "added": "2026-12-02"
+ },
+ {
+  "id": "carousel-organiza-tu-partida",
+  "type": "carousel",
+  "title": "Organizar una partida: antes 63 mensajes, ahora 3 pasos",
+  "pillar": "app",
+  "status": "ready",
+  "folder": "posts/2026-12-02-organiza-tu-partida",
+  "files": [
+   "posts/2026-12-02-organiza-tu-partida/output/01.png",
+   "posts/2026-12-02-organiza-tu-partida/output/02.png",
+   "posts/2026-12-02-organiza-tu-partida/output/03.png",
+   "posts/2026-12-02-organiza-tu-partida/output/04.png",
+   "posts/2026-12-02-organiza-tu-partida/output/05.png",
+   "posts/2026-12-02-organiza-tu-partida/output/06.png",
+   "posts/2026-12-02-organiza-tu-partida/output/07.png"
+  ],
+  "post": "posts/2026-12-02-organiza-tu-partida/post.md",
+  "evergreen": true,
+  "notes": "Publicar después del reel «El grupo de WhatsApp» (mismo chat)",
+  "added": "2026-12-02"
  }
 ]
