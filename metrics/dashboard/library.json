@@ -89,6 +89,26 @@
    "evergreen": "Sí",
    "next": "",
    "notes": ""
+  },
+  {
+   "id": "carousel-traductor-amateur",
+   "type": "Carrusel",
+   "title": "Lo que dice el amateur… y lo que significa",
+   "use": "humour",
+   "status": "Lista",
+   "evergreen": "Sí",
+   "next": "",
+   "notes": ""
+  },
+  {
+   "id": "carousel-organiza-tu-partida",
+   "type": "Carrusel",
+   "title": "Organizar una partida: antes 63 mensajes, ahora 3 pasos",
+   "use": "app",
+   "status": "Lista",
+   "evergreen": "Sí",
+   "next": "",
+   "notes": "Publicar después del reel «El grupo de WhatsApp» (mismo chat)"
   }
  ],
  "meta": [
