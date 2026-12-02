@@ -3,7 +3,7 @@
 - Tipo: carousel (feed) · 1080×1350 · 8 slides
 - Pilar: golf know-how con humor (4) + cómo funciona la app (2)
 - Objetivo: **guardados y compartidos** (guía útil + «mándaselo al que dice que con hándicap no vale»)
-- Estado: **v1 renderizada (2026-12-02), en revisión del owner.** Falta poner la foto de portada (`assets/cover.jpg`).
+- Estado: **v2 (2026-12-02), con foto de portada, en revisión del owner.**
 
 ## Datos comprobados en la app (`javifdezsainz/golf-league`)
 - Puntos Stableford = máx(0, 2 + par + golpes recibidos − golpes): doble bogey neto o peor 0 · bogey neto 1 · par neto 2 · birdie neto 3 · eagle neto 4 (`packages/scoring-engine/src/engine.ts`).
@@ -43,7 +43,8 @@ Cada partida, un torneo. Crea tu cuenta GRATIS: enlace en la bio.
 ¿Con hándicap 36 ganarle a un 6? Así funciona el Stableford 🤓 #golf #golfamateur #golfespaña #bolaperdida
 
 ## Foto de portada
-Generada por el owner en ChatGPT (2026-12-02): amateur con polo verde celebrando con la tarjeta y golfista joven de blanco mirándole al fondo; cielo limpio arriba. IA, sin personas reales. Guardar como `assets/cover.jpg` y añadir a la slide 1: `"bg": "posts/2026-12-02-stableford-explicado/assets/cover.jpg", "bgFade": "sky"`.
+Generada por el owner en ChatGPT (2026-12-02): amateur con polo verde celebrando con la tarjeta y golfista joven de blanco mirándole al fondo; cielo limpio arriba. IA, sin personas reales. Guardada en `assets/cover.jpg` (1122×1402) y puesta en la slide 1 con `bgFade: sky`.
 
 ## Producción
 - v1 (2026-12-02): 8 slides en `output/` con `node tools/carousel/render.js posts/2026-12-02-stableford-explicado/slides.json`. Portada solo gráfica hasta tener la foto.
+- v2 (2026-12-02): fuera la nota del índice máximo en la slide 7 (owner: «lía mucho»); portada con la foto del owner.

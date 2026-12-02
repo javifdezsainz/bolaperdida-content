@@ -6,7 +6,10 @@
       "layout": "cover",
       "title": "Con hándicap **36** puedes ganar a un hándicap 6",
       "kicker": "[[Te explicamos cómo]]",
-      "flag": false
+      "flag": false,
+      "bg": "posts/2026-12-02-stableford-explicado/assets/cover.jpg",
+      "bgPos": "50% 50%",
+      "bgFade": "sky"
     },
     {
       "layout": "item",
