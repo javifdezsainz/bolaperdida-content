@@ -5,6 +5,10 @@ Usage:
   python3 tools/instagram.py report            # table of every post with its metrics
   python3 tools/instagram.py report --json     # same, as JSON
   python3 tools/instagram.py comments [N]      # latest comments on the last N posts (default 10)
+  python3 tools/instagram.py stories           # ACTIVE stories (last 24 h) + insights, appended to metrics/stories.jsonl
+
+Stories: the API only returns stories that are still live (24 h), and their insights vanish
+afterwards, so `stories` must run at least every ~12 h to capture every story.
 
 Auth: system user token ("claude-empleado", never expires) saved as a network secret for
 graph.facebook.com in the "Bola Perdida content" environment. The proxy injects it; nothing
@@ -74,9 +78,38 @@ def comments(n=10):
                 print(f"  @{x.get('username')}: {x['text']}")
 
 
+STORY_METRICS = "reach,views,replies,shares,total_interactions,follows,profile_visits,navigation"
+
+
+def stories():
+    import os, datetime
+    items = get(f"{IG_ID}/stories", fields="id,media_type,timestamp,permalink").get("data", [])
+    if not items:
+        print("No active stories (only the last 24 h are visible through the API).")
+        return
+    os.makedirs("metrics", exist_ok=True)
+    now = datetime.datetime.utcnow().isoformat(timespec="seconds") + "Z"
+    with open("metrics/stories.jsonl", "a") as f:
+        for st in items:
+            i = {}
+            for k in STORY_METRICS.split(","):
+                r = get(f"{st['id']}/insights", metric=k, **({"breakdown": "story_navigation_action_type"} if k == "navigation" else {}))
+                for x in r.get("data", []):
+                    tv = x.get("total_value") or {}
+                    if tv.get("breakdowns"):
+                        i[k] = {b["dimension_values"][0]: b["value"] for b in tv["breakdowns"][0]["results"]}
+                    else:
+                        i[k] = tv.get("value", (x.get("values") or [{}])[0].get("value"))
+            row = {"captured_at": now, "id": st["id"], "posted": st["timestamp"], "type": st["media_type"], **i}
+            f.write(json.dumps(row, ensure_ascii=False) + "\n")
+            print(row)
+
+
 if __name__ == "__main__":
     cmd = sys.argv[1] if len(sys.argv) > 1 else "report"
     if cmd == "report":
         report("--json" in sys.argv)
     elif cmd == "comments":
         comments(int(sys.argv[2]) if len(sys.argv) > 2 else 10)
+    elif cmd == "stories":
+        stories()
