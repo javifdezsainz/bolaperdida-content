@@ -84,15 +84,14 @@
   "title": "«63 mensajes… Nuevo reel en el perfil»",
   "use": "support",
   "for": "reel-grupo-whatsapp",
-  "status": "scheduled",
+  "status": "ready",
   "folder": "posts/2026-12-03-stories-semana",
   "files": [
    "posts/2026-12-03-stories-semana/output/01.png"
   ],
   "queue": [
    "2026-12-03-story-nuevo-reel"
-  ],
-  "next": "2026-12-03 20:30"
+  ]
  },
  {
   "id": "story-juegas-este-finde",

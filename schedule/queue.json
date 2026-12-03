@@ -46,9 +46,11 @@
   "files": [
    "posts/2026-12-03-stories-semana/output/01.png"
   ],
-  "status": "approved",
+  "status": "skipped",
   "library": "story-nuevo-reel-grupo-whatsapp",
-  "skip_if_shared": "2026-12-03-reel-grupo-whatsapp"
+  "skip_if_shared": "2026-12-03-reel-grupo-whatsapp",
+  "error": null,
+  "note": "El dueño ya compartió el reel en su story: no se publica la story automática."
  },
  {
   "id": "2026-12-04-story-finde-1",
