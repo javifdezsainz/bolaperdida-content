@@ -8,7 +8,7 @@
       "title": "¿Cuántas bolas **has perdido hoy?**",
       "kicker": "[[Respóndenos]]\n[[con el número]]",
       "swipe": false, "counter": false, "flag": false,
-      "bg": "posts/2026-12-03-banco-stories/assets/q1.jpg", "bgPos": "50% 60%", "bgFade": "sky"
+      "bg": "posts/2026-12-03-banco-stories/assets/q1-ext.jpg", "bgPos": "50% 100%", "bgFade": "sky"
     },
     {
       "id": "Q4",

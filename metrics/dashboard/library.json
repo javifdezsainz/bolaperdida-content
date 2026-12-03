@@ -179,6 +179,26 @@
    "evergreen": "Sí",
    "next": "",
    "notes": "Ejemplo con la portada de C1; para cada uso, cambiar \"post\" del slide R1 en slides.json y re-renderizar (brief.md)"
+  },
+  {
+   "id": "story-cuantas-bolas-has-perdido",
+   "type": "Story",
+   "title": "«¿Cuántas bolas has perdido hoy?» Respóndenos con el número",
+   "use": "pregunta",
+   "status": "Lista",
+   "evergreen": "Sí",
+   "next": "",
+   "notes": ""
+  },
+  {
+   "id": "story-swings-de-practica",
+   "type": "Story",
+   "title": "«Confiesa: ¿cuántos swings de práctica haces?» 1 · 2 · 3+",
+   "use": "pregunta",
+   "status": "Lista",
+   "evergreen": "Sí",
+   "next": "",
+   "notes": ""
   }
  ],
  "meta": [

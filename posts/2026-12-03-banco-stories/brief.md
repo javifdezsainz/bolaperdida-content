@@ -7,7 +7,7 @@
 
 | # | Story | Uso | Fondo | Sticker (opcional, a mano) | Cuándo |
 |---|---|---|---|---|---|
-| 01 | **Q1** «¿Cuántas bolas has perdido hoy?» Respóndenos con el número | question | foto `assets/q1.jpg` (ChatGPT) | Pregunta «¿Cuántas?» | sábado 18:00 (después de jugar) |
+| 01 | **Q1** «¿Cuántas bolas has perdido hoy?» Respóndenos con el número | question | foto `assets/q1.jpg` (ChatGPT), con el cielo alargado por arriba (`q1-ext.jpg`) para que la cara quede bajo el texto | Pregunta «¿Cuántas?» | sábado 18:00 (después de jugar) |
 | 02 | **Q4** «Confiesa: ¿cuántos swings de práctica haces?» 1 · 2 · 3+ | question | foto `assets/q4.jpg` (ChatGPT) | Encuesta 1 / 2 / 3+ | sábado o domingo |
 | 03 | **Q5** «¿Qué tal la vuelta del finde?» Del 1 al 10 | question | foto `assets/q5.jpg` (ChatGPT) | Slider ⛳ o pregunta | lunes |
 | 04 | **A1** «¿Hoyo 12 sin cobertura?» → se guarda en el móvil y se envía sola | app | pantalla real de la tarjeta sin conexión (reel 4) | enlace | cualquier día; buen apoyo del reel «Sin cobertura» |

@@ -294,5 +294,31 @@
   "evergreen": true,
   "added": "2026-12-03",
   "notes": "Ejemplo con la portada de C1; para cada uso, cambiar \"post\" del slide R1 en slides.json y re-renderizar (brief.md)"
+ },
+ {
+  "id": "story-cuantas-bolas-has-perdido",
+  "type": "story",
+  "title": "«¿Cuántas bolas has perdido hoy?» Respóndenos con el número",
+  "use": "question",
+  "status": "ready",
+  "folder": "posts/2026-12-03-banco-stories",
+  "files": [
+   "posts/2026-12-03-banco-stories/output/01.png"
+  ],
+  "evergreen": true,
+  "added": "2026-12-03"
+ },
+ {
+  "id": "story-swings-de-practica",
+  "type": "story",
+  "title": "«Confiesa: ¿cuántos swings de práctica haces?» 1 · 2 · 3+",
+  "use": "question",
+  "status": "ready",
+  "folder": "posts/2026-12-03-banco-stories",
+  "files": [
+   "posts/2026-12-03-banco-stories/output/02.png"
+  ],
+  "evergreen": true,
+  "added": "2026-12-03"
  }
 ]
