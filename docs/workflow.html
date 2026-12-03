@@ -54,6 +54,17 @@ h2{font:800 30px/1.05 "Barlow Condensed",sans-serif;text-transform:uppercase;mar
 .card a{color:inherit;font-weight:600}
 ul.do{margin:0;padding-left:20px}ul.do li{margin:6px 0}
 .alt{background:var(--card);border-block:1px solid var(--line)}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.sgroup h3{font:800 20px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;margin:0 0 10px;color:var(--ink)}
+.skill{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin-bottom:12px}
+.skill b.cmd{font:800 19px/1.1 "Barlow Condensed",sans-serif;color:var(--green2);display:block;margin-bottom:2px}
+@media (prefers-color-scheme:dark){.skill b.cmd{color:var(--lime)}}
+:root[data-theme=dark] .skill b.cmd{color:var(--lime)}:root[data-theme=light] .skill b.cmd{color:var(--green2)}
+.skill p{margin:0;color:var(--mut);font-size:14.5px}
+.who{display:inline-block;font:700 11.5px/1 Inter;border-radius:99px;padding:4px 8px;margin-top:8px}
+.who.you{background:var(--lime);color:var(--green)}.who.auto{background:var(--auto);border:1px solid var(--line);color:var(--ink)}.who.inside{background:var(--green2);color:#fff}
+.status{display:inline-block;font:700 13px/1.2 Inter;background:#fde9c4;color:#7a4a00;border-radius:99px;padding:6px 12px;margin:0 0 18px}
+@media(max-width:900px){.skills{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){
  .lanes{grid-template-columns:minmax(0,1fr)}
  .lanehead,.col{display:none}
@@ -95,6 +106,35 @@ ul.do{margin:0;padding-left:20px}ul.do li{margin:6px 0}
    <div class="step auto" style="--c:3" role="listitem"><span class="num">9</span><span class="tag">Automatic</span><span class="when">09:35 and 21:35 daily</span><h3>Measure</h3><p>Saves story metrics before they expire. Everything feeds next Monday's report, and the round starts again.</p></div>
   </div>
   <p class="loop">Steps 2 to 7 repeat for each piece: <b>2 reels, 1 carousel and stories a week</b>. Several pieces can be in progress at once, each in its own chat.</p>
+ </div>
+</section>
+
+<section class="band" id="skills">
+ <div class="wrap">
+  <h2>Skills: one command per job</h2>
+  <p class="sub">Each job has its own written procedure (a «skill»), so every chat does it the same way and nothing is forgotten. You type the command at the start of a chat, or just ask in your own words: Claude picks the right one.</p>
+  <span class="status">In testing on the branch herramientas/skills · live from Monday 14 December at the earliest, once you approve</span>
+  <div class="skills">
+   <div class="sgroup">
+    <h3>Make</h3>
+    <div class="skill"><b class="cmd">/producir-reel</b><p>From idea to finished reel: 3–4 options to choose from, brief, ChatGPT image prompts, acted voiceover, edit, captions, music check and the post text.</p><span class="say">«/producir-reel R8»</span><br><span class="who you">You start it</span></div>
+    <div class="skill"><b class="cmd">/producir-carrusel</b><p>A feed carousel (1080×1350): cover joke, one idea per slide, real app screens, post text.</p><span class="say">«/producir-carrusel C3»</span><br><span class="who you">You start it</span></div>
+    <div class="skill"><b class="cmd">/producir-stories</b><p>Stories for the reusable bank or for the week: support, weekly, questions, app, «Por si te lo perdiste». Never with post text.</p><span class="say">«/producir-stories banco»</span><br><span class="who you">You start it</span></div>
+    <div class="skill"><b class="cmd">/cerrar-pieza</b><p>The same final steps for any finished piece: checks it's complete, asks «¿Lo dejo listo para el plan del lunes o lo programamos ya?», saves it to main and the library, updates the dashboard.</p><span class="who inside">Runs at the end of the three above</span></div>
+   </div>
+   <div class="sgroup">
+    <h3>Plan and publish</h3>
+    <div class="skill"><b class="cmd">/ideas</b><p>New ideas, yours noted down, duplicates caught, approve, discard (always with a reason), priorities. Weekly scan of reference accounts.</p><span class="say">«/ideas apunta: …»</span><br><span class="who you">You start it</span></div>
+    <div class="skill"><b class="cmd">/plan-semanal</b><p>Monday report and plan for the week from the ready library. When you reply «plan aprobado», everything in it gets scheduled.</p><span class="when" style="margin-top:6px">Monday 07:36</span><br><span class="who auto">Automatic</span></div>
+    <div class="skill"><b class="cmd">/programar</b><p>Puts an approved piece on the calendar: 2–3 slots for you to pick, queue, Instagram check without publishing, the publication task and a warning task.</p><span class="say">«Prográmalo»</span><br><span class="who you">You approve, Claude does it</span></div>
+    <div class="skill"><b class="cmd">/publicar</b><p>Publishes on time only what you approved. <b>Any failure reaches your phone at once</b>: every publication time has its own check 8 minutes later.</p><span class="when" style="margin-top:6px">At the set time</span><br><span class="who auto">Automatic</span></div>
+   </div>
+   <div class="sgroup">
+    <h3>Measure</h3>
+    <div class="skill"><b class="cmd">/metricas</b><p>How the posts are doing, story capture before they expire, metrics at 48 h and 7 days. Unanswered comments come with a <b>proposed reply for you to paste</b>: you reply, Claude never does.</p><span class="say">«/metricas comentarios»</span><br><span class="when" style="margin-top:6px">Stories: 09:35 and 21:35</span><br><span class="who auto">Automatic + on request</span></div>
+    <div class="skill"><b class="cmd">/actualizar-dashboard</b><p>Refreshes the <a href="https://claude.ai/artifact/94MV7CGvSNiGa2eJHoujze">Bola Perdida Instagram</a> dashboard whenever something is ready, scheduled or published.</p><span class="who inside">Runs after the others</span></div>
+   </div>
+  </div>
  </div>
 </section>
 
