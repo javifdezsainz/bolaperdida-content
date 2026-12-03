@@ -11,7 +11,7 @@ Todo lo **producido**: lo que está listo para el plan del lunes, lo programado 
 | 🎬 Reel | ¿Cuántos has hecho? «Un cuatro» ♻️ | humour | 🟢 Lista |  |  | [reels/2026-12-02-cuantos-has-hecho](../reels/2026-12-02-cuantos-has-hecho) |  |
 | 🎬 Reel | El rey de su grupo ♻️ | league | 🟢 Lista |  |  | [reels/2026-12-02-el-rey-de-su-grupo](../reels/2026-12-02-el-rey-de-su-grupo) |  |
 | 🎬 Reel | Sin cobertura en el hoyo 12 ♻️ | humour | 🟢 Lista |  |  | [reels/2026-12-02-sin-cobertura](../reels/2026-12-02-sin-cobertura) |  |
-| 🎬 Reel | El grupo de WhatsApp ♻️ | humour | ⏳ Programada | 2026-12-03 20:00 |  | [reels/2026-12-01-el-grupo-de-whatsapp](../reels/2026-12-01-el-grupo-de-whatsapp) |  |
+| 🎬 Reel | El grupo de WhatsApp ♻️ | humour | ✅ Publicada | 2026-12-03T19:02 | [ver](https://www.instagram.com/reel/Dgf1T-POuPL/) | [reels/2026-12-01-el-grupo-de-whatsapp](../reels/2026-12-01-el-grupo-de-whatsapp) |  |
 
 ## Carruseles · 3 listos
 

@@ -4,7 +4,7 @@
   "type": "reel",
   "title": "El grupo de WhatsApp",
   "pillar": "humour",
-  "status": "scheduled",
+  "status": "published",
   "folder": "reels/2026-12-01-el-grupo-de-whatsapp",
   "files": [
    "reels/2026-12-01-el-grupo-de-whatsapp/output/el-grupo-de-whatsapp-final.mov"
@@ -14,7 +14,12 @@
   "queue": [
    "2026-12-03-reel-grupo-whatsapp"
   ],
-  "next": "2026-12-03 20:00"
+  "published": [
+   {
+    "date": "2026-12-03T19:02:02+0000",
+    "link": "https://www.instagram.com/reel/Dgf1T-POuPL/"
+   }
+  ]
  },
  {
   "id": "reel-cuantos-has-hecho",

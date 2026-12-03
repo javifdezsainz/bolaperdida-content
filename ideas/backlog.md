@@ -4,7 +4,7 @@ Ideas only. Produced pieces live in the **content library** (`library/README.md`
 
 | # | Idea | Pillar | Hook | App feature shown | Status | Reel folder |
 |---|---|---|---|---|---|---|
-| 1 | **El grupo de WhatsApp**: 63 mensajes para cuadrar una partida… y al final nadie juega | Humour / pain point | «Sábado, 9:00. ¿Quién se apunta?» … «yo no puedo» … «¿y el domingo?» | Proponer partida: los demás se apuntan solos | scheduled 2026-12-03 20:00 | `reels/2026-12-01-el-grupo-de-whatsapp/` |
+| 1 | **El grupo de WhatsApp**: 63 mensajes para cuadrar una partida… y al final nadie juega | Humour / pain point | «Sábado, 9:00. ¿Quién se apunta?» … «yo no puedo» … «¿y el domingo?» | Proponer partida: los demás se apuntan solos | posted 2026-12-03 ([ver](https://www.instagram.com/reel/Dgf1T-POuPL/)) | `reels/2026-12-01-el-grupo-de-whatsapp/` |
 | 2 | **Las excusas del amateur**: el viento, el green, las zapatillas nuevas, el que tosió en el backswing | Humour | «No ha sido culpa tuya. Ha sido el viento.» | Stableford con tu hándicap: compites de tú a tú con cualquiera | idea | |
 | 3 | **«¿Cuántos has hecho?» «Un cuatro.»** La memoria selectiva del amateur con la tarjeta (diálogo: Ana = Marta, él = Gaspar) | Humour / app | «¿CUÁNTOS HAS HECHO?» → «UN 4» … «¿sin contar el del bánker?» «Era un swing de práctica.» | Tarjeta doble: tú y tu marcador; si no coincide, en rojo | **ready** (approved final, 2026-12-02; for Monday plan) | `reels/2026-12-02-cuantos-has-hecho/` |
 | 4 | **El rey de su grupo**: gana siempre a los mismos tres amigos… hasta que entra en la liga | Humour / league | «Invicto desde 2019. Contra los mismos tres.» | Clasificación de la liga y En racha | **ready** (final aprobado; para el plan del lunes) | `reels/2026-12-02-el-rey-de-su-grupo/` |
