@@ -1,6 +1,6 @@
 # @standregolf · análisis de 5 reels (vídeos enviados por el dueño, 2026-12-03)
 
-Hojas de contacto en `standregolf-reels/` (los vídeos no se guardan en el repo: son de otro creador). Sin transcripción de audio (la clave de ElevenLabs no tiene permiso de voz a texto): análisis por imágenes y subtítulos en pantalla. «×N» = veces su mediana de likes+comentarios.
+Hojas de contacto en `standregolf-reels/` (los vídeos no se guardan en el repo: son de otro creador). Transcripciones aportadas por el dueño (PDF, 2026-12-03) + hojas de contacto. «×N» = veces su mediana de likes+comentarios.
 
 | Reel | Dur. | × | Estructura | Recurso cómico |
 |---|---|---|---|---|
@@ -25,3 +25,20 @@ Hojas de contacto en `standregolf-reels/` (los vídeos no se guardan en el repo:
 4. **Diálogo en vez de narrador**: ya lo probamos en el reel «¿Cuántos has hecho?» (voces Marta / Gaspar). Seguir por ahí.
 5. **Personajes recurrentes**: el grupo «Los Severianos» del reel del WhatsApp puede volver como reparto fijo de Bola Perdida.
 6. **Hipótesis a probar** (sin cambiar aún las reglas): textos del post de una línea, sin CTA; subtítulos tipo película en reels de diálogo; reels algo más largos (35–45 s) cuando son sketch con diálogo.
+
+## Lo que añaden las transcripciones (2026-12-03)
+**Hablan muy poco.** La mayor parte del reel es música, silencio y caras:
+
+| Reel | Palabras | Tramo sin diálogo | El chiste real |
+|---|---|---|---|
+| El lápiz (59 s) | ~40 | **27 s** de montaje musical «libertad» (15–42 s) | «¿Cuánto has hecho?» «No lo sé. **He dejado de apuntar.**» «¿Se puede hacer eso?» → montaje de libertad → «Anna, ¿eso fue un 9 o un 10?» «Cállate. Te odio. Siempre te he odiado.» «Estoy en mi lugar feliz.» |
+| Swing tips (39 s) | ~45 | 15 s de música dramática | «Hannah, ¿qué estoy haciendo mal?» «¿Yo? ¿Un consejo?» → música épica → él la clava solo: «Venía por fuera, ya está» → ella: «Eso iba a decir yo… Pregúntame otra vez» |
+| Confused (59 s) | ~50 | **25 s** de música de suspense | Ella, tras «buen golpe», **cambia su bola embarrada por la limpia de otro** → «Me he confundido» «No, no te has confundido» «Soy mala persona» «La peor» → «Eres mi mejor amiga» (×6.9: **la trampa del amateur**) |
+| Broomstick (52 s) | ~110 | poco | Roast con juegos de palabras rápidos («Harry Putter y la cámara de los tres putts») |
+| Canción (60 s) | canción entera | — | Parodia musical: su resultado normal (×1.0) |
+
+### Conclusiones
+1. **El silencio y la música hacen el trabajo**: 3–6 frases cortas y largos tramos de caras, música e imagen. Nosotros llenamos cada segundo con narrador.
+2. **Las trampas y manías del amateur funcionan muy bien** (la bola cambiada ×6.9). Confirma el ángulo de nuestro reel «¿Cuántos has hecho?» y la tarjeta doble de la app.
+3. **«He dejado de apuntar»** encaja con la app al revés: en Bola Perdida no hace falta acordarse de apuntar, tu marcador también lo hace.
+4. Su dueño de la cuenta remata con **giros de relación** entre amigos («te odio» / «eres mi mejor amiga»): calidez después del pique.
