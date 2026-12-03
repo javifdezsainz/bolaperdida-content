@@ -17,7 +17,7 @@
 | 08 | **F1** «¿Plan para el sábado? Propón tu partida hoy» | weekly | `guia/partidas` (propuestas abiertas) | enlace | viernes 14:00 (alterna con «¿Juegas este finde?») |
 | 09 | **R1** «Por si te lo perdiste 👀» + portada del post | recycle | portada del post recuperado | — | domingo 20:30 |
 
-## Notas de copy
+## Notas de copy (cambios aprobados por el dueño 2026-12-03)
 - **A2**: el gancho aprobado «¿Un 5? ¿Seguro?» se suavizó a «¿Un 5… o eran 6?» (te dudas a ti mismo, no al compañero) y «tu marcador también apunta» → «cuentas claras y amistades largas», por el aprendizaje de C5 (el remate nunca acusador).
 - **Q4**: «1 · 2 · 3 o más» → «1 · 2 · 3+» (en mayúsculas «3 O MÁS» se leía «30 más»).
 

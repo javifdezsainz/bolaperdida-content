@@ -3,6 +3,7 @@
 Long-term memory: what works, what doesn't, owner preferences. Newest first. Each entry: date, lesson, source (owner feedback / metrics / reel).
 
 ## Style & preferences
+- 2026-12-03: **Condensed caps: a lone «O» next to a number reads as a zero** («3 O MÁS» looked like «30 más»). Use symbols («3+») or rephrase. Also confirmed: approved hooks that sound like doubting a partner get softened to doubting yourself («¿Un 5… o eran 6?»). (owner, story bank)
 - 2026-12-02: **App screens: tell the viewer where to look.** Highlight the one element the VO is talking about (lime outline + rest dimmed, `"spot"` in `tools/build_reel.py`) and keep each screen shot static: small pans inside a shot read as confusing «mini scrolls». (owner, reel 4)
 - 2026-12-02: **On-screen hook text must make sense on its own and must not repeat the VO**: «HOYO 12 / 0 BARRAS» made no sense, and «0 BARRAS DE COBERTURA» was then cut as redundant with the subtitle. Use a title only when it adds something the VO doesn't say; otherwise the captions are the hook text. And in a reaction shot, frame the person who speaks from the first frame (no zoom-out from someone else). (owner, reel 4)
 - 2026-12-02: **Vary the cast's age, skew younger**: reels 2–3 had 50-something protagonists; for reel 4 the owner asked for «gente un poco más joven» (protagonist ~30, partners 25–38). Don't default to middle-aged golfers. (owner, reel 4)
