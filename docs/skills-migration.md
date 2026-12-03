@@ -1,4 +1,4 @@
-# Plan: migrar el sistema a skills (pendiente; aprobado por el dueño 2026-12-03)
+# Plan: migrar el sistema a skills (en curso en la rama `herramientas/skills`; estado en `docs/skills-inventario.md`)
 
 Trabajar en la rama `herramientas/skills`. **No tocar `main` ni los scripts** (`tools/*.py`) hasta pasar la validación. Las tareas programadas leen `main`, así que no se ven afectadas.
 

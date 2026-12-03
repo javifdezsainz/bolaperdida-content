@@ -1,6 +1,6 @@
 # Migración a skills · Paso 1: inventario de reglas y cobertura
 
-Estado: **borrador para revisión del dueño** (2026-12-03). Rama `herramientas/skills`. Todavía no hay ninguna skill escrita: primero se valida esta tabla.
+Estado: **revisado por el dueño (2026-12-03)**; skills escritas en la rama `herramientas/skills` (`.claude/skills/<nombre>/SKILL.md`). Nada en `main` ni en las tareas programadas hasta que el dueño lo apruebe (no antes del lunes 7).
 
 Fuentes leídas: `CLAUDE.md`, `schedule/MONDAY.md`, `tools/dashboard.md`, `brand/*.md` (guidelines, voice, captions, calendar, carousels-stories, colors, references), `learnings.md`, los README de `tools/` (carousel, app-screens, docstrings de los scripts) y los **prompts de las 10 tareas programadas** (fuente de `/publicar` y `/metricas`).
 
@@ -10,7 +10,7 @@ Fuentes leídas: `CLAUDE.md`, `schedule/MONDAY.md`, `tools/dashboard.md`, `brand
 | **CL** | `CLAUDE.md` corto (reglas generales, mapa del repo, qué skill usar) |
 | **REF** | Se queda en su documento de referencia (`brand/*`, `learnings.md`); las skills indicadas lo leen |
 | `reel` `carrusel` `stories` `ideas` `plan` `programar` `publicar` `metricas` `dashboard` | La skill `/…` correspondiente |
-| **común** | Sección compartida «Cerrar pieza» (`.claude/skills/_comun/cerrar-pieza.md`) que leen `reel`, `carrusel` y `stories`, para no copiar el mismo bloque tres veces |
+| **común** | Skill `/cerrar-pieza`: los pasos finales iguales para cualquier pieza terminada (comprobar que está completa, preguntar «¿listo para el lunes o lo programamos ya?», merge, biblioteca, dashboard, check). Las tres skills de producción la llaman al final, en vez de repetir el bloque |
 
 ⚠️ = conflicto o regla desfasada entre fuentes → ver «Decisiones para el dueño» al final.
 
@@ -247,22 +247,43 @@ Fuentes leídas: `CLAUDE.md`, `schedule/MONDAY.md`, `tools/dashboard.md`, `brand
 |---|---|---|
 | N1 | Ideas en `ideas/ideas.json` + `ideas/README.md` generado (como la biblioteca); dedupe; aprobar/descartar con motivo; priorizar | ideas (+ script nuevo, en esta rama) |
 | N2 | Escaneo semanal de cuentas de referencia (`references.py scan --all`) | ideas |
-| N3 | `library.py` reescribe hoy la columna Status de `backlog.md`: con `ideas.json` hay que redirigir esa sincronización y el check | ideas + cambio en `library.py` ⚠️ (el plan dice «no tocar scripts hasta validar»: se haría en esta rama) |
+| N3 | `library.py` reescribe hoy la columna Status de `backlog.md`: con `ideas.json` hay que redirigir esa sincronización y el check | hecho en esta rama (OK del dueño): `library.py` sincroniza `ideas.json`; `publish.py` añade `ideas/` al commit |
 
-**Total: 193 reglas, todas con destino.**
+## 11. ideas/formato-b-sketch.md (piloto, se me pasó en la primera versión)
+| # | Regla | Destino |
+|---|---|---|
+| FB1 | Formato B «sketch» (diálogo, silencios con música, reparto recurrente, subtítulos tipo película, texto de una línea, 30–45 s) solo como piloto; el A sigue siendo el de la casa | reel |
+| FB2 | Candidatos R8 y R10; alternar con reels A | ideas + plan |
+| FB3 | El informe del lunes compara B con A (tiempo medio, % visto entero, compartidos, comentarios); tras 2–3 semanas decide el dueño | plan |
+
+## 12. Decisiones del dueño (2026-12-03) y nuevas reglas
+| # | Regla | Destino |
+|---|---|---|
+| O1 | Stories: «Enlace en la bio», sin stickers (corregidos `calendar.md` y `carousels-stories.md`) | stories |
+| O2 | Comentarios: responde el dueño; Claude prepara una propuesta de respuesta para cada uno (en `/metricas` y en el informe del lunes) | metricas + plan |
+| O3 | Publicación automática solo de lo aprobado (corregido `guidelines.md` §8) | CL |
+| O4 | El texto que se publica está en `post.md` (corregido `captions.md`) | reel, carrusel |
+| O5 | Zonas seguras: reels 400 px abajo, stories 340 px | reel, stories |
+| O6 | Duración del reel sin cifra fija: la pide la idea, lo más corto que permita el chiste, máx ~45 s (corregidos `guidelines.md` §7 y `CLAUDE.md`) | reel |
+| O7 | 1 carrusel por semana orientativo; el dueño decide lo que se publica | plan, carrusel |
+| O8 | **Cualquier fallo de publicación tiene que llegar al dueño al instante**: cada hora con publicación lleva una tarea de aviso (solo lectura, sesión nueva, push) a +8 min que lee la cola en `main` y avisa de `failed` o no ejecutado; además la tarea de publicación intenta PushNotification al fallar. Antes solo los reels tenían aviso | programar + publicar (+ `MONDAY.md`) |
+| O9 | Escaneo semanal de referencias dentro del informe del lunes | plan + ideas |
+
+**Total: 205 reglas, todas con destino.**
 
 ---
 
-## Decisiones para el dueño (conflictos encontrados)
-1. **Enlace en stories** (C19 vs K6/S7/S9): `calendar.md` y `carousels-stories.md` hablan de link sticker y de que el dueño pone stickers en la app; `CLAUDE.md` dice que por API no se puede y las stories dicen «Enlace en la bio». **Propuesta:** manda CLAUDE.md; las skills dicen «Enlace en la bio» y corrijo los dos documentos.
-2. **Responder comentarios** (K8 vs M21): el calendario pide responder en la primera hora; MONDAY.md prohíbe a Claude responder. **Propuesta:** Claude nunca responde; `/metricas` lista comentarios nuevos y palabras clave (CUÑADO…) pendientes para que respondas tú.
-3. **«Publicar: solo el dueño»** (G19) está desfasado desde la publicación automática. **Propuesta:** «se publica solo lo que el dueño aprueba».
-4. **Textos en `brief.md`** (T8) vs `post.md` como fuente de verdad. **Propuesta:** `post.md`.
-5. **Zona segura inferior**: reels 400 px (CLAUDE.md, end card y 1520) y stories 340 px. **Propuesta:** dejar cada una en su formato (son pantallas distintas). Confírmalo.
-6. **Duración del reel**: 22–30 s por defecto vs la lección de probar 15–20 s. **Propuesta:** `/producir-reel` propone 20–25 s por defecto y 22–30 s si el guion lo pide. ¿O mantenemos 22–30?
-7. **Carruseles por semana**: 1–2 (`carousels-stories.md`) vs 1 (calendario). **Propuesta:** manda el calendario (1).
-8. **PushNotification en tareas ligadas**: las tareas de publicación piden PushNotification si falla, pero CLAUDE.md dice que el push solo funciona en tareas de sesión nueva. **Propuesta:** `/publicar` lo intenta igual y el aviso fiable sigue siendo la tarea de solo lectura.
-9. **Escaneo de referencias** (N2): ¿dentro del informe del lunes o como tarea aparte (p. ej. domingo)? **Propuesta:** dentro del lunes, para no añadir tareas.
-10. **Sección común «cerrar pieza»**: un fichero compartido en vez de repetir el bloque en tres skills. ¿OK?
+## Validación (estado 2026-12-03)
+| Prueba del plan | Resultado |
+|---|---|
+| `/ideas` migra el backlog sin perder ideas | ✅ 27 de 27, mismos ids y estados (18 idea, 7 ready, 1 scheduled, 1 posted); `ideas.py migrate` lo comprueba fila a fila. `ideas/backlog.md` queda como aviso de dónde están ahora; la tabla vieja, en el historial de git |
+| `library.py check` y el hook | ✅ «check OK: biblioteca, ideas, cola, dashboard y git en orden»; probado también que detecta una idea desincronizada y una idea «posted» sin pieza |
+| `/producir-carrusel` re-renderiza «Los 7 golfistas» | ⚠️ 9 de 10 slides idénticas píxel a píxel. La 9 cambia: el móvil sale con la pantalla entera en proporción iPhone, por el cambio que pediste en C4 (2026-12-02) después de publicar C1. No es de la skill; lo publicado no se ha tocado |
+| `/actualizar-dashboard` | ✅ Los 4 ficheros (posts, followers, calendar, library) idénticos a los subidos, salvo la hora de «Actualizado». En seco: no se ha subido nada |
+| `/programar` y `/publicar` en modo comprobación | Pendiente: `publish.py check` sube la media al repo público `bolaperdida-media`, que no está en esta sesión. Se hará sobre una pieza ya aprobada de la cola |
+| `/plan-semanal` en simulación | Pendiente: lo útil es correrla el lunes 7 después del plan real y comparar las dos (paso 4 del plan de migración) |
 
-Después de tu revisión: escribir las 9 skills + `ideas.json` en esta rama y hacer las pruebas en seco del plan. Nada a main ni cambios en tareas antes del lunes 7.
+## Pendiente para la activación (no antes del lunes 14)
+- `CLAUDE.md` corto (borrador antes de activar) y `docs/workflow.html` con los comandos nuevos (p. ej. «/producir-reel 3» en vez de «Reel #3 del backlog»).
+- Prompts de las tareas: lunes → «usa /plan-semanal»; publicación → «sigue /publicar»; captura de stories → «/metricas stories».
+- `MONDAY.md` se queda hasta entonces (ya actualizado a `ideas.json`, comentarios con propuesta, escaneo de referencias, Formato B y avisos en cada hora).
