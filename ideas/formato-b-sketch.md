@@ -14,7 +14,7 @@ Propuesto 2026-12-03 a partir del análisis de @standregolf (`ideas/referencias/
 | Duración | 22–30 s | 30–45 s |
 
 ## Validación
-1. Producir 2 reels en formato B. Candidatos: **R8 «La bola cambiada»** y **R10 «Atrapa al tramposo del hándicap»** (ver `ideas/backlog.md`).
+1. Producir 2 reels en formato B. Candidatos: **R8 «La bola cambiada»** y **R10 «Atrapa al tramposo del hándicap»** (ver `ideas/README.md`).
 2. Publicarlos alternando con reels A; el informe del lunes compara tiempo medio de visionado, % visto entero, compartidos y comentarios.
 3. Tras 2–3 semanas, si B gana, el dueño decide si pasa a ser el formato principal en `brand/guidelines.md`.
 

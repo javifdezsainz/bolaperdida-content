@@ -24,7 +24,7 @@ Hook line + 1–2 lines + CTA + 3–4 hashtags (`#golf #golfamateur #golfespaña
 - Always say it's **free** («GRATIS»).
 - Never Madrid-only; talk about Spain or the specific regions.
 - Comment-keyword CTAs need someone (owner, or Claude once Instagram comments are connected) to answer with the link.
-- Deliver for each reel in `reels/<slug>/brief.md`: Instagram caption + TikTok caption + hashtags + the comment keyword (if any).
+- Deliver for each reel/carousel in its **`post.md`** (the source of truth for what gets published; the brief only holds drafts): Instagram caption + TikTok caption + hashtags + the comment keyword (if any).
 
 ## Reference examples (owner's posts)
 - **«¿OTRA PARTIDA CON TU CUÑADO?»**: the best one: running gag, twist («Que sí, que tu cuñado es muy majo…»), keyword CTA (CUÑADO), share CTA («reenvíale este reel a tu cuñado»).

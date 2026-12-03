@@ -1,6 +1,6 @@
 # Biblioteca de contenido
 
-Todo lo **producido**: lo que está listo para el plan del lunes, lo programado y lo publicado. Las ideas sin producir están en [`ideas/backlog.md`](../ideas/backlog.md). Se actualiza sola (`tools/library.py`).
+Todo lo **producido**: lo que está listo para el plan del lunes, lo programado y lo publicado. Las ideas sin producir están en [`ideas/README.md`](../ideas/README.md). Se actualiza sola (`tools/library.py`).
 
 🟢 Lista (esperando plan) · ⏳ Programada · ✅ Publicada · ♻️ Reutilizable
 

@@ -16,7 +16,7 @@ Times are Spain (Europe/Madrid). Version 1.1, 2026-12-02 (evening slot moved fro
 | Tue | 14:00 | Story: «Nuevo reel» frame (30 min after Reel A) | Push the reel to followers |
 | **Wed** | **20:00** | **Carousel** (list / "¿cuál eres tú?" / guide) | Evening, time to swipe and read |
 | **Thu** | **20:00** | **Reel B** (app as punchline: find people for the weekend) | Weekend planning starts |
-| **Fri** | **14:00** | Stories: «¿Juegas este finde? Partidas abiertas» + **link sticker** | Highest intent to play |
+| **Fri** | **14:00** | Stories: «¿Juegas este finde? Partidas abiertas» + «Enlace en la bio» (stickers can't be added via API) | Highest intent to play |
 | Sat | 18:00 | Story (optional): light question «respóndenos con el número» | After the round, on the sofa |
 | **Sun** | **20:30** | Story: recycled content («por si te lo perdiste») or interactive question; optional 3rd feed post when cadence grows | Relaxed Sunday-evening scroll |
 
@@ -27,8 +27,8 @@ Times are Spain (Europe/Madrid). Version 1.1, 2026-12-02 (evening slot moved fro
 
 ## Rules
 - Avoid Saturday/Sunday 8:00–14:00 for feed posts.
-- Reply to comments in the first hour after posting (boosts distribution).
-- Holidays/events (Ryder Cup, majors, Christmas): adapt with topical content; plan them in `ideas/backlog.md`.
+- Reply to comments in the first hour after posting (boosts distribution). **The owner replies; Claude never does**: `/metricas` (and the Monday report) list unanswered comments, each with a proposed reply to paste (owner, 2026-12-03).
+- Holidays/events (Ryder Cup, majors, Christmas): adapt with topical content; plan them as ideas (`/ideas`, `ideas/ideas.json`).
 
 ## Weekly plan (proposed every Monday, approved by the owner in one go)
 The Monday report includes a **plan for the next 7 days** in `schedule/plans/YYYY-MM-DD.md` (date = that Monday), filling every slot above:

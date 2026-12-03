@@ -235,7 +235,7 @@ def commit_queue(msg):
         library.save(library.sync(library.load()))
     except Exception as e:
         print(f"(library sync skipped: {e})")
-    sh("git", "add", "schedule/queue.json", "schedule/README.md", "library", "ideas/backlog.md", cwd=ROOT)
+    sh("git", "add", "schedule/queue.json", "schedule/README.md", "library", "ideas", cwd=ROOT)
     if subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=ROOT).returncode:
         sh("git", "commit", "-q", "-m", msg, cwd=ROOT)
         sh("git", "-c", "push.negotiate=true", "push", "-q", "origin", "main", cwd=ROOT)

@@ -63,7 +63,7 @@ Full style guide: `brand/bola-perdida-guia-de-estilo.pdf`.
 4. **Product (12–20 s)**: screen recording of the real app/landing (Partidas, Proponer partida, tarjeta hoyo 6, clasificación), sometimes with a hand tapping a phone mockup.
 5. **CTA + end card (last 3–5 s)**: «Crea tu cuenta (gratis) en bolaperdida.es» + «Haz de cada partida un torneo».
 
-- Length: **22–30 s** (max ~45 s).
+- Length: **varies with the idea** (owner, 2026-12-03: no fixed length). Data so far: viewers leave at 3–8 s and long reels get less reach, so keep it as short as the joke allows; up to ~45 s for sketches (pilot «Formato B», `ideas/formato-b-sketch.md`).
 - 9:16, 1080×1920. Voiceover throughout: ElevenLabs voice **Martin Osborne** (`brand/voice.md`).
 - Music: **added by the owner in CapCut**. Claude delivers the reel with voiceover only (no music) and leaves room for a music bed.
 - CTA variants: link in bio / bolaperdida.es; **comment keyword** («Escribe CUÑADO en los comentarios y te enviamos el enlace»).
@@ -73,7 +73,7 @@ Full style guide: `brand/bola-perdida-guia-de-estilo.pdf`.
 ## 8. Approval rules
 - Claude may do autonomously: ideas, scripts, storyboards, image prompts, drafts.
 - Needs owner approval: final reels; anything with real people, real clubs/brands, or sensitive topics.
-- Publishing: owner only (for now).
+- Publishing: automatic (`tools/publish.py`), but **only what the owner approved**, at the time the owner picked. Nothing is set to approved without the owner's explicit OK. (updated 2026-12-03)
 
 ## 9. Legal & rights
 - People in the hook scenes are **AI-generated**: never make them resemble a real, identifiable person (no pros, no celebrities).

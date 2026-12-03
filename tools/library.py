@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Content library: every PRODUCED piece (reels, carousels, stories) and its status.
 
-Ideas live in ideas/backlog.md. As soon as a piece is final it is registered here, and the
+Ideas live in ideas/ideas.json (tools/ideas.py). As soon as a piece is final it is registered here, and the
 Monday plan only picks from this library.
 
   python3 tools/library.py list [--status ready] [--type story]
@@ -10,10 +10,10 @@ Monday plan only picks from this library.
   python3 tools/library.py caption <id>           # print the Instagram caption + hashtags from its post.md
   python3 tools/library.py sync                   # pull status/date/link from schedule/queue.json
   python3 tools/library.py page                   # regenerate library/README.md (owner's view on GitHub)
-  python3 tools/library.py check                  # audit: library ⇄ backlog ⇄ queue ⇄ dashboard ⇄ git (run before ending a turn)
+  python3 tools/library.py check                  # audit: library ⇄ ideas ⇄ queue ⇄ dashboard ⇄ git (run before ending a turn)
 
-Every save() also rewrites the Status cell of the piece's row in ideas/backlog.md (matched by folder), so the
-backlog can't drift: ready → **ready**, scheduled → scheduled <when>, published → posted <date> (link).
+Every save() also sets the status of the idea linked to the piece (ideas/ideas.json, matched by folder), so the
+ideas can't drift: ready → ready, scheduled → scheduled + when, published → posted + date + link.
 The same audit runs as a Stop hook (.claude/settings.json → `check --hook`): a turn can't end with loose ends.
 
 Item fields:
@@ -37,7 +37,7 @@ import datetime, json, os, re, subprocess, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LIB = os.path.join(ROOT, "library", "library.json")
 QUEUE = os.path.join(ROOT, "schedule", "queue.json")
-BACKLOG = os.path.join(ROOT, "ideas", "backlog.md")
+IDEAS = os.path.join(ROOT, "ideas", "ideas.json")
 DRAFT = re.compile(r"borrador|pendiente|pending|draft|revisar|to review|todo\b|tbd", re.I)
 TYPE = {"reel": "🎬 Reel", "carousel": "📸 Carrusel", "story": "📱 Story"}
 STATUS = {"ready": "🟢 Lista", "scheduled": "⏳ Programada", "published": "✅ Publicada", "archived": "📦 Archivada"}
@@ -53,65 +53,41 @@ def save(items):
     json.dump(items, open(LIB, "w"), ensure_ascii=False, indent=1)
     open(LIB, "a").write("\n")
     page(items)
-    sync_backlog(items)
+    sync_ideas(items)
 
 
-def backlog_rows(lines):
-    """Yield (line index, cells, status col, folder col) for every backlog table row that has a folder."""
-    st = fo = None
-    for n, ln in enumerate(lines):
-        if not ln.startswith("|"):
-            st = fo = None
-            continue
-        cells = ln.split("|")
-        heads = [c.strip().lower() for c in cells]
-        if "status" in heads:
-            st = heads.index("status")
-            fo = next((k for k, h in enumerate(heads) if "folder" in h), None)
-            continue
-        if st is None or fo is None or set(ln) <= set("|-: "):
-            continue
-        folder = cells[fo].strip().strip("`").strip().rstrip("/")
-        if folder:
-            yield n, cells, st, fo, folder
-
-
-def backlog_status(it):
-    if it["status"] == "ready":
-        return "**ready** (final aprobado; para el plan del lunes)"
+def idea_status(it):
+    """(status, extra fields) that the idea linked to this piece must have."""
     if it["status"] == "scheduled":
-        return f"scheduled {it.get('next', '')}".strip()
+        return "scheduled", {"when": it.get("next", "")}
     if it["status"] == "published":
         p = (it.get("published") or [{}])[-1]
-        return f"posted {str(p.get('date', ''))[:10]}" + (f" ([ver]({p['link']}))" if p.get("link") else "")
-    return it["status"]
+        return "posted", {"date": str(p.get("date", ""))[:10], "link": p.get("link") or ""}
+    return it["status"], {}
 
 
-def keyword(cell):
-    m = re.match(r"\W*(\w+)", cell.lower())
-    return m.group(1) if m else ""
-
-
-def sync_backlog(items, write=True):
-    """Set the backlog Status of every produced piece from the library. Returns the changes made."""
-    if not os.path.exists(BACKLOG):
+def sync_ideas(items, write=True):
+    """Set the status of every idea with a folder from its library piece (ideas/ideas.json). Returns the changes."""
+    if not os.path.exists(IDEAS):
         return []
+    sys.path.insert(0, os.path.join(ROOT, "tools"))
+    import ideas as ideas_mod
+    ideas = ideas_mod.load()
     by_folder = {it["folder"].rstrip("/"): it for it in items if it["type"] != "story"}
-    lines = open(BACKLOG).read().split("\n")
     changes = []
-    for n, cells, st, fo, folder in list(backlog_rows(lines)):
-        it = by_folder.get(folder)
-        if not it:
+    for idea in ideas:
+        it = by_folder.get((idea.get("folder") or "").rstrip("/"))
+        if not it or it["status"] == "archived":
             continue
-        want, cur = backlog_status(it), cells[st].strip()
-        same = keyword(cur) == keyword(want) and (it["status"] != "scheduled" or it.get("next", "") in cur) \
-            and (it["status"] != "published" or str((it.get("published") or [{}])[-1].get("date", ""))[:10] in cur)
-        if not same:
-            cells[st] = f" {want} "
-            lines[n] = "|".join(cells)
-            changes.append(f"backlog «{folder}»: «{cur}» → «{want}»")
+        st, extra = idea_status(it)
+        if idea["status"] != st or any(idea.get(k, "") != v for k, v in extra.items()):
+            changes.append(f"idea {idea['id']} «{idea['folder']}»: {idea['status']} → {st} {' '.join(extra.values())}".rstrip())
+            idea["status"] = st
+            for k in ("when", "date", "link"):
+                idea.pop(k, None)
+            idea.update({k: v for k, v in extra.items() if v})
     if changes and write:
-        open(BACKLOG, "w").write("\n".join(lines))
+        ideas_mod.save(ideas)
     return changes
 
 
@@ -137,13 +113,12 @@ def check(items):
             stl = re.search(r"^- Status:(.*)$", open(os.path.join(ROOT, it["post"])).read(), re.M)
             if stl and DRAFT.search(stl.group(1)) and not re.search(r"slot tbd|monday", stl.group(1), re.I):
                 probs.append(f"{tag} su {it['post']} sigue diciendo «Status:{stl.group(1).strip()[:90]}»")
-    for ch in sync_backlog(items, write=False):
+    for ch in sync_ideas(items, write=False):
         probs.append(ch + " (python3 tools/library.py sync lo arregla)")
     lib_folders = {it["folder"].rstrip("/") for it in items}
-    for n, cells, st, fo, folder in backlog_rows(open(BACKLOG).read().split("\n")) if os.path.exists(BACKLOG) else []:
-        k = keyword(cells[st])
-        if folder not in lib_folders and k in ("ready", "scheduled", "posted", "published"):
-            probs.append(f"backlog «{folder}» está «{cells[st].strip()}» pero no está en la biblioteca (library.py add)")
+    for idea in (json.load(open(IDEAS)) if os.path.exists(IDEAS) else []):
+        if idea["status"] in ("ready", "scheduled", "posted") and (idea.get("folder") or "").rstrip("/") not in lib_folders:
+            probs.append(f"idea {idea['id']} está «{idea['status']}» pero su pieza no está en la biblioteca (library.py add)")
     ids = {it["id"] for it in items}
     for qi in q:
         if qi["status"] in ("approved", "published") and qi.get("library") not in ids:
@@ -243,7 +218,7 @@ def page(items):
         ready = sum(1 for i in items if i["type"] == t and i["status"] == "ready")
         secs.append(f"## {name} · {ready} listos\n\n" + (head + "\n".join(rows) if rows else "_Nada todavía._") + "\n")
     txt = ("# Biblioteca de contenido\n\nTodo lo **producido**: lo que está listo para el plan del lunes, lo programado y lo publicado. "
-           "Las ideas sin producir están en [`ideas/backlog.md`](../ideas/backlog.md). Se actualiza sola (`tools/library.py`).\n\n"
+           "Las ideas sin producir están en [`ideas/README.md`](../ideas/README.md). Se actualiza sola (`tools/library.py`).\n\n"
            "🟢 Lista (esperando plan) · ⏳ Programada · ✅ Publicada · ♻️ Reutilizable\n\n" + "\n".join(secs))
     open(os.path.join(os.path.dirname(LIB), "README.md"), "w").write(txt)
 
@@ -288,7 +263,7 @@ def main():
                 pass
         probs = check(items)
         if not probs:
-            print("check OK: biblioteca, backlog, cola, dashboard y git en orden")
+            print("check OK: biblioteca, ideas, cola, dashboard y git en orden")
             return
         msg = "Cabos sueltos (CLAUDE.md, «Cierre de turno»):\n- " + "\n- ".join(probs)
         print(msg, file=sys.stderr)

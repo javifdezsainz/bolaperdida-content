@@ -14,17 +14,17 @@ Alternate with reels. Both are images + text, so Claude can produce them almost 
 
 ## Stories
 - Format: **1080×1920 (9:16)**, 3–6 frames per sequence; keep the top 250 px and bottom 340 px free.
-- Purpose: talk to **current followers** and drive **sign-ups**: stories have the **clickable link sticker** (use a UTM link: `?utm_source=instagram&utm_medium=story&utm_campaign=<slug>`).
+- Purpose: talk to **current followers** and drive **sign-ups**. Stories are published automatically through the API, which **can't add stickers** (link, poll, question): the frame itself says «Enlace en la bio» and asks for replies by DM/number (owner, 2026-12-03). If the owner uploads one by hand, the brief notes which sticker could go where (link with UTM `?utm_source=instagram&utm_medium=story&utm_campaign=<slug>`).
 - Interactive stickers: polls («¿Excusa favorita: viento o green?»), quizzes (golf rules/formats), sliders, questions («¿Con quién juegas siempre?»).
 - Typical sequences: poll + result + app feature + link; reel teaser («nuevo reel 👇»); "¿Sabías que…?" quiz; weekly «partidas abiertas este finde».
-- Stickers, polls and link are added by the owner in the Instagram app (not via API). Claude delivers the frames + a note of which sticker goes where.
+- Interactive stickers above are only possible when the owner posts by hand; the automatic flow uses text calls to action («respóndenos con el número», «Enlace en la bio»).
 - Highlights: group evergreen stories into highlight covers (Cómo funciona, Liga, Modalidades, FAQ).
 
 ## Folder
 `posts/YYYY-MM-DD-slug/` with `brief.md` (type: carousel | stories, copy per slide, caption, stickers) and `output/` (numbered PNGs).
 
 ## Cadence (proposal)
-- Reels: 2/week · Carousels: 1–2/week · Stories: 3–5 days/week (short sequences).
+- As in `brand/calendar.md`: reels 2/week · carousel 1/week · stories most days. A guide, not a rule: **the owner decides what is published** (owner, 2026-12-03).
 
 ## Owner's published carousels & stories (reference, 2026-12-02)
 Files: `brand/references/carousels/`. Generated as full images in ChatGPT (photo + text + app mockups in one image).
