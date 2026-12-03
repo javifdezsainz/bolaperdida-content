@@ -30,6 +30,7 @@ Long-term memory: what works, what doesn't, owner preferences. Newest first. Eac
 - **No loose ends** (owner, 2026-12-02): reel 2 was approved (video + copy) but the backlog still said «slot TBD» and the library «texto en borrador»; reel 1 and C1 were also stale. When something is approved, update every place that describes it in the same turn; `python3 tools/library.py check` (also a Stop hook) catches what was missed.
 
 ## What performs well
+- 2026-12-03 (reference @standregolf, 479k, 50 reels): their hits (×4–×19 their median) are relatable amateur situations with an audience, mock-serious parodies (PSA, documentary, creed, inspirational ad) and golfer types; their promos/contests/YouTube teasers flop (×0.1–0.6). Same lesson as ours: humour up, promotion down. Hypothesis to test: very short deadpan captions. (`ideas/referencias/`)
 - 2026-12-02 (first metrics, 50 followers, `metrics/2026-12-02-instagram.json`):
   - Best reels = **humour / relatable pain point**: «¿Estás empezando… prefieres ir por tu cuenta?» 413 views (avg watch 7.2 s), «El mejor golpe de tu vida» 335 views. The feature-list ad reel («¿Quieres jugar al golf? Organiza…») was the worst: 52 views, 3.2 s avg watch. → humour first, product as punchline.
   - Avg watch time is 3–8 s on 22–45 s reels (≈ 20–30 % of the length): people leave early. → test 15–20 s reels, stronger first 2 s (on-screen hook text + punchline sooner), reach the app part faster.

@@ -11,6 +11,12 @@ Ideas only. Produced pieces live in the **content library** (`library/README.md`
 | 5 | **Sin cobertura en el hoyo 12**: golfista subido a una colina con el móvil en alto | Humour / app | «Hoyo 12. Cero barras. Y tú con el móvil en alto como si fuera el Rey León.» | Funciona sin cobertura: se envía al volver la señal | **ready** (final aprobado; para el plan del lunes) | `reels/2026-12-02-sin-cobertura/` |
 | 6 | **Los 7 golfistas que te encuentras en cualquier partida** (versión reel del carrusel C1, mismo texto aprobado): montaje rápido, una imagen IA por tipo (~2,5 s cada uno) con su frase actuada en VO y el número «1/7…7/7» en pantalla; el 7 («el que juega siempre solo») da paso a la app. Ojo: solapa con #2 (excusas) y #3 (tarjeta); si sale este, esos pueden ir como «parte 2» o descartarse. Alternativa si 7 no caben en 30 s: «parte 1» con 4 tipos | Humour | «En toda partida hay siete tipos de golfista. ¿Cuál eres tú?» | Tarjeta doble (tú y tu marcador) + Partidas para encontrar grupo | idea | |
 
+| R1 | **La terraza del 18**: el golpe final delante de la terraza del club llena de gente mirando (patrón @standregolf ×7) | Humour | «Hoyo 18. Terraza llena. Nadie hablaba.» | Al final: la tarjeta en la app, «en Bola Perdida al menos el marcador no se ríe» | idea | |
+| R2 | **«Nunca piensas que te puede pasar a ti»**: documental dramático sobre el shank, tratado como una enfermedad (patrón ×12.5) | Humour | «Empezó un sábado cualquiera…» | Compite con tu hándicap: hasta con shank sumas puntos | idea | |
+| R3 | **Comunicado oficial a la comunidad golfista**: parodia seria sobre una manía (el sexto swing de práctica, no reparar piques, el móvil en el backswing) (patrón ×4.3) | Humour | «COMUNICADO OFICIAL» | Normas de la liga en la app (puntualidad, ausencias) | idea | |
+| R4 | **«¿Me pides consejo de swing… a mí?»**: al hándicap 30 del grupo le piden un consejo (patrón ×4.4) | Humour | «Hándicap 28. Me pidió un consejo.» | Juega con gente de tu nivel (filtro por hándicap) | idea | |
+| R5 | **El lápiz más pequeño, la tarjeta más triste**: parodia de anuncio inspiracional sobre el lapicito de la tarjeta (ejemplo del dueño, ×5.3) | Humour / app | «Tan pequeño… y tanto daño.» | La tarjeta en el móvil: adiós al lapicito | idea | |
+
 ## Carousels & stories
 
 | # | Idea | Type | Hook / cover | Status | Folder |

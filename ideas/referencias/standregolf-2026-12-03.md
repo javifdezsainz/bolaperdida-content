@@ -1,0 +1,27 @@
+# @standregolf · análisis 2026-12-03
+
+479k seguidores · últimos 50 reels · mediana ≈ 1.500 likes+comentarios. «×N» = veces su propia mediana. Datos: `standregolf-2026-12-03.json` (API de Instagram, business discovery: likes y comentarios; no hay visualizaciones de otras cuentas).
+
+## Lo que les funciona (×4 a ×19)
+| × | Reel | Patrón |
+|---|---|---|
+| 18.9 | «The Smart Boys Creed» | Credo/manifiesto parodia de un tipo de golfista |
+| 12.5 | «You never think it could happen to you 🦠» | Drama documental sobre un mal del golf (shank / yips) tratado como enfermedad |
+| 7.3 | «Throwing a dart in front of a full patio» | Golpe bajo presión delante de la terraza llena del club |
+| 6.9 / 5.0 | «Totally got confused» / «Classic mixup» | Confusión cotidiana en el campo |
+| 5.3 | «Crazy how the tiniest pencil can make you the biggest sad» (ejemplo del dueño) | Parodia inspiracional: el lápiz diminuto de la tarjeta y la vuelta triste |
+| 4.4 | «You asked… me?? for swing tips???» | Al malo del grupo le piden consejo |
+| 4.3 | «Keep it on the path» / «A very serious issue… golfing community» | Comunicado serio parodia sobre normas del campo |
+| 3.1 | «Cheers to you, non-golfing groomsman» | El que no juega al golf en un plan de golf |
+
+## Lo que NO les funciona (×0.1 a ×0.6)
+Promos de sus vídeos largos de YouTube, concursos, eventos con famosos, colaboraciones que se notan como anuncio. **Confirma nuestro aprendizaje: lo promocional cae, el humor reconocible sube.**
+
+## Patrones para Bola Perdida (inspiración, nunca copia)
+1. **Situaciones del amateur con público** (terraza del 18, tee del 1 con gente esperando).
+2. **Parodia «seria»**: comunicado oficial, documental, credo, anuncio inspiracional, aplicada a manías del golfista.
+3. **Tipos de golfista** (ya nos funciona: C1).
+4. **Textos del post muy cortos e irónicos** (una línea, sin CTA). Hipótesis a probar: nuestros textos son largos con CTA.
+
+## Límites
+No vemos sus vídeos automáticamente: para analizar uno a fondo, el dueño manda el enlace o una grabación de pantalla. Formato suyo = sketch grabado con actores; el nuestro = imágenes IA + voz: adaptar la situación, no la puesta en escena.
