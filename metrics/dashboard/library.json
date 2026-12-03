@@ -119,6 +119,66 @@
    "evergreen": "Sí",
    "next": "",
    "notes": ""
+  },
+  {
+   "id": "story-hoyo-12-sin-cobertura",
+   "type": "Story",
+   "title": "«¿Hoyo 12 sin cobertura?» La tarjeta se envía sola",
+   "use": "app",
+   "status": "Lista",
+   "evergreen": "Sí",
+   "next": "",
+   "notes": ""
+  },
+  {
+   "id": "story-un-5-o-eran-6",
+   "type": "Story",
+   "title": "«¿Un 5… o eran 6?» Cuentas claras y amistades largas",
+   "use": "app",
+   "status": "Lista",
+   "evergreen": "Sí",
+   "next": "",
+   "notes": ""
+  },
+  {
+   "id": "story-jugar-ahora-qr",
+   "type": "Story",
+   "title": "«¿Ya estás en el tee? Jugar ahora» (QR)",
+   "use": "app",
+   "status": "Lista",
+   "evergreen": "Sí",
+   "next": "",
+   "notes": ""
+  },
+  {
+   "id": "story-cuanto-cuesta",
+   "type": "Story",
+   "title": "«¿Cuánto cuesta? Nada.» Gratis, solo tu licencia",
+   "use": "app",
+   "status": "Lista",
+   "evergreen": "Sí",
+   "next": "",
+   "notes": ""
+  },
+  {
+   "id": "story-plan-para-el-sabado",
+   "type": "Story",
+   "title": "«¿Plan para el sábado? Propón tu partida hoy»",
+   "use": "semanal",
+   "status": "Lista",
+   "evergreen": "Sí",
+   "next": "",
+   "notes": ""
+  },
+  {
+   "id": "story-por-si-te-lo-perdiste",
+   "type": "Story",
+   "title": "«Por si te lo perdiste 👀» (plantilla: cambiar la portada del post)",
+   "use": "re-publicación",
+   "status": "Lista",
+   "evergreen": "Sí",
+   "next": "",
+   "notes": "Ejemplo con la portada de C1; para cada uso, cambiar \"post\" del slide R1 en slides.json y re-renderizar (brief.md)"
   }
  ],
  "meta": [

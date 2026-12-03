@@ -1,0 +1,80 @@
+{
+  "format": "story",
+  "theme": "dark",
+  "slides": [
+    {
+      "id": "Q1",
+      "layout": "cover",
+      "title": "¿Cuántas bolas **has perdido hoy?**",
+      "kicker": "[[Respóndenos]]\n[[con el número]]",
+      "swipe": false, "counter": false, "flag": false,
+      "bg": "posts/2026-12-03-banco-stories/assets/q1.jpg", "bgPos": "50% 60%", "bgFade": "sky"
+    },
+    {
+      "id": "Q4",
+      "layout": "cover",
+      "title": "Confiesa: ¿cuántos **swings de práctica** haces?",
+      "kicker": "[[1 · 2 · 3+]]",
+      "swipe": false, "counter": false, "flag": false,
+      "bg": "posts/2026-12-03-banco-stories/assets/q4.jpg", "bgPos": "50% 60%", "bgFade": "sky"
+    },
+    {
+      "id": "Q5",
+      "layout": "cover",
+      "title": "¿Qué tal la vuelta **del finde?**",
+      "kicker": "[[Del 1 al 10]]",
+      "sub": "**1** = para olvidar · **10** = la vuelta de tu vida",
+      "swipe": false, "counter": false, "flag": false,
+      "bg": "posts/2026-12-03-banco-stories/assets/q5.jpg", "bgPos": "50% 60%", "bgFade": "sky"
+    },
+    {
+      "id": "A1",
+      "layout": "app",
+      "title": "¿Hoyo 12 [[sin cobertura?]]",
+      "text": ["Tú apunta igual.", "La tarjeta se guarda en el móvil y **se envía sola** cuando vuelve la señal.", "**Gratis.** Enlace en la bio 👆"],
+      "screen": "reels/2026-12-02-sin-cobertura/assets/app/tarjeta-sin-conexion.webp",
+      "counter": false
+    },
+    {
+      "id": "A2",
+      "layout": "app",
+      "title": "¿Un 5… [[o eran 6?]]",
+      "text": ["Cuentas claras y **amistades largas**.", "Tú y tu marcador apuntáis la tarjeta: si no coincide, sale en rojo y lo habláis.", "**Gratis.** Enlace en la bio 👆"],
+      "screen": "brand/app-screens/guia/diferencia.webp",
+      "counter": false
+    },
+    {
+      "id": "A3",
+      "layout": "app",
+      "title": "¿Ya estás en el tee? [[Jugar ahora]]",
+      "text": ["Abre la partida en el momento.", "Tus compañeros **escanean el QR** y a jugar.", "**Gratis.** Enlace en la bio 👆"],
+      "screen": "brand/app-screens/guia/sala-de-espera.webp",
+      "counter": false
+    },
+    {
+      "id": "A4",
+      "layout": "app",
+      "title": "¿Cuánto cuesta? [[Nada.]]",
+      "text": ["Partidas, liga y clasificación: **gratis**.", "Solo necesitas tu licencia federativa.", "Enlace en la bio 👆"],
+      "sticker": "GRATIS",
+      "screen": "brand/app-screens/landing/liga.webp",
+      "counter": false
+    },
+    {
+      "id": "F1",
+      "layout": "app",
+      "title": "¿Plan para el sábado? [[Propón tu partida hoy]]",
+      "text": ["Mira las **partidas abiertas** o crea la tuya.", "Se apuntan golfistas de tu nivel.", "**Gratis.** Enlace en la bio 👆"],
+      "screen": "brand/app-screens/guia/partidas.webp",
+      "counter": false
+    },
+    {
+      "id": "R1",
+      "layout": "recycle",
+      "title": "Por si te lo **perdiste** 👀",
+      "post": "posts/2026-12-02-7-golfistas/output/01.png",
+      "kicker": "[[Lo tienes en el perfil]]",
+      "counter": false
+    }
+  ]
+}

@@ -58,6 +58,7 @@ const LAYOUTS = {
     <div class="content">
       <div class="h title fit">${md(s.title)}</div>
       ${s.kicker ? `<div class="h kicker"><span>${md(s.kicker)}</span><div class="burst"><i></i><i></i><i></i></div></div>` : ""}
+      ${s.sub ? `<div class="t sub fit">${mdText(s.sub)}</div>` : ""}
       ${s.icons ? `<div class="lineup">${s.icons.map((n) => `<div class="tile">${icon(n)}</div>`).join("")}</div>` : ""}
     </div>
     ${s.swipe === false ? "" : `<div class="swipe">${esc(s.swipe || "Desliza")} <span>→</span></div>`}`,
@@ -85,6 +86,15 @@ const LAYOUTS = {
         </div>
         ${s.screen ? `<div class="phone"><img src="${url(s.screen)}"></div>` : ""}
       </div>
+    </div>`,
+
+  // Story «Por si te lo perdiste»: the recovered feed post's cover (rendered slide 01.png) as a tilted card
+  recycle: (s) => `
+    <div class="hill"></div>${s.flag === false ? "" : flagDeco.replace('"corner"', '"corner sm"')}
+    <div class="content">
+      <div class="h title fit">${md(s.title)}</div>
+      <div class="post"><img src="${url(s.post)}"></div>
+      ${s.kicker ? `<div class="h kicker"><span>${md(s.kicker)}</span></div>` : ""}
     </div>`,
 
   cta: (s) => `

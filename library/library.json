@@ -215,5 +215,84 @@
   "evergreen": true,
   "status": "ready",
   "added": "2026-12-02"
+ },
+ {
+  "id": "story-hoyo-12-sin-cobertura",
+  "type": "story",
+  "title": "«¿Hoyo 12 sin cobertura?» La tarjeta se envía sola",
+  "use": "app",
+  "status": "ready",
+  "folder": "posts/2026-12-03-banco-stories",
+  "files": [
+   "posts/2026-12-03-banco-stories/output/04.png"
+  ],
+  "evergreen": true,
+  "added": "2026-12-03"
+ },
+ {
+  "id": "story-un-5-o-eran-6",
+  "type": "story",
+  "title": "«¿Un 5… o eran 6?» Cuentas claras y amistades largas",
+  "use": "app",
+  "status": "ready",
+  "folder": "posts/2026-12-03-banco-stories",
+  "files": [
+   "posts/2026-12-03-banco-stories/output/05.png"
+  ],
+  "evergreen": true,
+  "added": "2026-12-03"
+ },
+ {
+  "id": "story-jugar-ahora-qr",
+  "type": "story",
+  "title": "«¿Ya estás en el tee? Jugar ahora» (QR)",
+  "use": "app",
+  "status": "ready",
+  "folder": "posts/2026-12-03-banco-stories",
+  "files": [
+   "posts/2026-12-03-banco-stories/output/06.png"
+  ],
+  "evergreen": true,
+  "added": "2026-12-03"
+ },
+ {
+  "id": "story-cuanto-cuesta",
+  "type": "story",
+  "title": "«¿Cuánto cuesta? Nada.» Gratis, solo tu licencia",
+  "use": "app",
+  "status": "ready",
+  "folder": "posts/2026-12-03-banco-stories",
+  "files": [
+   "posts/2026-12-03-banco-stories/output/07.png"
+  ],
+  "evergreen": true,
+  "added": "2026-12-03"
+ },
+ {
+  "id": "story-plan-para-el-sabado",
+  "type": "story",
+  "title": "«¿Plan para el sábado? Propón tu partida hoy»",
+  "use": "weekly",
+  "status": "ready",
+  "folder": "posts/2026-12-03-banco-stories",
+  "files": [
+   "posts/2026-12-03-banco-stories/output/08.png"
+  ],
+  "evergreen": true,
+  "added": "2026-12-03"
+ },
+ {
+  "id": "story-por-si-te-lo-perdiste",
+  "type": "story",
+  "title": "«Por si te lo perdiste 👀» (plantilla: cambiar la portada del post)",
+  "use": "recycle",
+  "status": "ready",
+  "folder": "posts/2026-12-03-banco-stories",
+  "files": [
+   "posts/2026-12-03-banco-stories/output/09.png"
+  ],
+  "evergreen": true,
+  "added": "2026-12-03",
+  "notes": "Ejemplo con la portada de C1; para cada uso, cambiar \"post\" del slide R1 en slides.json y re-renderizar (brief.md)"
  }
 ]
