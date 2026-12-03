@@ -199,6 +199,16 @@
    "evergreen": "Sí",
    "next": "",
    "notes": ""
+  },
+  {
+   "id": "story-que-tal-la-vuelta",
+   "type": "Story",
+   "title": "«¿Qué tal la vuelta del finde?» Del 1 al 10 (lunes)",
+   "use": "pregunta",
+   "status": "Lista",
+   "evergreen": "Sí",
+   "next": "",
+   "notes": ""
   }
  ],
  "meta": [

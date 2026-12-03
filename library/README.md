@@ -22,7 +22,7 @@ Todo lo **producido**: lo que está listo para el plan del lunes, lo programado 
 | 📸 Carrusel | Lo que dice el amateur… y lo que significa ♻️ | humour | 🟢 Lista |  |  | [posts/2026-12-02-traductor-amateur](../posts/2026-12-02-traductor-amateur) |  |
 | 📸 Carrusel | Los 7 golfistas que te encuentras en cualquier partida ♻️ | humour | ✅ Publicada | 2026-12-02T19:07 | [ver](https://www.instagram.com/p/DgdRI9Hl_1R/) | [posts/2026-12-02-7-golfistas](../posts/2026-12-02-7-golfistas) |  |
 
-## Stories · 8 listos
+## Stories · 9 listos
 
 | Tipo | Pieza | Uso / pilar | Estado | Fecha | Enlace | Carpeta | Notas |
 |---|---|---|---|---|---|---|---|
@@ -32,6 +32,7 @@ Todo lo **producido**: lo que está listo para el plan del lunes, lo programado 
 | 📱 Story | «¿Ya estás en el tee? Jugar ahora» (QR) ♻️ | app | 🟢 Lista |  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |  |
 | 📱 Story | «¿Plan para el sábado? Propón tu partida hoy» ♻️ | semanal | 🟢 Lista |  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |  |
 | 📱 Story | «Por si te lo perdiste 👀» (plantilla: cambiar la portada del post) ♻️ | re-publicación | 🟢 Lista |  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) | Ejemplo con la portada de C1; para cada uso, cambiar "post" del slide R1 en slides.json y re-renderizar (brief.md) |
+| 📱 Story | «¿Qué tal la vuelta del finde?» Del 1 al 10 (lunes) ♻️ | pregunta | 🟢 Lista |  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |  |
 | 📱 Story | «Confiesa: ¿cuántos swings de práctica haces?» 1 · 2 · 3+ ♻️ | pregunta | 🟢 Lista |  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |  |
 | 📱 Story | «¿Un 5… o eran 6?» Cuentas claras y amistades largas ♻️ | app | 🟢 Lista |  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |  |
 | 📱 Story | «¿Cuál de los 7 golfistas eres tú? Respóndenos 1-7»  | pregunta | ⏳ Programada | 2026-12-06 20:30 |  | [posts/2026-12-03-stories-semana](../posts/2026-12-03-stories-semana) |  |
