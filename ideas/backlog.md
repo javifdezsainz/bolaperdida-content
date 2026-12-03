@@ -15,7 +15,9 @@ Ideas only. Produced pieces live in the **content library** (`library/README.md`
 | R2 | **«Nunca piensas que te puede pasar a ti»**: documental dramático sobre el shank, tratado como una enfermedad (patrón ×12.5) | Humour | «Empezó un sábado cualquiera…» | Compite con tu hándicap: hasta con shank sumas puntos | idea | |
 | R3 | **Comunicado oficial a la comunidad golfista**: parodia seria sobre una manía (el sexto swing de práctica, no reparar piques, el móvil en el backswing) (patrón ×4.3) | Humour | «COMUNICADO OFICIAL» | Normas de la liga en la app (puntualidad, ausencias) | idea | |
 | R4 | **«¿Me pides consejo de swing… a mí?»**: al hándicap 30 del grupo le piden un consejo (patrón ×4.4) | Humour | «Hándicap 28. Me pidió un consejo.» | Juega con gente de tu nivel (filtro por hándicap) | idea | |
-| R5 | **El lápiz más pequeño, la tarjeta más triste**: parodia de anuncio inspiracional sobre el lapicito de la tarjeta (ejemplo del dueño, ×5.3) | Humour / app | «Tan pequeño… y tanto daño.» | La tarjeta en el móvil: adiós al lapicito | idea | |
+| R5 | **El lápiz más pequeño, la tarjeta más triste**: parodia de anuncio inspiracional sobre el lapicito de la tarjeta (ejemplo del dueño, ×5.3). Estructura analizada: imágenes épicas con voz solemne (atardecer, libertad) → corte seco a la realidad «¿Eso fue un 9 o un 10?» | Humour / app | «Tan pequeño… y tanto daño.» | La tarjeta en el móvil: adiós al lapicito | idea | |
+| R6 | **«¿Un consejo… a mí?»**: al malo del grupo le piden un consejo y se imagina como leyenda del golf (montaje de celebraciones épicas con leyendas **genéricas creadas con IA**, nunca jugadores reales) → el consejo funciona → «Pregúntame otra vez» (patrón @standregolf ×4.4) | Humour | «¿Yo? ¿Un consejo?» | Juega con gente de tu nivel (filtro por hándicap) | idea | |
+| R7 | **Roast del grupo**: uno estrena driver de 600 € (o putter escoba) y el grupo lo destroza con frases cortas entre caras de póker; él falla (patrón ×3.9) | Humour | «¿Y eso cuánto te ha costado?» | En la liga compites con tu hándicap, no con tu driver | idea | |
 
 ## Carousels & stories
 
