@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour / pain point
 - Platform(s): Instagram Reels (primary)
 - Target length: **~36 s** (formato B: 30–45 s, ver `ideas/formato-b-sketch.md`)
-- Status: in production (brief approved by owner 2026-12-04)
+- Status: **discarded** (owner, 2026-12-04, after v1)
 - Backlog: R8b (sustituye a R8 «La bola cambiada», descartada: cada uno juega su bola marcada, no se intercambian)
 
 ## Concept
@@ -139,3 +139,4 @@ Una sola conversación. Adjuntar con el bloque 0 las referencias `reels/2026-12-
 - 2026-12-04 · Owner: «no veo tanta diferencia, creo que vale así» → 7 and 9 v1 accepted as final (renamed `07-ana-mira.jpg`, `09-puntos-rojos.jpg`). All 10 images ready.
 - 2026-12-04 · Owner: in one photo Ana wears the glove on the right hand (right-handed golfers wear it on the left) → `07-ana-mira.jpg` mirrored (glove now on her left hand; original kept as `07-ana-mira-original.jpg`). Checked the others: Ana's glove is on the left hand in 1, 2 and 9.
 - 2026-12-04 · Owner chose **Dani** (`7QQzpAyzlKTVrRzQJmTE`, young Spanish male, «Hurried, Dynamic and Engaging») as his voice; Gaspar takes discarded.
+- 2026-12-04 · v1 shown. Owner: «no me gusta, queda artificial, no es graciosa, sólo una persona haciendo trampas. Descartamos.» → discarded. Images kept in `assets/hook/` (cast reusable).
