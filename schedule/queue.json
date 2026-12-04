@@ -59,8 +59,12 @@
   "files": [
    "posts/2026-12-03-stories-semana/output/02.png"
   ],
-  "status": "approved",
-  "library": "story-juegas-este-finde"
+  "status": "published",
+  "library": "story-juegas-este-finde",
+  "media_id": "17919202434556957",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4044729681009527050",
+  "published_at": "2026-12-04T13:02:57+0000",
+  "error": null
  },
  {
   "id": "2026-12-04-story-finde-2",
@@ -69,8 +73,12 @@
   "files": [
    "posts/2026-12-03-stories-semana/output/03.png"
   ],
-  "status": "approved",
-  "library": "story-propon-tu-partida"
+  "status": "published",
+  "library": "story-propon-tu-partida",
+  "media_id": "18651448312057163",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4044729759141541514",
+  "published_at": "2026-12-04T13:03:06+0000",
+  "error": null
  },
  {
   "id": "2026-12-06-story-cual-eres",

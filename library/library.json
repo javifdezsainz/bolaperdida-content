@@ -98,7 +98,7 @@
   "type": "story",
   "title": "«¿Juegas este finde? ¿O aún lo cuadráis?»",
   "use": "weekly",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-03-stories-semana",
   "files": [
    "posts/2026-12-03-stories-semana/output/02.png"
@@ -107,14 +107,19 @@
   "queue": [
    "2026-12-04-story-finde-1"
   ],
-  "next": "2026-12-04 14:00"
+  "published": [
+   {
+    "date": "2026-12-04T13:02:57+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4044729681009527050"
+   }
+  ]
  },
  {
   "id": "story-propon-tu-partida",
   "type": "story",
   "title": "«Propón tu partida en 30 segundos» (app, enlace en la bio)",
   "use": "app",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-03-stories-semana",
   "files": [
    "posts/2026-12-03-stories-semana/output/03.png"
@@ -123,7 +128,12 @@
   "queue": [
    "2026-12-04-story-finde-2"
   ],
-  "next": "2026-12-04 14:01"
+  "published": [
+   {
+    "date": "2026-12-04T13:03:06+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4044729759141541514"
+   }
+  ]
  },
  {
   "id": "story-cual-de-los-7",

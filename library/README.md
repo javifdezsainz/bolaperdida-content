@@ -37,5 +37,5 @@ Todo lo **producido**: lo que está listo para el plan del lunes, lo programado 
 | 📱 Story | «Confiesa: ¿cuántos swings de práctica haces?» 1 · 2 · 3+ ♻️ | pregunta | 🟢 Lista |  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |  |
 | 📱 Story | «¿Un 5… o eran 6?» Cuentas claras y amistades largas ♻️ | app | 🟢 Lista |  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |  |
 | 📱 Story | «¿Cuál de los 7 golfistas eres tú? Respóndenos 1-7»  | pregunta | ⏳ Programada | 2026-12-06 20:30 |  | [posts/2026-12-03-stories-semana](../posts/2026-12-03-stories-semana) |  |
-| 📱 Story | «¿Juegas este finde? ¿O aún lo cuadráis?» ♻️ | semanal | ⏳ Programada | 2026-12-04 14:00 |  | [posts/2026-12-03-stories-semana](../posts/2026-12-03-stories-semana) |  |
-| 📱 Story | «Propón tu partida en 30 segundos» (app, enlace en la bio) ♻️ | app | ⏳ Programada | 2026-12-04 14:01 |  | [posts/2026-12-03-stories-semana](../posts/2026-12-03-stories-semana) |  |
+| 📱 Story | «¿Juegas este finde? ¿O aún lo cuadráis?» ♻️ | semanal | ✅ Publicada | 2026-12-04T13:02 | [ver](https://www.instagram.com/stories/bolaperdida.golf/4044729681009527050) | [posts/2026-12-03-stories-semana](../posts/2026-12-03-stories-semana) |  |
+| 📱 Story | «Propón tu partida en 30 segundos» (app, enlace en la bio) ♻️ | app | ✅ Publicada | 2026-12-04T13:03 | [ver](https://www.instagram.com/stories/bolaperdida.golf/4044729759141541514) | [posts/2026-12-03-stories-semana](../posts/2026-12-03-stories-semana) |  |
