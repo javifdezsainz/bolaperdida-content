@@ -1,0 +1,39 @@
+# Deletes branches whose content is already entirely in main (Claude sessions cannot delete branches).
+# Safety: a branch is deleted only if its last commit is contained in main AND is older than 24 h,
+# so a branch a chat has just created (still identical to main) is left alone. Nothing is lost:
+# everything deleted is already in main. Branches with unmerged work are never touched.
+name: Borrar ramas fusionadas
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: delete-merged-branches
+  cancel-in-progress: false
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Delete merged branches
+        run: |
+          git fetch --prune origin '+refs/heads/*:refs/remotes/origin/*'
+          cutoff=$(( $(date +%s) - 86400 ))
+          for ref in $(git for-each-ref --format='%(refname:short)' refs/remotes/origin/); do
+            b=${ref#origin/}
+            case "$b" in main|HEAD|origin) continue ;; esac
+            if ! git merge-base --is-ancestor "$ref" origin/main; then
+              echo "keep    $b (has work not in main)"; continue
+            fi
+            if [ "$(git log -1 --format=%ct "$ref")" -gt "$cutoff" ]; then
+              echo "keep    $b (merged, but last commit < 24 h old)"; continue
+            fi
+            echo "delete  $b"
+            git push origin --delete "$b"
+          done
