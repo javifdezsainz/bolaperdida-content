@@ -26,6 +26,10 @@ Timeline JSON:
   "cap_y": caption centre y for this shot (default 1440); "title": {"lines": ["INVICTO DESDE *2019*"], "y": 330, "size": 150,
   "from": 12.4, "until": 13.0, "accent": "#E5484D"} big Barlow 800 on-screen text (words in *stars* in lime, or in "accent"),
   shown from "from" to "until" (absolute s, default whole shot); "title" may also be a list of such specs.
+- Format B (sketch): "subs": [[start, end, "text"], ...] replaces the word captions with film-style subtitles
+  (sentence case, Barlow 700 ~60 px, white with dark outline, at "sub_y" (default 1430), wrapped to 2 lines, no lime box);
+  per shot "timer": {"t0": 171, "t1": 180, "from": 0, "until": 4.6, "x": 80, "y": 300, "size": 120} draws a ticking
+  m:ss stopwatch from t0 to t1 seconds (blinks red once it reaches t1).
 - Captions: 1–3 words per chunk, Barlow caps, white, active word in a lime box (#C8F25A, text #0B3D2E), at y≈1440.
 Frames are drawn with Pillow and piped to ffmpeg (H.264 + AAC, 30 fps). The VO is loudness-normalised to -16 LUFS / -1.5 dBTP.
 """
@@ -226,6 +230,45 @@ def captions(f, chs, t, CAP_Y=CAP_Y):
         x += widths[k] + gap
 
 
+def subtitle(f, text, y=1430):
+    """Film-style subtitle: sentence case, white with a dark outline, centred, wrapped to 900 px."""
+    d = ImageDraw.Draw(f)
+    font = ImageFont.truetype(FONT, 62)
+    words, lines, cur = text.split(), [], ""
+    for w in words:
+        test = (cur + " " + w).strip()
+        if d.textlength(test, font=font) > 900 and cur:
+            lines.append(cur); cur = w
+        else:
+            cur = test
+    lines.append(cur)
+    lh = 72
+    y0 = y - lh * (len(lines) - 1) / 2
+    for i, ln in enumerate(lines):
+        l, t, r, b = d.textbbox((0, 0), ln, font=font)
+        x = (W - (r - l)) / 2 - l
+        yy = y0 + i * lh - (t + b) / 2
+        d.text((x + 3, yy + 4), ln, font=font, fill=(0, 0, 0, 120), stroke_width=5, stroke_fill=(0, 0, 0))
+        d.text((x, yy), ln, font=font, fill=WHITE, stroke_width=5, stroke_fill=(7, 20, 15))
+
+
+def timer(f, spec, t):
+    """Ticking stopwatch m:ss from t0 to t1 over [from, until]; blinks red at t1."""
+    a, b = spec.get("from", 0), spec["until"]
+    t0, t1 = spec["t0"], spec["t1"]
+    hold = spec.get("hold", 0.6)  # reach t1 this long before "until"
+    k = min(max((t - a) / max(b - a - hold, 0.01), 0), 1)
+    v = int(t0 + (t1 - t0) * k + 1e-6)
+    if v >= t1 and int((t - a) * 4) % 2 == 1:
+        return
+    col = (229, 72, 77) if v >= t1 else WHITE
+    d = ImageDraw.Draw(f)
+    font = ImageFont.truetype(FONT800, spec.get("size", 120))
+    txt = f"{v // 60}:{v % 60:02d}"
+    x, y = spec.get("x", 80), spec.get("y", 300)
+    d.text((x, y), txt, font=font, fill=col, stroke_width=6, stroke_fill=(7, 20, 15))
+
+
 def main():
     ensure_font()
     tl = json.load(open(sys.argv[1]))
@@ -287,9 +330,17 @@ def main():
         for tt in (tts if isinstance(tts, list) else [tts]):
             if tt.get("from", sh["start"]) <= t < tt.get("until", 1e9):
                 title(f, tt)
+        if sh.get("timer") and sh["timer"].get("from", sh["start"]) <= t < sh["timer"]["until"]:
+            timer(f, sh["timer"], t)
         cy = sh.get("cap_y", CAP_Y)
         off = any(a <= t < b for a, b in tl.get("no_captions", []))
-        if t < tl.get("captions_until", dur) and not off:
+        if "subs" in tl:
+            for a_, b_, txt in tl["subs"]:
+                if a_ <= t < b_:
+                    if sh.get("band"):
+                        band(f, sh.get("sub_y", tl.get("sub_y", 1430)))
+                    subtitle(f, txt, sh.get("sub_y", tl.get("sub_y", 1430)))
+        elif t < tl.get("captions_until", dur) and not off:
             if sh.get("band") and any(c[0]["start"] - 0.05 <= t < c[-1]["end"] + 0.25 for c in chs):
                 band(f, cy)
             captions(f, chs, t, cy)
