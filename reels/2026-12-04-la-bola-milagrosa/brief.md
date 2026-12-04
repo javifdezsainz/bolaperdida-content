@@ -38,7 +38,7 @@ Subtítulos tipo película (Barlow, pequeños, abajo dentro de zona segura, sin 
 | 15–17.5 s | **Img 7** Ana, de vuelta, mira la bola, cara de póker absoluta | (silencio) | — |
 | 17.5–19.5 s | **Img 7** push-in, ella levanta la mirada | Ana: «Qué suerte, ¿no?» | — |
 | 19.5–21.5 s | **Img 8** Él, sonrisa enorme, pecho fuera | Él: «Mucha.» | — |
-| 21.5–24.5 s | **Img 9** Ana sostiene la bola entre dos dedos y la examina | Ana: «La tuya llevaba dos puntos rojos.» | — |
+| 21.5–24.5 s | **Img 9** Ana, agachada, examina la bola de cerca sin tocarla | Ana: «La tuya llevaba dos puntos rojos.» | — |
 | 24.5–28.5 s | **Img 10** Él, sonrisa congelada, una gota de sudor (pausa larga antes de hablar) | Él: «…Se habrán borrado.» | — |
 | 28.5–32.5 s | **App** `tarjeta.webp` a pantalla completa (estática, `spot` en la puntuación del hoyo) | Narrador: «En Stableford, ¿un hoyo de terror? Cero puntos, recoges… y al siguiente. Sin milagros.» | (subtítulos) |
 | 32.5–36 s | End card verde | Narrador: «Bola Perdida. ¡Cada partida, un torneo!» | CADA PARTIDA, UN TORNEO. · bolaperdida.es |
@@ -113,8 +113,8 @@ Una sola conversación. Adjuntar con el bloque 0 las referencias `reels/2026-12-
 ### 8 · «Mucha.»
 > Imagen 8: él, sonrisa enorme de satisfacción, pecho fuera y barbilla alta, mirando a Ana. Primer plano medio.
 
-### 9 · Dos puntos rojos
-> Imagen 9: Ana sostiene la bola blanca entre el pulgar y el índice a la altura de la cara y la examina de cerca con los ojos entrecerrados, como un detective. La bola no tiene ninguna marca. Primer plano.
+### 9 · Dos puntos rojos (sin tocar la bola)
+> Imagen 9: Ana agachada en cuclillas en el rough, con la cara muy cerca de la bola blanca que sigue en el suelo (no la toca), las manos apoyadas en las rodillas, examinándola con los ojos entrecerrados como un detective. La bola no tiene ninguna marca. Plano bajo a ras de hierba, primer plano de su cara con la bola en primer término.
 
 ### 10 · «Se habrán borrado»
 > Imagen 10: él, sonrisa congelada y forzada, una gota de sudor en la sien, ojos desviados hacia un lado. Primer plano, mismo fondo que la imagen 8.
@@ -130,3 +130,4 @@ Una sola conversación. Adjuntar con el bloque 0 las referencias `reels/2026-12-
 - 2026-12-04 · Owner: the trouser-leg drop came out very strange in ChatGPT → image 4 is now the hand coming out of the pocket and dropping the ball into the rough.
 - 2026-12-04 · `04-mano.jpg` received (941×1672). Hand just out of the pocket, fingers open, ball in mid-air over the rough; light-blue polo, grey trousers, belt, glove + watch on the other hand = continuity with img 3. Ball plain (no logo). Ball at y ≈ 62 %, inside the safe zone. Edit: very slow push-in; optional tiny downward drift (1–2 %) so the ball «falls».
 - 2026-12-04 · `05-aqui-esta.jpg` received (941×1672). Euphoric shout + pointing, Ana far on the fairway (same outfit). **The ball sits at y ≈ 89 %, under the bottom platform UI** → edit: start on his face, then pan/zoom ×1.25 down toward finger + ball so the ball ends at y ≈ 70–75 %; subtitle «¡AQUÍ ESTÁ!» raised (~y 1300) or placed left so it doesn't cover the ball. No logos.
+- 2026-12-04 · Owner: you can't just pick the ball up to look at it → image 9: Ana crouches and examines it up close without touching it.
