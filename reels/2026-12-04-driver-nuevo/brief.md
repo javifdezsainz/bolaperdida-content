@@ -104,3 +104,6 @@ Una sola conversación, en orden. Adjuntar con el bloque 0: `reels/2026-12-02-si
 
 ### 6 · Celebración (cierre) → `06-celebracion.jpg`
 > Imagen 7 (vertical 9:16): green de un campo de golf, luz dorada de tarde. Él celebra con los brazos en alto y el putter en una mano que acaba de embocar un putt largo; Ana, el de la barba y el chico saltan y aplauden a su alrededor. Bandera del hoyo sin logotipos. Plano medio-general, mucha energía, buen rollo.
+
+## Production notes
+- 2026-12-04 · `01-lunes-v1.jpg` received (941×1672). Face/hair/glasses/beard match the protagonist. Problem (owner): the driver head is unrealistic (face pointing along the shaft, like a ball on a stick, plus a pseudo-mark on the crown). It sits at y ≈ 30–145 px, inside the top UI zone. Proposed fix: crop 845×1502 from (60,170) → the head leaves the frame and the shaft exits upwards; the open box + headcover still say «new driver». Alternative: ChatGPT edit of the head only.
