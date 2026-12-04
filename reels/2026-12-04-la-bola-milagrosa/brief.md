@@ -8,7 +8,7 @@
 - Backlog: R8b (sustituye a R8 «La bola cambiada», descartada: cada uno juega su bola marcada, no se intercambian)
 
 ## Concept
-Bola perdida en el rough, casi tres minutos buscando. El Severiano se aleja con cara de póker, la bola le cae por la pernera del pantalón… «¡AQUÍ ESTÁ!», perfecta, como en la calle. Su compañera, impasible: «Qué suerte, ¿no?» «Mucha.» «La tuya llevaba dos puntos rojos.» «…Se habrán borrado.» Remate de la app, amable: en Stableford un hoyo de terror son 0 puntos, recoges y al siguiente. Sin milagros.
+Bola perdida en el rough, casi tres minutos buscando. Ana se da por vencida y se aleja; él, solo en el rough, mira de reojo… y la bola le cae por la pernera justo donde la buscaban del pantalón… «¡AQUÍ ESTÁ!», perfecta, como en la calle. Su compañera, impasible: «Qué suerte, ¿no?» «Mucha.» «La tuya llevaba dos puntos rojos.» «…Se habrán borrado.» Remate de la app, amable: en Stableford un hoyo de terror son 0 puntos, recoges y al siguiente. Sin milagros.
 
 Tono: trampa reconocible por cualquier amateur (la «bola del bolsillo»), pero nos reímos **con** él: nadie le acusa, ella solo levanta una ceja. La app no «pilla» a nadie: quita la necesidad del milagro.
 
@@ -30,12 +30,12 @@ Subtítulos tipo película (Barlow, pequeños, abajo dentro de zona segura, sin 
 | Time | Visual | Voz | Texto en pantalla |
 |---|---|---|---|
 | 0–2.5 s | **Img 1** Rough alto, los dos buscando con los palos | Él: «Tiene que estar por aquí…» | cronómetro 2:51 → |
-| 2.5–4.5 s | **Img 2** Ana apoyada en el palo, cara de póker | Ana: «Tres minutos.» | → 3:00 (parpadea) |
-| 4.5–7.5 s | **Img 3** Él se aleja unos pasos, mira al horizonte, la mano entra despacio en el bolsillo | (música de suspense) | — |
+| 2.5–4.5 s | **Img 2** Ana se da la vuelta y se aleja hacia la calle, mirada de reojo, cara de póker | Ana: «Tres minutos.» | → 3:00 (parpadea) |
+| 4.5–7.5 s | **Img 3** Él, solo en el rough, mira de reojo a Ana (de espaldas, a lo lejos); la mano entra despacio en el bolsillo | (música de suspense) | — |
 | 7.5–10 s | **Img 4** Insert: bajo del pantalón, una bola cae por la pernera hasta la hierba (push-in lento) | (silencio, música) | — |
-| 10–12.5 s | **Img 5** Él, eufórico, señala al suelo | Él: «¡AQUÍ ESTÁ!» | — |
+| 10–12.5 s | **Img 5** Él, eufórico, señala al suelo; Ana, a lo lejos, se gira | Él: «¡AQUÍ ESTÁ!» | — |
 | 12.5–15 s | **Img 6** Insert épico: la bola blanquísima, posada perfecta sobre hierba cortita en mitad del rough, rayo de sol | (música épica) | — |
-| 15–17.5 s | **Img 7** Ana mira la bola, cara de póker absoluta | (silencio) | — |
+| 15–17.5 s | **Img 7** Ana, de vuelta, mira la bola, cara de póker absoluta | (silencio) | — |
 | 17.5–19.5 s | **Img 7** push-in, ella levanta la mirada | Ana: «Qué suerte, ¿no?» | — |
 | 19.5–21.5 s | **Img 8** Él, sonrisa enorme, pecho fuera | Él: «Mucha.» | — |
 | 21.5–24.5 s | **Img 9** Ana sostiene la bola entre dos dedos y la examina | Ana: «La tuya llevaba dos puntos rojos.» | — |
@@ -93,22 +93,22 @@ Una sola conversación. Adjuntar con el bloque 0 las referencias `reels/2026-12-
 > Imagen 1: rough muy alto y tupido junto a unos pinos. Él y Ana, inclinados, apartan la hierba con los palos buscando una bola, él con cara de desesperación, ella con desgana. Tercio superior despejado. Plano medio-largo.
 
 ### 2 · «Tres minutos»
-> Imagen 2: Ana, de pie en el rough, apoyada con las dos manos en su palo, mirando a cámara de reojo con cara de póker total. Fondo desenfocado: él agachado buscando. Plano medio.
+> Imagen 2: Ana, con el palo al hombro, se ha dado por vencida: ya camina saliendo del rough hacia la calle, alejándose de él, y gira la cabeza para mirarle de reojo por encima del hombro con cara de póker total, sin sonreír, como diciendo «se acabó el tiempo». Detrás, desenfocado pero reconocible, él sigue agachado entre la hierba alta, buscando. Plano medio, tercio superior con cielo y pinos.
 
 ### 3 · La mano al bolsillo
-> Imagen 3: él se ha alejado unos pasos de Ana, de espaldas a ella, mirando al horizonte con aire inocente y solemne; su mano derecha entra despacio en el bolsillo del pantalón gris. Ana al fondo, desenfocada, sin mirarle. Plano medio, luz lateral dorada.
+> Imagen 3: él, solo de pie en medio del rough alto donde buscaban, mira de reojo por encima del hombro con aire sospechosamente inocente; a lo lejos, pequeña y desenfocada, Ana camina de espaldas hacia la calle. Su mano derecha entra despacio en el bolsillo del pantalón gris. Plano medio, luz lateral dorada.
 
 ### 4 · La pernera (insert)
 > Imagen 4: primer plano a ras de suelo del bajo del pantalón gris y el zapato de golf entre la hierba alta: una bola blanca de golf asoma cayendo por el bajo de la pernera, a punto de tocar el suelo. Muy poca profundidad de campo, ambiente de suspense.
 
 ### 5 · «¡Aquí está!»
-> Imagen 5: él, eufórico, señalando el suelo con todo el brazo extendido, boca abierta gritando de alegría, ojos como platos. Plano medio, rough alrededor.
+> Imagen 5: él, eufórico, en el rough alto señalando el suelo con todo el brazo extendido, boca abierta gritando de alegría, ojos como platos. Al fondo, pequeña y desenfocada en la calle, Ana se ha girado hacia él. Plano medio.
 
 ### 6 · La bola milagrosa (insert épico)
 > Imagen 6: primer plano épico de una bola de golf blanquísima y sin logotipo, posada perfecta sobre un pequeño parche de hierba cortita, como si estuviera en la calle, rodeada de rough altísimo. Un rayo de sol la ilumina como algo sagrado, motas de luz en el aire. Cinematográfico.
 
 ### 7 · Ana mira la bola
-> Imagen 7: Ana de pie mirando hacia abajo a la bola (fuera de plano), cara de póker absoluta, una ceja ligeramente levantada. Primer plano medio, cielo despejado arriba.
+> Imagen 7: Ana, que ha vuelto al rough, de pie mirando hacia abajo a la bola (fuera de plano), cara de póker absoluta, una ceja ligeramente levantada. Primer plano medio, cielo despejado arriba.
 
 ### 8 · «Mucha.»
 > Imagen 8: él, sonrisa enorme de satisfacción, pecho fuera y barbilla alta, mirando a Ana. Primer plano medio.
@@ -123,3 +123,4 @@ Una sola conversación. Adjuntar con el bloque 0 las referencias `reels/2026-12-
 - 2026-12-04 · Owner approved the brief («ok»).
 - 2026-12-04 · Voices v1: each line separately (`assets/vo-takes/`, eleven_v4), silence-trimmed and normalised to −16 LUFS (`assets/vo-takes/norm/`). Narrator's close came out at 10.4 s (planned 7.5 s) → reel ≈ 39 s, still inside the 30–45 s of format B. Listening preview with the planned gaps: `output/preview-voces.mp3`.
 - 2026-12-04 · Owner: no protagonist of 50, cast around 30–40 → él = reel 4 protagonist (~32), Ana (~35) stays. Gaspar's voice sounds too old: casting of younger Spanish voices (`assets/vo-takes/casting/`: Dani, Antonio, Bernat). Gaspar takes 01/03/05/07 to be replaced.
+- 2026-12-04 · Owner: it must be Ana who walks away, so he drops the ball right where they were searching (not somewhere else) → images 2, 3, 5, 7 rewritten.
