@@ -1,0 +1,57 @@
+[
+ {
+  "word": "Tiene",
+  "start": 0.16,
+  "end": 0.4
+ },
+ {
+  "word": "que",
+  "start": 0.48,
+  "end": 0.56
+ },
+ {
+  "word": "estar",
+  "start": 0.72,
+  "end": 0.88
+ },
+ {
+  "word": "por",
+  "start": 0.96,
+  "end": 1.04
+ },
+ {
+  "word": "aquí…",
+  "start": 1.12,
+  "end": 1.64
+ },
+ {
+  "word": "¡AQUÍ",
+  "start": 2.453,
+  "end": 2.76
+ },
+ {
+  "word": "ESTÁ!",
+  "start": 2.8,
+  "end": 3.24
+ },
+ {
+  "word": "Mucha.",
+  "start": 4.204,
+  "end": 4.6
+ },
+ {
+  "word": "…Se",
+  "start": 5.36,
+  "end": 5.44
+ },
+ {
+  "word": "habrán",
+  "start": 5.52,
+  "end": 5.76
+ },
+ {
+  "word": "borrado.",
+  "start": 5.84,
+  "end": 6.64
+ }
+]
