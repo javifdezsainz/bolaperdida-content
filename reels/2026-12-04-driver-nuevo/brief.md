@@ -1,61 +1,58 @@
-# Reel: El driver nuevo
+# Reel: El driver nuevo (las fases del driver)
 
 - Date: 2026-12-04
-- Pillar: 1 · Humour / pain point (+ 4 · Stableford / hándicap)
+- Pillar: 1 · Humour / pain point
 - Platform(s): Instagram Reels (primary)
-- Target length: ~25 s
-- Status: **brief pending owner approval** (hook + script)
+- Target length: ~26 s
+- Status: **brief v2 pending owner approval** (hook + script)
 - Backlog: R7
 
 ## Concept
-Él estrena driver de 600 €. El grupo lo «felicita» con cara de póker y tres frases. Primer golpe: al pinar. Una semana después… los cuatro con el mismo driver. En Bola Perdida no gana el palo más caro: compites con tu hándicap.
+Las fases de un driver nuevo, día a día (running gag por días como el reel 1 «El grupo de WhatsApp», el que mejor ha funcionado): lunes «este palo me cambia la vida» → miércoles se lo enseña hasta al camarero → sábado, primer golpe al pinar, «hay que adaptarse» → domingo, anuncio de segunda mano: «Como nuevo. Motivo de venta: no se adapta a mi swing». Spoiler: no era el driver. En Bola Perdida compites con tu hándicap, con el driver que sea.
 
-Tono: roast **entre amigos**, con cariño; el giro final (todos acaban comprándolo) nos incluye a todos: nos reímos con él, no de él. Situación que cualquier amateur reconoce (el palo nuevo que lo va a arreglar todo, la envidia de material).
+Tono: el amateur se reconoce (todos hemos comprado el palo que lo iba a arreglar todo); nos reímos con él. Narrador de la casa, sin diálogos TTS (learnings R8b).
 
-Formato: el de la casa (narrador Martin Osborne + imágenes fijas IA + app + end card). Aplicamos lo aprendido en R8b (el diálogo con voces TTS quedó artificial): **las frases del grupo NO llevan voz**: van como texto grande en pantalla sobre primeros planos de cara de póker, en silencio (hueco para la música del owner). Prueba la hipótesis de @standregolf: frases cortas + silencios.
+v1 (roast del grupo con frases sobre caras de póker) descartada por el owner: «no me convence», «ninguna es graciosa» (feedback.md).
 
 ## Hook (first 1–2 s)
-- Visual: tee del 1. Él saca de la funda un driver nuevo, reluciente, como si fuera Excalibur, sonrisa de orgullo. Detrás, Ana y los otros dos, mirando sin expresión.
-- VO: «¡Driver nuevo! ¡Seiscientos euros!»
-- Sin texto gancho (los subtítulos ya lo dicen; learnings: no repetir VO).
+- Visual: salón de casa, él levanta el driver nuevo recién desenvuelto como si fuera Excalibur, ojos brillantes, plástico y caja a sus pies.
+- On-screen: **LUNES** (el día añade información que la VO no repite entera; patrón del reel 1).
+- VO: «Lunes: driver nuevo.»
 
 ## Script / voiceover
 | Time | Visual | Voiceover | On-screen text |
 |---|---|---|---|
-| 0–2.5 s | **Img 1** Él desenfunda el driver, orgulloso; grupo detrás, cara de póker | «¡Driver nuevo! ¡Seiscientos euros!» | (captions) |
-| 2.5–4 s | **Img 1** push-in a las caras del grupo | «Y el grupo… encantado.» | — |
-| 4–5.5 s | **Img 2** Ana, primer plano, cara de póker | (silencio) | «¿TRAE EL SWING INCLUIDO?» |
-| 5.5–7 s | **Img 3** Amigo de la barba, cara de póker | (silencio) | «¿Y ESO CUÁNTO TE HA COSTADO?» |
-| 7–8.5 s | **Img 4** El chico, cara de póker | (silencio) | «600 € PARA PERDER LA BOLA MÁS LEJOS» |
-| 8.5–11 s | **Img 5** Él tras el swing, siguiendo la bola con la mirada hacia los pinos, mueca | «Primer golpe… al pinar.» | — |
-| 11–14 s | **Img 6** Una semana después: los cuatro en el tee, cada uno con el mismo driver reluciente, posando orgullosos | «Una semana después… los cuatro con el mismo driver.» | UNA SEMANA DESPUÉS |
-| 14–18 s | **App** Resultado / Clasificación (pantalla completa, foco en los puntos) | «En Bola Perdida no gana el driver más caro: compites con tu hándicap.» | (captions) |
-| 18–21.5 s | End card verde | «Crea tu cuenta gratis en bolaperdida punto es…» | CADA PARTIDA, UN TORNEO. · bolaperdida.es |
-| 21.5–24 s | **Img 7** Los cuatro celebrando en el green | «¡Y haz de cada partida un torneo!» | — |
+| 0–3 s | **Img 1** Salón: él alza el driver recién desenvuelto | «Lunes: driver nuevo. "Este palo me cambia la vida".» | LUNES |
+| 3–6 s | **Img 2** Bar del club: se lo enseña al camarero, que lo mira sin ninguna emoción | «Miércoles: se lo enseña hasta al camarero.» | MIÉRCOLES |
+| 6–9 s | **Img 3** Tee: final del swing, mirando a la derecha hacia los pinos, mueca | «Sábado. Primer golpe… al pinar.» | SÁBADO |
+| 9–11.5 s | **Img 4** Entre los pinos buscando la bola, driver en mano; Ana mira desde la calle, cara de póker | «"Es que hay que adaptarse".» | — |
+| 11.5–15.5 s | **Anuncio de segunda mano** (pantalla de móvil, recreación genérica sin marca, con la foto Img 5 del driver en el sofá): «Driver. Como nuevo. ~~600 €~~ 350 €. Motivo de venta: no se adapta a mi swing.» (foco en el motivo) | «Domingo: "Se vende driver. Como nuevo. Motivo de venta… no se adapta a mi swing".» | DOMINGO |
+| 15.5–19 s | **App** Resultado con puntos Stableford (pantalla completa, `spot` en los puntos) | «Spoiler: no era el driver. En Bola Perdida compites con tu hándicap… con el driver que sea.» | (captions) |
+| 19–22.5 s | End card verde | «Crea tu cuenta gratis en bolaperdida punto es…» | CADA PARTIDA, UN TORNEO. · bolaperdida.es |
+| 22.5–25.5 s | **Img 6** Los cuatro celebrando en el green (él con su palo viejo) | «¡Y haz de cada partida un torneo!» | — |
 
 **Texto VO (eleven_v4, Martin Osborne):**
-> [proud, excited] ¡Driver nuevo! ¡Seiscientos euros! [deadpan] Y el grupo… encantado. [pause] [whispers] Primer golpe… [deflated] al pinar. [sarcastic] Una semana después… [chuckles] los cuatro con el mismo driver. [upbeat, energetic] En Bola Perdida no gana el driver más caro: compites con tu hándicap. Crea tu cuenta gratis en bolaperdida punto es… [confident] ¡y haz de cada partida un torneo!
-
-(El silencio de las tres frases del grupo se mete en edición con `vo_pauses`.)
+> [excited] Lunes: driver nuevo. [proud, dreamy] «Este palo me cambia la vida.» [amused] Miércoles: se lo enseña hasta al camarero. [pause] [whispers] Sábado. Primer golpe… [deflated] al pinar. [sarcastic] «Es que hay que adaptarse.» [deadpan] Domingo: se vende driver. Como nuevo. Motivo de venta… no se adapta a mi swing. [laughs] Spoiler: no era el driver. [upbeat, energetic] En Bola Perdida compites con tu hándicap… con el driver que sea. Crea tu cuenta gratis en bolaperdida punto es… [confident] ¡y haz de cada partida un torneo!
 
 ## Cast
-Los Severianos (recurrentes): **él** = protagonista de «Sin cobertura» (~32, barba corta, gafas de pasta, polo azul celeste, gorra blanca); **Ana** (~35, coleta, visera); **el de la barba** (~38, chaleco verde) y **el chico** (~25, corpulento, polo negro), de «Sin cobertura». Guante en la mano izquierda (diestros).
+Los Severianos: **él** = protagonista de «Sin cobertura» (~32, barba corta, gafas de pasta, polo azul celeste, gorra blanca, guante en la mano izquierda); **Ana** (~35, coleta, visera); para el cierre, también el de la barba (~38, chaleco verde) y el chico (~25, polo negro). Camarero ~40, genérico.
 
 ## Assets needed
-- [ ] 7 imágenes ChatGPT (owner) → `assets/hook/01-excalibur.jpg` … `07-celebracion.jpg`
-- [ ] Pantalla app: `brand/app-screens/guia/resultado.webp` o `clasificacion.webp` (foco con `spot`)
-- [ ] VO ElevenLabs (Claude)
-- [ ] End card (Claude)
+- [ ] 6 imágenes ChatGPT (owner) → `assets/hook/01-lunes.jpg`, `02-camarero.jpg`, `03-pinar.jpg`, `04-adaptarse.jpg`, `05-foto-anuncio.jpg`, `06-celebracion.jpg`
+- [ ] Pantalla «anuncio de segunda mano» (Claude, HTML en proporción iPhone, estilo genérico de app de compraventa, sin nombre ni logo de ninguna)
+- [ ] Pantalla app `brand/app-screens/guia/resultado.webp` con `spot` en los puntos
+- [ ] VO ElevenLabs + end card (Claude)
 
 ## Music / sound
-Sin música (la añade el owner en CapCut; los 4,5 s de frases del grupo son su hueco). Voz ≥ 10 dB sobre la música en el CTA.
+Sin música (owner en CapCut). Voz ≥ 10 dB sobre la música en el CTA.
 
 ## Caption (draft; final copy goes to `post.md`)
-600 € de driver… para perder la bola más lejos. 🏌️‍♂️🌲
+Lunes: este palo me cambia la vida.
+Domingo: se vende. Como nuevo. 🏌️‍♂️🌲
 
-Y a la semana, todo el grupo con el mismo. 😅
+Spoiler: no era el driver. 😅
 
-En Bola Perdida no gana el palo más caro: compites con tu hándicap contra golfistas de toda España. Gratis.
+En Bola Perdida compites con tu hándicap contra golfistas de toda España, con el driver que sea. Gratis.
 Crea tu cuenta 👉 bolaperdida.es (enlace en la bio)
 Cada partida, un torneo.
 
@@ -70,5 +67,5 @@ Cada partida, un torneo.
 - UTM: `bolaperdida.es/?utm_source=instagram&utm_medium=reel&utm_campaign=driver-nuevo`
 
 ## Risks / rights
-- Personajes IA, sin parecido a personas reales. **El driver sin marca ni logotipo** (las cabezas de driver de IA suelen inventar marcas: revisar con zoom). Sin clubes reconocibles.
-- No se nombra ninguna marca de palos.
+- Personajes IA, sin parecido a personas reales. **Driver sin marca ni logotipo** (revisar con zoom cada imagen). Sin clubes reconocibles.
+- El anuncio es una recreación genérica: sin nombre, logo ni colores de ninguna plataforma real de compraventa.
