@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour / pain point
 - Platform(s): Instagram Reels (primary)
 - Target length: **~36 s** (formato B: 30–45 s, ver `ideas/formato-b-sketch.md`)
-- Status: brief pending owner approval
+- Status: in production (brief approved by owner 2026-12-04)
 - Backlog: R8b (sustituye a R8 «La bola cambiada», descartada: cada uno juega su bola marcada, no se intercambian)
 
 ## Concept
@@ -118,3 +118,7 @@ Una sola conversación. Adjuntar con el bloque 0 las referencias `reels/2026-12-
 
 ### 10 · «Se habrán borrado»
 > Imagen 10: él, sonrisa congelada y forzada, una gota de sudor en la sien, ojos desviados hacia un lado. Primer plano, mismo fondo que la imagen 8.
+
+## Production notes
+- 2026-12-04 · Owner approved the brief («ok»).
+- 2026-12-04 · Voices v1: each line separately (`assets/vo-takes/`, eleven_v4), silence-trimmed and normalised to −16 LUFS (`assets/vo-takes/norm/`). Narrator's close came out at 10.4 s (planned 7.5 s) → reel ≈ 39 s, still inside the 30–45 s of format B. Listening preview with the planned gaps: `output/preview-voces.mp3`.
