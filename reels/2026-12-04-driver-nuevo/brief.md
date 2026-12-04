@@ -71,3 +71,36 @@ Cada partida, un torneo.
 ## Risks / rights
 - Personajes IA, sin parecido a personas reales. **Driver sin marca ni logotipo** (revisar con zoom cada imagen). Sin clubes reconocibles.
 - El anuncio es una recreación genérica: sin nombre, logo ni colores de ninguna plataforma real de compraventa.
+
+## ChatGPT image prompts
+Una sola conversación, en orden. Adjuntar con el bloque 0: `reels/2026-12-02-sin-cobertura/assets/hook/01-sin-barras.jpg` (él), `reels/2026-12-02-el-rey-de-su-grupo/assets/hook/05-tee-nuevos.jpg` (Ana) y `reels/2026-12-02-sin-cobertura/assets/hook/04-celebracion.jpg` (el de la barba y el chico). Si cambia la cara: «Mantén exactamente la misma cara, pelo y ropa que en la imagen anterior».
+
+### 0 · Personajes y estilo
+> Vamos a crear una serie de 7 fotografías verticales (9:16) para un reel de humor sobre golf amateur. Te adjunto imágenes de referencia: mantén a los personajes idénticos en todas.
+> ÉL (protagonista): el hombre de la primera imagen, unos 32 años, delgado, barba corta oscura, gafas de pasta, cara muy expresiva. En el campo: polo de golf azul celeste, pantalón gris, gorra blanca, guante en la mano izquierda.
+> ANA: la mujer de la coleta de la segunda imagen (unos 35 años, coleta, visera). LOS OTROS DOS: el hombre de unos 38 con barba arreglada y chaleco verde y el chico de unos 25, corpulento, con polo negro, de la tercera imagen.
+> EL DRIVER NUEVO: cabeza grande negra mate con un detalle gris metálico, varilla negra, empuñadura negra. Sin ningún logotipo, letra, número ni marca en ninguna parte. Siempre el mismo palo.
+> Ninguno debe parecerse a ningún famoso ni persona real.
+> ESTILO: fotograma de película de comedia, realista, objetivo 35 mm, poca profundidad de campo, color natural y cálido, grano sutil. Campo de golf en España (pinos, encinas). Expresiones exageradas pero creíbles. Sin texto, logotipos, marcas ni marcas de agua.
+> Confírmame que lo has entendido y espera a que te pida la primera imagen.
+
+### 1 · Lunes (hook) → `01-lunes.jpg`
+> Imagen 1 (vertical 9:16): salón de un piso, por la tarde, luz cálida entrando por la ventana. Él, en camiseta y vaqueros, sin gorra, de pie en medio del salón, levanta el driver nuevo con las dos manos por encima de la cabeza como si fuera la espada Excalibur, con la luz de la ventana brillando en la cabeza del palo. Ojos brillantes de emoción, boca abierta de asombro. A sus pies, la caja alargada abierta, plástico de embalar y la funda del palo. Deja el tercio superior de la imagen limpio (pared lisa). Plano medio, cámara ligeramente baja, épico.
+
+### 2 · Miércoles → `02-camarero.jpg`
+> Imagen 2 (vertical 9:16): barra del bar de un club de golf, mediodía. Él, ya con su ropa de golf, apoyado en la barra, sostiene el driver en horizontal delante del camarero y le señala la cabeza del palo, explicándoselo entusiasmado. El camarero, unos 40 años, delantal negro, seca un vaso con un trapo y mira al vacío con cara de aburrimiento absoluto. Deja el tercio superior con espacio libre. Plano medio.
+
+### 3 · Sábado, el tiro (para el trazador) → `03-trazador.jpg`
+> Imagen 3 (vertical 9:16): plano desde detrás del jugador, en la línea de tiro, como la cámara de una retransmisión de golf en la tele. Él, de espaldas, en el tee de salida, en la posición final del swing (golfista diestro: el driver por encima del hombro izquierdo, el cuerpo girado hacia el objetivo). Ocupa la parte baja de la imagen. Delante se extiende una calle recta hacia el horizonte y, a la derecha, un pinar denso y alto. La mitad superior de la imagen es cielo claro y despejado, sin nada. No se ve la bola. Cámara a la altura de la cintura, mañana nublada y luminosa.
+
+### 3b · La mueca → `03b-mueca.jpg`
+> Imagen 4 (vertical 9:16): primer plano de él, todavía en la posición final del swing con el driver sobre el hombro, mirando a lo lejos hacia su derecha con una mueca de dolor: los dientes apretados, una ceja levantada, como quien ve la bola irse directa a los árboles. Fondo de campo desenfocado. Deja el tercio superior con espacio libre.
+
+### 4 · «Hay que adaptarse» → `04-adaptarse.jpg`
+> Imagen 5 (vertical 9:16): dentro de un pinar, suelo de pinocha y piñas, luz filtrándose entre los troncos. Él, en primer término, agachado, aparta la pinocha con la cabeza del driver buscando la bola, y con la otra mano hace un gesto de explicación, como justificándose. Al fondo, desenfocada, en la calle iluminada, Ana de pie apoyada en su palo, mirándole con cara de póker total. Deja el tercio superior libre.
+
+### 5 · La foto del anuncio → `05-foto-anuncio.jpg`
+> Imagen 6 (vertical 9:16): foto típica de anuncio de segunda mano hecha con el móvil: el mismo driver, con su funda al lado, tumbado en un sofá gris con un cojín, de noche, con flash directo y luz amarilla de lámpara, encuadre un poco torcido, como hecha deprisa. Sin personas. Sin texto ni logotipos.
+
+### 6 · Celebración (cierre) → `06-celebracion.jpg`
+> Imagen 7 (vertical 9:16): green de un campo de golf, luz dorada de tarde. Él celebra con los brazos en alto y el putter en una mano que acaba de embocar un putt largo; Ana, el de la barba y el chico saltan y aplauden a su alrededor. Bandera del hoyo sin logotipos. Plano medio-general, mucha energía, buen rollo.
