@@ -15,8 +15,8 @@ Tono: trampa reconocible por cualquier amateur (la «bola del bolsillo»), pero 
 Realismo de golf: 3 minutos de búsqueda (regla real), bolas marcadas con rotulador para identificarlas (por eso «dos puntos rojos»), en Stableford se levanta la bola cuando ya no puntúas (mismo remate aprobado en el carrusel C2).
 
 ## Reparto: Los Severianos (recurrente del formato B)
-- **Él** («el rey» de los reels 2–3: bigote, pelo rizado canoso, polo rojo, visera blanca). Voz **Gaspar** (raspy, grumpy).
-- **Ana** (coleta, visera; su marcadora de los reels 2–3). Voz **Marta**.
+- **Él** (~32 años): el protagonista del reel 4 «Sin cobertura» (delgado, barba corta oscura, gafas de pasta, polo azul celeste, pantalón gris, gorra blanca). Voz: casting en curso (Gaspar suena mayor).
+- **Ana** (~35 años, coleta, visera; la marcadora de los reels 2–3). Voz **Marta**.
 - Narrador Martin Osborne solo en el cierre (una frase + end card).
 
 ## Hook (first 1–2 s)
@@ -77,15 +77,15 @@ Formato B: una línea irónica.
 - End card breve. UTM: `bolaperdida.es/?utm_source=instagram&utm_medium=reel&utm_campaign=la-bola-milagrosa`
 
 ## Risks / rights
-- Personajes IA (reutilizados de los reels 2–3), sin parecido a personas reales. Sin campos, clubes ni marcas de bola (la bola sin logotipo).
+- Personajes IA (él del reel 4, Ana de los reels 2–3), sin parecido a personas reales. Sin campos, clubes ni marcas de bola (la bola sin logotipo).
 - Tono: nadie le llama tramposo; el remate de la app es amable (aprobado en C2).
 
 ## ChatGPT image prompts
-Una sola conversación. Adjuntar con el bloque 0 las referencias `reels/2026-12-02-el-rey-de-su-grupo/assets/hook/01-trofeo.jpg` (él) y `05-tee-nuevos.jpg` (Ana).
+Una sola conversación. Adjuntar con el bloque 0 las referencias `reels/2026-12-02-sin-cobertura/assets/hook/01-sin-barras.jpg` (él) y `reels/2026-12-02-el-rey-de-su-grupo/assets/hook/05-tee-nuevos.jpg` (Ana).
 
 ### 0 · Personajes y estilo
 > Vamos a crear una serie de 10 fotografías verticales (9:16) para un sketch de humor sobre golf amateur. Te adjunto dos imágenes de referencia: mantén a los personajes idénticos en todas.
-> ÉL: el hombre del polo rojo de la primera imagen (unos 50 años, bigote poblado, pelo rizado canoso, visera blanca, algo de barriga, pantalón beige). ANA: la mujer de la coleta de la segunda imagen (unos 35 años, coleta, visera). Misma cara y ropa, sin logotipos. Ninguno debe parecerse a ningún famoso ni persona real.
+> ÉL: el hombre de la primera imagen (unos 32 años, delgado, barba corta oscura, gafas de pasta, cara muy expresiva, polo de golf azul celeste, pantalón gris, gorra blanca). ANA: la mujer de la coleta de la segunda imagen (unos 35 años, coleta, visera). Misma cara y ropa, sin logotipos. Ninguno debe parecerse a ningún famoso ni persona real.
 > ESTILO: fotograma de película de comedia, realista, objetivo 35 mm, poca profundidad de campo, color natural y cálido, grano sutil. Campo de golf en España (pinos, encinas). Caras de póker y expresiones contenidas (humor seco). Las bolas de golf, blancas y sin ningún logotipo ni texto. Sin texto, logotipos, marcas ni marcas de agua.
 > Confírmame que lo has entendido y espera a que te pida la primera imagen.
 
@@ -96,10 +96,10 @@ Una sola conversación. Adjuntar con el bloque 0 las referencias `reels/2026-12-
 > Imagen 2: Ana, de pie en el rough, apoyada con las dos manos en su palo, mirando a cámara de reojo con cara de póker total. Fondo desenfocado: él agachado buscando. Plano medio.
 
 ### 3 · La mano al bolsillo
-> Imagen 3: él se ha alejado unos pasos de Ana, de espaldas a ella, mirando al horizonte con aire inocente y solemne; su mano derecha entra despacio en el bolsillo del pantalón beige. Ana al fondo, desenfocada, sin mirarle. Plano medio, luz lateral dorada.
+> Imagen 3: él se ha alejado unos pasos de Ana, de espaldas a ella, mirando al horizonte con aire inocente y solemne; su mano derecha entra despacio en el bolsillo del pantalón gris. Ana al fondo, desenfocada, sin mirarle. Plano medio, luz lateral dorada.
 
 ### 4 · La pernera (insert)
-> Imagen 4: primer plano a ras de suelo del bajo del pantalón beige y el zapato de golf entre la hierba alta: una bola blanca de golf asoma cayendo por el bajo de la pernera, a punto de tocar el suelo. Muy poca profundidad de campo, ambiente de suspense.
+> Imagen 4: primer plano a ras de suelo del bajo del pantalón gris y el zapato de golf entre la hierba alta: una bola blanca de golf asoma cayendo por el bajo de la pernera, a punto de tocar el suelo. Muy poca profundidad de campo, ambiente de suspense.
 
 ### 5 · «¡Aquí está!»
 > Imagen 5: él, eufórico, señalando el suelo con todo el brazo extendido, boca abierta gritando de alegría, ojos como platos. Plano medio, rough alrededor.
@@ -122,3 +122,4 @@ Una sola conversación. Adjuntar con el bloque 0 las referencias `reels/2026-12-
 ## Production notes
 - 2026-12-04 · Owner approved the brief («ok»).
 - 2026-12-04 · Voices v1: each line separately (`assets/vo-takes/`, eleven_v4), silence-trimmed and normalised to −16 LUFS (`assets/vo-takes/norm/`). Narrator's close came out at 10.4 s (planned 7.5 s) → reel ≈ 39 s, still inside the 30–45 s of format B. Listening preview with the planned gaps: `output/preview-voces.mp3`.
+- 2026-12-04 · Owner: no protagonist of 50, cast around 30–40 → él = reel 4 protagonist (~32), Ana (~35) stays. Gaspar's voice sounds too old: casting of younger Spanish voices (`assets/vo-takes/casting/`: Dani, Antonio, Bernat). Gaspar takes 01/03/05/07 to be replaced.
