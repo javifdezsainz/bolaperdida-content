@@ -88,6 +88,24 @@
   .bp-big { font-size: 40px; line-height: 1.05; font-variant-numeric: tabular-nums; }
   .bp-card h3 { font-size: 15px; font-weight: 700; letter-spacing: .02em; }
   .bp-pill { font-family: "BP Inter", var(--font-anthropic-sans); }
+  /* dates you can read at a glance: "Hoy · 14:00"; the next publication is highlighted; tables split by state */
+  .bp-part { margin-top: var(--cds-gap-lg); }
+  .bp-part h3 { font-family: "BP Barlow", var(--font-anthropic-sans); font-weight: 700; text-transform: uppercase; font-size: 17px; letter-spacing: .02em; margin: 0 0 6px; display: flex; align-items: baseline; gap: 8px; }
+  .bp-part h3 .n { font-family: "BP Inter", var(--font-anthropic-sans); font-size: 13px; font-weight: 600; color: var(--color-fg-muted); text-transform: none; }
+  .bp-part > p { margin: 0 0 8px; font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .bp-table td.when { white-space: nowrap; font-weight: 600; }
+  .bp-table td.when .rel { color: #0b3d2e; }
+  .bp-table tr.is-next td { background: color-mix(in srgb, #c8f25a 22%, transparent); }
+  .bp-tag { display: inline-block; margin-left: 8px; padding: 1px 8px; border-radius: 999px; background: #0b3d2e; color: #c8f25a; font-size: 11px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; vertical-align: 1px; }
+  .bp-muted { color: var(--color-fg-muted); font-weight: 400; }
+  @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .bp-table td.when .rel { color: #c8f25a; } }
+  :root[data-theme="dark"] .bp-table td.when .rel { color: #c8f25a; }
+  @media (max-width: 560px) {
+    .bp-table td.when { order: -2; grid-column: 1 / -1; font-size: 16px; }
+    .bp-table td.when::before { display: none; }
+    .bp-table tr.is-next { border: 2px solid #84cc16; }
+    .bp-table tr.is-next td { background: transparent; }
+  }
   @media (max-width: 560px) { .bp-head h1 { font-size: 32px; } .bp-sec h2 { font-size: 22px; } .bp-big { font-size: 30px; } }
 </style>
 
@@ -123,29 +141,55 @@
 
   <section class="bp-sec" id="biblioteca">
     <h2>Biblioteca de contenido</h2>
-    <p>Todo lo producido. Lo que está «Lista» espera al plan del lunes; lo marcado ♻️ se puede reutilizar.</p>
+    <p>Todo lo producido: primero lo programado, luego lo publicado y al final lo que está listo.</p>
     <div class="bp-kpis" style="margin-bottom: var(--cds-gap-md)">
       <div class="bp-card" id="lib-reels"><h3>Reels listos</h3><div class="bp-big" data-draw="lib-reels" data-source="libcounts" data-field="reels" data-row="0">—</div></div>
       <div class="bp-card" id="lib-carousels"><h3>Carruseles listos</h3><div class="bp-big" data-draw="lib-carousels" data-source="libcounts" data-field="carousels" data-row="0">—</div></div>
       <div class="bp-card" id="lib-stories"><h3>Stories listas</h3><div class="bp-big" data-draw="lib-stories" data-source="libcounts" data-field="stories" data-row="0">—</div></div>
       <div class="bp-card" id="lib-weeks"><h3>Semanas de feed cubiertas</h3><div class="bp-big" data-draw="lib-weeks" data-source="libcounts" data-field="weeks" data-row="0">—</div><div class="bp-sub">Con 2 reels y 1 carrusel por semana</div></div>
     </div>
-    <div class="bp-scroll">
-      <table class="bp-table" data-source="library" data-row-key="id">
-        <thead><tr><th data-field="type">Tipo</th><th data-field="title">Pieza</th><th data-field="use">Uso / pilar</th><th data-field="status">Estado</th><th data-field="evergreen">♻️</th><th data-field="next">Próxima fecha</th><th data-field="notes">Notas</th></tr></thead>
-        <tbody data-draw="lib-body"></tbody>
-      </table>
+    <div class="bp-part" id="lib-programadas">
+      <h3>Programadas <span class="n" data-draw="n-sched" data-source="library">—</span></h3>
+      <p>Aprobadas y con fecha: salen solas.</p>
+      <div class="bp-scroll"><table class="bp-table" data-source="library" data-row-key="id">
+        <thead><tr><th data-field="when">Cuándo</th><th data-field="type">Tipo</th><th data-field="title">Pieza</th><th data-field="use">Uso / pilar</th></tr></thead>
+        <tbody data-draw="lib-sched"></tbody>
+      </table></div>
+    </div>
+    <div class="bp-part" id="lib-publicadas">
+      <h3>Publicadas <span class="n" data-draw="n-pub" data-source="library">—</span></h3>
+      <p>Ya han salido. «Reutilizable» dice desde cuándo pueden volver: stories a las 4 semanas; reels y carruseles a las 6, solo como remix (gancho o texto nuevo).</p>
+      <div class="bp-scroll"><table class="bp-table" data-source="library" data-row-key="id">
+        <thead><tr><th data-field="when">Publicada</th><th data-field="type">Tipo</th><th data-field="title">Pieza</th><th data-field="reuse">Reutilizable</th><th data-field="link">Enlace</th></tr></thead>
+        <tbody data-draw="lib-pub"></tbody>
+      </table></div>
+    </div>
+    <div class="bp-part" id="lib-listas">
+      <h3>Listas <span class="n" data-draw="n-ready" data-source="library">—</span></h3>
+      <p>Esperan al plan del lunes.</p>
+      <div class="bp-scroll"><table class="bp-table" data-source="library" data-row-key="id">
+        <thead><tr><th data-field="type">Tipo</th><th data-field="title">Pieza</th><th data-field="use">Uso / pilar</th><th data-field="reuse">Reutilizable</th><th data-field="notes">Notas</th></tr></thead>
+        <tbody data-draw="lib-ready"></tbody>
+      </table></div>
     </div>
   </section>
 
   <section class="bp-sec" id="calendario">
     <h2>Calendario de publicaciones</h2>
     <p>Lo aprobado se publica solo a su hora. Horas de España.</p>
-    <div class="bp-scroll">
-      <table class="bp-table" data-source="calendar" data-row-key="id">
-        <thead><tr><th data-field="day">Día</th><th data-field="time">Hora</th><th data-field="type">Tipo</th><th data-field="piece">Pieza</th><th data-field="status">Estado</th><th data-field="link">Enlace</th></tr></thead>
-        <tbody data-draw="cal-body"></tbody>
-      </table>
+    <div class="bp-part" id="cal-proximas" style="margin-top:0">
+      <h3>Próximas <span class="n" data-draw="n-cal-next" data-source="calendar">—</span></h3>
+      <div class="bp-scroll"><table class="bp-table" data-source="calendar" data-row-key="id">
+        <thead><tr><th data-field="iso">Cuándo</th><th data-field="type">Tipo</th><th data-field="piece">Pieza</th><th data-field="status">Estado</th></tr></thead>
+        <tbody data-draw="cal-next"></tbody>
+      </table></div>
+    </div>
+    <div class="bp-part" id="cal-pasadas">
+      <h3>Ya pasadas <span class="n" data-draw="n-cal-past" data-source="calendar">—</span></h3>
+      <div class="bp-scroll"><table class="bp-table" data-source="calendar" data-row-key="id">
+        <thead><tr><th data-field="iso">Cuándo</th><th data-field="type">Tipo</th><th data-field="piece">Pieza</th><th data-field="status">Estado</th><th data-field="link">Enlace</th></tr></thead>
+        <tbody data-draw="cal-past"></tbody>
+      </table></div>
     </div>
   </section>
 
@@ -190,13 +234,37 @@
   dash.calc('latest', {inputs: ['followers'], title: 'Seguidores actuales', description: 'La lectura más reciente de seguidores.',
     fn: (followers) => { const l = d3.greatest(followers, (r) => r.date); return l ? [{followers: +l.followers, date: l.date}] : []; }});
   dash.calc('next', {inputs: ['calendar'], title: 'Próxima publicación', description: 'La primera pieza del calendario que aún no se ha publicado.',
-    fn: (calendar) => { const n = calendar.filter((r) => r.status !== 'Publicado').sort((a, b) => d3.ascending(a.when, b.when))[0];
-      return n ? [{when: n.day + ' · ' + n.time, piece: n.type + ': ' + n.piece}] : [{when: 'Nada programado', piece: 'Toca preparar la siguiente'}]; }});
+    fn: (calendar) => { const n = calendar.filter((r) => r.status === 'Programado' || r.status === 'Pendiente de OK').sort((a, b) => d3.ascending(a.when, b.when))[0];
+      return n ? [{when: n.iso || n.when.replace(' ', 'T'), piece: n.type + ': ' + n.piece}] : [{when: '', piece: 'Toca preparar la siguiente'}]; }});
 </script>
 
 <script>
   const fmt = d3.format(',d');
   const fmtDate = (s) => { const d = d3.utcParse('%Y-%m-%d')(s); return d ? d3.utcFormat('%d/%m/%Y')(d) : s; };
+  const MES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+  const DIA = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'];
+  const parseIso = (s) => { const m = /^(\d{4})-(\d{2})-(\d{2})(?:[T ](\d{2}):(\d{2}))?/.exec(s || ''); return m ? {d: new Date(+m[1], +m[2] - 1, +m[3]), t: m[4] ? m[4] + ':' + m[5] : ''} : null; };
+  // "Hoy" / "Mañana" / "Ayer" or "Dom 6 dic" (+ year if not this year); returns [relative or day part, time]
+  const whenParts = (s) => {
+    const p = parseIso(s); if (!p) return [s || '', ''];
+    const today = new Date(); today.setHours(0, 0, 0, 0);
+    const diff = Math.round((p.d - today) / 864e5);
+    const day = diff === 0 ? 'Hoy' : diff === 1 ? 'Mañana' : diff === -1 ? 'Ayer'
+      : DIA[p.d.getDay()] + ' ' + p.d.getDate() + ' ' + MES[p.d.getMonth()] + (p.d.getFullYear() !== today.getFullYear() ? ' ' + p.d.getFullYear() : '');
+    return [day, p.t, Math.abs(diff) <= 1];
+  };
+  const whenText = (s) => { const [d, t] = whenParts(s); return t ? d + ' · ' + t : d; };
+  const whenCell = (s, label) => {
+    const td = document.createElement('td'); td.className = 'when'; td.dataset.l = label;
+    const [d, t, rel] = whenParts(s); const b = document.createElement('span'); b.textContent = d; if (rel) b.className = 'rel'; td.append(b);
+    if (t) { const m = document.createElement('span'); m.className = 'bp-muted'; m.textContent = ' · ' + t; td.append(m); }
+    if (!s) { td.textContent = '—'; }
+    return td;
+  };
+  const reuseText = (r) => { if (r.reuse === 'No') return 'Solo una vez'; if (r.reuse === 'Ya') return '♻️ Ya' + (r.remix && r.status === 'Publicada' ? ' (remix)' : '');
+    const p = parseIso(r.reuse); return p ? '♻️ Desde el ' + p.d.getDate() + ' ' + MES[p.d.getMonth()] + (r.remix ? ' (remix)' : '') : r.reuse || ''; };
+  const cell = (tr, text, label, cls) => { const td = document.createElement('td'); td.textContent = text || ''; td.dataset.l = label; if (cls) td.className = cls; if (!text) td.classList.add('empty'); tr.append(td); return td; };
+  const pillCell = (tr, status, cls) => { const st = document.createElement('td'); st.dataset.l = 'Estado'; const pill = document.createElement('span'); pill.className = 'bp-pill ' + (cls[status] || 's-skip'); pill.textContent = status; st.append(pill); tr.append(st); };
   const one = (id, field, show, el) => {
     const d = dash.data(id);
     if (d.status !== 'ok' || !d.data || !d.data.length) { el.textContent = d.status === 'error' ? 'sin datos' : '—'; return; }
@@ -210,49 +278,62 @@
   dash.draw('k-views', (el) => one('totals', 'views', fmt, el));
   dash.draw('k-posts', (el) => one('totals', 'posts', String, el));
   dash.draw('k-watch', (el) => one('totals', 'avg_watch_s', (v) => String(v).replace('.', ','), el));
-  dash.draw('k-next-when', (el) => one('next', 'when', String, el));
+  dash.draw('k-next-when', (el) => one('next', 'when', (v) => v ? whenText(v) : 'Nada programado', el));
   dash.draw('k-next-piece', (el) => one('next', 'piece', String, el));
   dash.draw('lib-reels', (el) => one('libcounts', 'reels', String, el));
   dash.draw('lib-carousels', (el) => one('libcounts', 'carousels', String, el));
   dash.draw('lib-stories', (el) => one('libcounts', 'stories', String, el));
   dash.draw('lib-weeks', (el) => one('libcounts', 'weeks', String, el));
-  dash.draw('lib-body', (tbody) => {
+  const libPart = (status, sort, build, cols, empty) => (tbody) => {
     const d = dash.data('library');
-    if (d.status !== 'ok') { msgRow(tbody, 7, d.status === 'error' ? 'No se ha podido cargar la biblioteca.' : 'Cargando…'); return; }
-    if (!d.data.length) { msgRow(tbody, 7, 'La biblioteca está vacía.'); return; }
-    const cls = {'Lista': 's-ready', 'Programada': 's-sched', 'Publicada': 's-pub', 'Archivada': 's-arch'};
-    const order = {'Lista': 0, 'Programada': 1, 'Publicada': 2, 'Archivada': 3};
-    const rows = [...d.data].sort((a, b) => (order[a.status] ?? 9) - (order[b.status] ?? 9) || d3.ascending(a.type, b.type));
-    tbody.replaceChildren(...rows.map((r) => {
-      const tr = document.createElement('tr'); tr.dataset.key = r.id;
-      [[r.type, 'Tipo'], [r.title, 'Pieza', 'wide'], [r.use, 'Uso / pilar']].forEach(([c, l, k]) => { const td = document.createElement('td'); td.textContent = c || ''; td.dataset.l = l; if (k) td.className = k; tr.append(td); });
-      const st = document.createElement('td'); st.dataset.l = 'Estado'; const pill = document.createElement('span'); pill.className = 'bp-pill ' + (cls[r.status] || 's-skip'); pill.textContent = r.status; st.append(pill); tr.append(st);
-      [[r.evergreen ? '♻️ Sí' : '', 'Reutilizable'], [r.next || '', 'Próxima fecha'], [r.notes || '', 'Notas', 'wide']].forEach(([c, l, k]) => { const td = document.createElement('td'); td.textContent = c; td.dataset.l = l; if (k) td.className = k; if (!c) td.classList.add('empty'); tr.append(td); });
-      return tr;
-    }));
-  });
+    if (d.status !== 'ok') { msgRow(tbody, cols, d.status === 'error' ? 'No se ha podido cargar la biblioteca.' : 'Cargando…'); return; }
+    const rows = d.data.filter((r) => r.status === status).sort(sort);
+    if (!rows.length) { msgRow(tbody, cols, empty); return; }
+    tbody.replaceChildren(...rows.map((r) => { const tr = document.createElement('tr'); tr.dataset.key = r.id; build(tr, r); return tr; }));
+  };
+  const libCount = (status) => (el) => { const d = dash.data('library'); el.textContent = d.status === 'ok' ? String(d.data.filter((r) => r.status === status).length) : '—'; };
+  dash.draw('n-sched', libCount('Programada'));
+  dash.draw('n-pub', libCount('Publicada'));
+  dash.draw('n-ready', libCount('Lista'));
+  dash.draw('lib-sched', libPart('Programada', (a, b) => d3.ascending(a.when, b.when), (tr, r) => {
+    tr.append(whenCell(r.when, 'Cuándo')); cell(tr, r.type, 'Tipo'); cell(tr, r.title, 'Pieza', 'wide'); cell(tr, r.use, 'Uso / pilar');
+  }, 4, 'Nada programado ahora mismo.'));
+  dash.draw('lib-pub', libPart('Publicada', (a, b) => d3.descending(a.when, b.when), (tr, r) => {
+    tr.append(whenCell(r.when, 'Publicada')); cell(tr, r.type, 'Tipo'); cell(tr, r.title, 'Pieza', 'wide'); cell(tr, reuseText(r), 'Reutilizable');
+    const lk = document.createElement('td'); lk.dataset.l = 'Enlace'; lk.append(link(r.link)); if (!r.link) lk.classList.add('empty'); tr.append(lk);
+  }, 5, 'Aún no se ha publicado nada.'));
+  const TORDER = {'Reel': 0, 'Carrusel': 1, 'Story': 2};
+  dash.draw('lib-ready', libPart('Lista', (a, b) => (TORDER[a.type] ?? 9) - (TORDER[b.type] ?? 9), (tr, r) => {
+    cell(tr, r.type, 'Tipo'); cell(tr, r.title, 'Pieza', 'wide'); cell(tr, r.use, 'Uso / pilar'); cell(tr, reuseText(r), 'Reutilizable'); cell(tr, r.notes, 'Notas', 'wide');
+  }, 5, 'No hay piezas listas: toca producir.'));
   dash.draw('leg-reel', (el) => { el.style.background = dash.colors[0]; });
   dash.draw('leg-other', (el) => { el.style.background = dash.colors[1]; });
 
   const msgRow = (tbody, cols, text) => { const tr = document.createElement('tr'); const td = document.createElement('td'); td.colSpan = cols; td.textContent = text; tr.append(td); tbody.replaceChildren(tr); };
   const link = (href) => { const a = document.createElement('a'); if (/^https?:\/\//.test(href || '')) { a.href = href; a.textContent = 'Ver'; a.target = '_blank'; a.rel = 'noopener'; } return a; };
 
-  dash.draw('cal-body', (tbody) => {
-    const d = dash.data('calendar');
-    if (d.status !== 'ok') { msgRow(tbody, 6, d.status === 'error' ? 'No se ha podido cargar el calendario.' : 'Cargando…'); return; }
-    if (!d.data.length) { msgRow(tbody, 6, 'No hay nada en el calendario.'); return; }
-    const cls = {'Publicado': 's-pub', 'Programado': 's-sched', 'Pendiente de OK': 's-pend', 'Error': 's-err', 'No hizo falta': 's-skip'};
-    tbody.replaceChildren(...d.data.map((r) => {
+  const CALCLS = {'Publicado': 's-pub', 'Programado': 's-sched', 'Pendiente de OK': 's-pend', 'Error': 's-err', 'No hizo falta': 's-skip'};
+  const isUpcoming = (r) => r.status === 'Programado' || r.status === 'Pendiente de OK';
+  const isoOf = (r) => r.iso || (r.when || '').replace(' ', 'T');
+  const calPart = (upcoming) => (tbody) => {
+    const d = dash.data('calendar'); const cols = upcoming ? 4 : 5;
+    if (d.status !== 'ok') { msgRow(tbody, cols, d.status === 'error' ? 'No se ha podido cargar el calendario.' : 'Cargando…'); return; }
+    const rows = d.data.filter((r) => isUpcoming(r) === upcoming).sort((a, b) => upcoming ? d3.ascending(isoOf(a), isoOf(b)) : d3.descending(isoOf(a), isoOf(b)));
+    if (!rows.length) { msgRow(tbody, cols, upcoming ? 'Nada programado: el lunes llega el plan.' : 'Todavía no ha salido nada.'); return; }
+    tbody.replaceChildren(...rows.map((r, i) => {
       const tr = document.createElement('tr'); tr.dataset.key = r.id;
-      const cells = [[r.piece, 'Pieza', 'wide'], [r.day, 'Día'], [r.time, 'Hora'], [r.type, 'Tipo']];
-      const tds = {};
-      cells.forEach(([c, l, k]) => { const td = document.createElement('td'); td.textContent = c; td.dataset.l = l; if (k) td.className = k; tds[l] = td; });
-      [tds['Día'], tds['Hora'], tds['Tipo'], tds['Pieza']].forEach((td) => tr.append(td));
-      const st = document.createElement('td'); st.dataset.l = 'Estado'; const pill = document.createElement('span'); pill.className = 'bp-pill ' + (cls[r.status] || 's-skip'); pill.textContent = r.status; st.append(pill); tr.append(st);
-      const lk = document.createElement('td'); lk.dataset.l = 'Enlace'; lk.append(link(r.link)); if (!r.link) lk.classList.add('empty'); tr.append(lk);
+      const w = whenCell(isoOf(r), 'Cuándo');
+      if (upcoming && i === 0) { tr.classList.add('is-next'); const tag = document.createElement('span'); tag.className = 'bp-tag'; tag.textContent = 'Siguiente'; w.append(tag); }
+      tr.append(w); cell(tr, r.type, 'Tipo'); cell(tr, r.piece, 'Pieza', 'wide'); pillCell(tr, r.status, CALCLS);
+      if (!upcoming) { const lk = document.createElement('td'); lk.dataset.l = 'Enlace'; lk.append(link(r.link)); if (!r.link) lk.classList.add('empty'); tr.append(lk); }
       return tr;
     }));
-  });
+  };
+  const calCount = (upcoming) => (el) => { const d = dash.data('calendar'); el.textContent = d.status === 'ok' ? String(d.data.filter((r) => isUpcoming(r) === upcoming).length) : '—'; };
+  dash.draw('cal-next', calPart(true));
+  dash.draw('cal-past', calPart(false));
+  dash.draw('n-cal-next', calCount(true));
+  dash.draw('n-cal-past', calCount(false));
 
   dash.draw('posts-body', (tbody) => {
     const d = dash.data('posts');

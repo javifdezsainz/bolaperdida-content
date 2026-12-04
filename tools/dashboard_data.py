@@ -27,19 +27,51 @@ def calendar_rows():
     for it in sorted(q, key=lambda x: x["when"]):
         d = datetime.datetime.strptime(it["when"], "%Y-%m-%d %H:%M")
         cal.append({"id": it["id"], "when": it["when"], "day": f"{DAYS[d.weekday()]} {d:%d/%m}", "time": f"{d:%H:%M}",
-                    "type": TYPES.get(it["type"], it["type"]), "piece": it["id"].split("-", 3)[-1].replace("-", " "),
+                    "type": TYPES.get(it["type"], it["type"]), "piece": it["id"].split("-", 3)[-1].replace("-", " "), "iso": f"{d:%Y-%m-%dT%H:%M}",
                     "status": STATUS.get(it["status"], it["status"]), "link": it.get("permalink") or ""})
     return cal
 
 
+REUSE_DAYS = {"story": 28, "reel": 42, "carousel": 42}  # brand/calendar.md: stories ~4 weeks; feed 6+ weeks, only as a remix
+
+
 def library_rows():
+    """One row per piece. `when` = scheduled time (Programada) or last publication (Publicada), ISO local;
+    `reuse` = when an evergreen piece can be used again ("Ya", an ISO date, or "No" if tied to one moment)."""
     lib = json.load(open(os.path.join(ROOT, "library", "library.json")))
+    queue = {q["id"]: q for q in json.load(open(os.path.join(ROOT, "schedule", "queue.json")))}
     LST = {"ready": "Lista", "scheduled": "Programada", "published": "Publicada", "archived": "Archivada"}
     USE = {"support": "apoyo", "weekly": "semanal", "question": "pregunta", "recycle": "re-publicación", "app": "app"}
-    return [{"id": i["id"], "type": TYPES.get(i["type"], i["type"]), "title": i["title"],
-             "use": USE.get(i.get("use"), "") if i["type"] == "story" else i.get("pillar", ""),
-             "status": LST.get(i["status"], i["status"]), "evergreen": "Sí" if i.get("evergreen") else "",
-             "next": i.get("next", ""), "notes": i.get("notes", "")} for i in lib]
+    today = datetime.datetime.now(TZ).date()
+    rows = []
+    for i in lib:
+        used = []  # local datetimes this piece went (or will go) out
+        for p in i.get("published", []):
+            used.append(datetime.datetime.strptime(p["date"], "%Y-%m-%dT%H:%M:%S%z").astimezone(TZ).replace(tzinfo=None))
+        for qid in i.get("queue", []):
+            q = queue.get(qid)
+            if q and q["status"] in ("approved", "published") and not (q["status"] == "published" and i.get("published")):
+                used.append(datetime.datetime.strptime(q["when"], "%Y-%m-%d %H:%M"))
+        link = (i.get("published") or [{}])[-1].get("link", "")
+        when = ""
+        if i["status"] == "scheduled":
+            nxt = [datetime.datetime.strptime(queue[q]["when"], "%Y-%m-%d %H:%M") for q in i.get("queue", [])
+                   if q in queue and queue[q]["status"] == "approved"]
+            when = min(nxt).isoformat(timespec="minutes") if nxt else ""
+        elif used:
+            when = max(used).isoformat(timespec="minutes")
+        if not i.get("evergreen"):
+            reuse = "No"
+        elif not used:
+            reuse = "Ya"
+        else:
+            free = (max(used) + datetime.timedelta(days=REUSE_DAYS.get(i["type"], 42))).date()
+            reuse = "Ya" if free <= today else free.isoformat()
+        rows.append({"id": i["id"], "type": TYPES.get(i["type"], i["type"]), "title": i["title"],
+                     "use": USE.get(i.get("use"), "") if i["type"] == "story" else i.get("pillar", ""),
+                     "status": LST.get(i["status"], i["status"]), "when": when, "link": link,
+                     "reuse": reuse, "remix": i["type"] != "story", "notes": i.get("notes", "")})
+    return rows
 
 
 def main():

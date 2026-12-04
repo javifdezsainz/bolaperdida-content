@@ -6,8 +6,10 @@
    "title": "El grupo de WhatsApp",
    "use": "humour",
    "status": "Publicada",
-   "evergreen": "Sí",
-   "next": "",
+   "when": "2026-12-03T20:02",
+   "link": "https://www.instagram.com/reel/Dgf1T-POuPL/",
+   "reuse": "2027-01-14",
+   "remix": true,
    "notes": ""
   },
   {
@@ -16,8 +18,10 @@
    "title": "¿Cuántos has hecho? «Un cuatro»",
    "use": "humour",
    "status": "Lista",
-   "evergreen": "Sí",
-   "next": "",
+   "when": "",
+   "link": "",
+   "reuse": "Ya",
+   "remix": true,
    "notes": ""
   },
   {
@@ -26,8 +30,10 @@
    "title": "El rey de su grupo",
    "use": "league",
    "status": "Lista",
-   "evergreen": "Sí",
-   "next": "",
+   "when": "",
+   "link": "",
+   "reuse": "Ya",
+   "remix": true,
    "notes": ""
   },
   {
@@ -36,8 +42,10 @@
    "title": "Los 7 golfistas que te encuentras en cualquier partida",
    "use": "humour",
    "status": "Publicada",
-   "evergreen": "Sí",
-   "next": "",
+   "when": "2026-12-02T20:07",
+   "link": "https://www.instagram.com/p/DgdRI9Hl_1R/",
+   "reuse": "2027-01-13",
+   "remix": true,
    "notes": ""
   },
   {
@@ -46,8 +54,10 @@
    "title": "«63 mensajes… Nuevo reel en el perfil»",
    "use": "apoyo",
    "status": "Lista",
-   "evergreen": "",
-   "next": "",
+   "when": "",
+   "link": "",
+   "reuse": "No",
+   "remix": false,
    "notes": ""
   },
   {
@@ -56,8 +66,10 @@
    "title": "«¿Juegas este finde? ¿O aún lo cuadráis?»",
    "use": "semanal",
    "status": "Programada",
-   "evergreen": "Sí",
-   "next": "2026-12-04 14:00",
+   "when": "2026-12-04T14:00",
+   "link": "",
+   "reuse": "2027-01-01",
+   "remix": false,
    "notes": ""
   },
   {
@@ -66,8 +78,10 @@
    "title": "«Propón tu partida en 30 segundos» (app, enlace en la bio)",
    "use": "app",
    "status": "Programada",
-   "evergreen": "Sí",
-   "next": "2026-12-04 14:01",
+   "when": "2026-12-04T14:01",
+   "link": "",
+   "reuse": "2027-01-01",
+   "remix": false,
    "notes": ""
   },
   {
@@ -76,8 +90,10 @@
    "title": "«¿Cuál de los 7 golfistas eres tú? Respóndenos 1-7»",
    "use": "pregunta",
    "status": "Programada",
-   "evergreen": "",
-   "next": "2026-12-06 20:30",
+   "when": "2026-12-06T20:30",
+   "link": "",
+   "reuse": "No",
+   "remix": false,
    "notes": ""
   },
   {
@@ -86,8 +102,10 @@
    "title": "Stableford explicado: con hándicap 36 puedes ganar a un 6",
    "use": "know-how",
    "status": "Lista",
-   "evergreen": "Sí",
-   "next": "",
+   "when": "",
+   "link": "",
+   "reuse": "Ya",
+   "remix": true,
    "notes": ""
   },
   {
@@ -96,8 +114,10 @@
    "title": "Lo que dice el amateur… y lo que significa",
    "use": "humour",
    "status": "Lista",
-   "evergreen": "Sí",
-   "next": "",
+   "when": "",
+   "link": "",
+   "reuse": "Ya",
+   "remix": true,
    "notes": ""
   },
   {
@@ -106,8 +126,10 @@
    "title": "Organizar una partida: antes 63 mensajes, ahora 3 pasos",
    "use": "app",
    "status": "Lista",
-   "evergreen": "Sí",
-   "next": "",
+   "when": "",
+   "link": "",
+   "reuse": "Ya",
+   "remix": true,
    "notes": "Publicar después del reel «El grupo de WhatsApp» (mismo chat)"
   },
   {
@@ -116,8 +138,10 @@
    "title": "Sin cobertura en el hoyo 12",
    "use": "humour",
    "status": "Lista",
-   "evergreen": "Sí",
-   "next": "",
+   "when": "",
+   "link": "",
+   "reuse": "Ya",
+   "remix": true,
    "notes": ""
   },
   {
@@ -126,8 +150,10 @@
    "title": "«¿Hoyo 12 sin cobertura?» La tarjeta se envía sola",
    "use": "app",
    "status": "Lista",
-   "evergreen": "Sí",
-   "next": "",
+   "when": "",
+   "link": "",
+   "reuse": "Ya",
+   "remix": false,
    "notes": ""
   },
   {
@@ -136,8 +162,10 @@
    "title": "«¿Un 5… o eran 6?» Cuentas claras y amistades largas",
    "use": "app",
    "status": "Lista",
-   "evergreen": "Sí",
-   "next": "",
+   "when": "",
+   "link": "",
+   "reuse": "Ya",
+   "remix": false,
    "notes": ""
   },
   {
@@ -146,8 +174,10 @@
    "title": "«¿Ya estás en el tee? Jugar ahora» (QR)",
    "use": "app",
    "status": "Lista",
-   "evergreen": "Sí",
-   "next": "",
+   "when": "",
+   "link": "",
+   "reuse": "Ya",
+   "remix": false,
    "notes": ""
   },
   {
@@ -156,8 +186,10 @@
    "title": "«¿Cuánto cuesta? Nada.» Gratis, solo tu licencia",
    "use": "app",
    "status": "Lista",
-   "evergreen": "Sí",
-   "next": "",
+   "when": "",
+   "link": "",
+   "reuse": "Ya",
+   "remix": false,
    "notes": ""
   },
   {
@@ -166,8 +198,10 @@
    "title": "«¿Plan para el sábado? Propón tu partida hoy»",
    "use": "semanal",
    "status": "Lista",
-   "evergreen": "Sí",
-   "next": "",
+   "when": "",
+   "link": "",
+   "reuse": "Ya",
+   "remix": false,
    "notes": ""
   },
   {
@@ -176,8 +210,10 @@
    "title": "«Por si te lo perdiste 👀» (plantilla: cambiar la portada del post)",
    "use": "re-publicación",
    "status": "Lista",
-   "evergreen": "Sí",
-   "next": "",
+   "when": "",
+   "link": "",
+   "reuse": "Ya",
+   "remix": false,
    "notes": "Ejemplo con la portada de C1; para cada uso, cambiar \"post\" del slide R1 en slides.json y re-renderizar (brief.md)"
   },
   {
@@ -186,8 +222,10 @@
    "title": "«¿Cuántas bolas has perdido hoy?» Respóndenos con el número",
    "use": "pregunta",
    "status": "Lista",
-   "evergreen": "Sí",
-   "next": "",
+   "when": "",
+   "link": "",
+   "reuse": "Ya",
+   "remix": false,
    "notes": ""
   },
   {
@@ -196,8 +234,10 @@
    "title": "«Confiesa: ¿cuántos swings de práctica haces?» 1 · 2 · 3+",
    "use": "pregunta",
    "status": "Lista",
-   "evergreen": "Sí",
-   "next": "",
+   "when": "",
+   "link": "",
+   "reuse": "Ya",
+   "remix": false,
    "notes": ""
   },
   {
@@ -206,8 +246,10 @@
    "title": "«¿Qué tal la vuelta del finde?» Del 1 al 10 (lunes)",
    "use": "pregunta",
    "status": "Lista",
-   "evergreen": "Sí",
-   "next": "",
+   "when": "",
+   "link": "",
+   "reuse": "Ya",
+   "remix": false,
    "notes": ""
   }
  ],
