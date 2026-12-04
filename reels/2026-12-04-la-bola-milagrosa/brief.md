@@ -8,7 +8,7 @@
 - Backlog: R8b (sustituye a R8 «La bola cambiada», descartada: cada uno juega su bola marcada, no se intercambian)
 
 ## Concept
-Bola perdida en el rough, casi tres minutos buscando. Ana se da por vencida y se aleja; él, solo en el rough, mira de reojo… y la bola le cae por la pernera justo donde la buscaban del pantalón… «¡AQUÍ ESTÁ!», perfecta, como en la calle. Su compañera, impasible: «Qué suerte, ¿no?» «Mucha.» «La tuya llevaba dos puntos rojos.» «…Se habrán borrado.» Remate de la app, amable: en Stableford un hoyo de terror son 0 puntos, recoges y al siguiente. Sin milagros.
+Bola perdida en el rough, casi tres minutos buscando. Ana se da por vencida y se aleja; él, solo en el rough, mira de reojo… y saca la mano del bolsillo y deja caer la bola justo donde la buscaban del pantalón… «¡AQUÍ ESTÁ!», perfecta, como en la calle. Su compañera, impasible: «Qué suerte, ¿no?» «Mucha.» «La tuya llevaba dos puntos rojos.» «…Se habrán borrado.» Remate de la app, amable: en Stableford un hoyo de terror son 0 puntos, recoges y al siguiente. Sin milagros.
 
 Tono: trampa reconocible por cualquier amateur (la «bola del bolsillo»), pero nos reímos **con** él: nadie le acusa, ella solo levanta una ceja. La app no «pilla» a nadie: quita la necesidad del milagro.
 
@@ -32,7 +32,7 @@ Subtítulos tipo película (Barlow, pequeños, abajo dentro de zona segura, sin 
 | 0–2.5 s | **Img 1** Rough alto, los dos buscando con los palos | Él: «Tiene que estar por aquí…» | cronómetro 2:51 → |
 | 2.5–4.5 s | **Img 2** Ana se da la vuelta y se aleja hacia la calle, mirada de reojo, cara de póker | Ana: «Tres minutos.» | → 3:00 (parpadea) |
 | 4.5–7.5 s | **Img 3** Él, solo en el rough, mira de reojo a Ana (de espaldas, a lo lejos); la mano entra despacio en el bolsillo | (música de suspense) | — |
-| 7.5–10 s | **Img 4** Insert: bajo del pantalón, una bola cae por la pernera hasta la hierba (push-in lento) | (silencio, música) | — |
+| 7.5–10 s | **Img 4** Insert: la mano sale del bolsillo y deja caer la bola en la hierba (push-in lento) | (silencio, música) | — |
 | 10–12.5 s | **Img 5** Él, eufórico, señala al suelo; Ana, a lo lejos, se gira | Él: «¡AQUÍ ESTÁ!» | — |
 | 12.5–15 s | **Img 6** Insert épico: la bola blanquísima, posada perfecta sobre hierba cortita en mitad del rough, rayo de sol | (música épica) | — |
 | 15–17.5 s | **Img 7** Ana, de vuelta, mira la bola, cara de póker absoluta | (silencio) | — |
@@ -98,8 +98,8 @@ Una sola conversación. Adjuntar con el bloque 0 las referencias `reels/2026-12-
 ### 3 · La mano al bolsillo
 > Imagen 3: él, solo de pie en medio del rough alto donde buscaban, mira de reojo por encima del hombro con aire sospechosamente inocente; a lo lejos, pequeña y desenfocada, Ana camina de espaldas hacia la calle. Su mano derecha entra despacio en el bolsillo del pantalón gris. Plano medio, luz lateral dorada.
 
-### 4 · La pernera (insert)
-> Imagen 4: primer plano a ras de suelo del bajo del pantalón gris y el zapato de golf entre la hierba alta: una bola blanca de golf asoma cayendo por el bajo de la pernera, a punto de tocar el suelo. Muy poca profundidad de campo, ambiente de suspense.
+### 4 · La mano (insert)
+> Imagen 4: primer plano a la altura de la cadera, de lado: su mano derecha acaba de salir del bolsillo del pantalón gris y, con los dedos abriéndose disimuladamente junto al muslo, deja caer una bola de golf blanca sin logotipo hacia la hierba alta del rough. La bola en el aire, a medio camino del suelo. Se ve el polo azul celeste y el guante en la otra mano, sin cara. Muy poca profundidad de campo, luz dorada lateral, ambiente de suspense.
 
 ### 5 · «¡Aquí está!»
 > Imagen 5: él, eufórico, en el rough alto señalando el suelo con todo el brazo extendido, boca abierta gritando de alegría, ojos como platos. Al fondo, pequeña y desenfocada en la calle, Ana se ha girado hacia él. Plano medio.
@@ -127,3 +127,4 @@ Una sola conversación. Adjuntar con el bloque 0 las referencias `reels/2026-12-
 - 2026-12-04 · `01-buscando.jpg` received (941×1672). Él matches reel 4 (glasses, short dark beard, light-blue polo, grey trousers, white cap), desperate grimace; Ana (visor, ponytail, **sleeveless white polo + navy skirt**: keep this outfit in the rest) with a bored «desgana» look. Pines, tall dry rough: very Spanish. Logo check (zoomed): cap, visor, polos, gloves, watch all plain. Top ~33 % sky/pines → stopwatch top-left inside the safe zone (y ≈ 270–380). Faces at y ≈ 40–45 %; film-style subtitle at y ≈ 1380–1480 sits on the grass. Edit: slow push-in toward his face.
 - 2026-12-04 · `02-tres-minutos.jpg` received (941×1672). Ana matches img 1 (same face, visor, sleeveless polo, navy skirt), club on the shoulder, walking out of the rough onto the fairway, deadpan side-glance over her shoulder: exactly the beat. Él behind, out of focus, still bent over searching (same outfit). Logo check (zoomed): iron head, grip, glove, watch plain. Ana's face at y ≈ 32–37 % (clear of the top 250 px); stopwatch top-left over the pines/sky, not over her. Edit: slight push-in on her face for «Tres minutos.»
 - 2026-12-04 · `03-bolsillo.jpg` received (941×1672). Él alone in the tall rough, hand deep in the trouser pocket, raised eyebrows, guilty side-glance toward camera (reads as «¿me ha visto alguien?», works for the deadpan tone even though he isn't looking at Ana). Ana far away, out of focus, seen from the back walking up the fairway (ponytail, same outfit): the beat is clear. Logo check (zoomed): cap, belt, glove, watch, club plain. His face at y ≈ 12–28 %: at 1080×1920 the cap starts around y ≈ 210 → frame it with a slight scale-down/offset so the face stays below 250 px. Edit: slow push-in toward the pocket (suspense).
+- 2026-12-04 · Owner: the trouser-leg drop came out very strange in ChatGPT → image 4 is now the hand coming out of the pocket and dropping the ball into the rough.
