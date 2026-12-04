@@ -7,3 +7,4 @@
 
 ## Brief v2 (2026-12-04)
 - Lunes «me cambia la vida» → miércoles se lo enseña al camarero → sábado al pinar «hay que adaptarse» → domingo anuncio de segunda mano «no se adapta a mi swing» → «Spoiler: no era el driver».
+- Owner approved v2 and added: on the drive into the pines, a **red shot tracer drawing the slice**, like the radar lines on TV pro broadcasts. Img 3 becomes a down-the-line TV shot (sky free for the line) + Img 3b grimace close-up.
