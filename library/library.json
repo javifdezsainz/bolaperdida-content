@@ -359,7 +359,7 @@
   "title": "«¿Cuál de los 7 eres tú?» con la lista 1-7 (va detrás de la pregunta)",
   "use": "question",
   "for": "carousel-7-golfistas",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-06-cual-eres-lista",
   "files": [
    "posts/2026-12-06-cual-eres-lista/output/01.png"
@@ -369,7 +369,12 @@
   "queue": [
    "2026-12-06-story-cual-eres-lista"
   ],
-  "next": "2026-12-06 21:55"
+  "published": [
+   {
+    "date": "2026-12-06T20:43:24+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4046410917813712326"
+   }
+  ]
  },
  {
   "id": "story-7-golfistas-en-el-perfil",
