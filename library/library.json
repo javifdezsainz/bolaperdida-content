@@ -382,7 +382,7 @@
   "title": "«Los 7, con todo detalle. Está en el perfil 👆» (portada del carrusel)",
   "use": "recycle",
   "for": "carousel-7-golfistas",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-06-cual-eres-lista",
   "files": [
    "posts/2026-12-06-cual-eres-lista/output/02.png"
@@ -392,6 +392,11 @@
   "queue": [
    "2026-12-06-story-7-en-el-perfil"
   ],
-  "next": "2026-12-06 21:56"
+  "published": [
+   {
+    "date": "2026-12-06T20:43:39+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4046411052937402078"
+   }
+  ]
  }
 ]
