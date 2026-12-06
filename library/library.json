@@ -352,5 +352,41 @@
   ],
   "evergreen": true,
   "added": "2026-12-03"
+ },
+ {
+  "id": "story-cual-eres-lista-7",
+  "type": "story",
+  "title": "«¿Cuál de los 7 eres tú?» con la lista 1-7 (va detrás de la pregunta)",
+  "use": "question",
+  "for": "carousel-7-golfistas",
+  "status": "scheduled",
+  "folder": "posts/2026-12-06-cual-eres-lista",
+  "files": [
+   "posts/2026-12-06-cual-eres-lista/output/01.png"
+  ],
+  "evergreen": true,
+  "added": "2026-12-06",
+  "queue": [
+   "2026-12-06-story-cual-eres-lista"
+  ],
+  "next": "2026-12-06 21:55"
+ },
+ {
+  "id": "story-7-golfistas-en-el-perfil",
+  "type": "story",
+  "title": "«Los 7, con todo detalle. Está en el perfil 👆» (portada del carrusel)",
+  "use": "recycle",
+  "for": "carousel-7-golfistas",
+  "status": "scheduled",
+  "folder": "posts/2026-12-06-cual-eres-lista",
+  "files": [
+   "posts/2026-12-06-cual-eres-lista/output/02.png"
+  ],
+  "evergreen": true,
+  "added": "2026-12-06",
+  "queue": [
+   "2026-12-06-story-7-en-el-perfil"
+  ],
+  "next": "2026-12-06 21:56"
  }
 ]

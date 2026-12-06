@@ -93,5 +93,25 @@
   "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4046374409049004565",
   "published_at": "2026-12-06T19:30:44+0000",
   "error": null
+ },
+ {
+  "id": "2026-12-06-story-cual-eres-lista",
+  "when": "2026-12-06 21:55",
+  "type": "story",
+  "files": [
+   "posts/2026-12-06-cual-eres-lista/output/01.png"
+  ],
+  "status": "approved",
+  "library": "story-cual-eres-lista-7"
+ },
+ {
+  "id": "2026-12-06-story-7-en-el-perfil",
+  "when": "2026-12-06 21:56",
+  "type": "story",
+  "files": [
+   "posts/2026-12-06-cual-eres-lista/output/02.png"
+  ],
+  "status": "approved",
+  "library": "story-7-golfistas-en-el-perfil"
  }
 ]
