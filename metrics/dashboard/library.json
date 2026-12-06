@@ -251,6 +251,30 @@
    "reuse": "Ya",
    "remix": false,
    "notes": ""
+  },
+  {
+   "id": "story-cual-eres-lista-7",
+   "type": "Story",
+   "title": "«¿Cuál de los 7 eres tú?» con la lista 1-7 (va detrás de la pregunta)",
+   "use": "pregunta",
+   "status": "Publicada",
+   "when": "2026-12-06T21:43",
+   "link": "https://www.instagram.com/stories/bolaperdida.golf/4046410917813712326",
+   "reuse": "2027-01-03",
+   "remix": false,
+   "notes": ""
+  },
+  {
+   "id": "story-7-golfistas-en-el-perfil",
+   "type": "Story",
+   "title": "«Los 7, con todo detalle. Está en el perfil 👆» (portada del carrusel)",
+   "use": "re-publicación",
+   "status": "Publicada",
+   "when": "2026-12-06T21:43",
+   "link": "https://www.instagram.com/stories/bolaperdida.golf/4046411052937402078",
+   "reuse": "2027-01-03",
+   "remix": false,
+   "notes": ""
   }
  ],
  "meta": [
