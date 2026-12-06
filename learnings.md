@@ -52,3 +52,6 @@ Long-term memory: what works, what doesn't, owner preferences. Newest first. Eac
 - Music masking the CTA: keep the voice **≥ 10 dB over the music** (speech band) while it speaks, especially in the CTA; and **no black frames at the end** (the reel loops). Claude checks every music export from CapCut and can re-duck the music itself (the original VO is subtracted from the mix). Owner chose the ducked mix on reel 1. (2026-12-01)
 - End card v1 (owner's): «UN TORNEO.» and «bolaperdida.es» sat under Instagram's username/caption area, and the app card's scores sat under the like/comment buttons. Keep **every** element out of the top 250 px, below y 1520 and the right column (x > 900, y > 1000). Use `tools/end-card/`. (Claude's review, 2026-12-01)
 - Captions on top of app UI text (hard to read). (Claude's review of reel 01)
+
+## 2026-12-06 · Stories de pregunta: autosuficientes
+- La story «¿Cuál de los 7 golfistas eres tú? Respóndenos 1-7» salió sola, 4 días después del carrusel, y el dueño no la entendió: quien no vio el carrusel no sabe cuáles son los 7. **Una story de pregunta que remite a otra pieza tiene que llevar dentro las opciones** (la lista numerada) **y una pantalla que lleve a la pieza** («Está en el perfil 👆», layout `recycle`). Revisarlo en el plan del lunes antes de proponer cualquier story de pregunta.

@@ -1,0 +1,23 @@
+{
+ "format": "story",
+ "theme": "dark",
+ "slides": [
+  {
+   "layout": "cover",
+   "title": "¿Cuál de los **7** eres tú?",
+   "kicker": "[[Responde: 1-7]]",
+   "sub": "**1** El contable creativo\n**2** El del swing de práctica infinito\n**3** El buscador profesional\n**4** El de las mil excusas\n**5** El de «esta la dejo»\n**6** El comentarista de la tele\n**7** El que juega siempre solo",
+   "swipe": false,
+   "counter": false,
+   "flag": false,
+   "subSize": 58
+  },
+  {
+   "layout": "recycle",
+   "title": "Los 7, con todo detalle",
+   "post": "posts/2026-12-02-7-golfistas/output/01.png",
+   "kicker": "[[Está en el perfil 👆]]",
+   "counter": false
+  }
+ ]
+}

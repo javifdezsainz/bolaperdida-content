@@ -27,7 +27,7 @@ Text mini-markup (all text fields): `[[texto]]` skewed lime box · `**texto**` l
 
 | layout | fields |
 |---|---|
-| `cover` | `title`, `kicker` (usually `[[…]]`), `sub` (small text line under the kicker, e.g. a scale «1 = … · 10 = …»), `icons` (row of icon tiles, optional), `swipe` (default «Desliza», `false` to hide), `flag` (`false` hides the corner + flag) |
+| `cover` | `title`, `kicker` (usually `[[…]]`), `sub` (small text line under the kicker, e.g. a scale «1 = … · 10 = …»; `subSize` px to enlarge it, e.g. a numbered list), `icons` (row of icon tiles, optional), `swipe` (default «Desliza», `false` to hide), `flag` (`false` hides the corner + flag) |
 | `item` | `num`, `of` (shows `1/7`), `icon`, `title`, `card` (speech-bubble card), `punch` (lime box under the card, the joke) |
 | `app` | `title`, `text` (list of paragraphs), `sticker` (e.g. «GRATIS»), `screen` (path to a real screenshot, shown in a phone; **always a full screen in phone proportion ~19.5:9, never a crop**) |
 | `recycle` | story «Por si te lo perdiste»: `title`, `post` (the recovered post's cover, e.g. `posts/<slug>/output/01.png`, shown as a tilted card), `kicker`. Example: `posts/2026-12-03-banco-stories` R1 |

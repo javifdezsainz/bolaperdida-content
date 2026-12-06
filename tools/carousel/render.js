@@ -58,7 +58,7 @@ const LAYOUTS = {
     <div class="content">
       <div class="h title fit">${md(s.title)}</div>
       ${s.kicker ? `<div class="h kicker"><span>${md(s.kicker)}</span><div class="burst"><i></i><i></i><i></i></div></div>` : ""}
-      ${s.sub ? `<div class="t sub fit">${mdText(s.sub)}</div>` : ""}
+      ${s.sub ? `<div class="t sub fit"${s.subSize ? ` style="font-size:${+s.subSize}px"` : ""}>${mdText(s.sub)}</div>` : ""}
       ${s.icons ? `<div class="lineup">${s.icons.map((n) => `<div class="tile">${icon(n)}</div>`).join("")}</div>` : ""}
     </div>
     ${s.swipe === false ? "" : `<div class="swipe">${esc(s.swipe || "Desliza")} <span>→</span></div>`}`,
