@@ -141,7 +141,7 @@
   "title": "«¿Cuál de los 7 golfistas eres tú? Respóndenos 1-7»",
   "use": "question",
   "for": "carousel-7-golfistas",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-03-stories-semana",
   "files": [
    "posts/2026-12-03-stories-semana/output/04.png"
@@ -149,7 +149,12 @@
   "queue": [
    "2026-12-06-story-cual-eres"
   ],
-  "next": "2026-12-06 20:30"
+  "published": [
+   {
+    "date": "2026-12-06T19:30:44+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4046374409049004565"
+   }
+  ]
  },
  {
   "id": "carousel-stableford-explicado",
