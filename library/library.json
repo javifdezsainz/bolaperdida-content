@@ -26,26 +26,34 @@
   "type": "reel",
   "title": "¿Cuántos has hecho? «Un cuatro»",
   "pillar": "humour",
-  "status": "ready",
+  "status": "scheduled",
   "folder": "reels/2026-12-02-cuantos-has-hecho",
   "files": [
    "reels/2026-12-02-cuantos-has-hecho/output/cuantos-has-hecho-final.mov"
   ],
   "post": "reels/2026-12-02-cuantos-has-hecho/post.md",
-  "evergreen": true
+  "evergreen": true,
+  "queue": [
+   "2026-12-08-reel-cuantos-has-hecho"
+  ],
+  "next": "2026-12-08 13:30"
  },
  {
   "id": "reel-el-rey-de-su-grupo",
   "type": "reel",
   "title": "El rey de su grupo",
   "pillar": "league",
-  "status": "ready",
+  "status": "scheduled",
   "folder": "reels/2026-12-02-el-rey-de-su-grupo",
   "files": [
    "reels/2026-12-02-el-rey-de-su-grupo/output/el-rey-de-su-grupo-final.mov"
   ],
   "post": "reels/2026-12-02-el-rey-de-su-grupo/post.md",
-  "evergreen": true
+  "evergreen": true,
+  "queue": [
+   "2026-12-10-reel-rey-de-su-grupo"
+  ],
+  "next": "2026-12-10 20:00"
  },
  {
   "id": "carousel-7-golfistas",
@@ -182,7 +190,7 @@
   "type": "carousel",
   "title": "Lo que dice el amateur… y lo que significa",
   "pillar": "humour",
-  "status": "ready",
+  "status": "scheduled",
   "folder": "posts/2026-12-02-traductor-amateur",
   "files": [
    "posts/2026-12-02-traductor-amateur/output/01.png",
@@ -198,7 +206,11 @@
   ],
   "post": "posts/2026-12-02-traductor-amateur/post.md",
   "evergreen": true,
-  "added": "2026-12-02"
+  "added": "2026-12-02",
+  "queue": [
+   "2026-12-09-carousel-traductor"
+  ],
+  "next": "2026-12-09 20:00"
  },
  {
   "id": "carousel-organiza-tu-partida",
@@ -279,26 +291,34 @@
   "type": "story",
   "title": "«¿Cuánto cuesta? Nada.» Gratis, solo tu licencia",
   "use": "app",
-  "status": "ready",
+  "status": "scheduled",
   "folder": "posts/2026-12-03-banco-stories",
   "files": [
    "posts/2026-12-03-banco-stories/output/07.png"
   ],
   "evergreen": true,
-  "added": "2026-12-03"
+  "added": "2026-12-03",
+  "queue": [
+   "2026-12-11-story-cuanto-cuesta"
+  ],
+  "next": "2026-12-11 14:01"
  },
  {
   "id": "story-plan-para-el-sabado",
   "type": "story",
   "title": "«¿Plan para el sábado? Propón tu partida hoy»",
   "use": "weekly",
-  "status": "ready",
+  "status": "scheduled",
   "folder": "posts/2026-12-03-banco-stories",
   "files": [
    "posts/2026-12-03-banco-stories/output/08.png"
   ],
   "evergreen": true,
-  "added": "2026-12-03"
+  "added": "2026-12-03",
+  "queue": [
+   "2026-12-11-story-plan-sabado"
+  ],
+  "next": "2026-12-11 14:00"
  },
  {
   "id": "story-por-si-te-lo-perdiste",
@@ -319,13 +339,17 @@
   "type": "story",
   "title": "«¿Cuántas bolas has perdido hoy?» Respóndenos con el número",
   "use": "question",
-  "status": "ready",
+  "status": "scheduled",
   "folder": "posts/2026-12-03-banco-stories",
   "files": [
    "posts/2026-12-03-banco-stories/output/01.png"
   ],
   "evergreen": true,
-  "added": "2026-12-03"
+  "added": "2026-12-03",
+  "queue": [
+   "2026-12-12-story-bolas-perdidas"
+  ],
+  "next": "2026-12-12 18:00"
  },
  {
   "id": "story-swings-de-practica",
@@ -405,12 +429,16 @@
   "title": "«¿Cuántos has hecho? «Un cuatro.»» Nuevo reel en el perfil",
   "use": "support",
   "for": "reel-cuantos-has-hecho",
-  "status": "ready",
+  "status": "scheduled",
   "folder": "posts/2026-12-07-plan-semana",
   "files": [
    "posts/2026-12-07-plan-semana/output/01.png"
   ],
-  "added": "2026-12-07"
+  "added": "2026-12-07",
+  "queue": [
+   "2026-12-08-story-nuevo-reel"
+  ],
+  "next": "2026-12-08 14:00"
  },
  {
   "id": "story-nuevo-carrusel-traductor",
@@ -418,12 +446,16 @@
   "title": "«Lo que dice el amateur… y lo que significa» Nuevo carrusel",
   "use": "support",
   "for": "carousel-traductor-amateur",
-  "status": "ready",
+  "status": "scheduled",
   "folder": "posts/2026-12-07-plan-semana",
   "files": [
    "posts/2026-12-07-plan-semana/output/02.png"
   ],
-  "added": "2026-12-07"
+  "added": "2026-12-07",
+  "queue": [
+   "2026-12-09-story-nuevo-carrusel"
+  ],
+  "next": "2026-12-09 20:30"
  },
  {
   "id": "story-nuevo-reel-rey-de-su-grupo",
@@ -431,24 +463,32 @@
   "title": "«Invicto desde 2019. Contra los mismos tres.» Nuevo reel en el perfil",
   "use": "support",
   "for": "reel-el-rey-de-su-grupo",
-  "status": "ready",
+  "status": "scheduled",
   "folder": "posts/2026-12-07-plan-semana",
   "files": [
    "posts/2026-12-07-plan-semana/output/03.png"
   ],
-  "added": "2026-12-07"
+  "added": "2026-12-07",
+  "queue": [
+   "2026-12-10-story-nuevo-reel"
+  ],
+  "next": "2026-12-10 20:30"
  },
  {
   "id": "story-por-si-te-lo-perdiste-empezando",
   "type": "story",
   "title": "«Por si te lo perdiste 👀» reel «¿Estás empezando? No vayas solo» (418 visualizaciones)",
   "use": "recycle",
-  "status": "ready",
+  "status": "scheduled",
   "folder": "posts/2026-12-07-plan-semana",
   "files": [
    "posts/2026-12-07-plan-semana/output/04.png"
   ],
   "evergreen": true,
-  "added": "2026-12-07"
+  "added": "2026-12-07",
+  "queue": [
+   "2026-12-13-story-por-si-te-lo-perdiste"
+  ],
+  "next": "2026-12-13 20:30"
  }
 ]

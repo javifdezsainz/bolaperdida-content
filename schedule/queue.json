@@ -121,5 +121,121 @@
   "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4046411052937402078",
   "published_at": "2026-12-06T20:43:39+0000",
   "error": null
+ },
+ {
+  "id": "2026-12-08-reel-cuantos-has-hecho",
+  "when": "2026-12-08 13:30",
+  "type": "reel",
+  "library": "reel-cuantos-has-hecho",
+  "caption": "«¿Cuántos has hecho?» «Un cuatro.» 🤥⛳\n\n…sin contar el del búnker, claro. Ese era un swing de práctica. 😅\n\nEn Bola Perdida tu tarjeta la apunta también tu marcador. Si no coincide, sale en rojo. Compites con tu hándicap, de verdad. Gratis.\n\nCrea tu cuenta 👉 bolaperdida.es (enlace en la bio)\nCada partida, un torneo.\n\n👇 Etiqueta a ese amigo que siempre «se olvida» de un golpe.\n\n#golf #golfamateur #golfespaña #humorgolf #bolaperdida #handicap #stableford",
+  "cover_ms": 2000,
+  "files": [
+   "reels/2026-12-02-cuantos-has-hecho/output/cuantos-has-hecho-final.mov"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2026-12-08-story-nuevo-reel",
+  "when": "2026-12-08 14:00",
+  "type": "story",
+  "library": "story-nuevo-reel-cuantos-has-hecho",
+  "skip_if_shared": "2026-12-08-reel-cuantos-has-hecho",
+  "files": [
+   "posts/2026-12-07-plan-semana/output/01.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2026-12-09-carousel-traductor",
+  "when": "2026-12-09 20:00",
+  "type": "carousel",
+  "library": "carousel-traductor-amateur",
+  "caption": "🗣️ LO QUE DICE EL GOLFISTA AMATEUR… Y LO QUE SIGNIFICA\n\n«¿Está dada?» = dámela, por favor.\n«Voy a tirar una provisional» = voy a perder dos bolas.\n«Hoy solo vengo a disfrutar» = voy a apuntar cada golpe.\n\nDesliza, que hay 7 y todos los hemos dicho alguna vez. 😅\n\nEn Bola Perdida, cuentas claras y amistades largas: la tarjeta la apuntáis tú y tu marcador, y si algo no cuadra, la app te avisa. 🤝\n\nEtiqueta al que dice la n.º 1 cada sábado 👇\n\nCada partida, un torneo. Crea tu cuenta GRATIS: enlace en la bio.\n\n#BolaPerdida #GolfAmateur #GolfEspaña #HumorGolf #Golf",
+  "files": [
+   "posts/2026-12-02-traductor-amateur/output/01.png",
+   "posts/2026-12-02-traductor-amateur/output/02.png",
+   "posts/2026-12-02-traductor-amateur/output/03.png",
+   "posts/2026-12-02-traductor-amateur/output/04.png",
+   "posts/2026-12-02-traductor-amateur/output/05.png",
+   "posts/2026-12-02-traductor-amateur/output/06.png",
+   "posts/2026-12-02-traductor-amateur/output/07.png",
+   "posts/2026-12-02-traductor-amateur/output/08.png",
+   "posts/2026-12-02-traductor-amateur/output/09.png",
+   "posts/2026-12-02-traductor-amateur/output/10.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2026-12-09-story-nuevo-carrusel",
+  "when": "2026-12-09 20:30",
+  "type": "story",
+  "library": "story-nuevo-carrusel-traductor",
+  "files": [
+   "posts/2026-12-07-plan-semana/output/02.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2026-12-10-reel-rey-de-su-grupo",
+  "when": "2026-12-10 20:00",
+  "type": "reel",
+  "library": "reel-el-rey-de-su-grupo",
+  "caption": "👑 INVICTO DESDE 2019… CONTRA LOS MISMOS TRES\n\nÉl lo llama «hegemonía».\nSus amigos lo llaman «otra vez tú».\n\nSe apuntó a la liga de Bola Perdida y acabó el 47. 😅\nLo mejor: nunca se lo había pasado tan bien.\n\nEn Bola Perdida encuentras jugadores de golf de toda España y compites con tu hándicap, tengas el nivel que tengas. GRATIS.\n\n👉 Crea tu cuenta en bolaperdida.es (enlace en la bio)\n\n¿Quién es el rey de tu grupo? Etiquétalo 👇 (y que no se enfade 😂)\n\nCada partida, un torneo.\n\n#BolaPerdida #GolfAmateur #GolfEspaña #HumorGolf",
+  "cover_ms": 1000,
+  "files": [
+   "reels/2026-12-02-el-rey-de-su-grupo/output/el-rey-de-su-grupo-final.mov"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2026-12-10-story-nuevo-reel",
+  "when": "2026-12-10 20:30",
+  "type": "story",
+  "library": "story-nuevo-reel-rey-de-su-grupo",
+  "skip_if_shared": "2026-12-10-reel-rey-de-su-grupo",
+  "files": [
+   "posts/2026-12-07-plan-semana/output/03.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2026-12-11-story-plan-sabado",
+  "when": "2026-12-11 14:00",
+  "type": "story",
+  "library": "story-plan-para-el-sabado",
+  "files": [
+   "posts/2026-12-03-banco-stories/output/08.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2026-12-11-story-cuanto-cuesta",
+  "when": "2026-12-11 14:01",
+  "type": "story",
+  "library": "story-cuanto-cuesta",
+  "files": [
+   "posts/2026-12-03-banco-stories/output/07.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2026-12-12-story-bolas-perdidas",
+  "when": "2026-12-12 18:00",
+  "type": "story",
+  "library": "story-cuantas-bolas-has-perdido",
+  "files": [
+   "posts/2026-12-03-banco-stories/output/01.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2026-12-13-story-por-si-te-lo-perdiste",
+  "when": "2026-12-13 20:30",
+  "type": "story",
+  "library": "story-por-si-te-lo-perdiste-empezando",
+  "files": [
+   "posts/2026-12-07-plan-semana/output/04.png"
+  ],
+  "status": "approved"
  }
 ]

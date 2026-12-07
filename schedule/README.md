@@ -14,3 +14,13 @@ Se actualiza solo cada vez que se aprueba o publica algo (`tools/publish.py`). H
 | Dom 06/12 20:30 | 📱 Story | story cual eres | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4046374409049004565) | [posts/2026-12-03-stories-semana](../posts/2026-12-03-stories-semana) |
 | Dom 06/12 21:55 | 📱 Story | story cual eres lista | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4046410917813712326) | [posts/2026-12-06-cual-eres-lista](../posts/2026-12-06-cual-eres-lista) |
 | Dom 06/12 21:56 | 📱 Story | story 7 en el perfil | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4046411052937402078) | [posts/2026-12-06-cual-eres-lista](../posts/2026-12-06-cual-eres-lista) |
+| Mar 08/12 13:30 | 🎬 Reel | reel cuantos has hecho | ⏳ Programado  |  | [reels/2026-12-02-cuantos-has-hecho](../reels/2026-12-02-cuantos-has-hecho) |
+| Mar 08/12 14:00 | 📱 Story | story nuevo reel | ⏳ Programado  |  | [posts/2026-12-07-plan-semana](../posts/2026-12-07-plan-semana) |
+| Mié 09/12 20:00 | 📸 Carrusel | carousel traductor | ⏳ Programado  |  | [posts/2026-12-02-traductor-amateur](../posts/2026-12-02-traductor-amateur) |
+| Mié 09/12 20:30 | 📱 Story | story nuevo carrusel | ⏳ Programado  |  | [posts/2026-12-07-plan-semana](../posts/2026-12-07-plan-semana) |
+| Jue 10/12 20:00 | 🎬 Reel | reel rey de su grupo | ⏳ Programado  |  | [reels/2026-12-02-el-rey-de-su-grupo](../reels/2026-12-02-el-rey-de-su-grupo) |
+| Jue 10/12 20:30 | 📱 Story | story nuevo reel | ⏳ Programado  |  | [posts/2026-12-07-plan-semana](../posts/2026-12-07-plan-semana) |
+| Vie 11/12 14:00 | 📱 Story | story plan sabado | ⏳ Programado  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |
+| Vie 11/12 14:01 | 📱 Story | story cuanto cuesta | ⏳ Programado  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |
+| Sáb 12/12 18:00 | 📱 Story | story bolas perdidas | ⏳ Programado  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |
+| Dom 13/12 20:30 | 📱 Story | story por si te lo perdiste | ⏳ Programado  |  | [posts/2026-12-07-plan-semana](../posts/2026-12-07-plan-semana) |
