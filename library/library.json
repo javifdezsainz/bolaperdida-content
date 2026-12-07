@@ -398,5 +398,57 @@
     "link": "https://www.instagram.com/stories/bolaperdida.golf/4046411052937402078"
    }
   ]
+ },
+ {
+  "id": "story-nuevo-reel-cuantos-has-hecho",
+  "type": "story",
+  "title": "«¿Cuántos has hecho? «Un cuatro.»» Nuevo reel en el perfil",
+  "use": "support",
+  "for": "reel-cuantos-has-hecho",
+  "status": "ready",
+  "folder": "posts/2026-12-07-plan-semana",
+  "files": [
+   "posts/2026-12-07-plan-semana/output/01.png"
+  ],
+  "added": "2026-12-07"
+ },
+ {
+  "id": "story-nuevo-carrusel-traductor",
+  "type": "story",
+  "title": "«Lo que dice el amateur… y lo que significa» Nuevo carrusel",
+  "use": "support",
+  "for": "carousel-traductor-amateur",
+  "status": "ready",
+  "folder": "posts/2026-12-07-plan-semana",
+  "files": [
+   "posts/2026-12-07-plan-semana/output/02.png"
+  ],
+  "added": "2026-12-07"
+ },
+ {
+  "id": "story-nuevo-reel-rey-de-su-grupo",
+  "type": "story",
+  "title": "«Invicto desde 2019. Contra los mismos tres.» Nuevo reel en el perfil",
+  "use": "support",
+  "for": "reel-el-rey-de-su-grupo",
+  "status": "ready",
+  "folder": "posts/2026-12-07-plan-semana",
+  "files": [
+   "posts/2026-12-07-plan-semana/output/03.png"
+  ],
+  "added": "2026-12-07"
+ },
+ {
+  "id": "story-por-si-te-lo-perdiste-empezando",
+  "type": "story",
+  "title": "«Por si te lo perdiste 👀» reel «¿Estás empezando? No vayas solo» (418 visualizaciones)",
+  "use": "recycle",
+  "status": "ready",
+  "folder": "posts/2026-12-07-plan-semana",
+  "files": [
+   "posts/2026-12-07-plan-semana/output/04.png"
+  ],
+  "evergreen": true,
+  "added": "2026-12-07"
  }
 ]

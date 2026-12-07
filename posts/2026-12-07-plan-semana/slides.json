@@ -1,0 +1,42 @@
+{
+ "format": "story",
+ "theme": "dark",
+ "slides": [
+  {
+   "layout": "cover",
+   "title": "¿Cuántos has hecho? **«Un cuatro.»**",
+   "kicker": "[[Nuevo reel en el perfil]]",
+   "swipe": false,
+   "flag": false,
+   "counter": false,
+   "bg": "posts/2026-12-07-plan-semana/assets/cuantos-low.jpg",
+   "bgPos": "50% 50%",
+   "bgFade": "top"
+  },
+  {
+   "layout": "recycle",
+   "title": "Lo que dice el amateur… **y lo que significa**",
+   "post": "posts/2026-12-02-traductor-amateur/output/01.png",
+   "kicker": "[[Nuevo carrusel 👆]]",
+   "counter": false
+  },
+  {
+   "layout": "cover",
+   "title": "Invicto desde 2019. **Contra los mismos tres.**",
+   "kicker": "[[Nuevo reel en el perfil]]",
+   "swipe": false,
+   "flag": false,
+   "counter": false,
+   "bg": "posts/2026-12-07-plan-semana/assets/trofeo-low.jpg",
+   "bgPos": "50% 50%",
+   "bgFade": "top"
+  },
+  {
+   "layout": "recycle",
+   "title": "Por si te lo **perdiste** 👀",
+   "post": "posts/2026-12-07-plan-semana/assets/empezando.jpg",
+   "kicker": "[[¿Empezando? No vayas solo]]",
+   "counter": false
+  }
+ ]
+}

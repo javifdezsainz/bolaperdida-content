@@ -22,7 +22,7 @@ Todo lo **producido**: lo que está listo para el plan del lunes, lo programado 
 | 📸 Carrusel | Lo que dice el amateur… y lo que significa ♻️ | humour | 🟢 Lista |  |  | [posts/2026-12-02-traductor-amateur](../posts/2026-12-02-traductor-amateur) |  |
 | 📸 Carrusel | Los 7 golfistas que te encuentras en cualquier partida ♻️ | humour | ✅ Publicada | 2026-12-02T19:07 | [ver](https://www.instagram.com/p/DgdRI9Hl_1R/) | [posts/2026-12-02-7-golfistas](../posts/2026-12-02-7-golfistas) |  |
 
-## Stories · 10 listos
+## Stories · 14 listos
 
 | Tipo | Pieza | Uso / pilar | Estado | Fecha | Enlace | Carpeta | Notas |
 |---|---|---|---|---|---|---|---|
@@ -30,9 +30,13 @@ Todo lo **producido**: lo que está listo para el plan del lunes, lo programado 
 | 📱 Story | «¿Cuánto cuesta? Nada.» Gratis, solo tu licencia ♻️ | app | 🟢 Lista |  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |  |
 | 📱 Story | «¿Hoyo 12 sin cobertura?» La tarjeta se envía sola ♻️ | app | 🟢 Lista |  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |  |
 | 📱 Story | «¿Ya estás en el tee? Jugar ahora» (QR) ♻️ | app | 🟢 Lista |  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |  |
+| 📱 Story | «Lo que dice el amateur… y lo que significa» Nuevo carrusel  | apoyo | 🟢 Lista |  |  | [posts/2026-12-07-plan-semana](../posts/2026-12-07-plan-semana) |  |
+| 📱 Story | «¿Cuántos has hecho? «Un cuatro.»» Nuevo reel en el perfil  | apoyo | 🟢 Lista |  |  | [posts/2026-12-07-plan-semana](../posts/2026-12-07-plan-semana) |  |
 | 📱 Story | «63 mensajes… Nuevo reel en el perfil»  | apoyo | 🟢 Lista |  |  | [posts/2026-12-03-stories-semana](../posts/2026-12-03-stories-semana) |  |
+| 📱 Story | «Invicto desde 2019. Contra los mismos tres.» Nuevo reel en el perfil  | apoyo | 🟢 Lista |  |  | [posts/2026-12-07-plan-semana](../posts/2026-12-07-plan-semana) |  |
 | 📱 Story | «¿Plan para el sábado? Propón tu partida hoy» ♻️ | semanal | 🟢 Lista |  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |  |
 | 📱 Story | «Por si te lo perdiste 👀» (plantilla: cambiar la portada del post) ♻️ | re-publicación | 🟢 Lista |  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) | Ejemplo con la portada de C1; para cada uso, cambiar "post" del slide R1 en slides.json y re-renderizar (brief.md) |
+| 📱 Story | «Por si te lo perdiste 👀» reel «¿Estás empezando? No vayas solo» (418 visualizaciones) ♻️ | re-publicación | 🟢 Lista |  |  | [posts/2026-12-07-plan-semana](../posts/2026-12-07-plan-semana) |  |
 | 📱 Story | «¿Qué tal la vuelta del finde?» Del 1 al 10 (lunes) ♻️ | pregunta | 🟢 Lista |  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |  |
 | 📱 Story | «Confiesa: ¿cuántos swings de práctica haces?» 1 · 2 · 3+ ♻️ | pregunta | 🟢 Lista |  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |  |
 | 📱 Story | «¿Un 5… o eran 6?» Cuentas claras y amistades largas ♻️ | app | 🟢 Lista |  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |  |
