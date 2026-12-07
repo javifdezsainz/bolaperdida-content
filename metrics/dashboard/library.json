@@ -275,6 +275,54 @@
    "reuse": "2027-01-03",
    "remix": false,
    "notes": ""
+  },
+  {
+   "id": "story-nuevo-reel-cuantos-has-hecho",
+   "type": "Story",
+   "title": "«¿Cuántos has hecho? «Un cuatro.»» Nuevo reel en el perfil",
+   "use": "apoyo",
+   "status": "Lista",
+   "when": "",
+   "link": "",
+   "reuse": "No",
+   "remix": false,
+   "notes": ""
+  },
+  {
+   "id": "story-nuevo-carrusel-traductor",
+   "type": "Story",
+   "title": "«Lo que dice el amateur… y lo que significa» Nuevo carrusel",
+   "use": "apoyo",
+   "status": "Lista",
+   "when": "",
+   "link": "",
+   "reuse": "No",
+   "remix": false,
+   "notes": ""
+  },
+  {
+   "id": "story-nuevo-reel-rey-de-su-grupo",
+   "type": "Story",
+   "title": "«Invicto desde 2019. Contra los mismos tres.» Nuevo reel en el perfil",
+   "use": "apoyo",
+   "status": "Lista",
+   "when": "",
+   "link": "",
+   "reuse": "No",
+   "remix": false,
+   "notes": ""
+  },
+  {
+   "id": "story-por-si-te-lo-perdiste-empezando",
+   "type": "Story",
+   "title": "«Por si te lo perdiste 👀» reel «¿Estás empezando? No vayas solo» (418 visualizaciones)",
+   "use": "re-publicación",
+   "status": "Lista",
+   "when": "",
+   "link": "",
+   "reuse": "Ya",
+   "remix": false,
+   "notes": ""
   }
  ],
  "meta": [
