@@ -26,7 +26,7 @@
   "type": "reel",
   "title": "¿Cuántos has hecho? «Un cuatro»",
   "pillar": "humour",
-  "status": "scheduled",
+  "status": "published",
   "folder": "reels/2026-12-02-cuantos-has-hecho",
   "files": [
    "reels/2026-12-02-cuantos-has-hecho/output/cuantos-has-hecho-final.mov"
@@ -36,7 +36,12 @@
   "queue": [
    "2026-12-08-reel-cuantos-has-hecho"
   ],
-  "next": "2026-12-08 13:30"
+  "published": [
+   {
+    "date": "2026-12-08T12:33:32+0000",
+    "link": "https://www.instagram.com/reel/DgsA1CWgtxQ/"
+   }
+  ]
  },
  {
   "id": "reel-el-rey-de-su-grupo",

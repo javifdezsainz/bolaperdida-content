@@ -132,7 +132,11 @@
   "files": [
    "reels/2026-12-02-cuantos-has-hecho/output/cuantos-has-hecho-final.mov"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "17918770860503274",
+  "permalink": "https://www.instagram.com/reel/DgsA1CWgtxQ/",
+  "published_at": "2026-12-08T12:33:32+0000",
+  "error": null
  },
  {
   "id": "2026-12-08-story-nuevo-reel",
