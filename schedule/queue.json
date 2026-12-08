@@ -147,7 +147,11 @@
   "files": [
    "posts/2026-12-07-plan-semana/output/01.png"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "18379475269300437",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4047628605969954543",
+  "published_at": "2026-12-08T13:02:39+0000",
+  "error": null
  },
  {
   "id": "2026-12-09-carousel-traductor",

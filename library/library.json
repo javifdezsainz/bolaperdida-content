@@ -434,7 +434,7 @@
   "title": "«¿Cuántos has hecho? «Un cuatro.»» Nuevo reel en el perfil",
   "use": "support",
   "for": "reel-cuantos-has-hecho",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-07-plan-semana",
   "files": [
    "posts/2026-12-07-plan-semana/output/01.png"
@@ -443,7 +443,12 @@
   "queue": [
    "2026-12-08-story-nuevo-reel"
   ],
-  "next": "2026-12-08 14:00"
+  "published": [
+   {
+    "date": "2026-12-08T13:02:39+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4047628605969954543"
+   }
+  ]
  },
  {
   "id": "story-nuevo-carrusel-traductor",
