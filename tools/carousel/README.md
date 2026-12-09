@@ -31,6 +31,7 @@ Text mini-markup (all text fields): `[[texto]]` skewed lime box · `**texto**` l
 | `item` | `num`, `of` (shows `1/7`), `icon`, `title`, `card` (speech-bubble card), `punch` (lime box under the card, the joke) |
 | `app` | `title`, `text` (list of paragraphs), `sticker` (e.g. «GRATIS»), `screen` (path to a real screenshot, shown in a phone; **always a full screen in phone proportion ~19.5:9, never a crop**) |
 | `recycle` | story «Por si te lo perdiste»: `title`, `post` (the recovered post's cover, e.g. `posts/<slug>/output/01.png`, shown as a tilted card), `kicker`. Example: `posts/2026-12-03-banco-stories` R1 |
+| `quiz` | daily test: `tag` (+ `tagIcon`), `title` (question), `options` (3), `answer` (0-2: right option lime ✓, others faded), `note` (explanation), `kicker` (lime box). Example: `posts/2026-12-12-test-diario` |
 | `cta` | `title`, `comment` (`{user, text}`, example comment bubble), `slogan`, `url`. With a photo: `"stack": "top", "header": true` puts the logo in the header and the whole text block at the top, so the people in the photo stay visible (C4) |
 
 Every slide: the official full logo (emblem + «BOLA PERDIDA», one line; inverted emblem on light slides) top-left and `NN/NN` counter top-right (`"counter": false` to hide). The `cta` layout shows a bigger copy of the same one-line logo instead of the header. Don't build other logo lockups (style guide p. 2).

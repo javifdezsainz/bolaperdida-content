@@ -11,12 +11,14 @@ Times are Spain (Europe/Madrid). Version 1.1, 2026-12-02 (evening slot moved fro
 ## Week (minimum: 2 reels + 1 carousel + stories)
 | Day | Time | Content | Why |
 |---|---|---|---|
-| Mon | — | (no post; Monday report 07:36 → plan the week) | |
+| **Sat–Thu** | **09:00 / 19:00** | Story «Test del día»: question at 09:00, answer at 19:00 the same day (`brand/carousels-stories.md`) | Daily habit, morning slot under test |
+| Mon | — | (no feed post; Monday report 07:36 → plan the week) | |
 | **Tue** | **13:30** | **Reel A** (humour / pain point) | Lunch-break scroll, start of the week |
 | Tue | 14:00 | Story: «Nuevo reel» frame (30 min after Reel A) | Push the reel to followers |
 | **Wed** | **20:00** | **Carousel** (list / "¿cuál eres tú?" / guide) | Evening, time to swipe and read |
 | **Thu** | **20:00** | **Reel B** (app as punchline: find people for the weekend) | Weekend planning starts |
 | **Fri** | **14:00** | Stories: «¿Juegas este finde? Partidas abiertas» + **link sticker** | Highest intent to play |
+| **Fri** | **20:00** | **Carousel «Test de la semana»** (the week's 6 questions) | 24 h after Thursday's reel; drives comments |
 | Sat | 18:00 | Story (optional): light question «respóndenos con el número» | After the round, on the sofa |
 | **Sun** | **20:30** | Story: recycled content («por si te lo perdiste») or interactive question; optional 3rd feed post when cadence grows | Relaxed Sunday-evening scroll |
 

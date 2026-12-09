@@ -20,6 +20,13 @@ Alternate with reels. Both are images + text, so Claude can produce them almost 
 - Stickers, polls and link are added by the owner in the Instagram app (not via API). Claude delivers the frames + a note of which sticker goes where.
 - Highlights: group evergreen stories into highlight covers (Cómo funciona, Liga, Modalidades, FAQ).
 
+## Test del día (formato fijo, dueño 2026-12-09)
+- **Sábado a jueves en stories, automático**: 09:00 la pregunta (3 opciones A/B/C, «Respóndenos A, B o C», «La respuesta, hoy a las 19:00») y 19:00 la respuesta **el mismo día** (misma pregunta, la correcta en lima con ✓ y una explicación de 1–2 líneas). Sin sticker de quiz (la API no puede): se responde por mensaje.
+- **Viernes en el feed**: carrusel «Test de la semana» con las 6 (portada → pregunta → respuesta ×6 → CTA «¿Cuántas has acertado? Dilo en comentarios»). Lleva caption, como todo el feed.
+- Temas variados: reglas (citar la regla), majors, jugadores famosos, anécdotas, curiosidades. **Solo datos verificados**, con la fuente en el `brief.md`; nada de reglas dudosas. Una opción puede ser de humor golfista. Repartir la respuesta correcta entre A, B y C.
+- Sin fotos de jugadores reales (derechos): solo texto con el layout `quiz` de `tools/carousel/`.
+- Se produce por tandas de 6 en un chat `stories/<fecha>-test-diario` y se registra en la biblioteca antes del plan del lunes.
+
 ## Folder
 `posts/YYYY-MM-DD-slug/` with `brief.md` (type: carousel | stories, copy per slide, caption, stickers) and `output/` (numbered PNGs).
 

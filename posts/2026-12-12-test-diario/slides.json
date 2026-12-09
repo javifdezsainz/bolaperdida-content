@@ -1,0 +1,180 @@
+{
+ "format": "story",
+ "theme": "dark",
+ "slides": [
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Reglas",
+   "tagIcon": "flag",
+   "title": "Has perdido la bola. ¿Cuánto tiempo tienes para **buscarla?**",
+   "options": [
+    "5 minutos",
+    "3 minutos",
+    "Hasta que el grupo de atrás empiece a gritar"
+   ],
+   "note": "La respuesta, hoy a las **19:00**.",
+   "kicker": "Respóndenos A, B o C",
+   "counter": false
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Reglas",
+   "tagIcon": "flag",
+   "title": "Has perdido la bola. ¿Cuánto tiempo tienes para **buscarla?**",
+   "options": [
+    "5 minutos",
+    "3 minutos",
+    "Hasta que el grupo de atrás empiece a gritar"
+   ],
+   "answer": 1,
+   "note": "**3 minutos** desde que empiezas a buscar (regla 18.2a). Hasta 2019 eran 5. Si no aparece: un golpe de penalidad y vuelves a jugar desde donde diste el golpe.",
+   "kicker": "Mañana, otra a las 9:00",
+   "counter": false
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Majors",
+   "tagIcon": "trophy",
+   "title": "¿Cuántos majors ganó **Seve Ballesteros?**",
+   "options": [
+    "3",
+    "5",
+    "7"
+   ],
+   "note": "La respuesta, hoy a las **19:00**.",
+   "kicker": "Respóndenos A, B o C",
+   "counter": false
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Majors",
+   "tagIcon": "trophy",
+   "title": "¿Cuántos majors ganó **Seve Ballesteros?**",
+   "options": [
+    "3",
+    "5",
+    "7"
+   ],
+   "answer": 1,
+   "note": "**5**: tres Open Championship (1979, 1984 y 1988) y dos Masters (1980 y 1983).",
+   "kicker": "Mañana, otra a las 9:00",
+   "counter": false
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Anécdotas",
+   "tagIcon": "star",
+   "title": "¿Se ha jugado al golf **en la Luna?**",
+   "options": [
+    "Sí, en 1971",
+    "No, es un bulo",
+    "Sí, en 1969, con Armstrong"
+   ],
+   "note": "La respuesta, hoy a las **19:00**.",
+   "kicker": "Respóndenos A, B o C",
+   "counter": false
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Anécdotas",
+   "tagIcon": "star",
+   "title": "¿Se ha jugado al golf **en la Luna?**",
+   "options": [
+    "Sí, en 1971",
+    "No, es un bulo",
+    "Sí, en 1969, con Armstrong"
+   ],
+   "answer": 0,
+   "note": "**Sí.** Alan Shepard (Apolo 14) dio dos golpes con un hierro 6 improvisado en febrero de 1971. Las bolas siguen allí: **la bola perdida más lejana** de la historia.",
+   "kicker": "Mañana, otra a las 9:00",
+   "counter": false
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Reglas",
+   "tagIcon": "flag",
+   "title": "En un mismo swing le das **dos veces** a la bola sin querer. ¿Cuántos golpes cuentas?",
+   "options": [
+    "Dos",
+    "Uno, sin penalidad",
+    "Uno, más uno de penalidad"
+   ],
+   "note": "La respuesta, hoy a las **19:00**.",
+   "kicker": "Respóndenos A, B o C",
+   "counter": false
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Reglas",
+   "tagIcon": "flag",
+   "title": "En un mismo swing le das **dos veces** a la bola sin querer. ¿Cuántos golpes cuentas?",
+   "options": [
+    "Dos",
+    "Uno, sin penalidad",
+    "Uno, más uno de penalidad"
+   ],
+   "answer": 1,
+   "note": "**Uno**, sin penalidad, y juegas la bola donde quede (regla 10.1a, desde 2019). Antes costaba un golpe de castigo.",
+   "kicker": "Mañana, otra a las 9:00",
+   "counter": false
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Curiosidades",
+   "tagIcon": "search",
+   "title": "¿Por qué un campo tiene **18 hoyos?**",
+   "options": [
+    "Por una botella de whisky de 18 tragos",
+    "St Andrews pasó de 22 a 18 hoyos",
+    "Lo decidió un rey escocés"
+   ],
+   "note": "La respuesta, hoy a las **19:00**.",
+   "kicker": "Respóndenos A, B o C",
+   "counter": false
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Curiosidades",
+   "tagIcon": "search",
+   "title": "¿Por qué un campo tiene **18 hoyos?**",
+   "options": [
+    "Por una botella de whisky de 18 tragos",
+    "St Andrews pasó de 22 a 18 hoyos",
+    "Lo decidió un rey escocés"
+   ],
+   "answer": 1,
+   "note": "En **1764** St Andrews juntó varios hoyos cortos y pasó de **22 a 18**. El resto de campos copió el modelo. Lo del whisky es leyenda.",
+   "kicker": "Mañana, otra a las 9:00",
+   "counter": false
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Majors",
+   "tagIcon": "trophy",
+   "title": "¿Cuál fue el **primer major** de Jon Rahm?",
+   "options": [
+    "Masters 2023",
+    "US Open 2021",
+    "Open Championship 2022"
+   ],
+   "note": "La respuesta, hoy a las **19:00**.",
+   "kicker": "Respóndenos A, B o C",
+   "counter": false
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Majors",
+   "tagIcon": "trophy",
+   "title": "¿Cuál fue el **primer major** de Jon Rahm?",
+   "options": [
+    "Masters 2023",
+    "US Open 2021",
+    "Open Championship 2022"
+   ],
+   "answer": 1,
+   "note": "El **US Open 2021**, en Torrey Pines, con birdie en los dos últimos hoyos. Primer español en ganarlo. El Masters llegó dos años después.",
+   "kicker": "Mañana, las 6 en el perfil",
+   "counter": false
+  }
+ ]
+}
