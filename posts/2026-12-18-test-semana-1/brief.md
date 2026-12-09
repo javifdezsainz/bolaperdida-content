@@ -4,7 +4,7 @@ Type: carousel (resumen semanal del «Test del día»)
 Status: brief en revisión del dueño
 
 Las 6 preguntas de `posts/2026-12-12-test-diario/` (fuentes allí). 14 slides: portada → pregunta 1 → respuesta 1 → … → pregunta 6 → respuesta 6 → CTA «¿Cuántas has acertado? Dilo en comentarios».
-Hora propuesta: viernes 20:00 (24 h después del reel del jueves).
+Hora: viernes 09:00 (dueño, 2026-12-09: misma hora que el test diario).
 
 ## Caption (Instagram)
 🧠 ¿CUÁNTAS ACIERTAS? TEST DE LA SEMANA

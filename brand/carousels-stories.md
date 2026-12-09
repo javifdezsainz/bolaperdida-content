@@ -22,7 +22,7 @@ Alternate with reels. Both are images + text, so Claude can produce them almost 
 
 ## Test del día (formato fijo, dueño 2026-12-09)
 - **Sábado a jueves en stories, automático**: 09:00 la pregunta (3 opciones A/B/C, «Respóndenos A, B o C», «La respuesta, hoy a las 19:00») y 19:00 la respuesta **el mismo día** (misma pregunta, la correcta en lima con ✓ y una explicación de 1–2 líneas). Sin sticker de quiz (la API no puede): se responde por mensaje.
-- **Viernes en el feed**: carrusel «Test de la semana» con las 6 (portada → pregunta → respuesta ×6 → CTA «¿Cuántas has acertado? Dilo en comentarios»). Lleva caption, como todo el feed.
+- **Viernes a las 09:00 en el feed**: carrusel «Test de la semana» con las 6 (portada → pregunta → respuesta ×6 → CTA «¿Cuántas has acertado? Dilo en comentarios»). Lleva caption, como todo el feed.
 - Temas variados: reglas (citar la regla), majors, jugadores famosos, anécdotas, curiosidades. **Solo datos verificados**, con la fuente en el `brief.md`; nada de reglas dudosas. Una opción puede ser de humor golfista. Repartir la respuesta correcta entre A, B y C.
 - Sin fotos de jugadores reales (derechos): solo texto con el layout `quiz` de `tools/carousel/`.
 - Se produce por tandas de 6 en un chat `stories/<fecha>-test-diario` y se registra en la biblioteca antes del plan del lunes.
