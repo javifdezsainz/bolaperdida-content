@@ -195,7 +195,7 @@
   "type": "carousel",
   "title": "Lo que dice el amateur… y lo que significa",
   "pillar": "humour",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-02-traductor-amateur",
   "files": [
    "posts/2026-12-02-traductor-amateur/output/01.png",
@@ -215,7 +215,12 @@
   "queue": [
    "2026-12-09-carousel-traductor"
   ],
-  "next": "2026-12-09 20:00"
+  "published": [
+   {
+    "date": "2026-12-09T19:04:20+0000",
+    "link": "https://www.instagram.com/p/DgvSXxyF9bn/"
+   }
+  ]
  },
  {
   "id": "carousel-organiza-tu-partida",

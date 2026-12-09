@@ -16,7 +16,7 @@ Se actualiza solo cada vez que se aprueba o publica algo (`tools/publish.py`). H
 | Dom 06/12 21:56 | 📱 Story | story 7 en el perfil | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4046411052937402078) | [posts/2026-12-06-cual-eres-lista](../posts/2026-12-06-cual-eres-lista) |
 | Mar 08/12 13:30 | 🎬 Reel | reel cuantos has hecho | ✅ Publicado  | [ver](https://www.instagram.com/reel/DgsA1CWgtxQ/) | [reels/2026-12-02-cuantos-has-hecho](../reels/2026-12-02-cuantos-has-hecho) |
 | Mar 08/12 14:00 | 📱 Story | story nuevo reel | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4047628605969954543) | [posts/2026-12-07-plan-semana](../posts/2026-12-07-plan-semana) |
-| Mié 09/12 20:00 | 📸 Carrusel | carousel traductor | ⏳ Programado  |  | [posts/2026-12-02-traductor-amateur](../posts/2026-12-02-traductor-amateur) |
+| Mié 09/12 20:00 | 📸 Carrusel | carousel traductor | ✅ Publicado  | [ver](https://www.instagram.com/p/DgvSXxyF9bn/) | [posts/2026-12-02-traductor-amateur](../posts/2026-12-02-traductor-amateur) |
 | Mié 09/12 20:30 | 📱 Story | story nuevo carrusel | ⏳ Programado  |  | [posts/2026-12-07-plan-semana](../posts/2026-12-07-plan-semana) |
 | Jue 10/12 20:00 | 🎬 Reel | reel rey de su grupo | ⏳ Programado  |  | [reels/2026-12-02-el-rey-de-su-grupo](../reels/2026-12-02-el-rey-de-su-grupo) |
 | Jue 10/12 20:30 | 📱 Story | story nuevo reel | ⏳ Programado  |  | [posts/2026-12-07-plan-semana](../posts/2026-12-07-plan-semana) |
