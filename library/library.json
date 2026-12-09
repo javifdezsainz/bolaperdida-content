@@ -500,5 +500,188 @@
    "2026-12-13-story-por-si-te-lo-perdiste"
   ],
   "next": "2026-12-13 20:30"
+ },
+ {
+  "id": "story-test-tiempo-busqueda-pregunta",
+  "type": "story",
+  "title": "Test del día · Pregunta: «Has perdido la bola. ¿Cuánto tiempo tienes para buscarla?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-12-test-diario",
+  "files": [
+   "posts/2026-12-12-test-diario/output/01.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-09"
+ },
+ {
+  "id": "story-test-tiempo-busqueda-respuesta",
+  "type": "story",
+  "title": "Test del día · Respuesta: «Has perdido la bola. ¿Cuánto tiempo tienes para buscarla?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-12-test-diario",
+  "files": [
+   "posts/2026-12-12-test-diario/output/02.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-09"
+ },
+ {
+  "id": "story-test-majors-seve-pregunta",
+  "type": "story",
+  "title": "Test del día · Pregunta: «¿Cuántos majors ganó Seve Ballesteros?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-12-test-diario",
+  "files": [
+   "posts/2026-12-12-test-diario/output/03.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-09"
+ },
+ {
+  "id": "story-test-majors-seve-respuesta",
+  "type": "story",
+  "title": "Test del día · Respuesta: «¿Cuántos majors ganó Seve Ballesteros?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-12-test-diario",
+  "files": [
+   "posts/2026-12-12-test-diario/output/04.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-09"
+ },
+ {
+  "id": "story-test-golf-en-la-luna-pregunta",
+  "type": "story",
+  "title": "Test del día · Pregunta: «¿Se ha jugado al golf en la Luna?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-12-test-diario",
+  "files": [
+   "posts/2026-12-12-test-diario/output/05.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-09"
+ },
+ {
+  "id": "story-test-golf-en-la-luna-respuesta",
+  "type": "story",
+  "title": "Test del día · Respuesta: «¿Se ha jugado al golf en la Luna?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-12-test-diario",
+  "files": [
+   "posts/2026-12-12-test-diario/output/06.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-09"
+ },
+ {
+  "id": "story-test-doble-golpe-pregunta",
+  "type": "story",
+  "title": "Test del día · Pregunta: «En un mismo swing le das dos veces a la bola sin querer. ¿Cuántos golpes cuentas?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-12-test-diario",
+  "files": [
+   "posts/2026-12-12-test-diario/output/07.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-09"
+ },
+ {
+  "id": "story-test-doble-golpe-respuesta",
+  "type": "story",
+  "title": "Test del día · Respuesta: «En un mismo swing le das dos veces a la bola sin querer. ¿Cuántos golpes cuentas?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-12-test-diario",
+  "files": [
+   "posts/2026-12-12-test-diario/output/08.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-09"
+ },
+ {
+  "id": "story-test-por-que-18-hoyos-pregunta",
+  "type": "story",
+  "title": "Test del día · Pregunta: «¿Por qué un campo tiene 18 hoyos?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-12-test-diario",
+  "files": [
+   "posts/2026-12-12-test-diario/output/09.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-09"
+ },
+ {
+  "id": "story-test-por-que-18-hoyos-respuesta",
+  "type": "story",
+  "title": "Test del día · Respuesta: «¿Por qué un campo tiene 18 hoyos?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-12-test-diario",
+  "files": [
+   "posts/2026-12-12-test-diario/output/10.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-09"
+ },
+ {
+  "id": "story-test-primer-major-rahm-pregunta",
+  "type": "story",
+  "title": "Test del día · Pregunta: «¿Cuál fue el primer major de Jon Rahm?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-12-test-diario",
+  "files": [
+   "posts/2026-12-12-test-diario/output/11.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-09"
+ },
+ {
+  "id": "story-test-primer-major-rahm-respuesta",
+  "type": "story",
+  "title": "Test del día · Respuesta: «¿Cuál fue el primer major de Jon Rahm?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-12-test-diario",
+  "files": [
+   "posts/2026-12-12-test-diario/output/12.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-09"
+ },
+ {
+  "id": "carousel-test-semana-1",
+  "type": "carousel",
+  "title": "Test de la semana 1: ¿cuántas aciertas? (6 preguntas)",
+  "pillar": "know-how",
+  "status": "ready",
+  "folder": "posts/2026-12-18-test-semana-1",
+  "files": [
+   "posts/2026-12-18-test-semana-1/output/01.png",
+   "posts/2026-12-18-test-semana-1/output/02.png",
+   "posts/2026-12-18-test-semana-1/output/03.png",
+   "posts/2026-12-18-test-semana-1/output/04.png",
+   "posts/2026-12-18-test-semana-1/output/05.png",
+   "posts/2026-12-18-test-semana-1/output/06.png",
+   "posts/2026-12-18-test-semana-1/output/07.png",
+   "posts/2026-12-18-test-semana-1/output/08.png",
+   "posts/2026-12-18-test-semana-1/output/09.png",
+   "posts/2026-12-18-test-semana-1/output/10.png",
+   "posts/2026-12-18-test-semana-1/output/11.png",
+   "posts/2026-12-18-test-semana-1/output/12.png",
+   "posts/2026-12-18-test-semana-1/output/13.png",
+   "posts/2026-12-18-test-semana-1/output/14.png"
+  ],
+  "post": "posts/2026-12-18-test-semana-1/brief.md",
+  "evergreen": false,
+  "added": "2026-12-09"
  }
 ]

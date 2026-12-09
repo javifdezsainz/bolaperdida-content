@@ -1,0 +1,92 @@
+{
+ "week": 1,
+ "start": "2026-12-12",
+ "carousel": "posts/2026-12-18-test-semana-1",
+ "cta_comment": "4 de 6. La de la Luna no me la sabía 🌕",
+ "questions": [
+  {
+   "slug": "tiempo-busqueda",
+   "theme": "Reglas",
+   "icon": "flag",
+   "title": "Has perdido la bola. ¿Cuánto tiempo tienes para **buscarla?**",
+   "options": [
+    "5 minutos",
+    "3 minutos",
+    "Hasta que el grupo de atrás empiece a gritar"
+   ],
+   "answer": 1,
+   "note": "**3 minutos** desde que empiezas a buscar (regla 18.2a). Hasta 2019 eran 5. Si no aparece: un golpe de penalidad y vuelves a jugar desde donde diste el golpe.",
+   "source": "Regla 18.2a (randa.org/rog/the-rules-of-golf/rule-18; usga.org, reduced time for search)"
+  },
+  {
+   "slug": "majors-seve",
+   "theme": "Majors",
+   "icon": "trophy",
+   "title": "¿Cuántos majors ganó **Seve Ballesteros?**",
+   "options": [
+    "3",
+    "5",
+    "7"
+   ],
+   "answer": 1,
+   "note": "**5**: tres Open Championship (1979, 1984 y 1988) y dos Masters (1980 y 1983).",
+   "source": "Palmarés de Seve: Open 1979, 1984, 1988; Masters 1980, 1983"
+  },
+  {
+   "slug": "golf-en-la-luna",
+   "theme": "Anécdotas",
+   "icon": "star",
+   "title": "¿Se ha jugado al golf **en la Luna?**",
+   "options": [
+    "Sí, en 1971",
+    "No, es un bulo",
+    "Sí, en 1969, con Armstrong"
+   ],
+   "answer": 0,
+   "note": "**Sí.** Alan Shepard (Apolo 14) dio dos golpes con un hierro 6 improvisado en febrero de 1971. Las bolas siguen allí: **la bola perdida más lejana** de la historia.",
+   "source": "Apolo 14, Alan Shepard, 6 feb 1971"
+  },
+  {
+   "slug": "doble-golpe",
+   "theme": "Reglas",
+   "icon": "flag",
+   "title": "En un mismo swing le das **dos veces** a la bola sin querer. ¿Cuántos golpes cuentas?",
+   "options": [
+    "Dos",
+    "Uno, sin penalidad",
+    "Uno, más uno de penalidad"
+   ],
+   "answer": 1,
+   "note": "**Uno**, sin penalidad, y juegas la bola donde quede (regla 10.1a, desde 2019). Antes costaba un golpe de castigo.",
+   "source": "Regla 10.1a (randa.org/rog/the-rules-of-golf/rule-10; usga.org, ball accidentally struck more than once)"
+  },
+  {
+   "slug": "por-que-18-hoyos",
+   "theme": "Curiosidades",
+   "icon": "search",
+   "title": "¿Por qué un campo tiene **18 hoyos?**",
+   "options": [
+    "Por una botella de whisky de 18 tragos",
+    "St Andrews pasó de 22 a 18 hoyos",
+    "Lo decidió un rey escocés"
+   ],
+   "answer": 1,
+   "note": "En **1764** St Andrews juntó varios hoyos cortos y pasó de **22 a 18**. El resto de campos copió el modelo. Lo del whisky es leyenda.",
+   "source": "St Andrews 4 oct 1764 (en.wikipedia.org/wiki/Old_Course_at_St_Andrews; golfdigest.com)"
+  },
+  {
+   "slug": "primer-major-rahm",
+   "theme": "Majors",
+   "icon": "trophy",
+   "title": "¿Cuál fue el **primer major** de Jon Rahm?",
+   "options": [
+    "Masters 2023",
+    "US Open 2021",
+    "Open Championship 2022"
+   ],
+   "answer": 1,
+   "note": "El **US Open 2021**, en Torrey Pines, con birdie en los dos últimos hoyos. Primer español en ganarlo. El Masters llegó dos años después.",
+   "source": "US Open 2021, Torrey Pines"
+  }
+ ]
+}

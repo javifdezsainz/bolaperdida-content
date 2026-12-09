@@ -1,7 +1,7 @@
 # Test diario · semana 1 (sáb 12 – jue 17 dic 2026)
 
 Type: stories (formato nuevo «Test del día», decidido por el dueño el 2026-12-09)
-Status: brief en revisión del dueño (preguntas + horas)
+Status: approved (dueño, 2026-12-09) · programado sáb 12 – jue 17 dic (09:00 pregunta, 19:00 respuesta)
 
 ## Formato
 - **Sábado a jueves**, automático (API, sin sticker: se responde por mensaje).
@@ -19,7 +19,7 @@ Status: brief en revisión del dueño (preguntas + horas)
 | Mié 16 | Curiosidades | ¿Por qué un campo tiene 18 hoyos? | Botella de whisky de 18 tragos | St Andrews pasó de 22 a 18 hoyos | Lo decidió un rey escocés | B | 4 oct 1764, St Andrews pasa de 22 a 18; el resto copió el modelo; lo del whisky es leyenda |
 | Jue 17 | Majors | ¿Cuál fue el primer major de Jon Rahm? | Masters 2023 | US Open 2021 | Open Championship 2022 | B | US Open 2021, Torrey Pines, birdie en el 17 y el 18; primer español en ganarlo |
 
-Nota: la correcta es la B en 5 de 6. En las próximas tandas, repartir A/B/C.
+Nota: la correcta es la B en 5 de 6; en las próximas tandas se reparte A/B/C (`quiz.py used`).
 
 ## Fuentes
 - Regla 18.2a (3 minutos): randa.org/rog/the-rules-of-golf/rule-18 · usga.org (Rules modernization, reduced search time)

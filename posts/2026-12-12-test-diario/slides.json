@@ -12,9 +12,9 @@
     "3 minutos",
     "Hasta que el grupo de atrás empiece a gritar"
    ],
+   "counter": false,
    "note": "La respuesta, hoy a las **19:00**.",
-   "kicker": "Respóndenos A, B o C",
-   "counter": false
+   "kicker": "Respóndenos A, B o C"
   },
   {
    "layout": "quiz",
@@ -26,10 +26,10 @@
     "3 minutos",
     "Hasta que el grupo de atrás empiece a gritar"
    ],
+   "counter": false,
    "answer": 1,
    "note": "**3 minutos** desde que empiezas a buscar (regla 18.2a). Hasta 2019 eran 5. Si no aparece: un golpe de penalidad y vuelves a jugar desde donde diste el golpe.",
-   "kicker": "Mañana, otra a las 9:00",
-   "counter": false
+   "kicker": "Mañana, otra a las 9:00"
   },
   {
    "layout": "quiz",
@@ -41,9 +41,9 @@
     "5",
     "7"
    ],
+   "counter": false,
    "note": "La respuesta, hoy a las **19:00**.",
-   "kicker": "Respóndenos A, B o C",
-   "counter": false
+   "kicker": "Respóndenos A, B o C"
   },
   {
    "layout": "quiz",
@@ -55,10 +55,10 @@
     "5",
     "7"
    ],
+   "counter": false,
    "answer": 1,
    "note": "**5**: tres Open Championship (1979, 1984 y 1988) y dos Masters (1980 y 1983).",
-   "kicker": "Mañana, otra a las 9:00",
-   "counter": false
+   "kicker": "Mañana, otra a las 9:00"
   },
   {
    "layout": "quiz",
@@ -70,9 +70,9 @@
     "No, es un bulo",
     "Sí, en 1969, con Armstrong"
    ],
+   "counter": false,
    "note": "La respuesta, hoy a las **19:00**.",
-   "kicker": "Respóndenos A, B o C",
-   "counter": false
+   "kicker": "Respóndenos A, B o C"
   },
   {
    "layout": "quiz",
@@ -84,10 +84,10 @@
     "No, es un bulo",
     "Sí, en 1969, con Armstrong"
    ],
+   "counter": false,
    "answer": 0,
    "note": "**Sí.** Alan Shepard (Apolo 14) dio dos golpes con un hierro 6 improvisado en febrero de 1971. Las bolas siguen allí: **la bola perdida más lejana** de la historia.",
-   "kicker": "Mañana, otra a las 9:00",
-   "counter": false
+   "kicker": "Mañana, otra a las 9:00"
   },
   {
    "layout": "quiz",
@@ -99,9 +99,9 @@
     "Uno, sin penalidad",
     "Uno, más uno de penalidad"
    ],
+   "counter": false,
    "note": "La respuesta, hoy a las **19:00**.",
-   "kicker": "Respóndenos A, B o C",
-   "counter": false
+   "kicker": "Respóndenos A, B o C"
   },
   {
    "layout": "quiz",
@@ -113,10 +113,10 @@
     "Uno, sin penalidad",
     "Uno, más uno de penalidad"
    ],
+   "counter": false,
    "answer": 1,
    "note": "**Uno**, sin penalidad, y juegas la bola donde quede (regla 10.1a, desde 2019). Antes costaba un golpe de castigo.",
-   "kicker": "Mañana, otra a las 9:00",
-   "counter": false
+   "kicker": "Mañana, otra a las 9:00"
   },
   {
    "layout": "quiz",
@@ -128,9 +128,9 @@
     "St Andrews pasó de 22 a 18 hoyos",
     "Lo decidió un rey escocés"
    ],
+   "counter": false,
    "note": "La respuesta, hoy a las **19:00**.",
-   "kicker": "Respóndenos A, B o C",
-   "counter": false
+   "kicker": "Respóndenos A, B o C"
   },
   {
    "layout": "quiz",
@@ -142,10 +142,10 @@
     "St Andrews pasó de 22 a 18 hoyos",
     "Lo decidió un rey escocés"
    ],
+   "counter": false,
    "answer": 1,
    "note": "En **1764** St Andrews juntó varios hoyos cortos y pasó de **22 a 18**. El resto de campos copió el modelo. Lo del whisky es leyenda.",
-   "kicker": "Mañana, otra a las 9:00",
-   "counter": false
+   "kicker": "Mañana, otra a las 9:00"
   },
   {
    "layout": "quiz",
@@ -157,9 +157,9 @@
     "US Open 2021",
     "Open Championship 2022"
    ],
+   "counter": false,
    "note": "La respuesta, hoy a las **19:00**.",
-   "kicker": "Respóndenos A, B o C",
-   "counter": false
+   "kicker": "Respóndenos A, B o C"
   },
   {
    "layout": "quiz",
@@ -171,10 +171,10 @@
     "US Open 2021",
     "Open Championship 2022"
    ],
+   "counter": false,
    "answer": 1,
    "note": "El **US Open 2021**, en Torrey Pines, con birdie en los dos últimos hoyos. Primer español en ganarlo. El Masters llegó dos años después.",
-   "kicker": "Mañana, las 6 en el perfil",
-   "counter": false
+   "kicker": "Mañana, las 6 en el perfil"
   }
  ]
 }

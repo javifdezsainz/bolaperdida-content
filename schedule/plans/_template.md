@@ -14,6 +14,17 @@ Status: **proposed** | approved (YYYY-MM-DD) · Owner approves by replying in th
 | Sat | 18:00 | Story (optional) | question | | |
 | Sun | 20:30 | Story (re-share) | «Por si te lo perdiste»: … | | |
 
+### Test del día · next week's batch (Sat → Fri, `tools/quiz.py`)
+| Day | Time | Kind | Question → right answer | Status | Notes |
+|---|---|---|---|---|---|
+| Sat | 09:00 / 19:00 | Story quiz | … → B | proposed | posts/<Sat>-test-diario |
+| Sun | 09:00 / 19:00 | Story quiz | … | | |
+| Mon | 09:00 / 19:00 | Story quiz | … | | |
+| Tue | 09:00 / 19:00 | Story quiz | … | | |
+| Wed | 09:00 / 19:00 | Story quiz | … | | |
+| Thu | 09:00 / 19:00 | Story quiz | … | | |
+| Fri | 09:00 | Carousel «Test de la semana N» | the 6 | | caption in posts/<Fri>-test-semana-N/brief.md |
+
 ## Gaps to produce (new chats)
 - …
 

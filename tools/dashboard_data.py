@@ -41,7 +41,7 @@ def library_rows():
     lib = json.load(open(os.path.join(ROOT, "library", "library.json")))
     queue = {q["id"]: q for q in json.load(open(os.path.join(ROOT, "schedule", "queue.json")))}
     LST = {"ready": "Lista", "scheduled": "Programada", "published": "Publicada", "archived": "Archivada"}
-    USE = {"support": "apoyo", "weekly": "semanal", "question": "pregunta", "recycle": "re-publicación", "app": "app"}
+    USE = {"support": "apoyo", "weekly": "semanal", "question": "pregunta", "recycle": "re-publicación", "app": "app", "quiz": "test del día"}
     today = datetime.datetime.now(TZ).date()
     rows = []
     for i in lib:

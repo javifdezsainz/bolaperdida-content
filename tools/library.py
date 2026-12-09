@@ -25,7 +25,7 @@ Item fields:
   folder      repo folder of the piece (reels/… or posts/…)
   files       final files to publish (repo paths), in order
   post        path to post.md with the caption (reels/carousels; stories have none)
-  use         stories only: support | weekly | question | recycle | app
+  use         stories only: support | weekly | question | recycle | app | quiz (tools/quiz.py)
   evergreen   true if it can be used again (stories: re-usable every ~4 weeks; feed: remix after ≥6 weeks)
   for         stories of kind "support": id of the feed piece they announce
   queue       ids in schedule/queue.json where it was scheduled (filled by sync)
@@ -41,7 +41,7 @@ BACKLOG = os.path.join(ROOT, "ideas", "backlog.md")
 DRAFT = re.compile(r"borrador|pendiente|pending|draft|revisar|to review|todo\b|tbd", re.I)
 TYPE = {"reel": "🎬 Reel", "carousel": "📸 Carrusel", "story": "📱 Story"}
 STATUS = {"ready": "🟢 Lista", "scheduled": "⏳ Programada", "published": "✅ Publicada", "archived": "📦 Archivada"}
-USE = {"support": "apoyo", "weekly": "semanal", "question": "pregunta", "recycle": "re-publicación", "app": "app"}
+USE = {"support": "apoyo", "weekly": "semanal", "question": "pregunta", "recycle": "re-publicación", "app": "app", "quiz": "test del día"}
 
 
 def load():

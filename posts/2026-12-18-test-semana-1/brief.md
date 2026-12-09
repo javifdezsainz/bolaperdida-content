@@ -1,7 +1,7 @@
 # Test de la semana 1 (carrusel, vie 18 dic 2026)
 
 Type: carousel (resumen semanal del «Test del día»)
-Status: brief en revisión del dueño
+Status: approved (dueño, 2026-12-09) · programado vie 18 dic 09:00
 
 Las 6 preguntas de `posts/2026-12-12-test-diario/` (fuentes allí). 14 slides: portada → pregunta 1 → respuesta 1 → … → pregunta 6 → respuesta 6 → CTA «¿Cuántas has acertado? Dilo en comentarios».
 Hora: viernes 09:00 (dueño, 2026-12-09: misma hora que el test diario).

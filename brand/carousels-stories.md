@@ -25,7 +25,7 @@ Alternate with reels. Both are images + text, so Claude can produce them almost 
 - **Viernes a las 09:00 en el feed**: carrusel «Test de la semana» con las 6 (portada → pregunta → respuesta ×6 → CTA «¿Cuántas has acertado? Dilo en comentarios»). Lleva caption, como todo el feed.
 - Temas variados: reglas (citar la regla), majors, jugadores famosos, anécdotas, curiosidades. **Solo datos verificados**, con la fuente en el `brief.md`; nada de reglas dudosas. Una opción puede ser de humor golfista. Repartir la respuesta correcta entre A, B y C.
 - Sin fotos de jugadores reales (derechos): solo texto con el layout `quiz` de `tools/carousel/`.
-- Se produce por tandas de 6 en un chat `stories/<fecha>-test-diario` y se registra en la biblioteca antes del plan del lunes.
+- **Cada semana, automático:** el informe del lunes produce la tanda de la semana siguiente (sábado → viernes) con `tools/quiz.py` (`used` → `quiz.json` → `build` → `register`) y la propone en el plan; con «plan aprobado», `quiz.py queue` la deja en la cola y las tareas diarias de las 09:00 y las 19:00 la publican. Procedimiento: `schedule/MONDAY.md`.
 
 ## Folder
 `posts/YYYY-MM-DD-slug/` with `brief.md` (type: carousel | stories, copy per slide, caption, stickers) and `output/` (numbered PNGs).
