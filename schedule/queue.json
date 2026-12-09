@@ -227,12 +227,52 @@
   "status": "approved"
  },
  {
+  "id": "2026-12-12-test-tiempo-busqueda-pregunta",
+  "when": "2026-12-12 09:00",
+  "type": "story",
+  "library": "story-test-tiempo-busqueda-pregunta",
+  "files": [
+   "posts/2026-12-12-test-diario/output/01.png"
+  ],
+  "status": "approved"
+ },
+ {
   "id": "2026-12-12-story-bolas-perdidas",
   "when": "2026-12-12 18:00",
   "type": "story",
   "library": "story-cuantas-bolas-has-perdido",
   "files": [
    "posts/2026-12-03-banco-stories/output/01.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2026-12-12-test-tiempo-busqueda-respuesta",
+  "when": "2026-12-12 19:00",
+  "type": "story",
+  "library": "story-test-tiempo-busqueda-respuesta",
+  "files": [
+   "posts/2026-12-12-test-diario/output/02.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2026-12-13-test-majors-seve-pregunta",
+  "when": "2026-12-13 09:00",
+  "type": "story",
+  "library": "story-test-majors-seve-pregunta",
+  "files": [
+   "posts/2026-12-12-test-diario/output/03.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2026-12-13-test-majors-seve-respuesta",
+  "when": "2026-12-13 19:00",
+  "type": "story",
+  "library": "story-test-majors-seve-respuesta",
+  "files": [
+   "posts/2026-12-12-test-diario/output/04.png"
   ],
   "status": "approved"
  },
@@ -245,5 +285,104 @@
    "posts/2026-12-07-plan-semana/output/04.png"
   ],
   "status": "approved"
+ },
+ {
+  "id": "2026-12-14-test-golf-en-la-luna-pregunta",
+  "when": "2026-12-14 09:00",
+  "type": "story",
+  "library": "story-test-golf-en-la-luna-pregunta",
+  "files": [
+   "posts/2026-12-12-test-diario/output/05.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2026-12-14-test-golf-en-la-luna-respuesta",
+  "when": "2026-12-14 19:00",
+  "type": "story",
+  "library": "story-test-golf-en-la-luna-respuesta",
+  "files": [
+   "posts/2026-12-12-test-diario/output/06.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2026-12-15-test-doble-golpe-pregunta",
+  "when": "2026-12-15 09:00",
+  "type": "story",
+  "library": "story-test-doble-golpe-pregunta",
+  "files": [
+   "posts/2026-12-12-test-diario/output/07.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2026-12-15-test-doble-golpe-respuesta",
+  "when": "2026-12-15 19:00",
+  "type": "story",
+  "library": "story-test-doble-golpe-respuesta",
+  "files": [
+   "posts/2026-12-12-test-diario/output/08.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2026-12-16-test-por-que-18-hoyos-pregunta",
+  "when": "2026-12-16 09:00",
+  "type": "story",
+  "library": "story-test-por-que-18-hoyos-pregunta",
+  "files": [
+   "posts/2026-12-12-test-diario/output/09.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2026-12-16-test-por-que-18-hoyos-respuesta",
+  "when": "2026-12-16 19:00",
+  "type": "story",
+  "library": "story-test-por-que-18-hoyos-respuesta",
+  "files": [
+   "posts/2026-12-12-test-diario/output/10.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2026-12-17-test-primer-major-rahm-pregunta",
+  "when": "2026-12-17 09:00",
+  "type": "story",
+  "library": "story-test-primer-major-rahm-pregunta",
+  "files": [
+   "posts/2026-12-12-test-diario/output/11.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2026-12-17-test-primer-major-rahm-respuesta",
+  "when": "2026-12-17 19:00",
+  "type": "story",
+  "library": "story-test-primer-major-rahm-respuesta",
+  "files": [
+   "posts/2026-12-12-test-diario/output/12.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2026-12-18-carousel-test-semana-1",
+  "when": "2026-12-18 09:00",
+  "type": "carousel",
+  "library": "carousel-test-semana-1",
+  "files": [
+   "posts/2026-12-18-test-semana-1/output/01.png",
+   "posts/2026-12-18-test-semana-1/output/02.png",
+   "posts/2026-12-18-test-semana-1/output/03.png",
+   "posts/2026-12-18-test-semana-1/output/04.png",
+   "posts/2026-12-18-test-semana-1/output/05.png",
+   "posts/2026-12-18-test-semana-1/output/06.png",
+   "posts/2026-12-18-test-semana-1/output/07.png",
+   "posts/2026-12-18-test-semana-1/output/08.png",
+   "posts/2026-12-18-test-semana-1/output/09.png"
+  ],
+  "status": "approved",
+  "caption": "🧠 ¿CUÁNTAS ACIERTAS? TEST DE LA SEMANA\n\n6 preguntas de golf: reglas, majors y alguna que no te esperas.\nResponde antes de deslizar. Y sin mirar el móvil del compañero 😏\n\nCada mañana sale una pregunta nueva en nuestras stories. Y en Bola Perdida encuentras partidas con golfistas de tu nivel por toda España, gratis.\n\n👇 Dinos en comentarios cuántas has acertado (0-6). Y reenvíaselo al que siempre dice que se sabe el reglamento.\n\nCada partida, un torneo.\n\n#BolaPerdida #GolfAmateur #GolfEspaña #ReglasDeGolf #TestDeGolf"
  }
 ]

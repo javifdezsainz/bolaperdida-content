@@ -3,7 +3,7 @@
 Type: carousel (resumen semanal del «Test del día»)
 Status: approved (dueño, 2026-12-09) · programado vie 18 dic 09:00
 
-Las 6 preguntas de `posts/2026-12-12-test-diario/` (fuentes allí). 14 slides: portada → pregunta 1 → respuesta 1 → … → pregunta 6 → respuesta 6 → CTA «¿Cuántas has acertado? Dilo en comentarios».
+Las 6 preguntas de `posts/2026-12-12-test-diario/` (fuentes allí). 9 slides (la API de Instagram admite 10 como máximo): portada → las 6 preguntas → «Soluciones» (número, letra y respuesta corta) → CTA «¿Cuántas has acertado? Dilo en comentarios». Las explicaciones largas están en las stories.
 Hora: viernes 09:00 (dueño, 2026-12-09: misma hora que el test diario).
 
 ## Caption (Instagram)

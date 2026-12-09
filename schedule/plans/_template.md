@@ -23,7 +23,7 @@ Status: **proposed** | approved (YYYY-MM-DD) · Owner approves by replying in th
 | Tue | 09:00 / 19:00 | Story quiz | … | | |
 | Wed | 09:00 / 19:00 | Story quiz | … | | |
 | Thu | 09:00 / 19:00 | Story quiz | … | | |
-| Fri | 09:00 | Carousel «Test de la semana N» | the 6 | | caption in posts/<Fri>-test-semana-N/brief.md |
+| Fri | 09:00 | Carousel «Test de la semana N» (9 slides) | the 6 + solutions | | caption in posts/<Fri>-test-semana-N/brief.md |
 
 ## Gaps to produce (new chats)
 - …

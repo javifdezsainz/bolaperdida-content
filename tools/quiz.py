@@ -81,15 +81,16 @@ def build(q):
     sp = os.path.join(ROOT, q["_dir"], "slides.json")
     json.dump({"format": "story", "theme": "dark", "slides": st}, open(sp, "w"), ensure_ascii=False, indent=1)
     fd = [{"layout": "cover", "title": "Test de la semana: **¿cuántas aciertas?**", "kicker": "[[6 preguntas]]",
-           "sub": "Reglas, majors y anécdotas. Responde antes de deslizar."}]
+           "sub": "Reglas, majors y anécdotas. Apunta tus respuestas: las soluciones, al final."}]
+    # Instagram API: max 10 images per carousel → cover + 6 questions + solutions + CTA = 9
     for i, x in enumerate(q["questions"], 1):
         a = frame(x, False)
         a.pop("counter")
-        a.update(tag=f"Pregunta {i}/6", kicker="¿A, B o C? Desliza")
-        b = frame(x, True)
-        b.pop("counter")
-        b["tag"] = f"Respuesta {i}/6"
-        fd += [a, b]
+        a.update(tag=f"Pregunta {i}/6", kicker="Apunta tu respuesta y desliza")
+        fd.append(a)
+    fd.append({"layout": "answers", "title": "**Soluciones**", "kicker": "¿Cuántas has acertado?",
+               "rows": [{"n": i, "letter": "ABC"[x["answer"]], "text": x.get("short") or x["options"][x["answer"]]}
+                        for i, x in enumerate(q["questions"], 1)]})
     fd.append({"layout": "cta", "title": "¿Cuántas has acertado? **Dilo en comentarios**",
                "comment": {"user": "@tu_compi_de_partida", "text": q.get("cta_comment", "4 de 6. Esta semana me ha pillado 😅")},
                "slogan": "Cada partida, **un torneo.**"})

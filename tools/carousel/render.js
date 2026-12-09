@@ -112,6 +112,15 @@ const LAYOUTS = {
       ${s.kicker ? `<div class="h qkick"><mark>${md(s.kicker)}</mark></div>` : ""}
     </div>`,
 
+  // Quiz solutions (feed carousel): "rows": [{"n": 1, "letter": "B", "text": "3 minutos"}, …], "title", "kicker"
+  answers: (s) => `
+    <div class="hill"></div>
+    <div class="content">
+      <div class="h title fit">${md(s.title)}</div>
+      <div class="sols">${(s.rows || []).map((r) => `<div class="sol"><span class="n">${esc(r.n)}</span><b>${esc(r.letter)}</b><div class="t">${mdText(r.text)}</div></div>`).join("")}</div>
+      ${s.kicker ? `<div class="h qkick"><mark>${md(s.kicker)}</mark></div>` : ""}
+    </div>`,
+
   cta: (s) => `
     <div class="hill"></div>
     <div class="content">
