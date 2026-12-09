@@ -461,7 +461,7 @@
   "title": "«Lo que dice el amateur… y lo que significa» Nuevo carrusel",
   "use": "support",
   "for": "carousel-traductor-amateur",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-07-plan-semana",
   "files": [
    "posts/2026-12-07-plan-semana/output/02.png"
@@ -470,7 +470,12 @@
   "queue": [
    "2026-12-09-story-nuevo-carrusel"
   ],
-  "next": "2026-12-09 20:30"
+  "published": [
+   {
+    "date": "2026-12-09T19:32:47+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4048549704002687136"
+   }
+  ]
  },
  {
   "id": "story-nuevo-reel-rey-de-su-grupo",
