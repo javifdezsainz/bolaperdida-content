@@ -19,7 +19,7 @@ Se actualiza solo cada vez que se aprueba o publica algo (`tools/publish.py`). H
 | Mié 09/12 20:00 | 📸 Carrusel | carousel traductor | ✅ Publicado  | [ver](https://www.instagram.com/p/DgvSXxyF9bn/) | [posts/2026-12-02-traductor-amateur](../posts/2026-12-02-traductor-amateur) |
 | Mié 09/12 20:30 | 📱 Story | story nuevo carrusel | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4048549704002687136) | [posts/2026-12-07-plan-semana](../posts/2026-12-07-plan-semana) |
 | Jue 10/12 20:00 | 🎬 Reel | reel rey de su grupo | ✅ Publicado  | [ver](https://www.instagram.com/reel/Dgx3ARfzIZw/) | [reels/2026-12-02-el-rey-de-su-grupo](../reels/2026-12-02-el-rey-de-su-grupo) |
-| Jue 10/12 20:30 | 📱 Story | story nuevo reel | ⏳ Programado  |  | [posts/2026-12-07-plan-semana](../posts/2026-12-07-plan-semana) |
+| Jue 10/12 20:30 | 📱 Story | story nuevo reel | ⏭️ No hizo falta (lo compartiste tú)  |  | [posts/2026-12-07-plan-semana](../posts/2026-12-07-plan-semana) |
 | Vie 11/12 14:00 | 📱 Story | story plan sabado | ⏳ Programado  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |
 | Vie 11/12 14:01 | 📱 Story | story cuanto cuesta | ⏳ Programado  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |
 | Sáb 12/12 09:00 | 📱 Story | test tiempo busqueda pregunta | ⏳ Programado  |  | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |

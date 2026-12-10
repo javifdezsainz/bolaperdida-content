@@ -216,7 +216,9 @@
   "files": [
    "posts/2026-12-07-plan-semana/output/03.png"
   ],
-  "status": "approved"
+  "status": "skipped",
+  "error": null,
+  "note": "El dueño ya compartió el reel en su story: no se publica la story automática."
  },
  {
   "id": "2026-12-11-story-plan-sabado",

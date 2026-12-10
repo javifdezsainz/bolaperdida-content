@@ -488,7 +488,7 @@
   "title": "«Invicto desde 2019. Contra los mismos tres.» Nuevo reel en el perfil",
   "use": "support",
   "for": "reel-el-rey-de-su-grupo",
-  "status": "scheduled",
+  "status": "ready",
   "folder": "posts/2026-12-07-plan-semana",
   "files": [
    "posts/2026-12-07-plan-semana/output/03.png"
@@ -496,8 +496,7 @@
   "added": "2026-12-07",
   "queue": [
    "2026-12-10-story-nuevo-reel"
-  ],
-  "next": "2026-12-10 20:30"
+  ]
  },
  {
   "id": "story-por-si-te-lo-perdiste-empezando",

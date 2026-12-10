@@ -23,20 +23,20 @@ Todo lo **producido**: lo que está listo para el plan del lunes, lo programado 
 | 📸 Carrusel | Los 7 golfistas que te encuentras en cualquier partida ♻️ | humour | ✅ Publicada | 2026-12-02T19:07 | [ver](https://www.instagram.com/p/DgdRI9Hl_1R/) | [posts/2026-12-02-7-golfistas](../posts/2026-12-02-7-golfistas) |  |
 | 📸 Carrusel | Lo que dice el amateur… y lo que significa ♻️ | humour | ✅ Publicada | 2026-12-09T19:04 | [ver](https://www.instagram.com/p/DgvSXxyF9bn/) | [posts/2026-12-02-traductor-amateur](../posts/2026-12-02-traductor-amateur) |  |
 
-## Stories · 7 listos
+## Stories · 8 listos
 
 | Tipo | Pieza | Uso / pilar | Estado | Fecha | Enlace | Carpeta | Notas |
 |---|---|---|---|---|---|---|---|
 | 📱 Story | «¿Hoyo 12 sin cobertura?» La tarjeta se envía sola ♻️ | app | 🟢 Lista |  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |  |
 | 📱 Story | «¿Ya estás en el tee? Jugar ahora» (QR) ♻️ | app | 🟢 Lista |  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |  |
 | 📱 Story | «63 mensajes… Nuevo reel en el perfil»  | apoyo | 🟢 Lista |  |  | [posts/2026-12-03-stories-semana](../posts/2026-12-03-stories-semana) |  |
+| 📱 Story | «Invicto desde 2019. Contra los mismos tres.» Nuevo reel en el perfil  | apoyo | 🟢 Lista |  |  | [posts/2026-12-07-plan-semana](../posts/2026-12-07-plan-semana) |  |
 | 📱 Story | «Por si te lo perdiste 👀» (plantilla: cambiar la portada del post) ♻️ | re-publicación | 🟢 Lista |  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) | Ejemplo con la portada de C1; para cada uso, cambiar "post" del slide R1 en slides.json y re-renderizar (brief.md) |
 | 📱 Story | «¿Qué tal la vuelta del finde?» Del 1 al 10 (lunes) ♻️ | pregunta | 🟢 Lista |  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |  |
 | 📱 Story | «Confiesa: ¿cuántos swings de práctica haces?» 1 · 2 · 3+ ♻️ | pregunta | 🟢 Lista |  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |  |
 | 📱 Story | «¿Un 5… o eran 6?» Cuentas claras y amistades largas ♻️ | app | 🟢 Lista |  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |  |
 | 📱 Story | «¿Cuántas bolas has perdido hoy?» Respóndenos con el número ♻️ | pregunta | ⏳ Programada | 2026-12-12 18:00 |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |  |
 | 📱 Story | «¿Cuánto cuesta? Nada.» Gratis, solo tu licencia ♻️ | app | ⏳ Programada | 2026-12-11 14:01 |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |  |
-| 📱 Story | «Invicto desde 2019. Contra los mismos tres.» Nuevo reel en el perfil  | apoyo | ⏳ Programada | 2026-12-10 20:30 |  | [posts/2026-12-07-plan-semana](../posts/2026-12-07-plan-semana) |  |
 | 📱 Story | «¿Plan para el sábado? Propón tu partida hoy» ♻️ | semanal | ⏳ Programada | 2026-12-11 14:00 |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |  |
 | 📱 Story | «Por si te lo perdiste 👀» reel «¿Estás empezando? No vayas solo» (418 visualizaciones) ♻️ | re-publicación | ⏳ Programada | 2026-12-13 20:30 |  | [posts/2026-12-07-plan-semana](../posts/2026-12-07-plan-semana) |  |
 | 📱 Story | Test del día · Pregunta: «En un mismo swing le das dos veces a la bola sin querer. ¿Cuántos golpes cuentas?»  | test del día | ⏳ Programada | 2026-12-15 09:00 |  | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |  |
