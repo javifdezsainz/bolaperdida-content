@@ -48,7 +48,7 @@
   "type": "reel",
   "title": "El rey de su grupo",
   "pillar": "league",
-  "status": "scheduled",
+  "status": "published",
   "folder": "reels/2026-12-02-el-rey-de-su-grupo",
   "files": [
    "reels/2026-12-02-el-rey-de-su-grupo/output/el-rey-de-su-grupo-final.mov"
@@ -58,7 +58,12 @@
   "queue": [
    "2026-12-10-reel-rey-de-su-grupo"
   ],
-  "next": "2026-12-10 20:00"
+  "published": [
+   {
+    "date": "2026-12-10T19:03:09+0000",
+    "link": "https://www.instagram.com/reel/Dgx3ARfzIZw/"
+   }
+  ]
  },
  {
   "id": "carousel-7-golfistas",
