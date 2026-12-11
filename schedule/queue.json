@@ -228,7 +228,11 @@
   "files": [
    "posts/2026-12-03-banco-stories/output/08.png"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "18115156229223876",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4049803354842086497",
+  "published_at": "2026-12-11T13:03:34+0000",
+  "error": null
  },
  {
   "id": "2026-12-11-story-cuanto-cuesta",
@@ -238,7 +242,11 @@
   "files": [
    "posts/2026-12-03-banco-stories/output/07.png"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "18013786829778533",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4049803492255899915",
+  "published_at": "2026-12-11T13:03:50+0000",
+  "error": null
  },
  {
   "id": "2026-12-12-test-tiempo-busqueda-pregunta",

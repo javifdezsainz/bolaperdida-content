@@ -306,7 +306,7 @@
   "type": "story",
   "title": "«¿Cuánto cuesta? Nada.» Gratis, solo tu licencia",
   "use": "app",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-03-banco-stories",
   "files": [
    "posts/2026-12-03-banco-stories/output/07.png"
@@ -316,14 +316,19 @@
   "queue": [
    "2026-12-11-story-cuanto-cuesta"
   ],
-  "next": "2026-12-11 14:01"
+  "published": [
+   {
+    "date": "2026-12-11T13:03:50+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4049803492255899915"
+   }
+  ]
  },
  {
   "id": "story-plan-para-el-sabado",
   "type": "story",
   "title": "«¿Plan para el sábado? Propón tu partida hoy»",
   "use": "weekly",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-03-banco-stories",
   "files": [
    "posts/2026-12-03-banco-stories/output/08.png"
@@ -333,7 +338,12 @@
   "queue": [
    "2026-12-11-story-plan-sabado"
   ],
-  "next": "2026-12-11 14:00"
+  "published": [
+   {
+    "date": "2026-12-11T13:03:34+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4049803354842086497"
+   }
+  ]
  },
  {
   "id": "story-por-si-te-lo-perdiste",
