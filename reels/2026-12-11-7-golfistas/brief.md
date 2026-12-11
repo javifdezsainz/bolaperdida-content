@@ -35,7 +35,7 @@ House format A: word-by-word captions (lime box), label top-left «N/7 · TIPO»
 | 0 | 0–3.2 s | **00-tee** los cuatro en el tee | — | Narr: «Todos conocemos a estos siete golfistas. ¿Cuál eres tú?» |
 | 1 | 3.2–6.5 s | **01-swing** el del chaleco, swing de práctica, el grupo esperando | 1/7 · EL SWING INFINITO | Narr: «Cinco swings de prueba, perfectos. El de verdad… otra historia.» |
 | 2 | 6.5–9 s | **02-buscador** (reused from R8b) | 2/7 · EL BUSCADOR | Él: «Dadme dos minutos, que la he visto caer aquí.» |
-| 3 | 9–12 s | **03-excusas** Ana señalando al cielo | 3/7 · EL DE LAS EXCUSAS | Ana: «El viento, el green recién pinchado… ¡y el pájaro que ha cantado en mi backswing!» |
+| 3 | 9–12 s | **03-excusas** Ana, putt fallado, culpando al cielo vacío | 3/7 · EL DE LAS EXCUSAS | Ana: «El viento, el green recién pinchado… ¡y el pájaro que ha cantado en mi backswing!» |
 | 4 | 12–15 s | **04-comentarista** el del polo negro, palo como micro | 4/7 · EL COMENTARISTA | Polo negro [whispers]: «Silencio en el campo… se juega el Open… y la falla.» |
 | 5 | 15–18.5 s | **05-contable** él con la tarjeta de papel | 5/7 · EL CONTABLE CREATIVO | Él: «¿Un siete? No, no, un cinco. El del agua no cuenta, que había viento.» |
 | 6 | 18.5–20.5 s | **06-esta-la-dejo** el del chaleco recogiendo la bola a metro y medio | 6/7 · EL DE «ESTA LA DEJO» | Chaleco: «Esta me la das, ¿no?» |
@@ -94,7 +94,7 @@ New conversation. Attach as references: `reels/2026-12-02-sin-cobertura/assets/h
 > ANA (segunda imagen): unos 35 años, coleta castaña, visera blanca, polo blanco sin mangas, falda azul marino.
 > EL DEL CHALECO (tercera imagen): unos 38 años, barba arreglada, chaleco verde.
 > EL DEL POLO NEGRO (tercera imagen): unos 30 años, corpulento, polo negro.
-> Ninguno debe parecerse a ningún famoso ni persona real. Todos diestros: el guante siempre en la mano IZQUIERDA.
+> Ninguno debe parecerse a ningún famoso ni persona real. Todos diestros: el guante siempre en la mano IZQUIERDA, y en el green sin guante.
 > ESTILO: fotograma de película de comedia, realista, objetivo 35 mm, color natural y cálido, grano sutil, campo de golf en España (pinos, encinas). Expresiones exageradas pero creíbles. Bolas, palos, guantes, gorras y bolsas sin ningún logotipo ni texto. Deja siempre el sexto superior de la imagen sin caras (cielo o fondo).
 > Confírmame que lo has entendido y espera a que te pida la primera imagen.
 
@@ -105,19 +105,20 @@ New conversation. Attach as references: `reels/2026-12-02-sin-cobertura/assets/h
 > Imagen 2: el del chaleco en el tee, en pleno swing de práctica perfecto, con cara de concentración absoluta y los ojos cerrados. Detrás, desenfocados, Ana, él y el del polo negro esperando con cara de paciencia agotada; uno mira el reloj. Más atrás, otro grupo de golfistas esperando con sus carritos. Plano medio.
 
 ### 3 · Ana y sus excusas
-> Imagen 3: Ana en un green, indignada, señalando hacia el cielo con el putter como acusando a algo (un pájaro, el viento), boca abierta en plena protesta. Al fondo, desenfocado, un pájaro posado en la bandera del hoyo. Plano medio.
+> Imagen 3: Ana en un green, recién fallado un putt cortísimo: la bola se ha quedado a un palmo del hoyo. Ella, indignada, señala hacia el cielo vacío con el putter, boca abierta en plena protesta, como si algo invisible tuviera la culpa. El cielo está completamente despejado y no hay nada ni nadie a quien culpar (sin pájaros ni animales). Sin guante: en el green se juega sin guante. Plano medio.
 
 ### 4 · El comentarista de la tele
-> Imagen 4: en un green, el del polo negro agachado a un lado, sujetando el grip de su putter junto a la boca como si fuera un micrófono y susurrando con cara de comentarista de televisión emocionado. En segundo plano, él, concentrado, preparando un putt corto. Plano medio, luz de tarde.
+> Imagen 4: en un green, el del polo negro agachado a un lado, sujetando el grip de su putter junto a la boca como si fuera un micrófono y susurrando con cara de comentarista de televisión emocionado. En segundo plano, él, concentrado, preparando un putt corto, sin guante (se juega sin guante en el green; lo lleva asomando del bolsillo trasero), polo azul celeste liso sin ningún emblema. Plano medio, luz de tarde.
 
 ### 5 · El contable creativo
-> Imagen 5: él de pie junto al green con una tarjeta de golf de papel en blanco (sin texto legible) y un lápiz pequeño, levantando la vista con cara de inocencia exagerada y una sonrisa nerviosa, como quien está apuntando un número que no es. Detrás, desenfocado, un lago con salpicaduras en el agua. Plano medio corto.
+> Imagen 5: él de pie junto al green, sin guante (lo lleva asomando del bolsillo trasero), polo azul celeste liso sin ningún emblema, con una tarjeta de golf de papel en blanco (sin texto legible) y un lápiz pequeño, levantando la vista con cara de inocencia exagerada y una sonrisa nerviosa, como quien está apuntando un número que no es. Detrás, desenfocado, un lago con salpicaduras en el agua. Plano medio corto.
 
 ### 6 · «Esta me la das, ¿no?»
-> Imagen 6: en un green, el del chaleco ya agachado recogiendo su bola, que está a metro y medio del hoyo, con el putter en la otra mano y mirando a cámara con una sonrisa de «¿verdad que sí?». Al fondo, desenfocados, Ana y él con los brazos abiertos, incrédulos. Plano medio.
+> Imagen 6: en un green, el del chaleco ya agachado recogiendo su bola, que está a metro y medio del hoyo, con el putter en la otra mano, sin guante (en el green se juega sin guante), mirando a cámara con una sonrisa de «¿verdad que sí?». Al fondo, desenfocados, Ana y él con los brazos abiertos, incrédulos. Plano medio.
 
 ## Production notes
 - 2026-12-11 · Voices v1 generated (`assets/vo-takes/`, eleven_v4; normalised in `norm/`). Back-to-back with 0.3 s gaps: `output/preview-voces.mp3` ≈ 44 s, longer than the ~33 s planned (the narrator's close alone is 14 s) → tighten once the owner has heard them.
 - 2026-12-11 · Owner: «en toda partida hay 7 tipos» doesn't fit (a round has at most 4 players) → hook line now «Todos conocemos a estos siete golfistas. ¿Cuál eres tú?» (take regenerated).
 - 2026-12-11 · `00-tee.jpg` received (941×1672). Los cuatro on the tee, each with their mania: chaleco mid-swing, Ana arms crossed looking at the sky, él with paper card + pencil, polo negro singing/commenting into the driver head. Faces match the references (él, Ana; chaleco and polo negro now ~38/~32, both in beige trousers). Gloves on the left hand (él, polo negro). Ball on a tee in front, tee marker plain. **Small emblem on él's polo chest** → retouched out (original `00-tee-original.jpg`). Shoes: generic stripes, no brand. Faces at y ≈ 37–42 %, top 35 % sky. Edit: slow push-in; label-free (captions = hook).
 - 2026-12-11 · `01-swing.jpg` received (941×1672). Chaleco (same face/vest as the hook) in a perfect practice finish, eyes closed; behind: Ana arms crossed, él checking his watch, polo negro falling asleep on his hand; another group with trolleys waiting further back. Exactly the beat. Él's polo emblem appeared again → retouched (original kept). Background group out of focus, no legible logos. Faces at y ≈ 27–45 %; caption at 75 % over the trousers. Edit: slow push-in toward the chaleco's face, or a small pan left to reveal the bored group.
+- 2026-12-11 · Owner: image 3 can't show a real bird (then the distraction would be legitimate; the joke is that it's an *excuse*) → Ana blames an empty sky after missing a tiny putt. And on the green golfers take the glove off → prompts 3–6 now «sin guante» (glove sticking out of the back pocket).
