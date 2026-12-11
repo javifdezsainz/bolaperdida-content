@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour (golfer types)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~33 s
-- Status: in production (owner approved the approach 2026-12-11: «ok, a todo»)
+- Status: **ready** (owner approved final video + caption 2026-12-11; for Monday plan) (`output/7-golfistas-final.mp4`)
 - Backlog: #6 (reel version of carousel C1, approved text)
 
 ## Concept

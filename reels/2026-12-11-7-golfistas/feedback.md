@@ -18,3 +18,4 @@
 ## Music (owner's CapCut export, 2026-12-11)
 - Owner's export (HEVC .MOV, 44.6 s, 51 MB) = v2 picture (SSIM 0.998, alignment lag 0). Kept re-encoded to H.264 as `output/7-golfistas-capcut-original.mp4` (the 51 MB original would exceed the repo's ~50 MB limit).
 - `duck_music.py check`: VO over music median 13.8 dB but 86/252 windows under 10 dB (music too close to the voice in many lines) → `duck_music.py fix --hook-end 4.2 --music-db -4`: median 25.3 dB, 1/252 windows under 10 dB (24.2 s). Re-encoded to H.264 CRF 19: **`output/7-golfistas-final.mp4`** (44.6 s, 20.7 MB).
+- 2026-12-11 · Owner approved the final (v2 + own music, re-ducked) and the caption; «para el lunes» → ready for Monday's plan.
