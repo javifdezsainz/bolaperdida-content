@@ -1,0 +1,72 @@
+[
+ {
+  "word": "¿Un",
+  "start": 0.08,
+  "end": 0.24
+ },
+ {
+  "word": "siete?",
+  "start": 0.32,
+  "end": 0.88
+ },
+ {
+  "word": "No,",
+  "start": 1.12,
+  "end": 1.333
+ },
+ {
+  "word": "no,",
+  "start": 1.387,
+  "end": 1.56
+ },
+ {
+  "word": "un",
+  "start": 1.68,
+  "end": 1.84
+ },
+ {
+  "word": "cinco.",
+  "start": 1.88,
+  "end": 2.36
+ },
+ {
+  "word": "El",
+  "start": 2.64,
+  "end": 2.72
+ },
+ {
+  "word": "del",
+  "start": 2.8,
+  "end": 2.88
+ },
+ {
+  "word": "agua",
+  "start": 2.96,
+  "end": 3.04
+ },
+ {
+  "word": "no",
+  "start": 3.12,
+  "end": 3.2
+ },
+ {
+  "word": "cuenta,",
+  "start": 3.307,
+  "end": 3.68
+ },
+ {
+  "word": "que",
+  "start": 3.72,
+  "end": 3.76
+ },
+ {
+  "word": "había",
+  "start": 3.84,
+  "end": 4.0
+ },
+ {
+  "word": "viento.",
+  "start": 4.08,
+  "end": 4.72
+ }
+]

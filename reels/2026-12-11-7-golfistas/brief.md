@@ -115,3 +115,6 @@ New conversation. Attach as references: `reels/2026-12-02-sin-cobertura/assets/h
 
 ### 6 · «Esta me la das, ¿no?»
 > Imagen 6: en un green, el del chaleco ya agachado recogiendo su bola, que está a metro y medio del hoyo, con el putter en la otra mano y mirando a cámara con una sonrisa de «¿verdad que sí?». Al fondo, desenfocados, Ana y él con los brazos abiertos, incrédulos. Plano medio.
+
+## Production notes
+- 2026-12-11 · Voices v1 generated (`assets/vo-takes/`, eleven_v4; normalised in `norm/`). Back-to-back with 0.3 s gaps: `output/preview-voces.mp3` ≈ 44 s, longer than the ~33 s planned (the narrator's close alone is 14 s) → tighten once the owner has heard them.
