@@ -1,0 +1,186 @@
+{
+ "out": "reels/2026-12-11-7-golfistas/output/7-golfistas-v1.mp4",
+ "voiceover": "reels/2026-12-11-7-golfistas/assets/voiceover.wav",
+ "words": "reels/2026-12-11-7-golfistas/assets/voiceover.words.json",
+ "duration": 44.6,
+ "label_y": 1180,
+ "no_captions": [
+  [
+   39.3,
+   42.0
+  ]
+ ],
+ "shots": [
+  {
+   "src": "reels/2026-12-11-7-golfistas/assets/hook/00-tee.jpg",
+   "start": 0,
+   "end": 4.2,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ]
+  },
+  {
+   "src": "reels/2026-12-11-7-golfistas/assets/hook/01-swing.jpg",
+   "start": 4.2,
+   "end": 7.3,
+   "z": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.65,
+    0.38
+   ],
+   "label": "1/7 · EL SWING INFINITO"
+  },
+  {
+   "src": "reels/2026-12-11-7-golfistas/assets/hook/01-swing.jpg",
+   "start": 7.3,
+   "end": 9.85,
+   "z": [
+    1.22,
+    1.28
+   ],
+   "focus": [
+    0.28,
+    0.52
+   ],
+   "label": "1/7 · EL SWING INFINITO"
+  },
+  {
+   "src": "reels/2026-12-11-7-golfistas/assets/hook/02-buscador.jpg",
+   "start": 9.85,
+   "end": 12.45,
+   "z": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.37,
+    0.42
+   ],
+   "label": "2/7 · EL BUSCADOR"
+  },
+  {
+   "src": "reels/2026-12-11-7-golfistas/assets/hook/03-excusas.jpg",
+   "start": 12.45,
+   "end": 17.95,
+   "z": [
+    1.0,
+    1.12
+   ],
+   "focus": [
+    0.6,
+    0.66
+   ],
+   "label": "3/7 · EL DE LAS EXCUSAS"
+  },
+  {
+   "src": "reels/2026-12-11-7-golfistas/assets/hook/04-comentarista.jpg",
+   "start": 17.95,
+   "end": 23.15,
+   "z": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.45,
+    0.3
+   ],
+   "label": "4/7 · EL COMENTARISTA"
+  },
+  {
+   "src": "reels/2026-12-11-7-golfistas/assets/hook/05-contable.jpg",
+   "start": 23.15,
+   "end": 28.15,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.4,
+    0.3
+   ],
+   "label": "5/7 · EL CONTABLE CREATIVO"
+  },
+  {
+   "src": "reels/2026-12-11-7-golfistas/assets/hook/06-esta-la-dejo.jpg",
+   "start": 28.15,
+   "end": 30.0,
+   "z": [
+    1.0,
+    1.04
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "label": "6/7 · EL DE «ESTA LA DEJO»"
+  },
+  {
+   "src": "reels/2026-12-11-7-golfistas/assets/hook/07-solo.jpg",
+   "start": 30.0,
+   "end": 35.0,
+   "z": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    0.4,
+    0.72
+   ],
+   "label": "7/7 · EL QUE JUEGA SOLO"
+  },
+  {
+   "src": "brand/app-screens/guia/partidas.webp",
+   "start": 35.0,
+   "end": 39.3,
+   "screen": {
+    "crop_y": [
+     302,
+     302
+    ]
+   },
+   "band": true,
+   "spot": {
+    "rect": [
+     32,
+     910,
+     748,
+     1125
+    ],
+    "from": 36.6,
+    "ramp": 0.4,
+    "zoom": 1.1,
+    "dim": 0.6
+   }
+  },
+  {
+   "src": "brand/end-card/end-card.png",
+   "start": 39.3,
+   "end": 42.0,
+   "z": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "src": "reels/2026-12-11-7-golfistas/assets/hook/08-celebracion.jpg",
+   "start": 42.0,
+   "end": 44.6,
+   "z": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.45
+   ]
+  }
+ ]
+}

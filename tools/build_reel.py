@@ -22,6 +22,7 @@ Timeline JSON:
 - "screen" shots: {"screen": {"crop_y": [y0, y1]}} full-bleed phone screenshot (iPhone proportion), vertical pan; add "band": true
   for a dark band behind the captions; "spot" zooms toward one part of the screen and dims the rest (see spotlight()).
 - "card" shots show a 780-wide app screenshot on brand green, panned vertically from crop_y[0] to crop_y[1].
+- "label": small lime-on-green tag top-left (y 290); "label_y" (per shot or timeline) moves it, e.g. 1180 just above the captions.
 - Optional per shot: "crop": [x0, y0, x1, y1] (0..1) uses only that part of the image (e.g. one photo of a collage);
   "cap_y": caption centre y for this shot (default 1440); "title": {"lines": ["INVICTO DESDE *2019*"], "y": 330, "size": 150,
   "from": 12.4, "until": 13.0, "accent": "#E5484D"} big Barlow 800 on-screen text (words in *stars* in lime, or in "accent"),
@@ -147,11 +148,11 @@ def card_frame(sh, p):
     return f
 
 
-def label(f, text):
+def label(f, text, y=290):
     d = ImageDraw.Draw(f)
     font = ImageFont.truetype(FONT, 64)
     l, t, r, b = d.textbbox((0, 0), text, font=font)
-    x, y = 60, 290
+    x = 60
     d.rounded_rectangle((x, y, x + r - l + 44, y + 92), 18, fill=DGREEN)
     d.text((x + 22 - l, y + 46 - (t + b) / 2), text, font=font, fill=LIME)
 
@@ -325,7 +326,7 @@ def main():
         if "spot" in sh and "screen" in sh:
             f = spotlight(f, sh, t)
         if sh.get("label"):
-            label(f, sh["label"])
+            label(f, sh["label"], sh.get("label_y", tl.get("label_y", 290)))
         tts = sh.get("title") or []
         for tt in (tts if isinstance(tts, list) else [tts]):
             if tt.get("from", sh["start"]) <= t < tt.get("until", 1e9):
