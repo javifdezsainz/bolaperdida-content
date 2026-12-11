@@ -40,6 +40,7 @@
 - Edginess: 2/5. Cheeky and self-deprecating, never offensive **(inferred)**.
 
 ## 5. Content pillars
+**Core message (owner, 2026-12-11): playing with others is Bola Perdida's biggest value**: find people to play with, have fun, never go out alone. Every pillar should point back to it when it can.
 1. **Amateur golf humour / pain points**: relatable situations that end in "this is why you need Bola Perdida" (reels 01–04).
 2. **How the app works**: propose, join, QR "Jugar ahora", scorecard on the phone, result and ranking.
 3. **League and community news**: new regions, new courses, seasons, leaders, *En racha*, teams (reel 05).

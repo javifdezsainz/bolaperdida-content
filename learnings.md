@@ -56,3 +56,8 @@ Long-term memory: what works, what doesn't, owner preferences. Newest first. Eac
 
 ## 2026-12-06 · Stories de pregunta: autosuficientes
 - La story «¿Cuál de los 7 golfistas eres tú? Respóndenos 1-7» salió sola, 4 días después del carrusel, y el dueño no la entendió: quien no vio el carrusel no sabe cuáles son los 7. **Una story de pregunta que remite a otra pieza tiene que llevar dentro las opciones** (la lista numerada) **y una pantalla que lleve a la pieza** («Está en el perfil 👆», layout `recycle`). Revisarlo en el plan del lunes antes de proponer cualquier story de pregunta.
+
+## 2026-12-11 · El valor principal: jugar acompañado
+- El dueño: **el mayor valor de Bola Perdida es jugar con amigos, encontrar compañeros, pasarlo bien y no jugar solo.** Priorizar este eje en ideas y planes (backlog R15–R22): el humor sigue siendo el vehículo, pero el remate lleva a «con quién juegas», no solo a la competición o a la tarjeta.
+- Lo respaldan los datos: el reel del dueño «¿Empezando? No vayas solo» es el más visto de la cuenta (418 visualizaciones).
+
