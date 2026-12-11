@@ -1,9 +1,8 @@
 {
- "out": "reels/2026-12-11-7-golfistas/output/7-golfistas-v1.mp4",
+ "out": "reels/2026-12-11-7-golfistas/output/7-golfistas-v2.mp4",
  "voiceover": "reels/2026-12-11-7-golfistas/assets/voiceover.wav",
  "words": "reels/2026-12-11-7-golfistas/assets/voiceover.words.json",
  "duration": 44.6,
- "label_y": 1180,
  "no_captions": [
   [
    39.3,
@@ -36,7 +35,10 @@
     0.65,
     0.38
    ],
-   "label": "1/7 · EL SWING INFINITO"
+   "tag": {
+    "num": "1",
+    "name": "EL SWING INFINITO"
+   }
   },
   {
    "src": "reels/2026-12-11-7-golfistas/assets/hook/01-swing.jpg",
@@ -50,7 +52,10 @@
     0.28,
     0.52
    ],
-   "label": "1/7 · EL SWING INFINITO"
+   "tag": {
+    "num": "1",
+    "name": "EL SWING INFINITO"
+   }
   },
   {
    "src": "reels/2026-12-11-7-golfistas/assets/hook/02-buscador.jpg",
@@ -64,7 +69,10 @@
     0.37,
     0.42
    ],
-   "label": "2/7 · EL BUSCADOR"
+   "tag": {
+    "num": "2",
+    "name": "EL BUSCADOR"
+   }
   },
   {
    "src": "reels/2026-12-11-7-golfistas/assets/hook/03-excusas.jpg",
@@ -78,7 +86,10 @@
     0.6,
     0.66
    ],
-   "label": "3/7 · EL DE LAS EXCUSAS"
+   "tag": {
+    "num": "3",
+    "name": "EL DE LAS EXCUSAS"
+   }
   },
   {
    "src": "reels/2026-12-11-7-golfistas/assets/hook/04-comentarista.jpg",
@@ -92,7 +103,10 @@
     0.45,
     0.3
    ],
-   "label": "4/7 · EL COMENTARISTA"
+   "tag": {
+    "num": "4",
+    "name": "EL COMENTARISTA"
+   }
   },
   {
    "src": "reels/2026-12-11-7-golfistas/assets/hook/05-contable.jpg",
@@ -106,7 +120,10 @@
     0.4,
     0.3
    ],
-   "label": "5/7 · EL CONTABLE CREATIVO"
+   "tag": {
+    "num": "5",
+    "name": "EL CONTABLE CREATIVO"
+   }
   },
   {
    "src": "reels/2026-12-11-7-golfistas/assets/hook/06-esta-la-dejo.jpg",
@@ -120,7 +137,10 @@
     0.5,
     0.5
    ],
-   "label": "6/7 · EL DE «ESTA LA DEJO»"
+   "tag": {
+    "num": "6",
+    "name": "EL DE «ESTA LA DEJO»"
+   }
   },
   {
    "src": "reels/2026-12-11-7-golfistas/assets/hook/07-solo.jpg",
@@ -134,7 +154,10 @@
     0.4,
     0.72
    ],
-   "label": "7/7 · EL QUE JUEGA SOLO"
+   "tag": {
+    "num": "7",
+    "name": "EL QUE JUEGA SOLO"
+   }
   },
   {
    "src": "brand/app-screens/guia/partidas.webp",
@@ -182,5 +205,6 @@
     0.45
    ]
   }
- ]
+ ],
+ "tag_y": 1150
 }

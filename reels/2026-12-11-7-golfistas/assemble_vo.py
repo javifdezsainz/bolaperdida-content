@@ -4,7 +4,7 @@ import json, subprocess, os
 R = os.path.dirname(os.path.abspath(__file__))
 T = f"{R}/assets/vo-takes"
 LINES = [("00-narr-hook", 0.2), ("01-narr-swing", 4.3), ("02-dani-buscador", 9.95), ("03-marta-excusas", 12.55),
-         ("04-bernat-comentarista", 18.05), ("05-dani-contable", 23.25), ("06-bernat-dejo", 28.25), ("07-narr-cierre", 30.0)]
+         ("04-antonio-comentarista", 18.05), ("05-dani-contable", 23.25), ("06-antonio-dejo", 28.25), ("07-narr-cierre", 30.0)]
 words, inp, flt = [], [], []
 for i, (take, at) in enumerate(LINES):
     ws = json.load(open(f"{T}/{take}.words.json")); ws = ws["words"] if isinstance(ws, dict) else ws

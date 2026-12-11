@@ -23,6 +23,7 @@ Timeline JSON:
   for a dark band behind the captions; "spot" zooms toward one part of the screen and dims the rest (see spotlight()).
 - "card" shots show a 780-wide app screenshot on brand green, panned vertically from crop_y[0] to crop_y[1].
 - "label": small lime-on-green tag top-left (y 290); "label_y" (per shot or timeline) moves it, e.g. 1180 just above the captions.
+- "tag": {"num": "3", "name": "EL DE LAS EXCUSAS"} big lime number + white caps name (list reels); "tag_y" = block centre (default 1180).
 - Optional per shot: "crop": [x0, y0, x1, y1] (0..1) uses only that part of the image (e.g. one photo of a collage);
   "cap_y": caption centre y for this shot (default 1440); "title": {"lines": ["INVICTO DESDE *2019*"], "y": 330, "size": 150,
   "from": 12.4, "until": 13.0, "accent": "#E5484D"} big Barlow 800 on-screen text (words in *stars* in lime, or in "accent"),
@@ -155,6 +156,35 @@ def label(f, text, y=290):
     x = 60
     d.rounded_rectangle((x, y, x + r - l + 44, y + 92), 18, fill=DGREEN)
     d.text((x + 22 - l, y + 46 - (t + b) / 2), text, font=font, fill=LIME)
+
+
+def tag(f, spec, y=1180):
+    """List-reel tag: a big lime number with the item name in white caps beside it (e.g. «3  EL DE LAS EXCUSAS»).
+    spec = {"num": "3", "name": "EL DE LAS EXCUSAS"}; y = vertical centre of the block."""
+    d = ImageDraw.Draw(f)
+    nf = ImageFont.truetype(FONT800, 240)
+    tf = ImageFont.truetype(FONT800, 74)
+    num = str(spec["num"])
+    l, t, r, b = d.textbbox((0, 0), num, font=nf)
+    nw = r - l
+    x = 60
+    d.text((x - l, y - (t + b) / 2), num, font=nf, fill=LIME, stroke_width=8, stroke_fill=(7, 20, 15))
+    # name: wrap to 2 lines in the space right of the number
+    maxw = W - 60 - (x + nw + 34)
+    words, lines, cur = spec["name"].split(), [], ""
+    for w in words:
+        test = (cur + " " + w).strip()
+        if d.textlength(test, font=tf) > maxw and cur:
+            lines.append(cur); cur = w
+        else:
+            cur = test
+    lines.append(cur)
+    lh = 78
+    ty = y - lh * len(lines) / 2
+    for i, ln in enumerate(lines):
+        l2, t2, r2, b2 = d.textbbox((0, 0), ln, font=tf)
+        d.text((x + nw + 34 - l2, ty + i * lh + (lh - (b2 - t2)) / 2 - t2), ln, font=tf, fill=WHITE,
+               stroke_width=6, stroke_fill=(7, 20, 15))
 
 
 def title(f, spec):
@@ -325,6 +355,8 @@ def main():
         f = card_frame(sh, p) if "card" in sh else screen_frame(sh, p) if "screen" in sh else photo_frame(sh, min(p, 1))
         if "spot" in sh and "screen" in sh:
             f = spotlight(f, sh, t)
+        if sh.get("tag"):
+            tag(f, sh["tag"], sh.get("tag_y", tl.get("tag_y", 1180)))
         if sh.get("label"):
             label(f, sh["label"], sh.get("label_y", tl.get("label_y", 290)))
         tts = sh.get("title") or []
