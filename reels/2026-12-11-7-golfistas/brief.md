@@ -25,14 +25,14 @@ Decisions approved by owner (2026-12-11):
 | Narrator | | Martin Osborne `D7dkYvH17OKLgp4SLulf` |
 
 ## Hook (0–3 s)
-Los cuatro en el tee del 1 mirando a cámara, cada uno con su «tic». Narrador: «En toda partida hay siete tipos de golfista. ¿Cuál eres tú?» No hook title (the captions are the hook; learnings).
+Los cuatro en el tee del 1 mirando a cámara, cada uno con su «tic». Narrador: «Todos conocemos a estos siete golfistas. ¿Cuál eres tú?» No hook title (the captions are the hook; learnings).
 
 ## Script
 House format A: word-by-word captions (lime box), label top-left «N/7 · TIPO» (adds info the VO doesn't say).
 
 | # | Time (approx.) | Image | Label | Voice |
 |---|---|---|---|---|
-| 0 | 0–3.2 s | **00-tee** los cuatro en el tee | — | Narr: «En toda partida hay siete tipos de golfista. ¿Cuál eres tú?» |
+| 0 | 0–3.2 s | **00-tee** los cuatro en el tee | — | Narr: «Todos conocemos a estos siete golfistas. ¿Cuál eres tú?» |
 | 1 | 3.2–6.5 s | **01-swing** el del chaleco, swing de práctica, el grupo esperando | 1/7 · EL SWING INFINITO | Narr: «Cinco swings de prueba, perfectos. El de verdad… otra historia.» |
 | 2 | 6.5–9 s | **02-buscador** (reused from R8b) | 2/7 · EL BUSCADOR | Él: «Dadme dos minutos, que la he visto caer aquí.» |
 | 3 | 9–12 s | **03-excusas** Ana señalando al cielo | 3/7 · EL DE LAS EXCUSAS | Ana: «El viento, el green recién pinchado… ¡y el pájaro que ha cantado en mi backswing!» |
@@ -45,7 +45,7 @@ House format A: word-by-word captions (lime box), label top-left «N/7 · TIPO»
 | close | 31–33 s | **08-celebracion** (reused from reel 4) | — | Narr: «¡Y haz de cada partida un torneo!» |
 
 **TTS (eleven_v4, one take per line):**
-- Narr: `[playful] En toda partida hay siete tipos de golfista. [curious] ¿Cuál eres tú?`
+- Narr: `[playful] Todos conocemos a estos siete golfistas. [curious] ¿Cuál eres tú?`
 - Narr: `[deadpan] Cinco swings de prueba, perfectos. [pause] [sarcastic] El de verdad… otra historia.`
 - Dani: `[confident, hurried] Dadme dos minutos, que la he visto caer aquí.`
 - Marta: `[frustrated] El viento, el green recién pinchado… [exasperated, shouting] ¡y el pájaro que ha cantado en mi backswing!`
@@ -63,7 +63,7 @@ House format A: word-by-word captions (lime box), label top-left «N/7 · TIPO»
 Owner adds music in CapCut (light, upbeat, quick); then `tools/duck_music.py check|fix`.
 
 ## Caption (draft; final in `post.md`)
-⛳ Los 7 golfistas que te encuentras en cualquier partida.
+⛳ Los 7 golfistas que todos conocemos.
 
 Todos tenemos uno en el grupo. Algunos, los siete. 😅
 
@@ -118,3 +118,4 @@ New conversation. Attach as references: `reels/2026-12-02-sin-cobertura/assets/h
 
 ## Production notes
 - 2026-12-11 · Voices v1 generated (`assets/vo-takes/`, eleven_v4; normalised in `norm/`). Back-to-back with 0.3 s gaps: `output/preview-voces.mp3` ≈ 44 s, longer than the ~33 s planned (the narrator's close alone is 14 s) → tighten once the owner has heard them.
+- 2026-12-11 · Owner: «en toda partida hay 7 tipos» doesn't fit (a round has at most 4 players) → hook line now «Todos conocemos a estos siete golfistas. ¿Cuál eres tú?» (take regenerated).
