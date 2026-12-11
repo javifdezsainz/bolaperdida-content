@@ -1,0 +1,47 @@
+[
+ {
+  "word": "Todos",
+  "start": 0.16,
+  "end": 0.4
+ },
+ {
+  "word": "conocemos",
+  "start": 0.48,
+  "end": 1.04
+ },
+ {
+  "word": "a",
+  "start": 1.08,
+  "end": 1.12
+ },
+ {
+  "word": "estos",
+  "start": 1.24,
+  "end": 1.52
+ },
+ {
+  "word": "siete",
+  "start": 1.6,
+  "end": 1.92
+ },
+ {
+  "word": "golfistas.",
+  "start": 2.0,
+  "end": 2.92
+ },
+ {
+  "word": "¿Cuál",
+  "start": 3.184,
+  "end": 3.36
+ },
+ {
+  "word": "eres",
+  "start": 3.48,
+  "end": 3.6
+ },
+ {
+  "word": "tú?",
+  "start": 3.68,
+  "end": 4.16
+ }
+]

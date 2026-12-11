@@ -1,0 +1,47 @@
+[
+ {
+  "word": "Dadme",
+  "start": 0.194,
+  "end": 0.32
+ },
+ {
+  "word": "dos",
+  "start": 0.4,
+  "end": 0.48
+ },
+ {
+  "word": "minutos,",
+  "start": 0.56,
+  "end": 1.0
+ },
+ {
+  "word": "que",
+  "start": 1.12,
+  "end": 1.2
+ },
+ {
+  "word": "la",
+  "start": 1.24,
+  "end": 1.28
+ },
+ {
+  "word": "he",
+  "start": 1.32,
+  "end": 1.36
+ },
+ {
+  "word": "visto",
+  "start": 1.44,
+  "end": 1.68
+ },
+ {
+  "word": "caer",
+  "start": 1.76,
+  "end": 1.92
+ },
+ {
+  "word": "aquí.",
+  "start": 2.04,
+  "end": 2.56
+ }
+]
