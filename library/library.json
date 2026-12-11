@@ -744,5 +744,19 @@
    "2026-12-18-carousel-test-semana-1"
   ],
   "next": "2026-12-18 09:00"
+ },
+ {
+  "id": "reel-7-golfistas",
+  "type": "reel",
+  "title": "Los 7 golfistas que todos conocemos",
+  "pillar": "humour",
+  "folder": "reels/2026-12-11-7-golfistas",
+  "files": [
+   "reels/2026-12-11-7-golfistas/output/7-golfistas-final.mp4"
+  ],
+  "post": "reels/2026-12-11-7-golfistas/post.md",
+  "evergreen": true,
+  "status": "ready",
+  "added": "2026-12-11"
  }
 ]

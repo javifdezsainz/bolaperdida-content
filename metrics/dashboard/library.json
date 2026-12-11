@@ -479,6 +479,18 @@
    "reuse": "No",
    "remix": true,
    "notes": ""
+  },
+  {
+   "id": "reel-7-golfistas",
+   "type": "Reel",
+   "title": "Los 7 golfistas que todos conocemos",
+   "use": "humour",
+   "status": "Lista",
+   "when": "",
+   "link": "",
+   "reuse": "Ya",
+   "remix": true,
+   "notes": ""
   }
  ],
  "meta": [
