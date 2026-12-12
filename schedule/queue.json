@@ -284,7 +284,11 @@
   "files": [
    "posts/2026-12-12-test-diario/output/02.png"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "18099285473170135",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4050678803889725980",
+  "published_at": "2026-12-12T18:02:49+0000",
+  "error": null
  },
  {
   "id": "2026-12-13-test-majors-seve-pregunta",
