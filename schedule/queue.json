@@ -256,7 +256,11 @@
   "files": [
    "posts/2026-12-12-test-diario/output/01.png"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "18102216986454324",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4050376874080901754",
+  "published_at": "2026-12-12T08:02:54+0000",
+  "error": null
  },
  {
   "id": "2026-12-12-story-bolas-perdidas",

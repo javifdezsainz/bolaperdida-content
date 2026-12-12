@@ -530,7 +530,7 @@
   "type": "story",
   "title": "Test del día · Pregunta: «Has perdido la bola. ¿Cuánto tiempo tienes para buscarla?»",
   "use": "quiz",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-12-test-diario",
   "files": [
    "posts/2026-12-12-test-diario/output/01.png"
@@ -540,7 +540,12 @@
   "queue": [
    "2026-12-12-test-tiempo-busqueda-pregunta"
   ],
-  "next": "2026-12-12 09:00"
+  "published": [
+   {
+    "date": "2026-12-12T08:02:54+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4050376874080901754"
+   }
+  ]
  },
  {
   "id": "story-test-tiempo-busqueda-respuesta",
