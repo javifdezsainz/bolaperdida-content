@@ -173,6 +173,11 @@ mark { display: inline-block; position: relative; background: var(--lime); color
 .story.quiz .title { font-size: 112px; }
 .story.quiz .opts { margin-top: 64px; gap: 32px; }
 .story.quiz .opt { padding: 36px 44px 36px 34px; }
+.story.quiz .qnote { font-size: 50px; line-height: 1.28; margin-top: 38px; }
+.story.quiz .opts.answered { margin-top: 48px; gap: 18px; }
+.story.quiz .opts.answered .opt { padding: 18px 36px 18px 24px; }
+.story.quiz .opts.answered .opt b { width: 76px; height: 76px; border-radius: 22px; font-size: 54px; }
+.story.quiz .opts.answered .opt .t { font-size: 42px; }
 
 /* ---------- layout: answers (quiz solutions slide) ---------- */
 .answers .title { font-size: 120px; }

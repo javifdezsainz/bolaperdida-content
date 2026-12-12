@@ -63,3 +63,6 @@ Long-term memory: what works, what doesn't, owner preferences. Newest first. Eac
 - El dueño: **el mayor valor de Bola Perdida es jugar con amigos, encontrar compañeros, pasarlo bien y no jugar solo.** Priorizar este eje en ideas y planes (backlog R15–R22): el humor sigue siendo el vehículo, pero el remate lleva a «con quién juegas», no solo a la competición o a la tarjeta.
 - Lo respaldan los datos: el reel del dueño «¿Empezando? No vayas solo» es el más visto de la cuenta (418 visualizaciones).
 
+
+## 2026-12-12 · Texto legible en stories
+- El dueño vio pequeña la explicación de la respuesta del Test del día (salía a ~30 px porque el autoajuste encogía título y nota a la vez). En stories, el texto de lectura nunca baja de ~48 px: si no cabe, se compactan las opciones o se acorta el texto, no se encoge la letra. En `quiz`, la nota va a 50 px fija y, en las respuestas, las opciones se compactan.

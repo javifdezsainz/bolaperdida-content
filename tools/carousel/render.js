@@ -104,11 +104,11 @@ const LAYOUTS = {
     <div class="content">
       ${s.tag ? `<div class="qtag">${s.tagIcon ? icon(s.tagIcon) : ""}<span>${md(s.tag)}</span></div>` : ""}
       <div class="h title fit">${md(s.title)}</div>
-      <div class="opts">${(s.options || []).map((o, k) => {
+      <div class="opts${s.answer == null ? "" : " answered"}">${(s.options || []).map((o, k) => {
         const st = s.answer == null ? "" : (k === s.answer ? "ok" : "no");
         return `<div class="opt ${st}"><b>${"ABC"[k]}</b><div class="t">${mdText(o)}</div>${st === "ok" ? "<i>✓</i>" : ""}</div>`;
       }).join("")}</div>
-      ${s.note ? `<div class="qnote t fit">${mdText(s.note)}</div>` : ""}
+      ${s.note ? `<div class="qnote t">${mdText(s.note)}</div>` : ""}
       ${s.kicker ? `<div class="h qkick"><mark>${md(s.kicker)}</mark></div>` : ""}
     </div>`,
 
