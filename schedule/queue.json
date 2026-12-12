@@ -270,7 +270,11 @@
   "files": [
    "posts/2026-12-03-banco-stories/output/01.png"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "17958321144342400",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4050648577973470119",
+  "published_at": "2026-12-12T17:02:53+0000",
+  "error": null
  },
  {
   "id": "2026-12-12-test-tiempo-busqueda-respuesta",

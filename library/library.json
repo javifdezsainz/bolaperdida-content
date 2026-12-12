@@ -364,7 +364,7 @@
   "type": "story",
   "title": "«¿Cuántas bolas has perdido hoy?» Respóndenos con el número",
   "use": "question",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-03-banco-stories",
   "files": [
    "posts/2026-12-03-banco-stories/output/01.png"
@@ -374,7 +374,12 @@
   "queue": [
    "2026-12-12-story-bolas-perdidas"
   ],
-  "next": "2026-12-12 18:00"
+  "published": [
+   {
+    "date": "2026-12-12T17:02:53+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4050648577973470119"
+   }
+  ]
  },
  {
   "id": "story-swings-de-practica",
