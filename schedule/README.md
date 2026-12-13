@@ -26,7 +26,7 @@ Se actualiza solo cada vez que se aprueba o publica algo (`tools/publish.py`). H
 | Sáb 12/12 18:00 | 📱 Story | story bolas perdidas | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4050648577973470119) | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |
 | Sáb 12/12 19:00 | 📱 Story | test tiempo busqueda respuesta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4050678803889725980) | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
 | Dom 13/12 09:00 | 📱 Story | test majors seve pregunta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4051101707215125831) | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
-| Dom 13/12 19:00 | 📱 Story | test majors seve respuesta | ⏳ Programado  |  | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
+| Dom 13/12 19:00 | 📱 Story | test majors seve respuesta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4051403518988016399) | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
 | Dom 13/12 20:30 | 📱 Story | story por si te lo perdiste | ⏳ Programado  |  | [posts/2026-12-07-plan-semana](../posts/2026-12-07-plan-semana) |
 | Lun 14/12 09:00 | 📱 Story | test golf en la luna pregunta | ⏳ Programado  |  | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
 | Lun 14/12 19:00 | 📱 Story | test golf en la luna respuesta | ⏳ Programado  |  | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |

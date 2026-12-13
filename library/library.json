@@ -601,7 +601,7 @@
   "type": "story",
   "title": "Test del día · Respuesta: «¿Cuántos majors ganó Seve Ballesteros?»",
   "use": "quiz",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-12-test-diario",
   "files": [
    "posts/2026-12-12-test-diario/output/04.png"
@@ -611,7 +611,12 @@
   "queue": [
    "2026-12-13-test-majors-seve-respuesta"
   ],
-  "next": "2026-12-13 19:00"
+  "published": [
+   {
+    "date": "2026-12-13T18:02:52+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4051403518988016399"
+   }
+  ]
  },
  {
   "id": "story-test-golf-en-la-luna-pregunta",
