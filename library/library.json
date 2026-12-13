@@ -518,7 +518,7 @@
   "type": "story",
   "title": "«Por si te lo perdiste 👀» reel «¿Estás empezando? No vayas solo» (418 visualizaciones)",
   "use": "recycle",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-07-plan-semana",
   "files": [
    "posts/2026-12-07-plan-semana/output/04.png"
@@ -528,7 +528,12 @@
   "queue": [
    "2026-12-13-story-por-si-te-lo-perdiste"
   ],
-  "next": "2026-12-13 20:30"
+  "published": [
+   {
+    "date": "2026-12-13T19:32:31+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4051448733584969080"
+   }
+  ]
  },
  {
   "id": "story-test-tiempo-busqueda-pregunta",

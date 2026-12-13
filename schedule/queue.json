@@ -326,7 +326,11 @@
   "files": [
    "posts/2026-12-07-plan-semana/output/04.png"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "18083740004769470",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4051448733584969080",
+  "published_at": "2026-12-13T19:32:31+0000",
+  "error": null
  },
  {
   "id": "2026-12-14-test-golf-en-la-luna-pregunta",
