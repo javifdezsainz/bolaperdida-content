@@ -340,7 +340,11 @@
   "files": [
    "posts/2026-12-12-test-diario/output/05.png"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "18106642466385902",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4051826503768724217",
+  "published_at": "2026-12-14T08:03:04+0000",
+  "error": null
  },
  {
   "id": "2026-12-14-test-golf-en-la-luna-respuesta",
