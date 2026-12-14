@@ -107,6 +107,7 @@ mark { display: inline-block; position: relative; background: var(--lime); color
 .app .col .t { font-size: 44px; line-height: 1.28; }
 .app .col .t strong { color: var(--green); }
 .dark.app .col .t strong { color: var(--lime); }
+.story.app .col .t { font-size: 48px; }
 .sticker { align-self: flex-start; font: 800 92px/1 "Barlow Condensed"; font-style: italic; background: var(--lime); color: var(--green); padding: 16px 34px 10px; border-radius: 22px; transform: rotate(-6deg); box-shadow: 0 12px 0 var(--green); margin-top: 6px; }
 .phone { position: relative; flex: 0 0 410px; align-self: flex-start; padding: 58px 16px 16px; background: #0A1A14; border-radius: 64px; box-shadow: 0 30px 60px rgba(7,20,15,.35); transform: rotate(3deg); margin-right: -20px; }
 .phone img { display: block; width: 100%; border-radius: 50px; }

@@ -66,3 +66,8 @@ Long-term memory: what works, what doesn't, owner preferences. Newest first. Eac
 
 ## 2026-12-12 · Texto legible en stories
 - El dueño vio pequeña la explicación de la respuesta del Test del día (salía a ~30 px porque el autoajuste encogía título y nota a la vez). En stories, el texto de lectura nunca baja de ~48 px: si no cabe, se compactan las opciones o se acorta el texto, no se encoge la letra. En `quiz`, la nota va a 50 px fija y, en las respuestas, las opciones se compactan.
+
+## 2026-12-14 · Datos de la semana 2 (`metrics/2026-12-14-informe.md`)
+- **Los carruseles se quedan en ~17 cuentas con o sin story de apoyo** (7 golfistas sin apoyo: 17; Traductor con apoyo: 17). La story de apoyo no arregla la distribución: el problema es que Instagram apenas los enseña fuera de los seguidores. Si el siguiente repite, bajar a 1 carrusel cada dos semanas en favor de reels.
+- **El reel corto de diálogo retiene más que el de remate de producto**: «¿Cuántos has hecho?» (23 s) 6,0 s de media vs «El rey de su grupo» 5,5 s. Confirma «humor primero, producto al final y breve».
+- **El Test del día da las primeras interacciones en stories** (3 en dos días, el resto en 0) con un alcance normal (9–11). La respuesta de las 19:00 llega a ~35 % menos gente que la pregunta de las 09:00.

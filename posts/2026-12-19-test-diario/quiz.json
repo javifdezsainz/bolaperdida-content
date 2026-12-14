@@ -1,0 +1,93 @@
+{
+ "week": 2,
+ "start": "2026-12-19",
+ "carousel": "posts/2026-12-25-test-semana-2",
+ "cta_comment": "5 de 6. Lo del albatros me ha pillado 🦅",
+ "questions": [
+  {
+   "slug": "palos-en-la-bolsa",
+   "theme": "Reglas",
+   "icon": "flag",
+   "title": "¿Cuántos palos puedes llevar **como máximo** en la bolsa?",
+   "options": [
+    "10",
+    "12",
+    "14"
+   ],
+   "answer": 2,
+   "note": "**14** (regla 4.1b). Si llevas uno de más: 2 golpes de penalidad por cada hoyo jugado así, con un máximo de 4 en la vuelta.",
+   "source": "Regla 4.1b (randa.org/rog/the-rules-of-golf/rule-4; usga.org, players edition rule 4)"
+  },
+  {
+   "slug": "mas-majors-nicklaus",
+   "theme": "Majors",
+   "icon": "trophy",
+   "title": "¿Quién ha ganado **más majors** en la historia?",
+   "options": [
+    "Jack Nicklaus",
+    "Tiger Woods",
+    "Arnold Palmer"
+   ],
+   "answer": 0,
+   "note": "**Jack Nicklaus**, con 18 (1962–1986). Tiger Woods tiene 15 y Arnold Palmer, 7. El último de Jack fue el Masters de 1986, con 46 años.",
+   "source": "Palmarés de majors: Nicklaus 18, Woods 15, Palmer 7 (pgatour.com; masters.com)"
+  },
+  {
+   "slug": "albatros",
+   "theme": "Curiosidades",
+   "icon": "search",
+   "title": "¿Cómo se llama hacer **3 bajo par** en un hoyo?",
+   "options": [
+    "Eagle",
+    "Cóndor",
+    "Albatros"
+   ],
+   "answer": 2,
+   "note": "**Albatros** (o doble eagle): por ejemplo, un 2 en un par 5. Es más raro que un hoyo en uno. El cóndor es 4 bajo par y casi nadie lo ha visto.",
+   "source": "Terminología de golf: birdie −1, eagle −2, albatros −3, cóndor −4 (randa.org, golf.com)"
+  },
+  {
+   "slug": "masters-olazabal",
+   "theme": "Jugadores",
+   "icon": "user-round",
+   "title": "¿Cuántos Masters ganó **Chema Olazábal?**",
+   "options": [
+    "1",
+    "2",
+    "3"
+   ],
+   "answer": 1,
+   "note": "**2**: en 1994 y en 1999. Con Seve (2), Sergio García (2017) y Jon Rahm (2023), España suma **6 chaquetas verdes**.",
+   "source": "Masters: Olazábal 1994 y 1999; Ballesteros 1980 y 1983; García 2017; Rahm 2023 (masters.com)"
+  },
+  {
+   "slug": "bandera-en-el-hoyo",
+   "theme": "Reglas",
+   "icon": "flag",
+   "title": "Pateas desde el green con la bandera puesta y **la bola le da.** ¿Qué pasa?",
+   "options": [
+    "2 golpes de penalidad",
+    "1 golpe de penalidad",
+    "Nada: juegas la bola donde quede"
+   ],
+   "answer": 2,
+   "note": "**Nada.** Desde 2019 puedes patear con la bandera puesta y, si la bola la golpea, no hay penalidad (regla 13.2a). Antes costaba 2 golpes.",
+   "source": "Regla 13.2a(2) (randa.org/rog/the-rules-of-golf/rule-13; usga.org, rules modernization: ball played from the putting green hits unattended flagstick)",
+   "short": "Nada, sin penalidad"
+  },
+  {
+   "slug": "chaqueta-verde",
+   "theme": "Majors",
+   "icon": "trophy",
+   "title": "¿Qué se lleva el ganador del **Masters de Augusta?**",
+   "options": [
+    "Una chaqueta verde",
+    "Una jarra de plata",
+    "Un cinturón de campeón"
+   ],
+   "answer": 0,
+   "note": "**Una chaqueta verde.** Se entrega desde 1949 (Sam Snead fue el primero). El campeón se la lleva a casa un año; luego se queda en el club. La jarra de plata es la del Open.",
+   "source": "Masters 1949, Sam Snead primer campeón con chaqueta (pgatour.com, green jacket 75 years; en.wikipedia.org/wiki/1949_Masters_Tournament); Claret Jug del Open"
+  }
+ ]
+}

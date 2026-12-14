@@ -798,5 +798,248 @@
   "evergreen": true,
   "status": "ready",
   "added": "2026-12-11"
+ },
+ {
+  "id": "story-test-palos-en-la-bolsa-pregunta",
+  "type": "story",
+  "title": "Test del día · Pregunta: «¿Cuántos palos puedes llevar como máximo en la bolsa?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-19-test-diario",
+  "files": [
+   "posts/2026-12-19-test-diario/output/01.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-14"
+ },
+ {
+  "id": "story-test-palos-en-la-bolsa-respuesta",
+  "type": "story",
+  "title": "Test del día · Respuesta: «¿Cuántos palos puedes llevar como máximo en la bolsa?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-19-test-diario",
+  "files": [
+   "posts/2026-12-19-test-diario/output/02.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-14"
+ },
+ {
+  "id": "story-test-mas-majors-nicklaus-pregunta",
+  "type": "story",
+  "title": "Test del día · Pregunta: «¿Quién ha ganado más majors en la historia?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-19-test-diario",
+  "files": [
+   "posts/2026-12-19-test-diario/output/03.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-14"
+ },
+ {
+  "id": "story-test-mas-majors-nicklaus-respuesta",
+  "type": "story",
+  "title": "Test del día · Respuesta: «¿Quién ha ganado más majors en la historia?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-19-test-diario",
+  "files": [
+   "posts/2026-12-19-test-diario/output/04.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-14"
+ },
+ {
+  "id": "story-test-albatros-pregunta",
+  "type": "story",
+  "title": "Test del día · Pregunta: «¿Cómo se llama hacer 3 bajo par en un hoyo?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-19-test-diario",
+  "files": [
+   "posts/2026-12-19-test-diario/output/05.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-14"
+ },
+ {
+  "id": "story-test-albatros-respuesta",
+  "type": "story",
+  "title": "Test del día · Respuesta: «¿Cómo se llama hacer 3 bajo par en un hoyo?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-19-test-diario",
+  "files": [
+   "posts/2026-12-19-test-diario/output/06.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-14"
+ },
+ {
+  "id": "story-test-masters-olazabal-pregunta",
+  "type": "story",
+  "title": "Test del día · Pregunta: «¿Cuántos Masters ganó Chema Olazábal?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-19-test-diario",
+  "files": [
+   "posts/2026-12-19-test-diario/output/07.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-14"
+ },
+ {
+  "id": "story-test-masters-olazabal-respuesta",
+  "type": "story",
+  "title": "Test del día · Respuesta: «¿Cuántos Masters ganó Chema Olazábal?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-19-test-diario",
+  "files": [
+   "posts/2026-12-19-test-diario/output/08.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-14"
+ },
+ {
+  "id": "story-test-bandera-en-el-hoyo-pregunta",
+  "type": "story",
+  "title": "Test del día · Pregunta: «Pateas desde el green con la bandera puesta y la bola le da. ¿Qué pasa?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-19-test-diario",
+  "files": [
+   "posts/2026-12-19-test-diario/output/09.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-14"
+ },
+ {
+  "id": "story-test-bandera-en-el-hoyo-respuesta",
+  "type": "story",
+  "title": "Test del día · Respuesta: «Pateas desde el green con la bandera puesta y la bola le da. ¿Qué pasa?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-19-test-diario",
+  "files": [
+   "posts/2026-12-19-test-diario/output/10.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-14"
+ },
+ {
+  "id": "story-test-chaqueta-verde-pregunta",
+  "type": "story",
+  "title": "Test del día · Pregunta: «¿Qué se lleva el ganador del Masters de Augusta?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-19-test-diario",
+  "files": [
+   "posts/2026-12-19-test-diario/output/11.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-14"
+ },
+ {
+  "id": "story-test-chaqueta-verde-respuesta",
+  "type": "story",
+  "title": "Test del día · Respuesta: «¿Qué se lleva el ganador del Masters de Augusta?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-19-test-diario",
+  "files": [
+   "posts/2026-12-19-test-diario/output/12.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-14"
+ },
+ {
+  "id": "carousel-test-semana-2",
+  "type": "carousel",
+  "title": "Test de la semana 2: ¿cuántas aciertas? (6 preguntas)",
+  "pillar": "know-how",
+  "status": "ready",
+  "folder": "posts/2026-12-25-test-semana-2",
+  "files": [
+   "posts/2026-12-25-test-semana-2/output/01.png",
+   "posts/2026-12-25-test-semana-2/output/02.png",
+   "posts/2026-12-25-test-semana-2/output/03.png",
+   "posts/2026-12-25-test-semana-2/output/04.png",
+   "posts/2026-12-25-test-semana-2/output/05.png",
+   "posts/2026-12-25-test-semana-2/output/06.png",
+   "posts/2026-12-25-test-semana-2/output/07.png",
+   "posts/2026-12-25-test-semana-2/output/08.png",
+   "posts/2026-12-25-test-semana-2/output/09.png"
+  ],
+  "post": "posts/2026-12-25-test-semana-2/brief.md",
+  "evergreen": false,
+  "added": "2026-12-14"
+ },
+ {
+  "id": "story-nuevo-reel-7-golfistas",
+  "type": "story",
+  "title": "«Los 7 golfistas que todos conocemos» Nuevo reel en el perfil",
+  "use": "support",
+  "for": "reel-7-golfistas",
+  "status": "ready",
+  "folder": "posts/2026-12-14-plan-semana",
+  "files": [
+   "posts/2026-12-14-plan-semana/output/01.png"
+  ],
+  "added": "2026-12-14"
+ },
+ {
+  "id": "story-nuevo-carrusel-organiza",
+  "type": "story",
+  "title": "«Organizar una partida: antes 63 mensajes» Nuevo carrusel 👆",
+  "use": "support",
+  "for": "carousel-organiza-tu-partida",
+  "status": "ready",
+  "folder": "posts/2026-12-14-plan-semana",
+  "files": [
+   "posts/2026-12-14-plan-semana/output/02.png"
+  ],
+  "added": "2026-12-14"
+ },
+ {
+  "id": "story-nuevo-reel-sin-cobertura",
+  "type": "story",
+  "title": "«Hoyo 12. Cero barras.» Nuevo reel en el perfil",
+  "use": "support",
+  "for": "reel-sin-cobertura",
+  "status": "ready",
+  "folder": "posts/2026-12-14-plan-semana",
+  "files": [
+   "posts/2026-12-14-plan-semana/output/03.png"
+  ],
+  "added": "2026-12-14"
+ },
+ {
+  "id": "story-os-falta-uno",
+  "type": "story",
+  "title": "«¿Os falta uno para el finde? Que se apunte alguien» (app, enlace en la bio)",
+  "use": "weekly",
+  "status": "ready",
+  "evergreen": true,
+  "folder": "posts/2026-12-14-plan-semana",
+  "files": [
+   "posts/2026-12-14-plan-semana/output/04.png"
+  ],
+  "added": "2026-12-14"
+ },
+ {
+  "id": "story-por-si-te-lo-perdiste-mejor-golpe",
+  "type": "story",
+  "title": "«Por si te lo perdiste 👀» reel «El mejor golpe de tu vida» (342 visualizaciones)",
+  "use": "recycle",
+  "status": "ready",
+  "evergreen": true,
+  "folder": "posts/2026-12-14-plan-semana",
+  "files": [
+   "posts/2026-12-14-plan-semana/output/05.png"
+  ],
+  "added": "2026-12-14"
  }
 ]

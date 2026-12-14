@@ -81,7 +81,7 @@ const LAYOUTS = {
       <div class="h title fit">${md(s.title)}</div>
       <div class="row">
         <div class="col">
-          ${(s.text || []).map((t) => `<div class="t fit">${mdText(t)}</div>`).join("")}
+          ${(s.text || []).map((t) => `<div class="t${s._format === "story" ? "" : " fit"}">${mdText(t)}</div>`).join("")}
           ${s.sticker ? `<div class="sticker">${esc(s.sticker)}</div>` : ""}
         </div>
         ${s.screen ? `<div class="phone"><img src="${url(s.screen)}"></div>` : ""}
@@ -153,7 +153,7 @@ function page(spec, s, i, n) {
   const lay = LAYOUTS[s.layout];
   if (!lay) throw new Error(`slide ${i + 1}: unknown layout "${s.layout}" (${Object.keys(LAYOUTS).join(", ")})`);
   const theme = s.theme || spec.theme || "dark";
-  s = { ...s, _theme: theme };
+  s = { ...s, _theme: theme, _format: spec.format || "feed" };
   const showHeader = s.layout !== "cta" || s.header === true;
   return `<!doctype html><html><head><meta charset="utf-8"><style>${css}</style></head><body>
     <div class="slide ${theme} ${s.layout} ${spec.format === "story" ? "story" : ""} ${s.punch ? "has-punch" : ""} ${s.bg ? "has-photo" : ""} ${s.stack === "top" ? "stack-top" : ""}" style="--w:${w}px; --h:${h}px">

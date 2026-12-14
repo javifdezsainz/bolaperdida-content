@@ -1,0 +1,41 @@
+{
+ "format": "story",
+ "theme": "dark",
+ "slides": [
+  {
+   "layout": "cover",
+   "title": "Los 7 golfistas **que todos conocemos**",
+   "kicker": "[[Nuevo reel en el perfil]]",
+   "swipe": false, "flag": false, "counter": false,
+   "bg": "posts/2026-12-14-plan-semana/assets/tee-low.jpg", "bgPos": "50% 50%", "bgFade": "top"
+  },
+  {
+   "layout": "recycle",
+   "title": "Organizar una partida: **antes 63 mensajes**",
+   "post": "posts/2026-12-02-organiza-tu-partida/output/01.png",
+   "kicker": "[[Nuevo carrusel 👆]]",
+   "counter": false
+  },
+  {
+   "layout": "cover",
+   "title": "Hoyo 12. **Cero barras.**",
+   "kicker": "[[Nuevo reel en el perfil]]",
+   "swipe": false, "flag": false, "counter": false,
+   "bg": "posts/2026-12-14-plan-semana/assets/rey-leon-low.jpg", "bgPos": "50% 50%", "bgFade": "top"
+  },
+  {
+   "layout": "app",
+   "title": "¿Os falta **uno** para el finde? [[Que se apunte alguien]]",
+   "text": ["Propón tu partida en Bola Perdida.", "Se apuntan golfistas de tu nivel.", "**Gratis.** Enlace en la bio 👆"],
+   "screen": "brand/app-screens/guia/unirme.webp",
+   "counter": false
+  },
+  {
+   "layout": "recycle",
+   "title": "Por si te lo **perdiste** 👀",
+   "post": "posts/2026-12-14-plan-semana/assets/mejor-golpe.jpg",
+   "kicker": "[[¿El mejor golpe de tu vida?]]",
+   "counter": false
+  }
+ ]
+}

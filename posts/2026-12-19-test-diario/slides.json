@@ -1,0 +1,180 @@
+{
+ "format": "story",
+ "theme": "dark",
+ "slides": [
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Reglas",
+   "tagIcon": "flag",
+   "title": "¿Cuántos palos puedes llevar **como máximo** en la bolsa?",
+   "options": [
+    "10",
+    "12",
+    "14"
+   ],
+   "counter": false,
+   "note": "La respuesta, hoy a las **19:00**.",
+   "kicker": "Respóndenos A, B o C"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Reglas",
+   "tagIcon": "flag",
+   "title": "¿Cuántos palos puedes llevar **como máximo** en la bolsa?",
+   "options": [
+    "10",
+    "12",
+    "14"
+   ],
+   "counter": false,
+   "answer": 2,
+   "note": "**14** (regla 4.1b). Si llevas uno de más: 2 golpes de penalidad por cada hoyo jugado así, con un máximo de 4 en la vuelta.",
+   "kicker": "Mañana, otra a las 9:00"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Majors",
+   "tagIcon": "trophy",
+   "title": "¿Quién ha ganado **más majors** en la historia?",
+   "options": [
+    "Jack Nicklaus",
+    "Tiger Woods",
+    "Arnold Palmer"
+   ],
+   "counter": false,
+   "note": "La respuesta, hoy a las **19:00**.",
+   "kicker": "Respóndenos A, B o C"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Majors",
+   "tagIcon": "trophy",
+   "title": "¿Quién ha ganado **más majors** en la historia?",
+   "options": [
+    "Jack Nicklaus",
+    "Tiger Woods",
+    "Arnold Palmer"
+   ],
+   "counter": false,
+   "answer": 0,
+   "note": "**Jack Nicklaus**, con 18 (1962–1986). Tiger Woods tiene 15 y Arnold Palmer, 7. El último de Jack fue el Masters de 1986, con 46 años.",
+   "kicker": "Mañana, otra a las 9:00"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Curiosidades",
+   "tagIcon": "search",
+   "title": "¿Cómo se llama hacer **3 bajo par** en un hoyo?",
+   "options": [
+    "Eagle",
+    "Cóndor",
+    "Albatros"
+   ],
+   "counter": false,
+   "note": "La respuesta, hoy a las **19:00**.",
+   "kicker": "Respóndenos A, B o C"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Curiosidades",
+   "tagIcon": "search",
+   "title": "¿Cómo se llama hacer **3 bajo par** en un hoyo?",
+   "options": [
+    "Eagle",
+    "Cóndor",
+    "Albatros"
+   ],
+   "counter": false,
+   "answer": 2,
+   "note": "**Albatros** (o doble eagle): por ejemplo, un 2 en un par 5. Es más raro que un hoyo en uno. El cóndor es 4 bajo par y casi nadie lo ha visto.",
+   "kicker": "Mañana, otra a las 9:00"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Jugadores",
+   "tagIcon": "user-round",
+   "title": "¿Cuántos Masters ganó **Chema Olazábal?**",
+   "options": [
+    "1",
+    "2",
+    "3"
+   ],
+   "counter": false,
+   "note": "La respuesta, hoy a las **19:00**.",
+   "kicker": "Respóndenos A, B o C"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Jugadores",
+   "tagIcon": "user-round",
+   "title": "¿Cuántos Masters ganó **Chema Olazábal?**",
+   "options": [
+    "1",
+    "2",
+    "3"
+   ],
+   "counter": false,
+   "answer": 1,
+   "note": "**2**: en 1994 y en 1999. Con Seve (2), Sergio García (2017) y Jon Rahm (2023), España suma **6 chaquetas verdes**.",
+   "kicker": "Mañana, otra a las 9:00"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Reglas",
+   "tagIcon": "flag",
+   "title": "Pateas desde el green con la bandera puesta y **la bola le da.** ¿Qué pasa?",
+   "options": [
+    "2 golpes de penalidad",
+    "1 golpe de penalidad",
+    "Nada: juegas la bola donde quede"
+   ],
+   "counter": false,
+   "note": "La respuesta, hoy a las **19:00**.",
+   "kicker": "Respóndenos A, B o C"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Reglas",
+   "tagIcon": "flag",
+   "title": "Pateas desde el green con la bandera puesta y **la bola le da.** ¿Qué pasa?",
+   "options": [
+    "2 golpes de penalidad",
+    "1 golpe de penalidad",
+    "Nada: juegas la bola donde quede"
+   ],
+   "counter": false,
+   "answer": 2,
+   "note": "**Nada.** Desde 2019 puedes patear con la bandera puesta y, si la bola la golpea, no hay penalidad (regla 13.2a). Antes costaba 2 golpes.",
+   "kicker": "Mañana, otra a las 9:00"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Majors",
+   "tagIcon": "trophy",
+   "title": "¿Qué se lleva el ganador del **Masters de Augusta?**",
+   "options": [
+    "Una chaqueta verde",
+    "Una jarra de plata",
+    "Un cinturón de campeón"
+   ],
+   "counter": false,
+   "note": "La respuesta, hoy a las **19:00**.",
+   "kicker": "Respóndenos A, B o C"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Majors",
+   "tagIcon": "trophy",
+   "title": "¿Qué se lleva el ganador del **Masters de Augusta?**",
+   "options": [
+    "Una chaqueta verde",
+    "Una jarra de plata",
+    "Un cinturón de campeón"
+   ],
+   "counter": false,
+   "answer": 0,
+   "note": "**Una chaqueta verde.** Se entrega desde 1949 (Sam Snead fue el primero). El campeón se la lleva a casa un año; luego se queda en el club. La jarra de plata es la del Open.",
+   "kicker": "Mañana, las 6 en el perfil"
+  }
+ ]
+}
