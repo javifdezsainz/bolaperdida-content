@@ -4,12 +4,12 @@ Status: **proposed** | approved (YYYY-MM-DD) · Owner approves by replying in th
 
 | Day | Time | Kind | Piece | Status | Notes |
 |---|---|---|---|---|---|
-| Tue | 13:30 | Reel | … | approved / gap / proposed | |
-| Tue | 14:00 | Story (support) | «Nuevo reel» … | proposed | rendered: posts/…/output/01.png |
-| Wed | 20:00 | Carousel | … | | |
-| Wed | 20:30 | Story (support) | «Nuevo carrusel» … | | |
-| Thu | 20:00 | Reel | … | | |
-| Thu | 20:30 | Story (support) | | | |
+| Tue | 11:00 / 13:30 | Reel | … | approved / gap / proposed | |
+| Tue | +30 min | Story (support) | «Nuevo reel» … | proposed | rendered: posts/…/output/01.png |
+| Wed | 13:30 | Carousel | … | | |
+| Wed | 14:00 | Story (support) | «Nuevo carrusel» … | | |
+| Thu | 13:30 / 11:00 | Reel | … | | |
+| Thu | +30 min | Story (support) | | | |
 | Fri | 14:00 | Stories | «¿Juegas este finde?» + app | | |
 | Sat | 18:00 | Story (optional) | question | | |
 | Sun | 20:30 | Story (re-share) | «Por si te lo perdiste»: … | | |

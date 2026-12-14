@@ -1,6 +1,6 @@
 # Weekly publishing calendar (Instagram)
 
-Times are Spain (Europe/Madrid). Version 1.1, 2026-12-02 (evening slot moved from 21:00 to 20:00: Metricool data puts Spain's Instagram activity peak at 19–21 h, max 20 h). Based on audience habits (not enough account data yet: Instagram only shows follower activity/demographics from 100 followers).
+Times are Spain (Europe/Madrid). Version 1.2, 2026-12-14: **feed posts no longer go out in the evening** (owner: «20:00 es un poco tarde»); reels and carousels test **11:00 (mid-morning break) vs 13:30 (lunch break)**. (v1.1, 2026-12-02, had moved the evening slot from 21:00 to 20:00.) Based on audience habits (not enough account data yet: Instagram only shows follower activity/demographics from 100 followers).
 
 ## Logic
 - Amateur golfers **play on weekend mornings** (Sat/Sun 8–14 h): don't post feed content then.
@@ -13,19 +13,22 @@ Times are Spain (Europe/Madrid). Version 1.1, 2026-12-02 (evening slot moved fro
 |---|---|---|---|
 | **Sat–Thu** | **09:00 / 19:00** | Story «Test del día»: question at 09:00, answer at 19:00 the same day (`brand/carousels-stories.md`) | Daily habit, morning slot under test |
 | Mon | — | (no feed post; Monday report 07:36 → plan the week) | |
-| **Tue** | **13:30** | **Reel A** (humour / pain point) | Lunch-break scroll, start of the week |
-| Tue | 14:00 | Story: «Nuevo reel» frame (30 min after Reel A) | Push the reel to followers |
-| **Wed** | **20:00** | **Carousel** (list / "¿cuál eres tú?" / guide) | Evening, time to swipe and read |
-| **Thu** | **20:00** | **Reel B** (app as punchline: find people for the weekend) | Weekend planning starts |
+| **Tue** | **11:00 / 13:30** | **Reel A** (humour / pain point) | Slot test: alternates week to week with Thu |
+| Tue | +30 min | Story: «Nuevo reel» frame (30 min after Reel A) | Push the reel to followers |
+| **Wed** | **13:30** | **Carousel** (list / "¿cuál eres tú?" / guide) | Lunch break, time to swipe |
+| Wed | 14:00 | Story: «Nuevo carrusel» | |
+| **Thu** | **13:30 / 11:00** | **Reel B** (app as punchline: find people for the weekend) | Weekend planning starts; the other slot of the test |
+| Thu | +30 min | Story: «Nuevo reel» | |
 | **Fri** | **14:00** | Stories: «¿Juegas este finde? Partidas abiertas» + **link sticker** | Highest intent to play |
 | **Fri** | **09:00** | **Carousel «Test de la semana»** (the week's 6 questions) | Same 09:00 habit as the daily test (owner, 2026-12-09); drives comments |
 | Sat | 18:00 | Story (optional): light question «respóndenos con el número» | After the round, on the sofa |
 | **Sun** | **20:30** | Story: recycled content («por si te lo perdiste») or interactive question; optional 3rd feed post when cadence grows | Relaxed Sunday-evening scroll |
 
-## Slot test (first 4 weeks: until ~2027-01-03)
-- Reels alternate between **13:30** and **20:00** (Tue A at 13:30 / Thu B at 20:00, then swap the following week).
+## Slot test (from 2026-12-14, ~6 weeks: until end of January 2027)
+- Owner's decision (2026-12-14): compare **11:00 vs 13:30** for reels (the evening slot is dropped: «20:00 es un poco tarde»). Week of 14 Dec: Tue reel A at **11:00**, Thu reel B at **13:30**; the following week they swap, and so on.
+- Earlier data (13:30 vs 20:00, 2 weeks): 13:30 «¿Cuántos has hecho?» 141 views (holiday); 20:00 «El grupo de WhatsApp» 197 and «El rey de su grupo» 120. Not conclusive.
 - The Monday report compares **reach and views per reel** by slot (and day), noting content type as a confounder.
-- After 4 weeks (or 100 followers, when Instagram's "most active times" appears): fix the best slots and update this file.
+- After ~4 reels per slot (or 100 followers, when Instagram's "most active times" appears): fix the best slot and update this file.
 
 ## Rules
 - Avoid Saturday/Sunday 8:00–14:00 for feed posts.
@@ -47,7 +50,7 @@ Re-publication rules:
 - **Remix, not repost:** a reel or carousel in the top third by views can return to the **feed after ≥ 6 weeks** only as a remix (new hook in the first 2 s, new caption, or carousel→reel / reel→carousel). Never the identical file (Instagram treats it as unoriginal and limits reach).
 - **Evergreen app content** (how it works, formats explained) can be re-shared as stories every ~4 weeks.
 - **Highlights** (Cómo funciona, Liga, Modalidades) are not available via API: the plan lists the stories worth adding and the owner adds them in the app (optional).
-- At most **1 re-publication in the feed per week**, and never in a test slot that would distort the 13:30 vs 20:00 comparison.
+- At most **1 re-publication in the feed per week**, and never in a test slot that would distort the 11:00 vs 13:30 comparison.
 
 Stories come first from the library (ready or evergreen ♻️, not used in the last ~4 weeks); new ones are produced only to fill what's missing. Days without new content (Mon, Fri, Sat, Sun) get stories built from existing content (support, weekly and re-publication stories). A feed remix counts as the 1 weekly feed re-publication and only appears once there are pieces ≥ 6 weeks old (from mid-January 2027).
 
