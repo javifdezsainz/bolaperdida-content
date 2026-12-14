@@ -354,7 +354,11 @@
   "files": [
    "posts/2026-12-12-test-diario/output/06.png"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "18138823465776457",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4052128334213519196",
+  "published_at": "2026-12-14T18:02:53+0000",
+  "error": null
  },
  {
   "id": "2026-12-15-test-doble-golpe-pregunta",
