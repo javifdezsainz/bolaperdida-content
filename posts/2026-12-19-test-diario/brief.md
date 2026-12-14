@@ -1,7 +1,7 @@
 # Test diario · semana 2 (sáb 19 – jue 24 dic 2026)
 
 Type: stories («Test del día», formato semanal aprobado por el dueño el 2026-12-09)
-Status: proposed (plan del lunes 2026-12-14) · se programa al aprobar el plan (sáb 19 – jue 24 dic, 09:00 pregunta, 19:00 respuesta)
+Status: approved (dueño, 2026-12-14, «plan aprobado») · programado sáb 19 – jue 24 dic (09:00 pregunta, 19:00 respuesta)
 
 ## Preguntas
 | Día | Tema | Pregunta | A | B | C | Correcta | Explicación |

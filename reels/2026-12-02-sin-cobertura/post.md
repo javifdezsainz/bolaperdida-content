@@ -2,7 +2,7 @@
 
 Ready-to-paste copy for publishing. **Source of truth for the published text**: the brief holds drafts, this file holds what goes out (and, after posting, what actually went out).
 
-- Status: video **approved** (owner, 2026-12-02: re-ducked mix). **Copy approved** (owner, 2026-12-02, incl. first comment). Ready for the Monday planning meeting (7 Dec).
+- Status: approved · **scheduled 2026-12-17 13:30** (weekly plan 2026-12-14, approved by the owner)
 - **Video to upload: `output/sin-cobertura-final.mov`** (owner's CapCut music, re-ducked by Claude with `tools/duck_music.py --music-db -8`; 25.0 s, −14.5 LUFS; picture = owner's export, stream copy).
 - `output/sin-cobertura-capcut-original.mov`: owner's original export. `output/sin-cobertura-v3.mp4`: voice-only edit master.
 - Posted: —

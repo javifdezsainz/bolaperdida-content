@@ -31,9 +31,32 @@ Se actualiza solo cada vez que se aprueba o publica algo (`tools/publish.py`). H
 | Lun 14/12 09:00 | 📱 Story | test golf en la luna pregunta | ⏳ Programado  |  | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
 | Lun 14/12 19:00 | 📱 Story | test golf en la luna respuesta | ⏳ Programado  |  | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
 | Mar 15/12 09:00 | 📱 Story | test doble golpe pregunta | ⏳ Programado  |  | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
+| Mar 15/12 11:00 | 🎬 Reel | reel 7 golfistas | ⏳ Programado  |  | [reels/2026-12-11-7-golfistas](../reels/2026-12-11-7-golfistas) |
+| Mar 15/12 11:30 | 📱 Story | story nuevo reel | ⏳ Programado  |  | [posts/2026-12-14-plan-semana](../posts/2026-12-14-plan-semana) |
 | Mar 15/12 19:00 | 📱 Story | test doble golpe respuesta | ⏳ Programado  |  | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
 | Mié 16/12 09:00 | 📱 Story | test por que 18 hoyos pregunta | ⏳ Programado  |  | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
+| Mié 16/12 13:30 | 📸 Carrusel | carousel organiza tu partida | ⏳ Programado  |  | [posts/2026-12-02-organiza-tu-partida](../posts/2026-12-02-organiza-tu-partida) |
+| Mié 16/12 14:00 | 📱 Story | story nuevo carrusel | ⏳ Programado  |  | [posts/2026-12-14-plan-semana](../posts/2026-12-14-plan-semana) |
 | Mié 16/12 19:00 | 📱 Story | test por que 18 hoyos respuesta | ⏳ Programado  |  | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
 | Jue 17/12 09:00 | 📱 Story | test primer major rahm pregunta | ⏳ Programado  |  | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
+| Jue 17/12 13:30 | 🎬 Reel | reel sin cobertura | ⏳ Programado  |  | [reels/2026-12-02-sin-cobertura](../reels/2026-12-02-sin-cobertura) |
+| Jue 17/12 14:00 | 📱 Story | story nuevo reel | ⏳ Programado  |  | [posts/2026-12-14-plan-semana](../posts/2026-12-14-plan-semana) |
 | Jue 17/12 19:00 | 📱 Story | test primer major rahm respuesta | ⏳ Programado  |  | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
 | Vie 18/12 09:00 | 📸 Carrusel | carousel test semana 1 | ⏳ Programado  |  | [posts/2026-12-18-test-semana-1](../posts/2026-12-18-test-semana-1) |
+| Vie 18/12 14:00 | 📱 Story | story os falta uno | ⏳ Programado  |  | [posts/2026-12-14-plan-semana](../posts/2026-12-14-plan-semana) |
+| Vie 18/12 14:01 | 📱 Story | story un 5 o eran 6 | ⏳ Programado  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |
+| Sáb 19/12 09:00 | 📱 Story | test palos en la bolsa pregunta | ⏳ Programado  |  | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
+| Sáb 19/12 18:00 | 📱 Story | story swings de practica | ⏳ Programado  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |
+| Sáb 19/12 19:00 | 📱 Story | test palos en la bolsa respuesta | ⏳ Programado  |  | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
+| Dom 20/12 09:00 | 📱 Story | test mas majors nicklaus pregunta | ⏳ Programado  |  | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
+| Dom 20/12 19:00 | 📱 Story | test mas majors nicklaus respuesta | ⏳ Programado  |  | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
+| Dom 20/12 20:30 | 📱 Story | story por si te lo perdiste | ⏳ Programado  |  | [posts/2026-12-14-plan-semana](../posts/2026-12-14-plan-semana) |
+| Lun 21/12 09:00 | 📱 Story | test albatros pregunta | ⏳ Programado  |  | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
+| Lun 21/12 19:00 | 📱 Story | test albatros respuesta | ⏳ Programado  |  | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
+| Mar 22/12 09:00 | 📱 Story | test masters olazabal pregunta | ⏳ Programado  |  | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
+| Mar 22/12 19:00 | 📱 Story | test masters olazabal respuesta | ⏳ Programado  |  | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
+| Mié 23/12 09:00 | 📱 Story | test bandera en el hoyo pregunta | ⏳ Programado  |  | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
+| Mié 23/12 19:00 | 📱 Story | test bandera en el hoyo respuesta | ⏳ Programado  |  | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
+| Jue 24/12 09:00 | 📱 Story | test chaqueta verde pregunta | ⏳ Programado  |  | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
+| Jue 24/12 19:00 | 📱 Story | test chaqueta verde respuesta | ⏳ Programado  |  | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
+| Vie 25/12 09:00 | 📸 Carrusel | carousel test semana 2 | ⏳ Programado  |  | [posts/2026-12-25-test-semana-2](../posts/2026-12-25-test-semana-2) |

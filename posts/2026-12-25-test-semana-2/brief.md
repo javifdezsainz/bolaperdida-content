@@ -1,7 +1,7 @@
 # Test de la semana 2 (carrusel, vie 25 dic 2026)
 
 Type: carousel (resumen semanal del «Test del día»)
-Status: proposed (plan del lunes 2026-12-14) · vie 25 dic 09:00
+Status: approved (dueño, 2026-12-14, «plan aprobado») · programado vie 25 dic 09:00
 
 Las 6 preguntas de `posts/2026-12-19-test-diario/` (fuentes allí). 9 slides: portada → las 6 preguntas → «Soluciones» → CTA «¿Cuántas has acertado?». Mismo patrón que la semana 1.
 

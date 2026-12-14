@@ -2,9 +2,9 @@
 
 Ready-to-paste copy for publishing. **Source of truth for the published text**: the brief holds drafts, this file holds what goes out (and, after posting, what actually went out).
 
-- Status: approved (owner, 2026-12-11: video + caption; ready for Monday's plan)
+- Status: approved · **scheduled 2026-12-15 11:00** (weekly plan 2026-12-14, approved by the owner)
 - Video: `output/7-golfistas-final.mp4` (v2 + owner music, re-ducked)
-- Planned date:
+- Planned date: 2026-12-15 11:00
 - Posted:
 
 ## Instagram Reels
