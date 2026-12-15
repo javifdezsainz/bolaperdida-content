@@ -827,12 +827,17 @@
   ],
   "post": "reels/2026-12-11-7-golfistas/post.md",
   "evergreen": true,
-  "status": "scheduled",
+  "status": "published",
   "added": "2026-12-11",
   "queue": [
    "2026-12-15-reel-7-golfistas"
   ],
-  "next": "2026-12-15 11:00"
+  "published": [
+   {
+    "date": "2026-12-15T10:03:46+0000",
+    "link": "https://www.instagram.com/reel/Dg9xPbMPxcT/"
+   }
+  ]
  },
  {
   "id": "story-test-palos-en-la-bolsa-pregunta",

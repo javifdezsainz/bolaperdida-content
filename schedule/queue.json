@@ -384,8 +384,11 @@
   "files": [
    "reels/2026-12-11-7-golfistas/output/7-golfistas-final.mp4"
   ],
-  "status": "approved",
-  "error": null
+  "status": "published",
+  "error": null,
+  "media_id": "17953678881357896",
+  "permalink": "https://www.instagram.com/reel/Dg9xPbMPxcT/",
+  "published_at": "2026-12-15T10:03:46+0000"
  },
  {
   "id": "2026-12-15-story-nuevo-reel",

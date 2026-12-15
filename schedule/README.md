@@ -31,7 +31,7 @@ Se actualiza solo cada vez que se aprueba o publica algo (`tools/publish.py`). H
 | Lun 14/12 09:00 | 📱 Story | test golf en la luna pregunta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4051826503768724217) | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
 | Lun 14/12 19:00 | 📱 Story | test golf en la luna respuesta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4052128334213519196) | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
 | Mar 15/12 09:00 | 📱 Story | test doble golpe pregunta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4052551104269365289) | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
-| Mar 15/12 11:00 | 🎬 Reel | reel 7 golfistas | ⏳ Programado  |  | [reels/2026-12-11-7-golfistas](../reels/2026-12-11-7-golfistas) |
+| Mar 15/12 11:00 | 🎬 Reel | reel 7 golfistas | ✅ Publicado  | [ver](https://www.instagram.com/reel/Dg9xPbMPxcT/) | [reels/2026-12-11-7-golfistas](../reels/2026-12-11-7-golfistas) |
 | Mar 15/12 11:30 | 📱 Story | story nuevo reel | ⏳ Programado  |  | [posts/2026-12-14-plan-semana](../posts/2026-12-14-plan-semana) |
 | Mar 15/12 19:00 | 📱 Story | test doble golpe respuesta | ⏳ Programado  |  | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
 | Mié 16/12 09:00 | 📱 Story | test por que 18 hoyos pregunta | ⏳ Programado  |  | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
