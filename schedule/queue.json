@@ -412,7 +412,11 @@
   "files": [
    "posts/2026-12-12-test-diario/output/08.png"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "18381726538215296",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4052853111010628246",
+  "published_at": "2026-12-15T18:02:46+0000",
+  "error": null
  },
  {
   "id": "2026-12-16-test-por-que-18-hoyos-pregunta",

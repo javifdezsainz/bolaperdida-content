@@ -710,7 +710,7 @@
   "type": "story",
   "title": "Test del día · Respuesta: «En un mismo swing le das dos veces a la bola sin querer. ¿Cuántos golpes cuentas?»",
   "use": "quiz",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-12-test-diario",
   "files": [
    "posts/2026-12-12-test-diario/output/08.png"
@@ -720,7 +720,12 @@
   "queue": [
    "2026-12-15-test-doble-golpe-respuesta"
   ],
-  "next": "2026-12-15 19:00"
+  "published": [
+   {
+    "date": "2026-12-15T18:02:46+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4052853111010628246"
+   }
+  ]
  },
  {
   "id": "story-test-por-que-18-hoyos-pregunta",

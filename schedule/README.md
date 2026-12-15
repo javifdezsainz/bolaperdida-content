@@ -33,7 +33,7 @@ Se actualiza solo cada vez que se aprueba o publica algo (`tools/publish.py`). H
 | Mar 15/12 09:00 | 📱 Story | test doble golpe pregunta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4052551104269365289) | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
 | Mar 15/12 11:00 | 🎬 Reel | reel 7 golfistas | ✅ Publicado  | [ver](https://www.instagram.com/reel/Dg9xPbMPxcT/) | [reels/2026-12-11-7-golfistas](../reels/2026-12-11-7-golfistas) |
 | Mar 15/12 11:30 | 📱 Story | story nuevo reel | ⏭️ No hizo falta (lo compartiste tú)  |  | [posts/2026-12-14-plan-semana](../posts/2026-12-14-plan-semana) |
-| Mar 15/12 19:00 | 📱 Story | test doble golpe respuesta | ⏳ Programado  |  | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
+| Mar 15/12 19:00 | 📱 Story | test doble golpe respuesta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4052853111010628246) | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
 | Mié 16/12 09:00 | 📱 Story | test por que 18 hoyos pregunta | ⏳ Programado  |  | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
 | Mié 16/12 13:30 | 📸 Carrusel | carousel organiza tu partida | ⏳ Programado  |  | [posts/2026-12-02-organiza-tu-partida](../posts/2026-12-02-organiza-tu-partida) |
 | Mié 16/12 14:00 | 📱 Story | story nuevo carrusel | ⏳ Programado  |  | [posts/2026-12-14-plan-semana](../posts/2026-12-14-plan-semana) |
