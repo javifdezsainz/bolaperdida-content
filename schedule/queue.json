@@ -400,8 +400,9 @@
    "posts/2026-12-14-plan-semana/output/01.png"
   ],
   "caption": "",
-  "status": "approved",
-  "error": null
+  "status": "skipped",
+  "error": null,
+  "note": "El dueño ya compartió el reel en su story: no se publica la story automática."
  },
  {
   "id": "2026-12-15-test-doble-golpe-respuesta",
