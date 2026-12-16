@@ -759,7 +759,7 @@
   "type": "story",
   "title": "Test del día · Respuesta: «¿Por qué un campo tiene 18 hoyos?»",
   "use": "quiz",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-12-test-diario",
   "files": [
    "posts/2026-12-12-test-diario/output/10.png"
@@ -769,7 +769,12 @@
   "queue": [
    "2026-12-16-test-por-que-18-hoyos-respuesta"
   ],
-  "next": "2026-12-16 19:00"
+  "published": [
+   {
+    "date": "2026-12-16T18:02:43+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4053577869166723872"
+   }
+  ]
  },
  {
   "id": "story-test-primer-major-rahm-pregunta",

@@ -476,7 +476,11 @@
   "files": [
    "posts/2026-12-12-test-diario/output/10.png"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "18118668554116090",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4053577869166723872",
+  "published_at": "2026-12-16T18:02:43+0000",
+  "error": null
  },
  {
   "id": "2026-12-17-test-primer-major-rahm-pregunta",
