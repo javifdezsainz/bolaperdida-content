@@ -1106,7 +1106,7 @@
   "title": "«Organizar una partida: antes 63 mensajes» Nuevo carrusel 👆",
   "use": "support",
   "for": "carousel-organiza-tu-partida",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-14-plan-semana",
   "files": [
    "posts/2026-12-14-plan-semana/output/02.png"
@@ -1115,7 +1115,12 @@
   "queue": [
    "2026-12-16-story-nuevo-carrusel"
   ],
-  "next": "2026-12-16 14:00"
+  "published": [
+   {
+    "date": "2026-12-16T13:02:38+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4053426827909538367"
+   }
+  ]
  },
  {
   "id": "story-nuevo-reel-sin-cobertura",

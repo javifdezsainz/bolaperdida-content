@@ -462,8 +462,11 @@
    "posts/2026-12-14-plan-semana/output/02.png"
   ],
   "caption": "",
-  "status": "approved",
-  "error": null
+  "status": "published",
+  "error": null,
+  "media_id": "18054887345828493",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4053426827909538367",
+  "published_at": "2026-12-16T13:02:38+0000"
  },
  {
   "id": "2026-12-16-test-por-que-18-hoyos-respuesta",
