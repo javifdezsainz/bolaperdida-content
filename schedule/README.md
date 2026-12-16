@@ -35,7 +35,7 @@ Se actualiza solo cada vez que se aprueba o publica algo (`tools/publish.py`). H
 | Mar 15/12 11:30 | 📱 Story | story nuevo reel | ⏭️ No hizo falta (lo compartiste tú)  |  | [posts/2026-12-14-plan-semana](../posts/2026-12-14-plan-semana) |
 | Mar 15/12 19:00 | 📱 Story | test doble golpe respuesta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4052853111010628246) | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
 | Mié 16/12 09:00 | 📱 Story | test por que 18 hoyos pregunta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4053276017816264622) | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
-| Mié 16/12 13:30 | 📸 Carrusel | carousel organiza tu partida | ⏳ Programado  |  | [posts/2026-12-02-organiza-tu-partida](../posts/2026-12-02-organiza-tu-partida) |
+| Mié 16/12 13:30 | 📸 Carrusel | carousel organiza tu partida | ✅ Publicado  | [ver](https://www.instagram.com/p/DhAnMLVD2ls/) | [posts/2026-12-02-organiza-tu-partida](../posts/2026-12-02-organiza-tu-partida) |
 | Mié 16/12 14:00 | 📱 Story | story nuevo carrusel | ⏳ Programado  |  | [posts/2026-12-14-plan-semana](../posts/2026-12-14-plan-semana) |
 | Mié 16/12 19:00 | 📱 Story | test por que 18 hoyos respuesta | ⏳ Programado  |  | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
 | Jue 17/12 09:00 | 📱 Story | test primer major rahm pregunta | ⏳ Programado  |  | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |

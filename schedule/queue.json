@@ -447,8 +447,11 @@
    "posts/2026-12-02-organiza-tu-partida/output/06.png",
    "posts/2026-12-02-organiza-tu-partida/output/07.png"
   ],
-  "status": "approved",
-  "error": null
+  "status": "published",
+  "error": null,
+  "media_id": "18394098610227259",
+  "permalink": "https://www.instagram.com/p/DhAnMLVD2ls/",
+  "published_at": "2026-12-16T12:33:12+0000"
  },
  {
   "id": "2026-12-16-story-nuevo-carrusel",

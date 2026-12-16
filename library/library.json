@@ -232,7 +232,7 @@
   "type": "carousel",
   "title": "Organizar una partida: antes 63 mensajes, ahora 3 pasos",
   "pillar": "app",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-02-organiza-tu-partida",
   "files": [
    "posts/2026-12-02-organiza-tu-partida/output/01.png",
@@ -250,7 +250,12 @@
   "queue": [
    "2026-12-16-carousel-organiza-tu-partida"
   ],
-  "next": "2026-12-16 13:30"
+  "published": [
+   {
+    "date": "2026-12-16T12:33:12+0000",
+    "link": "https://www.instagram.com/p/DhAnMLVD2ls/"
+   }
+  ]
  },
  {
   "id": "reel-sin-cobertura",
