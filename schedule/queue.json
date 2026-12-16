@@ -426,7 +426,11 @@
   "files": [
    "posts/2026-12-12-test-diario/output/09.png"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "18429455398159507",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4053276017816264622",
+  "published_at": "2026-12-16T08:03:01+0000",
+  "error": null
  },
  {
   "id": "2026-12-16-carousel-organiza-tu-partida",
