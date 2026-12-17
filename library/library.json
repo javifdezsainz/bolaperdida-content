@@ -268,12 +268,17 @@
   ],
   "post": "reels/2026-12-02-sin-cobertura/post.md",
   "evergreen": true,
-  "status": "scheduled",
+  "status": "published",
   "added": "2026-12-02",
   "queue": [
    "2026-12-17-reel-sin-cobertura"
   ],
-  "next": "2026-12-17 13:30"
+  "published": [
+   {
+    "date": "2026-12-17T12:33:09+0000",
+    "link": "https://www.instagram.com/reel/DhDL72YRmRy/"
+   }
+  ]
  },
  {
   "id": "story-hoyo-12-sin-cobertura",

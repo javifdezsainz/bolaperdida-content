@@ -506,8 +506,11 @@
   "files": [
    "reels/2026-12-02-sin-cobertura/output/sin-cobertura-final.mov"
   ],
-  "status": "approved",
-  "error": null
+  "status": "published",
+  "error": null,
+  "media_id": "18002728239022328",
+  "permalink": "https://www.instagram.com/reel/DhDL72YRmRy/",
+  "published_at": "2026-12-17T12:33:09+0000"
  },
  {
   "id": "2026-12-17-story-nuevo-reel",

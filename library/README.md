@@ -8,11 +8,11 @@ Todo lo **producido**: lo que está listo para el plan del lunes, lo programado 
 
 | Tipo | Pieza | Uso / pilar | Estado | Fecha | Enlace | Carpeta | Notas |
 |---|---|---|---|---|---|---|---|
-| 🎬 Reel | Sin cobertura en el hoyo 12 ♻️ | humour | ⏳ Programada | 2026-12-17 13:30 |  | [reels/2026-12-02-sin-cobertura](../reels/2026-12-02-sin-cobertura) |  |
 | 🎬 Reel | Los 7 golfistas que todos conocemos ♻️ | humour | ✅ Publicada | 2026-12-15T10:03 | [ver](https://www.instagram.com/reel/Dg9xPbMPxcT/) | [reels/2026-12-11-7-golfistas](../reels/2026-12-11-7-golfistas) |  |
 | 🎬 Reel | ¿Cuántos has hecho? «Un cuatro» ♻️ | humour | ✅ Publicada | 2026-12-08T12:33 | [ver](https://www.instagram.com/reel/DgsA1CWgtxQ/) | [reels/2026-12-02-cuantos-has-hecho](../reels/2026-12-02-cuantos-has-hecho) |  |
 | 🎬 Reel | El rey de su grupo ♻️ | league | ✅ Publicada | 2026-12-10T19:03 | [ver](https://www.instagram.com/reel/Dgx3ARfzIZw/) | [reels/2026-12-02-el-rey-de-su-grupo](../reels/2026-12-02-el-rey-de-su-grupo) |  |
 | 🎬 Reel | El grupo de WhatsApp ♻️ | humour | ✅ Publicada | 2026-12-03T19:02 | [ver](https://www.instagram.com/reel/Dgf1T-POuPL/) | [reels/2026-12-01-el-grupo-de-whatsapp](../reels/2026-12-01-el-grupo-de-whatsapp) |  |
+| 🎬 Reel | Sin cobertura en el hoyo 12 ♻️ | humour | ✅ Publicada | 2026-12-17T12:33 | [ver](https://www.instagram.com/reel/DhDL72YRmRy/) | [reels/2026-12-02-sin-cobertura](../reels/2026-12-02-sin-cobertura) |  |
 
 ## Carruseles · 1 listos
 
