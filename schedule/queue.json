@@ -522,8 +522,11 @@
    "posts/2026-12-14-plan-semana/output/03.png"
   ],
   "caption": "",
-  "status": "approved",
-  "error": null
+  "status": "published",
+  "error": null,
+  "media_id": "17970641748213417",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4054151719872984057",
+  "published_at": "2026-12-17T13:02:52+0000"
  },
  {
   "id": "2026-12-17-test-primer-major-rahm-respuesta",

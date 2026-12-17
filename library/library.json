@@ -1143,7 +1143,7 @@
   "title": "«Hoyo 12. Cero barras.» Nuevo reel en el perfil",
   "use": "support",
   "for": "reel-sin-cobertura",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-14-plan-semana",
   "files": [
    "posts/2026-12-14-plan-semana/output/03.png"
@@ -1152,7 +1152,12 @@
   "queue": [
    "2026-12-17-story-nuevo-reel"
   ],
-  "next": "2026-12-17 14:00"
+  "published": [
+   {
+    "date": "2026-12-17T13:02:52+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4054151719872984057"
+   }
+  ]
  },
  {
   "id": "story-os-falta-uno",
