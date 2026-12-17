@@ -490,7 +490,11 @@
   "files": [
    "posts/2026-12-12-test-diario/output/11.png"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "18118836407111737",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4054000821733015998",
+  "published_at": "2026-12-17T08:03:04+0000",
+  "error": null
  },
  {
   "id": "2026-12-17-reel-sin-cobertura",
