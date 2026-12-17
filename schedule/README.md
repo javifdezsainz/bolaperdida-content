@@ -41,7 +41,7 @@ Se actualiza solo cada vez que se aprueba o publica algo (`tools/publish.py`). H
 | Jue 17/12 09:00 | 📱 Story | test primer major rahm pregunta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4054000821733015998) | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
 | Jue 17/12 13:30 | 🎬 Reel | reel sin cobertura | ✅ Publicado  | [ver](https://www.instagram.com/reel/DhDL72YRmRy/) | [reels/2026-12-02-sin-cobertura](../reels/2026-12-02-sin-cobertura) |
 | Jue 17/12 14:00 | 📱 Story | story nuevo reel | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4054151719872984057) | [posts/2026-12-14-plan-semana](../posts/2026-12-14-plan-semana) |
-| Jue 17/12 19:00 | 📱 Story | test primer major rahm respuesta | ⏳ Programado  |  | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
+| Jue 17/12 19:00 | 📱 Story | test primer major rahm respuesta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4054302738666637389) | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
 | Vie 18/12 09:00 | 📸 Carrusel | carousel test semana 1 | ⏳ Programado  |  | [posts/2026-12-18-test-semana-1](../posts/2026-12-18-test-semana-1) |
 | Vie 18/12 14:00 | 📱 Story | story os falta uno | ⏳ Programado  |  | [posts/2026-12-14-plan-semana](../posts/2026-12-14-plan-semana) |
 | Vie 18/12 14:01 | 📱 Story | story un 5 o eran 6 | ⏳ Programado  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |

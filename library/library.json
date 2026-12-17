@@ -808,7 +808,7 @@
   "type": "story",
   "title": "Test del día · Respuesta: «¿Cuál fue el primer major de Jon Rahm?»",
   "use": "quiz",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-12-test-diario",
   "files": [
    "posts/2026-12-12-test-diario/output/12.png"
@@ -818,7 +818,12 @@
   "queue": [
    "2026-12-17-test-primer-major-rahm-respuesta"
   ],
-  "next": "2026-12-17 19:00"
+  "published": [
+   {
+    "date": "2026-12-17T18:03:02+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4054302738666637389"
+   }
+  ]
  },
  {
   "id": "carousel-test-semana-1",
