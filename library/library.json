@@ -830,7 +830,7 @@
   "type": "carousel",
   "title": "Test de la semana 1: ¿cuántas aciertas? (6 preguntas)",
   "pillar": "know-how",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-18-test-semana-1",
   "files": [
    "posts/2026-12-18-test-semana-1/output/01.png",
@@ -849,7 +849,12 @@
   "queue": [
    "2026-12-18-carousel-test-semana-1"
   ],
-  "next": "2026-12-18 09:00"
+  "published": [
+   {
+    "date": "2026-12-18T08:03:26+0000",
+    "link": "https://www.instagram.com/p/DhFR6IJFWYh/"
+   }
+  ]
  },
  {
   "id": "reel-7-golfistas",
