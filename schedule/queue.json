@@ -574,8 +574,11 @@
    "posts/2026-12-14-plan-semana/output/04.png"
   ],
   "caption": "",
-  "status": "approved",
-  "error": null
+  "status": "published",
+  "error": null,
+  "media_id": "18481703431186731",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4054876540365263523",
+  "published_at": "2026-12-18T13:02:57+0000"
  },
  {
   "id": "2026-12-18-story-un-5-o-eran-6",
@@ -586,8 +589,11 @@
    "posts/2026-12-03-banco-stories/output/05.png"
   ],
   "caption": "",
-  "status": "approved",
-  "error": null
+  "status": "published",
+  "error": null,
+  "media_id": "17962517151282200",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4054876617289711997",
+  "published_at": "2026-12-18T13:03:06+0000"
  },
  {
   "id": "2026-12-19-test-palos-en-la-bolsa-pregunta",

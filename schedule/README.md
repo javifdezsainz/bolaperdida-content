@@ -43,8 +43,8 @@ Se actualiza solo cada vez que se aprueba o publica algo (`tools/publish.py`). H
 | Jue 17/12 14:00 | 📱 Story | story nuevo reel | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4054151719872984057) | [posts/2026-12-14-plan-semana](../posts/2026-12-14-plan-semana) |
 | Jue 17/12 19:00 | 📱 Story | test primer major rahm respuesta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4054302738666637389) | [posts/2026-12-12-test-diario](../posts/2026-12-12-test-diario) |
 | Vie 18/12 09:00 | 📸 Carrusel | carousel test semana 1 | ✅ Publicado  | [ver](https://www.instagram.com/p/DhFR6IJFWYh/) | [posts/2026-12-18-test-semana-1](../posts/2026-12-18-test-semana-1) |
-| Vie 18/12 14:00 | 📱 Story | story os falta uno | ⏳ Programado  |  | [posts/2026-12-14-plan-semana](../posts/2026-12-14-plan-semana) |
-| Vie 18/12 14:01 | 📱 Story | story un 5 o eran 6 | ⏳ Programado  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |
+| Vie 18/12 14:00 | 📱 Story | story os falta uno | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4054876540365263523) | [posts/2026-12-14-plan-semana](../posts/2026-12-14-plan-semana) |
+| Vie 18/12 14:01 | 📱 Story | story un 5 o eran 6 | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4054876617289711997) | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |
 | Sáb 19/12 09:00 | 📱 Story | test palos en la bolsa pregunta | ⏳ Programado  |  | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
 | Sáb 19/12 18:00 | 📱 Story | story swings de practica | ⏳ Programado  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |
 | Sáb 19/12 19:00 | 📱 Story | test palos en la bolsa respuesta | ⏳ Programado  |  | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |

@@ -298,7 +298,7 @@
   "type": "story",
   "title": "«¿Un 5… o eran 6?» Cuentas claras y amistades largas",
   "use": "app",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-03-banco-stories",
   "files": [
    "posts/2026-12-03-banco-stories/output/05.png"
@@ -308,7 +308,12 @@
   "queue": [
    "2026-12-18-story-un-5-o-eran-6"
   ],
-  "next": "2026-12-18 14:01"
+  "published": [
+   {
+    "date": "2026-12-18T13:03:06+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4054876617289711997"
+   }
+  ]
  },
  {
   "id": "story-jugar-ahora-qr",
@@ -1174,7 +1179,7 @@
   "type": "story",
   "title": "«¿Os falta uno para el finde? Que se apunte alguien» (app, enlace en la bio)",
   "use": "weekly",
-  "status": "scheduled",
+  "status": "published",
   "evergreen": true,
   "folder": "posts/2026-12-14-plan-semana",
   "files": [
@@ -1184,7 +1189,12 @@
   "queue": [
    "2026-12-18-story-os-falta-uno"
   ],
-  "next": "2026-12-18 14:00"
+  "published": [
+   {
+    "date": "2026-12-18T13:02:57+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4054876540365263523"
+   }
+  ]
  },
  {
   "id": "story-por-si-te-lo-perdiste-mejor-golpe",
