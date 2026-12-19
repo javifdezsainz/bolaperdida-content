@@ -413,7 +413,7 @@
   "type": "story",
   "title": "«Confiesa: ¿cuántos swings de práctica haces?» 1 · 2 · 3+",
   "use": "question",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-03-banco-stories",
   "files": [
    "posts/2026-12-03-banco-stories/output/02.png"
@@ -423,7 +423,12 @@
   "queue": [
    "2026-12-19-story-swings-de-practica"
   ],
-  "next": "2026-12-19 18:00"
+  "published": [
+   {
+    "date": "2026-12-19T17:02:52+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4055722068356504881"
+   }
+  ]
  },
  {
   "id": "story-que-tal-la-vuelta",

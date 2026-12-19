@@ -618,8 +618,11 @@
    "posts/2026-12-03-banco-stories/output/02.png"
   ],
   "caption": "",
-  "status": "approved",
-  "error": null
+  "status": "published",
+  "error": null,
+  "media_id": "18121563035015497",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4055722068356504881",
+  "published_at": "2026-12-19T17:02:52+0000"
  },
  {
   "id": "2026-12-19-test-palos-en-la-bolsa-respuesta",
