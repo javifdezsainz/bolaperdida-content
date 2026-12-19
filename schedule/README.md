@@ -47,7 +47,7 @@ Se actualiza solo cada vez que se aprueba o publica algo (`tools/publish.py`). H
 | Vie 18/12 14:01 | 📱 Story | story un 5 o eran 6 | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4054876617289711997) | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |
 | Sáb 19/12 09:00 | 📱 Story | test palos en la bolsa pregunta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4055450327301560121) | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
 | Sáb 19/12 18:00 | 📱 Story | story swings de practica | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4055722068356504881) | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |
-| Sáb 19/12 19:00 | 📱 Story | test palos en la bolsa respuesta | ⏳ Programado  |  | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
+| Sáb 19/12 19:00 | 📱 Story | test palos en la bolsa respuesta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4055752210939465282) | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
 | Dom 20/12 09:00 | 📱 Story | test mas majors nicklaus pregunta | ⏳ Programado  |  | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
 | Dom 20/12 19:00 | 📱 Story | test mas majors nicklaus respuesta | ⏳ Programado  |  | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
 | Dom 20/12 20:30 | 📱 Story | story por si te lo perdiste | ⏳ Programado  |  | [posts/2026-12-14-plan-semana](../posts/2026-12-14-plan-semana) |

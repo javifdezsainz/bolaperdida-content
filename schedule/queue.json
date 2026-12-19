@@ -632,7 +632,11 @@
   "files": [
    "posts/2026-12-19-test-diario/output/02.png"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "18193936066418676",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4055752210939465282",
+  "published_at": "2026-12-19T18:02:55+0000",
+  "error": null
  },
  {
   "id": "2026-12-20-test-mas-majors-nicklaus-pregunta",
