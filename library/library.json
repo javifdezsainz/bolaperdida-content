@@ -889,7 +889,7 @@
   "type": "story",
   "title": "Test del día · Pregunta: «¿Cuántos palos puedes llevar como máximo en la bolsa?»",
   "use": "quiz",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-19-test-diario",
   "files": [
    "posts/2026-12-19-test-diario/output/01.png"
@@ -899,7 +899,12 @@
   "queue": [
    "2026-12-19-test-palos-en-la-bolsa-pregunta"
   ],
-  "next": "2026-12-19 09:00"
+  "published": [
+   {
+    "date": "2026-12-19T08:03:06+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4055450327301560121"
+   }
+  ]
  },
  {
   "id": "story-test-palos-en-la-bolsa-respuesta",
