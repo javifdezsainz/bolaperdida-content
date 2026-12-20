@@ -2,7 +2,7 @@
 
 Ready-to-paste copy for publishing. **Source of truth for the published text**.
 
-- Status: approved (owner, 2026-12-02) · **ready** for Monday's plan (Wed 20:00 carousel slot)
+- Status: approved (owner, 2026-12-02) · **ready** for Monday's plan (Wednesday carousel slot, 13:30 per calendar v1.2)
 - Slides: `output/01.png … 08.png` in order (not `contact-sheet.jpg`)
 - Planned date: (assigned in the weekly plan)
 - Posted:
