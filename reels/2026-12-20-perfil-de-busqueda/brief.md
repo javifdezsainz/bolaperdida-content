@@ -3,8 +3,9 @@
 - Date: 2026-12-20
 - Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas / de tu nivel)
 - Platform(s): Instagram Reels (primary)
-- Target length: **~24 s**
-- Status: brief proposed, waiting for owner OK
+- Target length: **~27 s** (VO 27.2 s)
+- Status: in production (owner OK to go ahead, 2026-12-20)
+- **Visual style test:** first reel in **3D family-animation style** instead of photo-real stills (owner, 2026-12-20). Studios/franchises are never named in prompts or copy; only the style is described. Compare its retention with the photo-real reels (5.5–7 s avg watch).
 - Backlog: R19
 
 ## Concept
@@ -25,8 +26,8 @@ Narrador Martin Osborne (`eleven_v4`, stability 0.3), tono de anuncio romántico
 |---|---|---|---|
 | 0–3 s | **Perfil** de Rubén (foto IA + nombre + «Hándicap 22 · Madrugador») | «[romantic, soft] Busco a alguien especial…» | (la tarjeta) |
 | 3–6 s | Se despliega su «Busco»: líneas de la bio aparecen una a una | «Hándicap entre veinte y veinticinco. Que madrugue.» | BUSCO: HÁNDICAP 20–25 · QUE MADRUGUE |
-| 6–9 s | **Candidato 1** (foto IA: haciendo swings de práctica) → desliza a la izquierda, ✕ rojo | «Que no haga seis swings de práctica…» | — |
-| 9–12 s | **Candidato 2** (perfil «Hándicap 9»… foto IA: en el búnker, arena por todas partes) → ✕ | «[sarcastic] …y que su hándicap sea el de verdad.» | HÁNDICAP 9 (DICE) |
+| 6–9 s | **Candidata 1, Lucía** (haciendo swings de práctica) → desliza a la izquierda, ✕ rojo | «Que no haga seis swings de práctica…» | — |
+| 9–12 s | **Candidato 2, Toni** (perfil «Hándicap 9», en el búnker, arena por todas partes) → ✕ | «[sarcastic] …y que su hándicap sea el de verdad.» | HÁNDICAP 9 (DICE) |
 | 12–14 s | Pantalla «¡ES UN MATCH!» con las dos fotos (Rubén + Álex) | «[euphoric] ¡Es un match!» | ¡ES UN MATCH! |
 | 14–17 s | **Img** Primera cita: tee del 1, 8 de la mañana, Rubén y Álex se dan la mano, sonrisa incómoda, cada uno con su bolsa | Rubén (Dani): «[nervous] Hola… ¿Driver o hierro?» + medio segundo de silencio | — |
 | 17–20.5 s | **App** Partidas abiertas (spot en las partidas) → Unirme: Jugadores (3/4) | «[upbeat] En Bola Perdida es más fácil: buscas una partida de tu nivel, te apuntas… y ya tienes con quién jugar.» | — |
@@ -44,11 +45,45 @@ Notas de edición:
 - App real a pantalla completa con `spot` (learning 2026-12-02); banda oscura bajo captions.
 - Safe zones: nada arriba de 250 px ni por debajo de 1520 px. Sin música (CapCut).
 
+## ChatGPT image prompts (estilo animación 3D)
+Una sola conversación en ChatGPT: bloque 0 y luego cada imagen. Si cambia un personaje: «Mantén exactamente el mismo personaje, cara, pelo y ropa que en la imagen anterior». Guardar en `assets/hook/` como `01-ruben.jpg`, `02-lucia.jpg`, `03-toni.jpg`, `04-alex.jpg`, `05-primer-tee.jpg`, `06-terraza.jpg`.
+
+### 0 · Estilo y personajes
+> Vamos a crear una serie de 6 imágenes verticales (formato 9:16) para un reel de humor sobre golf amateur, todas en el mismo estilo:
+>
+> ESTILO: animación 3D de película familiar moderna. Personajes estilizados, con la cabeza algo grande, ojos grandes y muy expresivos, gestos exagerados de comedia. Texturas suaves, iluminación cálida y cinematográfica, profundidad de campo, render de alta calidad. Personajes y diseño originales: que no se parezcan a ningún personaje de ninguna película ni serie existente, ni a personas reales. Campo de golf en España (pinos, encinas, lomas, cielo amplio). Sin texto, sin logotipos, sin marcas.
+>
+> PERSONAJES:
+> - RUBÉN (protagonista): hombre de unos 34 años, moreno con tupé, barba corta, sonrisa amplia, polo verde menta, pantalón gris, gorra blanca. Diestro: guante en la mano izquierda.
+> - ÁLEX: hombre de unos 31 años, pelo rizado castaño, gafas redondas, polo azul marino, chaleco gris, cara simpática y algo tímida.
+> - LUCÍA (candidata 1): mujer de unos 30 años, coleta pelirroja, visera blanca, polo amarillo, cara de concentración extrema.
+> - TONI (candidato 2): hombre de unos 38 años, calvo con barba poblada, polo naranja, muy seguro de sí mismo.
+>
+> Confírmame que lo has entendido y espera a que te pida la primera imagen.
+
+### 1 · Perfil de Rubén
+> Imagen 1 (vertical 9:16): foto de perfil de Rubén, como la que se pondría en una app: plano medio, de cintura para arriba, en el campo de golf al amanecer, sonriendo a cámara con un hierro apoyado en el hombro y gesto de «soy buen partido». Luz dorada de primera hora. Rubén ocupa la mitad superior de la imagen; la mitad inferior, césped y fondo desenfocado sin elementos importantes.
+
+### 2 · Candidata 1: los seis swings
+> Imagen 2 (vertical 9:16): foto de perfil de Lucía en el tee de salida, haciendo un swing de práctica con concentración exagerada, la lengua fuera, varias marcas de movimiento en el aire alrededor del palo como si llevara muchos swings. Detrás, desenfocados, tres compañeros esperando: uno mira el reloj, otro bosteza, otro se ha sentado en el carro. Lucía en la mitad superior de la imagen.
+
+### 3 · Candidato 2: «hándicap 9»
+> Imagen 3 (vertical 9:16): foto de perfil de Toni dentro de un búnker enorme, con una explosión de arena a su alrededor y arena por la gorra, la barba y los hombros, pero sonriendo a cámara muy seguro de sí mismo, con el pulgar arriba, como si todo fuera perfecto. Toni en la mitad superior de la imagen.
+
+### 4 · Perfil de Álex
+> Imagen 4 (vertical 9:16): foto de perfil de Álex a primera hora de la mañana en la casa club, con un café para llevar en una mano y su bolsa de palos al hombro, sonrisa simpática y algo tímida, cielo todavía rosado. Álex en la mitad superior de la imagen.
+
+### 5 · Primera cita en el tee del 1
+> Imagen 5 (vertical 9:16): tee de salida del hoyo 1 a las 8 de la mañana. Rubén y Álex se dan la mano por primera vez, cada uno con su bolsa de palos al lado, con sonrisas nerviosas y forzadas, demasiado formales, como en una primera cita incómoda. Rubén lleva el guante en la mano izquierda. Los dos en el mismo plano, muy juntos, plano medio. Niebla ligera en la calle detrás.
+
+### 6 · Terraza (cierre)
+> Imagen 6 (vertical 9:16): terraza de la casa club al final de la mañana, luz dorada. Rubén y Álex, ya como amigos de toda la vida, brindan con cañas de cerveza riéndose a carcajadas junto a dos compañeros nuevos: una mujer de unos 35 con melena corta y polo blanco, y un hombre de unos 45 con bigote y polo rojo. Mesa con las tarjetas de juego y gorras. Ambiente de buen rollo. Plano medio.
+
 ## Assets needed
-- [ ] 5 imágenes ChatGPT (owner): perfil de Rubén, candidato 1 (swings de práctica), candidato 2 (búnker), primera cita en el tee del 1, terraza final
+- [ ] 6 imágenes ChatGPT (owner, estilo animación 3D): Rubén, Lucía (swings), Toni (búnker), Álex, primera cita en el tee del 1, terraza
 - [ ] Pantallas de perfil y «match» (Claude, plantilla propia)
 - [ ] App: `assets/app/partidas-abiertas.png` del reel anterior + `unirme.webp`
-- [ ] VO (Claude): Martin Osborne + Dani
+- [x] VO (Claude): Martin Osborne + Dani (Rubén) → `assets/voiceover.mp3` (27.2 s; takes in `assets/vo-takes/`, gain-matched to −16 LUFS, sample-exact stitch)
 
 ## Caption (draft; final copy goes to `post.md`)
 💚 BUSCO COMPAÑERO DE GOLF
