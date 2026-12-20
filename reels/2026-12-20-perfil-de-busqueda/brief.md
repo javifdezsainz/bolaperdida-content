@@ -80,7 +80,7 @@ Una sola conversación en ChatGPT: bloque 0 y luego cada imagen. Si cambia un pe
 > Imagen 6 (vertical 9:16): terraza de la casa club al final de la mañana, luz dorada. Rubén e Irene, ya como amigos de toda la vida, brindan con cañas de cerveza riéndose a carcajadas junto a dos compañeros nuevos: una mujer de unos 35 con melena corta y polo blanco, y un hombre de unos 45 con bigote y polo rojo. Mesa con las tarjetas de juego y gorras. Ambiente de buen rollo. Plano medio.
 
 ## Assets needed
-- [ ] 6 imágenes ChatGPT (owner, estilo animación 3D): Rubén, Lucía (swings), Toni (búnker), Álex, primera cita en el tee del 1, terraza
+- [ ] 6 imágenes ChatGPT (owner, estilo animación 3D): Rubén, Lucía (swings), Toni (búnker), Irene, primera cita en el tee del 1, terraza
 - [ ] Pantallas de perfil y «match» (Claude, plantilla propia)
 - [ ] App: `assets/app/partidas-abiertas.png` del reel anterior + `unirme.webp`
 - [x] VO (Claude): Martin Osborne + Dani (Rubén) → `assets/voiceover.mp3` (27.2 s; takes in `assets/vo-takes/`, gain-matched to −16 LUFS, sample-exact stitch)
