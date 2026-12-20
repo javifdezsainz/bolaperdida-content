@@ -45,44 +45,47 @@ Notas de edición:
 - App real a pantalla completa con `spot` (learning 2026-12-02); banda oscura bajo captions.
 - Safe zones: nada arriba de 250 px ni por debajo de 1520 px. Sin música (CapCut).
 
-## ChatGPT image prompts (estilo animación 3D)
-Una sola conversación en ChatGPT: bloque 0 y luego cada imagen. Si cambia un personaje: «Mantén exactamente el mismo personaje, cara, pelo y ropa que en la imagen anterior». Guardar en `assets/hook/` como `01-ruben.jpg`, `02-lucia.jpg`, `03a-toni-pro.jpg`, `03b-toni-lago.jpg`, `04-irene.jpg`, `05-primer-tee.jpg`, `06-terraza.jpg`.
+## ChatGPT image prompts (estilo animación 3D, v2: de cero, 2026-12-20)
+Conversación **nueva** en ChatGPT: bloque 0 y luego cada imagen en orden. Si un personaje cambia: «Mantén exactamente el mismo personaje, cara, pelo y ropa que en la imagen anterior». Guardar en `assets/hook/` como `01-ruben.jpg`, `02-lucia.jpg`, `03a-toni-pro.jpg`, `03b-toni-lago.jpg`, `04-irene.jpg`, `05-primer-tee.jpg`, `06-terraza.jpg`. (Primera tanda, descartada: `assets/hook/descartadas-v1/`.)
 
 ### 0 · Estilo y personajes
-> Vamos a crear una serie de 6 imágenes verticales (formato 9:16) para un reel de humor sobre golf amateur, todas en el mismo estilo:
+> Vamos a crear una serie de 7 imágenes verticales (formato 9:16) para un reel de humor sobre golf amateur, todas en el mismo estilo y con los mismos personajes.
 >
 > ESTILO: animación 3D de película familiar moderna. Personajes estilizados, con la cabeza algo grande, ojos grandes y muy expresivos, gestos exagerados de comedia. Texturas suaves, iluminación cálida y cinematográfica, profundidad de campo, render de alta calidad. Personajes y diseño originales: que no se parezcan a ningún personaje de ninguna película ni serie existente, ni a personas reales. Campo de golf en España (pinos, encinas, lomas, cielo amplio). Sin texto, sin logotipos, sin marcas.
 >
-> PERSONAJES:
-> - RUBÉN (protagonista): hombre de unos 34 años, moreno con tupé, barba corta, sonrisa amplia, polo verde menta, pantalón gris, gorra blanca. Diestro: guante en la mano izquierda.
-> - IRENE: mujer de unos 31 años, pelo castaño rizado recogido en un moño despeinado, gafas redondas, polo azul marino, chaleco gris, cara simpática y algo tímida. Diestra: guante solo en la mano izquierda.
-> - LUCÍA (candidata 1): mujer de unos 30 años, coleta pelirroja, visera blanca, polo amarillo, cara de concentración extrema.
-> - TONI (candidato 2): hombre de unos 38 años, calvo con barba poblada, polo naranja, muy seguro de sí mismo.
+> PERSONAJES (siempre idénticos):
+> - RUBÉN (protagonista): hombre de unos 34 años, pelo oscuro ondulado, barba corta poblada, sonrisa pícara enorme, gorra blanca, polo verde menta, pantalón gris, cinturón trenzado.
+> - LUCÍA: mujer de unos 30 años, coleta pelirroja alta y voluminosa, pecas, visera blanca, polo amarillo, pantalón gris oscuro.
+> - TONI: hombre de unos 38 años, cabeza afeitada, barba negra muy poblada, cejas gruesas, gorra beige, polo naranja.
+> - IRENE: mujer de unos 31 años, pelo castaño rizado recogido en un moño despeinado, gafas de sol subidas en la cabeza, pecas, pendientes de aro pequeños, jersey crema con media cremallera sobre polo azul marino, pantalón oscuro.
+>
+> REGLAS DE GOLF: todos son diestros: llevan **un solo guante, en la mano izquierda**. En el green, nadie lleva guante.
 >
 > Confírmame que lo has entendido y espera a que te pida la primera imagen.
 
 ### 1 · Perfil de Rubén
-> Imagen 1 (vertical 9:16): foto de perfil de Rubén, como la que se pondría en una app: plano medio, de cintura para arriba, en el campo de golf al amanecer, sonriendo a cámara con un hierro apoyado en el hombro y gesto de «soy buen partido». Luz dorada de primera hora. Rubén ocupa la mitad superior de la imagen; la mitad inferior, césped y fondo desenfocado sin elementos importantes.
+> Imagen 1 (vertical 9:16): foto de perfil de Rubén, como la que se pondría en una app: plano medio de cintura para arriba, de pie en la calle de un campo de golf al amanecer, sonriendo a cámara con un hierro apoyado en el hombro (sujeto con la mano izquierda enguantada) y señalando a cámara con la otra mano, gesto de «soy buen partido». Luz dorada. Rubén en la mitad superior de la imagen; la mitad inferior, césped y fondo desenfocado.
 
-### 2 · Candidata 1: los seis swings
-> Imagen 2 (vertical 9:16): foto de perfil de Lucía en el tee de salida, haciendo un swing de práctica con concentración exagerada, la lengua fuera, varias marcas de movimiento en el aire alrededor del palo como si llevara muchos swings. Detrás, desenfocados, tres compañeros esperando: uno mira el reloj, otro bosteza, otro se ha sentado en el carro. Lucía en la mitad superior de la imagen.
+### 2 · Lucía: los seis swings
+> Imagen 2 (vertical 9:16): foto de perfil de Lucía en el tee de salida, en lo alto de un swing de práctica, con concentración exagerada, el ceño fruncido y la lengua fuera; estelas de movimiento alrededor del palo, como si llevara muchísimos swings. Detrás, desenfocados, tres desconocidos esperando (no son Rubén, Toni ni Irene): una señora con sombrero de paja mirando el reloj, un chico con gorra hacia atrás bostezando y un señor con bigote y jersey de pico sentado en el carro con cara de resignación. Lucía en la mitad superior de la imagen.
 
-### 3 · Candidato 2: «hándicap 9» (dos fotos: la de perfil y la real)
+### 3a · Toni: la foto del perfil
 > Imagen 3a (vertical 9:16): foto de perfil de Toni posando como un jugador profesional: gafas de sol, mirada al horizonte, el driver apoyado en el hombro, pose de campeón muy estudiada, ropa impecable, en un tee con el campo perfecto detrás. Toni en la mitad superior de la imagen.
->
-> Imagen 3b (vertical 9:16): el mismo Toni, misma ropa, metido en un lago del campo con el agua por las rodillas, el pantalón empapado, sacando bolas con un recogebolas de palo largo y un cubo lleno de bolas al lado; mira a cámara con una sonrisa forzada, pillado. Toni en la mitad superior de la imagen.
+
+### 3b · Toni: la realidad
+> Imagen 3b (vertical 9:16): el mismo Toni, misma ropa, metido en un lago del campo con el agua por las rodillas, el pantalón empapado, sacando bolas con un recogebolas de palo largo y un cubo lleno de bolas al lado; mira a cámara con una sonrisa forzada de «me has pillado». Toni en la mitad superior de la imagen.
 
 ### 4 · Perfil de Irene
-> Imagen 4 (vertical 9:16): foto de perfil de Irene a primera hora de la mañana en la casa club, con un café para llevar en una mano y su bolsa de palos al hombro, sonrisa simpática y algo tímida, cielo todavía rosado. Irene en la mitad superior de la imagen.
+> Imagen 4 (vertical 9:16): foto de perfil de Irene a primera hora de la mañana junto a la casa club (edificio de piedra con tejado de teja), con un café para llevar en una mano y la correa de su bolsa de palos al hombro, sonrisa simpática y algo tímida mirando a un lado, cielo rosado del amanecer. Irene en la mitad superior de la imagen.
 
 ### 5 · Primera cita en el tee del 1
-> Imagen 5 (vertical 9:16): tee de salida del hoyo 1 a las 8 de la mañana. Rubén e Irene se dan la mano por primera vez, cada uno con su bolsa de palos al lado, con sonrisas nerviosas y forzadas, demasiado formales, como en una primera cita incómoda. Los dos llevan el guante solo en la mano izquierda. Los dos en el mismo plano, muy juntos, plano medio. Niebla ligera en la calle detrás.
+> Imagen 5 (vertical 9:16): tee de salida del hoyo 1 a las 8 de la mañana. Rubén e Irene se dan la mano por primera vez, cada uno con su bolsa de palos al lado, con sonrisas nerviosas y forzadas, demasiado formales, como en una primera cita incómoda. Los dos en el mismo plano, muy juntos, plano medio. Niebla ligera en la calle detrás.
 
 ### 6 · Terraza (cierre)
-> Imagen 6 (vertical 9:16): terraza de la casa club al final de la mañana, luz dorada. Rubén e Irene, ya como amigos de toda la vida, brindan con cañas de cerveza riéndose a carcajadas junto a dos compañeros nuevos: una mujer de unos 35 con melena corta y polo blanco, y un hombre de unos 45 con bigote y polo rojo. Mesa con las tarjetas de juego y gorras. Ambiente de buen rollo. Plano medio.
+> Imagen 6 (vertical 9:16): terraza de la casa club al final de la mañana, luz dorada. Rubén e Irene, ya como amigos de toda la vida, brindan con cañas de cerveza riéndose a carcajadas junto a dos compañeros nuevos: una mujer de unos 35 con melena corta y polo blanco, y un hombre de unos 45 con bigote y polo rojo. En la mesa, tarjetas de juego y gorras. Ambiente de buen rollo. Plano medio.
 
 ## Assets needed
-- [ ] 6 imágenes ChatGPT (owner, estilo animación 3D): Rubén, Lucía (swings), Toni (búnker), Irene, primera cita en el tee del 1, terraza
+- [ ] 7 imágenes ChatGPT (owner, estilo animación 3D, tanda v2): Rubén, Lucía, Toni pro, Toni lago, Irene, primera cita, terraza
 - [ ] Pantallas de perfil y «match» (Claude, plantilla propia)
 - [ ] App: `assets/app/partidas-abiertas.png` del reel anterior + `unirme.webp`
 - [x] VO (Claude): Martin Osborne + Dani (Rubén) → `assets/voiceover.mp3` (27.2 s; takes in `assets/vo-takes/`, gain-matched to −16 LUFS, sample-exact stitch)
@@ -121,3 +124,4 @@ Cada partida, un torneo.
 - 2026-12-20 · `03-toni-v1-descartada.jpg` (Toni in an exploding bunker, thumbs up): **owner: «esta no se entiende»** — a bunker shot doesn't say «he lies about his handicap». New idea: the dating-app «photo vs reality» trope with two photos on his profile: 3a posing like a tour pro (claims «Hándicap 9»), 3b knee-deep in the lake fishing balls out with a ball retriever. The card flips from 3a to 3b on «el de verdad».
 - 2026-12-20 · `04-irene.jpg` received (941×1672). **Irene reference (3D style)** differs a bit from the prompt and becomes the reference: curly brown hair in a messy bun, **sunglasses on her head (no round glasses)**, freckles, small hoop earrings, **cream quarter-zip jumper over a navy polo** (no gilet), dark trousers, black watch; takeaway coffee in her left hand, bag strap on her right shoulder; warm, slightly shy smile looking off to the side. Pink dawn sky, generic stone clubhouse with a clock. Logo check (zoomed): irons with faint pseudo-engraving, headcover with stripes only: nothing readable. Images 5 and 6 must keep this look.
 - 2026-12-20 · `02-lucia.jpg` (regenerated) received: Lucía identical to v1; background now strangers (older woman in a straw hat checking her watch, young man in a backwards cap yawning, moustached man in a V-neck sitting in the cart): none of our cast. One glove only, on the hand at the butt of the grip = left hand: correct for a right-hander. Lucía at y ≈ 10–70 %: fits the card photo area; the waiting trio sits at y 40–70 %, visible above the name panel.
+- 2026-12-20 · **Owner: start image generation from scratch** (same 3D style). First batch moved to `assets/hook/descartadas-v1/`. New prompt set v2 in a new ChatGPT conversation, with the four characters pinned down as they turned out (Irene with sunglasses on her head and cream jumper; Toni bald with a thick black beard) and the glove rule stated once in block 0.
