@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas / de tu nivel)
 - Platform(s): Instagram Reels (primary)
 - Target length: **~27 s** (VO 27.2 s)
-- Status: review (v2 sent 2026-12-20)
+- Status: **ready** (owner approved final video + caption, 2026-12-20; for Monday's plan) · `output/perfil-de-busqueda-final.mov`
 - **Visual style test:** first reel in **3D family-animation style** instead of photo-real stills (owner, 2026-12-20). Studios/franchises are never named in prompts or copy; only the style is described. Compare its retention with the photo-real reels (5.5–7 s avg watch).
 - Backlog: R19
 

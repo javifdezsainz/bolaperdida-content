@@ -1256,5 +1256,19 @@
   "evergreen": true,
   "status": "ready",
   "added": "2026-12-20"
+ },
+ {
+  "id": "reel-perfil-de-busqueda",
+  "type": "reel",
+  "title": "Perfil de búsqueda (busco compañero de golf)",
+  "pillar": "community",
+  "folder": "reels/2026-12-20-perfil-de-busqueda",
+  "files": [
+   "reels/2026-12-20-perfil-de-busqueda/output/perfil-de-busqueda-final.mov"
+  ],
+  "post": "reels/2026-12-20-perfil-de-busqueda/post.md",
+  "evergreen": true,
+  "status": "ready",
+  "added": "2026-12-20"
  }
 ]

@@ -19,3 +19,4 @@
 ## CapCut music (2026-12-20)
 - `output/perfil-de-busqueda-capcut-original.mov`: the music bed was loud: VO over music median 12.9 dB, **49/159 windows < 10 dB** (whole hook and «Hola… ¿Driver o hierro?»).
 - `duck_music.py fix --hook-end 2.0 --music-db -6` → `output/perfil-de-busqueda-final.mov`: median 27.8 dB, p10 18.5, 3/159 < 10 dB (4.5, 15.6, 15.8 s, gaps between words). (−8 dB gave 29.8 dB / 2 windows; −6 keeps more music.)
+- 2026-12-20 · **Final approved by the owner** (video + caption) → ready for the Monday plan.

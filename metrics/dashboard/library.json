@@ -719,6 +719,18 @@
    "reuse": "Ya",
    "remix": true,
    "notes": ""
+  },
+  {
+   "id": "reel-perfil-de-busqueda",
+   "type": "Reel",
+   "title": "Perfil de búsqueda (busco compañero de golf)",
+   "use": "community",
+   "status": "Lista",
+   "when": "",
+   "link": "",
+   "reuse": "Ya",
+   "remix": true,
+   "notes": ""
   }
  ],
  "meta": [

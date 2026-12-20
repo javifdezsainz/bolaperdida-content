@@ -4,11 +4,12 @@ Todo lo **producido**: lo que está listo para el plan del lunes, lo programado 
 
 🟢 Lista (esperando plan) · ⏳ Programada · ✅ Publicada · ♻️ Reutilizable
 
-## Reels · 1 listos
+## Reels · 2 listos
 
 | Tipo | Pieza | Uso / pilar | Estado | Fecha | Enlace | Carpeta | Notas |
 |---|---|---|---|---|---|---|---|
 | 🎬 Reel | Birdie sin testigos ♻️ | community | 🟢 Lista |  |  | [reels/2026-12-20-birdie-sin-testigos](../reels/2026-12-20-birdie-sin-testigos) |  |
+| 🎬 Reel | Perfil de búsqueda (busco compañero de golf) ♻️ | community | 🟢 Lista |  |  | [reels/2026-12-20-perfil-de-busqueda](../reels/2026-12-20-perfil-de-busqueda) |  |
 | 🎬 Reel | Los 7 golfistas que todos conocemos ♻️ | humour | ✅ Publicada | 2026-12-15T10:03 | [ver](https://www.instagram.com/reel/Dg9xPbMPxcT/) | [reels/2026-12-11-7-golfistas](../reels/2026-12-11-7-golfistas) |  |
 | 🎬 Reel | ¿Cuántos has hecho? «Un cuatro» ♻️ | humour | ✅ Publicada | 2026-12-08T12:33 | [ver](https://www.instagram.com/reel/DgsA1CWgtxQ/) | [reels/2026-12-02-cuantos-has-hecho](../reels/2026-12-02-cuantos-has-hecho) |  |
 | 🎬 Reel | El rey de su grupo ♻️ | league | ✅ Publicada | 2026-12-10T19:03 | [ver](https://www.instagram.com/reel/Dgx3ARfzIZw/) | [reels/2026-12-02-el-rey-de-su-grupo](../reels/2026-12-02-el-rey-de-su-grupo) |  |
