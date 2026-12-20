@@ -109,3 +109,6 @@ Cada partida, un torneo.
 ## Risks / rights
 - Personajes IA sin parecido a personas reales; sin campos, marcas ni logotipos identificables.
 - Solapa con «Sin cobertura» (también un birdie, publicado 17 dic): aquí el chiste es la falta de testigos, no la tarjeta; se evita «tu primer birdie».
+
+## Production notes
+- 2026-12-20 · `01-birdie.jpg` received (941×1672). **Protagonist reference**: ~33, short brown hair, stubble, navy cap, maroon polo, beige trousers, black belt, white shoes; no glove on the hands (something white at the left back pocket = the glove). Euphoric scream, arms up, putter in the right hand; the course is empty in every direction (misty dawn, sun behind the flag). Top ~45 % is sky → room above the action; face at y ≈ 45–50 %, captions at ~75 % sit on his trousers. Flag plain red, putter without readable marks: no logos. Edit: slow push-in towards him on «Birdie en el siete», then hold the wide frame on «Testigos… cero».
