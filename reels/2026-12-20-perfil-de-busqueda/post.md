@@ -3,7 +3,8 @@
 Ready-to-paste copy for publishing. **Source of truth for the published text**: the brief holds drafts, this file holds what goes out (and, after posting, what actually went out).
 
 - Status: draft (v2 in review; caption to be approved with the video)
-- Video: `output/perfil-de-busqueda-v2.mp4` (voice only; music added by the owner in CapCut, then `tools/duck_music.py check|fix`)
+- **Video to upload: `output/perfil-de-busqueda-final.mov`** (owner's CapCut music export, re-ducked by Claude with `tools/duck_music.py fix --hook-end 2.0 --music-db -6`: VO over music median 27.8 dB, 3/159 windows < 10 dB; 30.4 s, −15.0 LUFS; picture = owner's export, stream copy).
+- `output/perfil-de-busqueda-capcut-original.mov`: owner's original export. `output/perfil-de-busqueda-v2.mp4`: voice-only edit master.
 - Planned date: —
 - Posted: —
 
