@@ -28,11 +28,11 @@ Narrador Martin Osborne (`eleven_v4`, stability 0.3), tono de anuncio romántico
 | 3–6 s | Se despliega su «Busco»: líneas de la bio aparecen una a una | «Hándicap entre veinte y veinticinco. Que madrugue.» | BUSCO: HÁNDICAP 20–25 · QUE MADRUGUE |
 | 6–9 s | **Candidata 1, Lucía** (haciendo swings de práctica) → desliza a la izquierda, ✕ rojo | «Que no haga seis swings de práctica…» | — |
 | 9–12 s | **Candidato 2, Toni** (perfil «Hándicap 9», en el búnker, arena por todas partes) → ✕ | «[sarcastic] …y que su hándicap sea el de verdad.» | HÁNDICAP 9 (DICE) |
-| 12–14 s | Pantalla «¡ES UN MATCH!» con las dos fotos (Rubén + Álex) | «[euphoric] ¡Es un match!» | ¡ES UN MATCH! |
-| 14–17 s | **Img** Primera cita: tee del 1, 8 de la mañana, Rubén y Álex se dan la mano, sonrisa incómoda, cada uno con su bolsa | Rubén (Dani): «[nervous] Hola… ¿Driver o hierro?» + medio segundo de silencio | — |
+| 12–14 s | Pantalla «¡ES UN MATCH!» con las dos fotos (Rubén + Irene) | «[euphoric] ¡Es un match!» | ¡ES UN MATCH! |
+| 14–17 s | **Img** Primera cita: tee del 1, 8 de la mañana, Rubén e Irene se dan la mano, sonrisa incómoda, cada uno con su bolsa | Rubén (Dani): «[nervous] Hola… ¿Driver o hierro?» + medio segundo de silencio | — |
 | 17–20.5 s | **App** Partidas abiertas (spot en las partidas) → Unirme: Jugadores (3/4) | «[upbeat] En Bola Perdida es más fácil: buscas una partida de tu nivel, te apuntas… y ya tienes con quién jugar.» | — |
 | 20.5–23 s | End card | «Crea tu cuenta gratis en bolaperdida punto es…» | CADA PARTIDA, UN TORNEO. · bolaperdida.es |
-| 23–25 s | **Img** Rubén y Álex (y dos más) brindando en la terraza tras la vuelta, ya amigos | «¡y haz de cada partida un torneo!» | — |
+| 23–25 s | **Img** Rubén e Irene (y dos más) brindando en la terraza tras la vuelta, ya amigos | «¡y haz de cada partida un torneo!» | — |
 
 **Texto VO (borrador para TTS):**
 > Narrador: [romantic, soft] Busco a alguien especial… Hándicap entre veinte y veinticinco. Que madrugue. Que no haga seis swings de práctica… [sarcastic] y que su hándicap sea el de verdad. [euphoric] ¡Es un match!
@@ -46,7 +46,7 @@ Notas de edición:
 - Safe zones: nada arriba de 250 px ni por debajo de 1520 px. Sin música (CapCut).
 
 ## ChatGPT image prompts (estilo animación 3D)
-Una sola conversación en ChatGPT: bloque 0 y luego cada imagen. Si cambia un personaje: «Mantén exactamente el mismo personaje, cara, pelo y ropa que en la imagen anterior». Guardar en `assets/hook/` como `01-ruben.jpg`, `02-lucia.jpg`, `03-toni.jpg`, `04-alex.jpg`, `05-primer-tee.jpg`, `06-terraza.jpg`.
+Una sola conversación en ChatGPT: bloque 0 y luego cada imagen. Si cambia un personaje: «Mantén exactamente el mismo personaje, cara, pelo y ropa que en la imagen anterior». Guardar en `assets/hook/` como `01-ruben.jpg`, `02-lucia.jpg`, `03-toni.jpg`, `04-irene.jpg`, `05-primer-tee.jpg`, `06-terraza.jpg`.
 
 ### 0 · Estilo y personajes
 > Vamos a crear una serie de 6 imágenes verticales (formato 9:16) para un reel de humor sobre golf amateur, todas en el mismo estilo:
@@ -55,7 +55,7 @@ Una sola conversación en ChatGPT: bloque 0 y luego cada imagen. Si cambia un pe
 >
 > PERSONAJES:
 > - RUBÉN (protagonista): hombre de unos 34 años, moreno con tupé, barba corta, sonrisa amplia, polo verde menta, pantalón gris, gorra blanca. Diestro: guante en la mano izquierda.
-> - ÁLEX: hombre de unos 31 años, pelo rizado castaño, gafas redondas, polo azul marino, chaleco gris, cara simpática y algo tímida.
+> - IRENE: mujer de unos 31 años, pelo castaño rizado recogido en un moño despeinado, gafas redondas, polo azul marino, chaleco gris, cara simpática y algo tímida. Diestra: guante solo en la mano izquierda.
 > - LUCÍA (candidata 1): mujer de unos 30 años, coleta pelirroja, visera blanca, polo amarillo, cara de concentración extrema.
 > - TONI (candidato 2): hombre de unos 38 años, calvo con barba poblada, polo naranja, muy seguro de sí mismo.
 >
@@ -70,14 +70,14 @@ Una sola conversación en ChatGPT: bloque 0 y luego cada imagen. Si cambia un pe
 ### 3 · Candidato 2: «hándicap 9»
 > Imagen 3 (vertical 9:16): foto de perfil de Toni dentro de un búnker enorme, con una explosión de arena a su alrededor y arena por la gorra, la barba y los hombros, pero sonriendo a cámara muy seguro de sí mismo, con el pulgar arriba, como si todo fuera perfecto. Toni en la mitad superior de la imagen.
 
-### 4 · Perfil de Álex
-> Imagen 4 (vertical 9:16): foto de perfil de Álex a primera hora de la mañana en la casa club, con un café para llevar en una mano y su bolsa de palos al hombro, sonrisa simpática y algo tímida, cielo todavía rosado. Álex en la mitad superior de la imagen.
+### 4 · Perfil de Irene
+> Imagen 4 (vertical 9:16): foto de perfil de Irene a primera hora de la mañana en la casa club, con un café para llevar en una mano y su bolsa de palos al hombro, sonrisa simpática y algo tímida, cielo todavía rosado. Irene en la mitad superior de la imagen.
 
 ### 5 · Primera cita en el tee del 1
-> Imagen 5 (vertical 9:16): tee de salida del hoyo 1 a las 8 de la mañana. Rubén y Álex se dan la mano por primera vez, cada uno con su bolsa de palos al lado, con sonrisas nerviosas y forzadas, demasiado formales, como en una primera cita incómoda. Rubén lleva el guante en la mano izquierda. Los dos en el mismo plano, muy juntos, plano medio. Niebla ligera en la calle detrás.
+> Imagen 5 (vertical 9:16): tee de salida del hoyo 1 a las 8 de la mañana. Rubén e Irene se dan la mano por primera vez, cada uno con su bolsa de palos al lado, con sonrisas nerviosas y forzadas, demasiado formales, como en una primera cita incómoda. Los dos llevan el guante solo en la mano izquierda. Los dos en el mismo plano, muy juntos, plano medio. Niebla ligera en la calle detrás.
 
 ### 6 · Terraza (cierre)
-> Imagen 6 (vertical 9:16): terraza de la casa club al final de la mañana, luz dorada. Rubén y Álex, ya como amigos de toda la vida, brindan con cañas de cerveza riéndose a carcajadas junto a dos compañeros nuevos: una mujer de unos 35 con melena corta y polo blanco, y un hombre de unos 45 con bigote y polo rojo. Mesa con las tarjetas de juego y gorras. Ambiente de buen rollo. Plano medio.
+> Imagen 6 (vertical 9:16): terraza de la casa club al final de la mañana, luz dorada. Rubén e Irene, ya como amigos de toda la vida, brindan con cañas de cerveza riéndose a carcajadas junto a dos compañeros nuevos: una mujer de unos 35 con melena corta y polo blanco, y un hombre de unos 45 con bigote y polo rojo. Mesa con las tarjetas de juego y gorras. Ambiente de buen rollo. Plano medio.
 
 ## Assets needed
 - [ ] 6 imágenes ChatGPT (owner, estilo animación 3D): Rubén, Lucía (swings), Toni (búnker), Álex, primera cita en el tee del 1, terraza
@@ -109,9 +109,10 @@ Cada partida, un torneo.
 ## Risks / rights
 - Parodia de un **género** (apps de citas), no de una app concreta: pantallas propias sin marcas, sin el icono de llama, sin sus colores; no se nombra ninguna app.
 - Que no parezca que Bola Perdida tiene «match»: la parte de producto dice «buscas una partida… te apuntas», que es lo real.
-- Personajes IA ~30–40, sin parecido con personas reales. Nombres ficticios (Rubén, Álex).
+- Personajes IA ~30–40, sin parecido con personas reales. Nombres ficticios (Rubén, Irene). El match es una chica (owner, 2026-12-20): el remate sigue siendo «compañera de juego» (terraza con el grupo, como amigos), sin giro romántico.
 - Rigor golf: swings de práctica antes del golpe (real); guante en la mano izquierda del diestro; en el tee del 1 cada uno con su bolsa.
 
 ## Production notes
 - 2026-12-20 · `01-ruben.jpg` received (941×1672). **Rubén reference (3D style)**: big-eyed stylised face, dark wavy hair under a white cap, full short beard, wide cheeky grin, mint polo, grey trousers, woven belt; glove on the **left** hand (holding the iron on his shoulder), pointing at camera with the right («soy buen partido»). Original design, no resemblance to a known character. Odd detail: his body ends at the grass line below the belt (as if standing in a dip): it falls under the profile card's name/bio panel, so it won't show. Face at y ≈ 10–30 %: the card crops the photo to the upper ~65 %.
 - 2026-12-20 · `02-lucia-v1.jpg` received: Lucía is great (tongue out, frown, motion arcs = many practice swings; tee marker in front). **Two problems → asked the owner to regenerate**: (1) the three people waiting behind are our own cast (Álex with his glasses and gilet checking his watch, Toni yawning, Rubén sitting in the cart): it breaks the story, since Álex and Toni are other «candidates» and strangers; (2) she wears a glove on **both** hands (right-handed: only the left).
+- 2026-12-20 · **Owner: the match is a woman** → Álex becomes **Irene** (~31, curly brown hair in a messy bun, round glasses, navy polo, grey gilet). Prompts 0, 4, 5, 6 updated; image 2 to be regenerated with strangers in the background (not Rubén, Irene or Toni) and one glove only.
