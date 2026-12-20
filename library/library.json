@@ -938,7 +938,7 @@
   "type": "story",
   "title": "Test del día · Pregunta: «¿Quién ha ganado más majors en la historia?»",
   "use": "quiz",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-19-test-diario",
   "files": [
    "posts/2026-12-19-test-diario/output/03.png"
@@ -948,7 +948,12 @@
   "queue": [
    "2026-12-20-test-mas-majors-nicklaus-pregunta"
   ],
-  "next": "2026-12-20 09:00"
+  "published": [
+   {
+    "date": "2026-12-20T08:02:59+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4056175117243049290"
+   }
+  ]
  },
  {
   "id": "story-test-mas-majors-nicklaus-respuesta",
