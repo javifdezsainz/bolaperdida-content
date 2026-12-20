@@ -67,8 +67,10 @@ Una sola conversación en ChatGPT: bloque 0 y luego cada imagen. Si cambia un pe
 ### 2 · Candidata 1: los seis swings
 > Imagen 2 (vertical 9:16): foto de perfil de Lucía en el tee de salida, haciendo un swing de práctica con concentración exagerada, la lengua fuera, varias marcas de movimiento en el aire alrededor del palo como si llevara muchos swings. Detrás, desenfocados, tres compañeros esperando: uno mira el reloj, otro bosteza, otro se ha sentado en el carro. Lucía en la mitad superior de la imagen.
 
-### 3 · Candidato 2: «hándicap 9»
-> Imagen 3 (vertical 9:16): foto de perfil de Toni dentro de un búnker enorme, con una explosión de arena a su alrededor y arena por la gorra, la barba y los hombros, pero sonriendo a cámara muy seguro de sí mismo, con el pulgar arriba, como si todo fuera perfecto. Toni en la mitad superior de la imagen.
+### 3 · Candidato 2: «hándicap 9» (dos fotos: la de perfil y la real)
+> Imagen 3a (vertical 9:16): foto de perfil de Toni posando como un jugador profesional: gafas de sol, mirada al horizonte, el driver apoyado en el hombro, pose de campeón muy estudiada, ropa impecable, en un tee con el campo perfecto detrás. Toni en la mitad superior de la imagen.
+>
+> Imagen 3b (vertical 9:16): el mismo Toni, misma ropa, metido en un lago del campo con el agua por las rodillas, el pantalón empapado, sacando bolas con un recogebolas de palo largo y un cubo lleno de bolas al lado; mira a cámara con una sonrisa forzada, pillado. Toni en la mitad superior de la imagen.
 
 ### 4 · Perfil de Irene
 > Imagen 4 (vertical 9:16): foto de perfil de Irene a primera hora de la mañana en la casa club, con un café para llevar en una mano y su bolsa de palos al hombro, sonrisa simpática y algo tímida, cielo todavía rosado. Irene en la mitad superior de la imagen.
