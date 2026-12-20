@@ -6,3 +6,7 @@
 - Image 5: Nike swooshes on two pairs of shoes removed (`assets/hook/05-celebracion-edit.jpg`).
 - App: `assets/app/partidas-abiertas.png` = the real Partidas screen (`brand/app-screens/guia/partidas.webp`) with «Mis próximas partidas» taken out, so «Propuestas abiertas» sits up top (what a new user sees); spot on the open rounds. Then `unirme.webp`, spot on «Jugadores (3/4)» with photos for «y alguien que lo vea».
 - Owner feedback: (pending)
+
+## CapCut music (2026-12-20)
+- Owner sent the CapCut export with music (`output/birdie-sin-testigos-capcut-original.mov`, picture = v1 unchanged). Check: VO over music median 20.0 dB but 4/123 windows < 10 dB (5.0, 15.8, and 22.9 / 23.5 = the closing «un torneo»).
+- `duck_music.py fix --hook-end 3.9` → `output/birdie-sin-testigos-final.mov`: median 26 dB, p10 21.4, 1/123 < 10 dB (15.8 s, a gap between words). No black frames at the end.
