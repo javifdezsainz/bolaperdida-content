@@ -2,8 +2,8 @@
 
 Ready-to-paste copy for publishing. **Source of truth for the published text**: the brief holds drafts, this file holds what goes out (and, after posting, what actually went out).
 
-- Status: draft (v1 in review; caption to be approved with the video)
-- Video: `output/perfil-de-busqueda-v1.mp4` (voice only; music added by the owner in CapCut, then `tools/duck_music.py check|fix`)
+- Status: draft (v2 in review; caption to be approved with the video)
+- Video: `output/perfil-de-busqueda-v2.mp4` (voice only; music added by the owner in CapCut, then `tools/duck_music.py check|fix`)
 - Planned date: —
 - Posted: —
 

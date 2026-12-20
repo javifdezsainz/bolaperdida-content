@@ -7,7 +7,7 @@ from fontTools.ttLib import TTFont
 
 ROOT = "reels/2026-12-20-perfil-de-busqueda"
 OUT = f"{ROOT}/assets/cards"
-W, H, FPS, END = 1080, 1920, 30, 11.4
+W, H, FPS, END = 1080, 1920, 30, 13.8
 CX0, CY0, CW, CH = 60, 360, 960, 1020   # card box
 os.makedirs(OUT, exist_ok=True)
 
@@ -24,16 +24,20 @@ def inter(size, wght=b"Bold"):
 
 def ease(x): x = min(max(x, 0), 1); return x * x * (3 - 2 * x)
 
-def cover(path, w, h, oy=0.0):
+def scaled(path, w):
     im = Image.open(path).convert("RGB")
-    s = w / im.width
-    im = im.resize((w, round(im.height * s)), Image.LANCZOS)
-    y = round((im.height - h) * oy)
-    return im.crop((0, y, w, y + h))
+    return im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
 
-PH = {k: cover(f"{ROOT}/assets/hook/{v}", CW, CH, oy) for k, (v, oy) in {
+def crop_at(im, oy):
+    y = round((im.height - CH) * oy)
+    return im.crop((0, y, CW, y + CH))
+
+FULL = {}
+PH = {}
+for k, (v, oy) in {
     "ruben": ("01-ruben.jpg", 0.0), "lucia": ("02-lucia.jpg", 0.05), "toni_a": ("03a-toni-pro.jpg", 0.0),
-    "toni_b": ("03b-toni-lago-edit.jpg", 0.0), "irene": ("04-irene.jpg", 0.0)}.items()}
+    "toni_b": ("03b-toni-lago-edit.jpg", 0.0), "irene": ("04-irene.jpg", 0.0)}.items():
+    FULL[k] = scaled(f"{ROOT}/assets/hook/{v}", CW); PH[k] = crop_at(FULL[k], oy)
 PEOPLE = {
     "ruben": ("Rubén, 34", ["Hándicap 22", "Madrugador"]),
     "lucia": ("Lucía, 30", ["Hándicap 23", "Madrugadora"]),
@@ -46,8 +50,8 @@ gd = ImageDraw.Draw(GRAD)
 for y in range(CH):
     k = max(0, (y - CH * 0.55) / (CH * 0.45)); gd.line((0, y, CW, y), fill=int(215 * k ** 1.3))
 
-def card(who, photo, bars=None, busco=None, stamp=None):
-    c = PH[photo].copy()
+def card(who, photo, bars=None, busco=None, stamp=None, oy=None):
+    c = (crop_at(FULL[photo], oy) if oy is not None else PH[photo]).copy()
     c.paste((0, 0, 0), (0, 0), GRAD)
     d = ImageDraw.Draw(c)
     name, chips = PEOPLE[who]
@@ -82,9 +86,8 @@ def card(who, photo, bars=None, busco=None, stamp=None):
             k = r * 0.45
             od.line((cx - k, cy - k, cx + k, cy + k), fill=col, width=26); od.line((cx - k, cy + k, cx + k, cy - k), fill=col, width=26)
         else:
-            pts = [(cx + r * 0.62 * 16 * math.sin(t) ** 3 / 16, cy - r * 0.62 * (13 * math.cos(t) - 5 * math.cos(2 * t) - 2 * math.cos(3 * t) - math.cos(4 * t)) / 16)
-                   for t in [i / 60 * 2 * math.pi for i in range(60)]]
-            od.polygon(pts, fill=col)
+            k = r * 0.5
+            od.line((cx - k * 0.95, cy + k * 0.05, cx - k * 0.25, cy + k * 0.72, cx + k * 0.95, cy - k * 0.62), fill=col, width=30, joint="curve")
         c = Image.alpha_composite(c.convert("RGBA"), ov).convert("RGB")
     return c
 
@@ -142,18 +145,21 @@ def frame(t):
         k = ease((t - 7.2) / 0.4)
         sc = 0.95 + 0.05 * ease((t - 5.45) / 0.25)
         place(bg, card("lucia", "lucia", stamp=st), dx=-1350 * k, rot=18 * k, scale=sc)
-    elif t < 9.85:                                 # Toni: pro photo → lake photo → ✕
+    elif t < 10.9:                                 # Toni: pro photo → lake photo (pan face → retriever) → ✕
         place(bg, card("irene", "irene"), scale=0.95)
-        ph, bars = ("toni_a", (2, 0)) if t < 8.95 else ("toni_b", (2, 1))
-        st = ("no", ease((t - 9.3) / 0.2)) if t >= 9.3 else None
-        k = ease((t - 9.5) / 0.35)
-        place(bg, card("toni", ph, bars=bars, stamp=st), dx=-1350 * k, rot=18 * k, scale=0.95 + 0.05 * ease((t - 7.6) / 0.25))
-    elif t < 10.35:                                # Irene → ♥
-        st = ("yes", ease((t - 9.88) / 0.15))
-        k = ease((t - 10.05) / 0.3)
-        place(bg, card("irene", "irene", stamp=st), dx=1350 * k, rot=-18 * k, scale=0.95 + 0.05 * ease((t - 9.85) / 0.15))
+        st = ("no", ease((t - 10.3) / 0.2)) if t >= 10.3 else None
+        k = ease((t - 10.55) / 0.35)
+        if t < 8.95:
+            c = card("toni", "toni_a", bars=(2, 0))
+        else:
+            c = card("toni", "toni_b", bars=(2, 1), stamp=st, oy=0.75 * ease((t - 9.2) / 1.0))
+        place(bg, c, dx=-1350 * k, rot=18 * k, scale=0.95 + 0.05 * ease((t - 7.6) / 0.25))
+    elif t < 12.25:                                # Irene → ✓
+        st = ("yes", ease((t - 11.35) / 0.2)) if t >= 11.35 else None
+        k = ease((t - 11.9) / 0.35)
+        place(bg, card("irene", "irene", stamp=st), dx=1350 * k, rot=-18 * k, scale=0.95 + 0.05 * ease((t - 10.9) / 0.25))
     else:
-        bg = match(t - 10.35)
+        bg = match(t - 12.25)
     return bg
 
 if __name__ == "__main__":
