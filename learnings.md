@@ -49,6 +49,7 @@ Long-term memory: what works, what doesn't, owner preferences. Newest first. Eac
 - 2026-12-01: Reel 1 «El grupo de WhatsApp» approved at v2: running gag over the days of the week (photo + chat), funny group name/photo as hook, pigeon callback. Owner reaction: «está perfecto». Add metrics after posting.
 
 ## What to avoid
+- 2026-12-20 (reel «Birdie sin testigos»): **stitching dialogue takes with `loudnorm` + `apad` in one ffmpeg concat drifted the captions up to 0.4 s.** Gain-match each take (measure LUFS, apply `volume`) and concatenate the decoded samples, adding each take's exact sample length to the word offsets. Also check the first word of each take against its waveform: ElevenLabs aligned Marta's «Ya…» 0.45 s late. And check AI images for real brands on shoes (Nike swooshes in image 5, removed in the edit).
 - Inserting silence into the VO **inside a word** sounds like an audio dropout (owner heard «small interruptions», reel 2 v1). `build_reel.py` now snaps `vo_pauses` to the quietest point and fades; after any VO edit, check for hard onsets/offsets. (2026-12-02)
 - 2026-12-02 (reel 4): CapCut music was even louder (VO only 1.6 dB over it): side-chain alone wasn't enough; `duck_music.py fix --music-db -8` (whole bed −8 dB, then ducked) reached 19 dB. Tip for the owner: in CapCut, music around 20–30 % volume.
 - 2026-12-02 (reel 2): the CapCut music again sat too close to the voice, worst in the **hook** (median 9.7 dB). Use `tools/duck_music.py check|fix` on every music export (side-chain + extra dip in the hook).
