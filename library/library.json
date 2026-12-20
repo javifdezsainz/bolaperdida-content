@@ -1226,7 +1226,7 @@
   "type": "story",
   "title": "«Por si te lo perdiste 👀» reel «El mejor golpe de tu vida» (342 visualizaciones)",
   "use": "recycle",
-  "status": "scheduled",
+  "status": "published",
   "evergreen": true,
   "folder": "posts/2026-12-14-plan-semana",
   "files": [
@@ -1236,7 +1236,12 @@
   "queue": [
    "2026-12-20-story-por-si-te-lo-perdiste"
   ],
-  "next": "2026-12-20 20:30"
+  "published": [
+   {
+    "date": "2026-12-20T19:32:49+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4056522251474271936"
+   }
+  ]
  },
  {
   "id": "reel-birdie-sin-testigos",
