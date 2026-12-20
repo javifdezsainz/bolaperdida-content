@@ -1,0 +1,326 @@
+[
+ {
+  "word": "Birdie",
+  "start": 0.16,
+  "end": 0.56,
+  "speaker": "narrador"
+ },
+ {
+  "word": "en",
+  "start": 0.64,
+  "end": 0.72,
+  "speaker": "narrador"
+ },
+ {
+  "word": "el",
+  "start": 0.8,
+  "end": 0.88,
+  "speaker": "narrador"
+ },
+ {
+  "word": "siete.",
+  "start": 0.96,
+  "end": 1.36,
+  "speaker": "narrador"
+ },
+ {
+  "word": "Testigos…",
+  "start": 2.187,
+  "end": 3.12,
+  "speaker": "narrador"
+ },
+ {
+  "word": "cero.",
+  "start": 3.16,
+  "end": 3.52,
+  "speaker": "narrador"
+ },
+ {
+  "word": "Se",
+  "start": 4.057,
+  "end": 4.08,
+  "speaker": "narrador"
+ },
+ {
+  "word": "lo",
+  "start": 4.16,
+  "end": 4.24,
+  "speaker": "narrador"
+ },
+ {
+  "word": "cuentas",
+  "start": 4.32,
+  "end": 4.72,
+  "speaker": "narrador"
+ },
+ {
+  "word": "al",
+  "start": 4.8,
+  "end": 4.88,
+  "speaker": "narrador"
+ },
+ {
+  "word": "pato.",
+  "start": 4.96,
+  "end": 5.56,
+  "speaker": "narrador"
+ },
+ {
+  "word": "Selfie",
+  "start": 6.107,
+  "end": 6.24,
+  "speaker": "narrador"
+ },
+ {
+  "word": "con",
+  "start": 6.32,
+  "end": 6.4,
+  "speaker": "narrador"
+ },
+ {
+  "word": "la",
+  "start": 6.44,
+  "end": 6.48,
+  "speaker": "narrador"
+ },
+ {
+  "word": "bandera…",
+  "start": 6.56,
+  "end": 7.44,
+  "speaker": "narrador"
+ },
+ {
+  "word": "como",
+  "start": 7.56,
+  "end": 7.68,
+  "speaker": "narrador"
+ },
+ {
+  "word": "prueba.",
+  "start": 7.76,
+  "end": 8.48,
+  "speaker": "narrador"
+ },
+ {
+  "word": "¡Birdie",
+  "start": 8.935,
+  "end": 9.348,
+  "speaker": "dani"
+ },
+ {
+  "word": "en",
+  "start": 9.388,
+  "end": 9.428,
+  "speaker": "dani"
+ },
+ {
+  "word": "el",
+  "start": 9.508,
+  "end": 9.668,
+  "speaker": "dani"
+ },
+ {
+  "word": "siete!",
+  "start": 9.748,
+  "end": 10.628,
+  "speaker": "dani"
+ },
+ {
+  "word": "Ya…",
+  "start": 11.518,
+  "end": 11.798,
+  "speaker": "marta"
+ },
+ {
+  "word": "¿y",
+  "start": 12.038,
+  "end": 12.278,
+  "speaker": "marta"
+ },
+ {
+  "word": "quién",
+  "start": 12.318,
+  "end": 12.518,
+  "speaker": "marta"
+ },
+ {
+  "word": "lo",
+  "start": 12.598,
+  "end": 12.678,
+  "speaker": "marta"
+ },
+ {
+  "word": "vio?",
+  "start": 12.838,
+  "end": 13.318,
+  "speaker": "marta"
+ },
+ {
+  "word": "En",
+  "start": 14.428,
+  "end": 14.508,
+  "speaker": "narrador"
+ },
+ {
+  "word": "Bola",
+  "start": 14.588,
+  "end": 14.748,
+  "speaker": "narrador"
+ },
+ {
+  "word": "Perdida",
+  "start": 14.828,
+  "end": 15.148,
+  "speaker": "narrador"
+ },
+ {
+  "word": "encuentras",
+  "start": 15.228,
+  "end": 15.708,
+  "speaker": "narrador"
+ },
+ {
+  "word": "partidas",
+  "start": 15.788,
+  "end": 16.188,
+  "speaker": "narrador"
+ },
+ {
+  "word": "cerca",
+  "start": 16.268,
+  "end": 16.588,
+  "speaker": "narrador"
+ },
+ {
+  "word": "de",
+  "start": 16.628,
+  "end": 16.668,
+  "speaker": "narrador"
+ },
+ {
+  "word": "ti…",
+  "start": 16.748,
+  "end": 17.108,
+  "speaker": "narrador"
+ },
+ {
+  "word": "y",
+  "start": 17.372,
+  "end": 17.388,
+  "speaker": "narrador"
+ },
+ {
+  "word": "alguien",
+  "start": 17.468,
+  "end": 17.868,
+  "speaker": "narrador"
+ },
+ {
+  "word": "que",
+  "start": 17.908,
+  "end": 17.948,
+  "speaker": "narrador"
+ },
+ {
+  "word": "lo",
+  "start": 18.028,
+  "end": 18.108,
+  "speaker": "narrador"
+ },
+ {
+  "word": "vea.",
+  "start": 18.228,
+  "end": 18.755,
+  "speaker": "narrador"
+ },
+ {
+  "word": "Crea",
+  "start": 18.828,
+  "end": 19.068,
+  "speaker": "narrador"
+ },
+ {
+  "word": "tu",
+  "start": 19.108,
+  "end": 19.148,
+  "speaker": "narrador"
+ },
+ {
+  "word": "cuenta",
+  "start": 19.228,
+  "end": 19.468,
+  "speaker": "narrador"
+ },
+ {
+  "word": "gratis",
+  "start": 19.548,
+  "end": 19.868,
+  "speaker": "narrador"
+ },
+ {
+  "word": "en",
+  "start": 19.948,
+  "end": 20.028,
+  "speaker": "narrador"
+ },
+ {
+  "word": "bolaperdida",
+  "start": 20.108,
+  "end": 20.748,
+  "speaker": "narrador"
+ },
+ {
+  "word": "punto",
+  "start": 20.828,
+  "end": 21.068,
+  "speaker": "narrador"
+ },
+ {
+  "word": "es…",
+  "start": 21.228,
+  "end": 21.638,
+  "speaker": "narrador"
+ },
+ {
+  "word": "¡y",
+  "start": 21.698,
+  "end": 21.788,
+  "speaker": "narrador"
+ },
+ {
+  "word": "haz",
+  "start": 21.868,
+  "end": 22.028,
+  "speaker": "narrador"
+ },
+ {
+  "word": "de",
+  "start": 22.108,
+  "end": 22.188,
+  "speaker": "narrador"
+ },
+ {
+  "word": "cada",
+  "start": 22.228,
+  "end": 22.428,
+  "speaker": "narrador"
+ },
+ {
+  "word": "partida",
+  "start": 22.548,
+  "end": 22.908,
+  "speaker": "narrador"
+ },
+ {
+  "word": "un",
+  "start": 22.988,
+  "end": 23.148,
+  "speaker": "narrador"
+ },
+ {
+  "word": "torneo!",
+  "start": 23.228,
+  "end": 23.948,
+  "speaker": "narrador"
+ }
+]
