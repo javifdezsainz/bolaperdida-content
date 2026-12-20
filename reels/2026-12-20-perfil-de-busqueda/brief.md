@@ -27,7 +27,7 @@ Narrador Martin Osborne (`eleven_v4`, stability 0.3), tono de anuncio romántico
 | 0–3 s | **Perfil** de Rubén (foto IA + nombre + «Hándicap 22 · Madrugador») | «[romantic, soft] Busco a alguien especial…» | (la tarjeta) |
 | 3–6 s | Se despliega su «Busco»: líneas de la bio aparecen una a una | «Hándicap entre veinte y veinticinco. Que madrugue.» | BUSCO: HÁNDICAP 20–25 · QUE MADRUGUE |
 | 6–9 s | **Candidata 1, Lucía** (haciendo swings de práctica) → desliza a la izquierda, ✕ rojo | «Que no haga seis swings de práctica…» | — |
-| 9–12 s | **Candidato 2, Toni** (perfil «Hándicap 9», en el búnker, arena por todas partes) → ✕ | «[sarcastic] …y que su hándicap sea el de verdad.» | HÁNDICAP 9 (DICE) |
+| 9–12 s | **Candidato 2, Toni**: perfil «Hándicap 9» con su foto de pro (gafas de sol, pose de campeón) → pasa a su 2.ª foto: metido en el lago hasta las rodillas pescando bolas con el recogebolas → ✕ | «[sarcastic] …y que su hándicap sea el de verdad.» | HÁNDICAP 9 (DICE) |
 | 12–14 s | Pantalla «¡ES UN MATCH!» con las dos fotos (Rubén + Irene) | «[euphoric] ¡Es un match!» | ¡ES UN MATCH! |
 | 14–17 s | **Img** Primera cita: tee del 1, 8 de la mañana, Rubén e Irene se dan la mano, sonrisa incómoda, cada uno con su bolsa | Rubén (Dani): «[nervous] Hola… ¿Driver o hierro?» + medio segundo de silencio | — |
 | 17–20.5 s | **App** Partidas abiertas (spot en las partidas) → Unirme: Jugadores (3/4) | «[upbeat] En Bola Perdida es más fácil: buscas una partida de tu nivel, te apuntas… y ya tienes con quién jugar.» | — |
@@ -46,7 +46,7 @@ Notas de edición:
 - Safe zones: nada arriba de 250 px ni por debajo de 1520 px. Sin música (CapCut).
 
 ## ChatGPT image prompts (estilo animación 3D)
-Una sola conversación en ChatGPT: bloque 0 y luego cada imagen. Si cambia un personaje: «Mantén exactamente el mismo personaje, cara, pelo y ropa que en la imagen anterior». Guardar en `assets/hook/` como `01-ruben.jpg`, `02-lucia.jpg`, `03-toni.jpg`, `04-irene.jpg`, `05-primer-tee.jpg`, `06-terraza.jpg`.
+Una sola conversación en ChatGPT: bloque 0 y luego cada imagen. Si cambia un personaje: «Mantén exactamente el mismo personaje, cara, pelo y ropa que en la imagen anterior». Guardar en `assets/hook/` como `01-ruben.jpg`, `02-lucia.jpg`, `03a-toni-pro.jpg`, `03b-toni-lago.jpg`, `04-irene.jpg`, `05-primer-tee.jpg`, `06-terraza.jpg`.
 
 ### 0 · Estilo y personajes
 > Vamos a crear una serie de 6 imágenes verticales (formato 9:16) para un reel de humor sobre golf amateur, todas en el mismo estilo:
@@ -116,3 +116,4 @@ Cada partida, un torneo.
 - 2026-12-20 · `01-ruben.jpg` received (941×1672). **Rubén reference (3D style)**: big-eyed stylised face, dark wavy hair under a white cap, full short beard, wide cheeky grin, mint polo, grey trousers, woven belt; glove on the **left** hand (holding the iron on his shoulder), pointing at camera with the right («soy buen partido»). Original design, no resemblance to a known character. Odd detail: his body ends at the grass line below the belt (as if standing in a dip): it falls under the profile card's name/bio panel, so it won't show. Face at y ≈ 10–30 %: the card crops the photo to the upper ~65 %.
 - 2026-12-20 · `02-lucia-v1.jpg` received: Lucía is great (tongue out, frown, motion arcs = many practice swings; tee marker in front). **Two problems → asked the owner to regenerate**: (1) the three people waiting behind are our own cast (Álex with his glasses and gilet checking his watch, Toni yawning, Rubén sitting in the cart): it breaks the story, since Álex and Toni are other «candidates» and strangers; (2) she wears a glove on **both** hands (right-handed: only the left).
 - 2026-12-20 · **Owner: the match is a woman** → Álex becomes **Irene** (~31, curly brown hair in a messy bun, round glasses, navy polo, grey gilet). Prompts 0, 4, 5, 6 updated; image 2 to be regenerated with strangers in the background (not Rubén, Irene or Toni) and one glove only.
+- 2026-12-20 · `03-toni-v1-descartada.jpg` (Toni in an exploding bunker, thumbs up): **owner: «esta no se entiende»** — a bunker shot doesn't say «he lies about his handicap». New idea: the dating-app «photo vs reality» trope with two photos on his profile: 3a posing like a tour pro (claims «Hándicap 9»), 3b knee-deep in the lake fishing balls out with a ball retriever. The card flips from 3a to 3b on «el de verdad».
