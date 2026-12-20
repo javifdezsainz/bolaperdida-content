@@ -21,6 +21,8 @@ Timeline JSON:
 - Photo shots are scaled to cover 1080x1920, then zoomed from z[0] to z[1] toward focus (x, y in 0..1).
 - "screen" shots: {"screen": {"crop_y": [y0, y1]}} full-bleed phone screenshot (iPhone proportion), vertical pan; add "band": true
   for a dark band behind the captions; "spot" zooms toward one part of the screen and dims the rest (see spotlight()).
+- "frames" shots play pre-rendered 1080x1920 frames: {"frames": "dir/%04d.png", "start": a, "end": b}; frame k = (t - start) * 30
+  (holds the last one). For animations built outside this tool (e.g. a mock app with swipes); captions still go on top.
 - "card" shots show a 780-wide app screenshot on brand green, panned vertically from crop_y[0] to crop_y[1].
 - "label": small lime-on-green tag top-left (y 290); "label_y" (per shot or timeline) moves it, e.g. 1180 just above the captions.
 - "tag": {"num": "3", "name": "EL DE LAS EXCUSAS"} big lime number + white caps name (list reels); "tag_y" = block centre (default 1180).
@@ -88,6 +90,14 @@ def photo_frame(sh, p):
     cy = min(max(cy, ch / 2), im.height - ch / 2)
     box = (max(cx - cw / 2, 0), max(cy - ch / 2, 0), min(cx + cw / 2, im.width), min(cy + ch / 2, im.height))
     return im.resize((W, H), Image.LANCZOS, box=box)
+
+
+def frames_frame(sh, t):
+    import glob, os
+    if "_n" not in sh:
+        sh["_n"] = len(glob.glob(sh["frames"].replace("%04d", "*")))
+    k = min(int(round((t - sh["start"]) * FPS)), sh["_n"] - 1)
+    return Image.open(sh["frames"] % k).convert("RGB")
 
 
 def screen_frame(sh, p):
@@ -352,7 +362,7 @@ def main():
         t = i / FPS
         sh = next(s for s in tl["shots"] if s["start"] <= t < s["end"]) if t < tl["shots"][-1]["end"] else tl["shots"][-1]
         p = (t - sh["start"]) / (sh["end"] - sh["start"])
-        f = card_frame(sh, p) if "card" in sh else screen_frame(sh, p) if "screen" in sh else photo_frame(sh, min(p, 1))
+        f = frames_frame(sh, t) if "frames" in sh else card_frame(sh, p) if "card" in sh else screen_frame(sh, p) if "screen" in sh else photo_frame(sh, min(p, 1))
         if "spot" in sh and "screen" in sh:
             f = spotlight(f, sh, t)
         if sh.get("tag"):

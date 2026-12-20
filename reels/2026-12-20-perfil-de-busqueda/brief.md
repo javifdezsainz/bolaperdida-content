@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas / de tu nivel)
 - Platform(s): Instagram Reels (primary)
 - Target length: **~27 s** (VO 27.2 s)
-- Status: in production (owner OK to go ahead, 2026-12-20)
+- Status: review (v1 sent 2026-12-20)
 - **Visual style test:** first reel in **3D family-animation style** instead of photo-real stills (owner, 2026-12-20). Studios/franchises are never named in prompts or copy; only the style is described. Compare its retention with the photo-real reels (5.5–7 s avg watch).
 - Backlog: R19
 
@@ -131,3 +131,4 @@ Cada partida, un torneo.
 - 2026-12-20 · v2 `02-lucia.jpg` (third try) received: full body, both feet on the tee grass, ball teed up a step in front of her (practice swing beside the ball), serious concentrated face, no grimace; strangers behind (straw-hat lady checking her watch, yawning young man in a backwards cap, moustached man in the cart). One glove, on the hand at the butt of the grip (left). Shoes and glove cuff: faint pseudo-marks, nothing readable.
 - 2026-12-20 · v2 `04-irene.jpg` received (941×1672). Same Irene as the first batch (curly bun, sunglasses on her head, freckles, hoops, cream quarter-zip over navy polo, dark trousers); coffee in her right hand, bag strap held with the **gloved left hand**; side glance with a shy smile; stone clubhouse with tiled roof and stone pines at a pink dawn. Logo check (zoomed): iron face and glove tab carry AI pseudo-marks (no real brand, unreadable at reel size); bag with plain trims and a towel. Face at y ≈ 10–30 %.
 - 2026-12-20 · v2 `05-primer-tee.jpg` received (941×1672). Rubén and Irene consistent with their profiles; right-hand handshake (bare hands), each wearing **one glove on the left hand**, bags beside them; both with wide forced smiles and side glances: awkward first date. Misty dawn, a wooden tee sign «1» and a tee marker: reads «tee del 1». Logo check (zoomed): Irene's glove tab has an AI scribble (no real brand); cap, polos and bags plain. Faces at y ≈ 10–35 %.
+- 2026-12-20 · v2 `06-terraza.jpg` received: Rubén and Irene laughing and toasting with the two new partners (short-haired woman in white polo, moustached man in red polo), scorecards with pencils, caps and nuts on the table, stone clubhouse. No logos. Used as the closing shot.
