@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour / pain point → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: **~20 s** (short, per learnings 2026-12-02 / 12-14: humour first, app brief at the end)
-- Status: review (v1 sent 2026-12-20; hook + script approved by the owner)
+- Status: **ready** (owner approved final video + caption, 2026-12-20; for Monday's plan) · `output/birdie-sin-testigos-final.mov`
 - Backlog: R15
 
 ## Concept

@@ -1232,5 +1232,19 @@
    "2026-12-20-story-por-si-te-lo-perdiste"
   ],
   "next": "2026-12-20 20:30"
+ },
+ {
+  "id": "reel-birdie-sin-testigos",
+  "type": "reel",
+  "title": "Birdie sin testigos",
+  "pillar": "community",
+  "folder": "reels/2026-12-20-birdie-sin-testigos",
+  "files": [
+   "reels/2026-12-20-birdie-sin-testigos/output/birdie-sin-testigos-final.mov"
+  ],
+  "post": "reels/2026-12-20-birdie-sin-testigos/post.md",
+  "evergreen": true,
+  "status": "ready",
+  "added": "2026-12-20"
  }
 ]

@@ -2,7 +2,7 @@
 
 Ready-to-paste copy for publishing. **Source of truth for the published text**: the brief holds drafts, this file holds what goes out (and, after posting, what actually went out).
 
-- Status: draft (v1 in review; caption to be approved with the video)
+- Status: approved (owner approved final video + caption, 2026-12-20) · ready for the Monday plan
 - **Video to upload: `output/birdie-sin-testigos-final.mov`** (owner's CapCut music export, re-ducked by Claude with `tools/duck_music.py fix --hook-end 3.9`: VO over music median 26 dB, only 1/123 windows < 10 dB; 24.9 s, −15.1 LUFS; picture = owner's export, stream copy).
 - `output/birdie-sin-testigos-capcut-original.mov`: owner's original export. `output/birdie-sin-testigos-v1.mp4`: voice-only edit master.
 - Planned date: —
