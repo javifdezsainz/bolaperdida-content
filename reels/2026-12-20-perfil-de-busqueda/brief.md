@@ -111,3 +111,6 @@ Cada partida, un torneo.
 - Que no parezca que Bola Perdida tiene «match»: la parte de producto dice «buscas una partida… te apuntas», que es lo real.
 - Personajes IA ~30–40, sin parecido con personas reales. Nombres ficticios (Rubén, Álex).
 - Rigor golf: swings de práctica antes del golpe (real); guante en la mano izquierda del diestro; en el tee del 1 cada uno con su bolsa.
+
+## Production notes
+- 2026-12-20 · `01-ruben.jpg` received (941×1672). **Rubén reference (3D style)**: big-eyed stylised face, dark wavy hair under a white cap, full short beard, wide cheeky grin, mint polo, grey trousers, woven belt; glove on the **left** hand (holding the iron on his shoulder), pointing at camera with the right («soy buen partido»). Original design, no resemblance to a known character. Odd detail: his body ends at the grass line below the belt (as if standing in a dip): it falls under the profile card's name/bio panel, so it won't show. Face at y ≈ 10–30 %: the card crops the photo to the upper ~65 %.
