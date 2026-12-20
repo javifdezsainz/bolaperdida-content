@@ -660,7 +660,11 @@
   "files": [
    "posts/2026-12-19-test-diario/output/04.png"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "17880593979584204",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4056476984841930946",
+  "published_at": "2026-12-20T18:02:45+0000",
+  "error": null
  },
  {
   "id": "2026-12-20-story-por-si-te-lo-perdiste",
