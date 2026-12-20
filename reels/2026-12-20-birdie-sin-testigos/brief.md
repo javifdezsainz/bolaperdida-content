@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour / pain point → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: **~20 s** (short, per learnings 2026-12-02 / 12-14: humour first, app brief at the end)
-- Status: in production (owner approved hook + script, 2026-12-20)
+- Status: review (v1 sent 2026-12-20; hook + script approved by the owner)
 - Backlog: R15
 
 ## Concept
@@ -115,3 +115,4 @@ Cada partida, un torneo.
 - 2026-12-20 · `02-pato.jpg` received (941×1672). Same face and clothes as image 1 (navy cap, maroon polo, beige trousers, stubble). Crouched by the lake, ball between two fingers, mid-sentence with an open hand; a mallard on the grass a few steps away in the same shot, side-on and totally unimpressed: the interaction reads (learning 2026-12-11). Putter on the grass, no readable marks; flag in the background plain red. Captions at ~75 % land on the duck's feet / putter head, under the duck's head: OK. Edit: slight pan from his face to the duck on «al pato», so the duck is the beat.
 - 2026-12-20 · `03-selfie.jpg` received (941×1672). Same character (navy cap, maroon polo, beige trousers, stubble). Arm out with the phone (back of the phone only, no screen), forced cheesy grin and thumbs up next to the flagstick, empty fairway behind: reads as «prueba». Glove hanging out of his trouser pocket on the green (golf-correct, learning 2026-12-04). Phone: generic, camera bump only, no logo. Captions at ~75 % land on the trousers/glove, clear of the face. Edit: quick push-in to the grin on «como prueba».
 - 2026-12-20 · `04-quien-lo-vio.jpg` received (941×1672). Same protagonist without the cap (natural at home), maroon polo + beige trousers; partner: wavy brown hair, cream knit jumper, grey joggers, mug. He points at the phone, mouth open, euphoric; she looks at him sideways with a half-smile and raised brow: affectionate scepticism, both in the same shot (learning 2026-12-11). Phone shows only its back, no logo; nothing readable on the shelves. Faces at y ≈ 25–45 %; captions at ~75 % land on their legs. Edit: start framed on him for «¡Birdie en el siete!», slide to her for «Ya… ¿y quién lo vio?» and hold her face through the 1 s silence.
+- 2026-12-20 · `05-celebracion.jpg` received: same protagonist (cap, maroon polo) high-fiving the woman in the visor, the 40-something in the grey gilet crouched pointing at the ball in the hole, the young one with sunglasses on his cap screaming; golden light, no gloves on the green. **Two pairs of shoes carried a visible Nike swoosh** → removed by inpainting in `05-celebracion-edit.jpg` (used in the edit).

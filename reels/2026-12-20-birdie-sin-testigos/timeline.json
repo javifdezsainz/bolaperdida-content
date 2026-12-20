@@ -1,0 +1,159 @@
+{
+ "out": "reels/2026-12-20-birdie-sin-testigos/output/birdie-sin-testigos-v1.mp4",
+ "voiceover": "reels/2026-12-20-birdie-sin-testigos/assets/voiceover.mp3",
+ "words": "reels/2026-12-20-birdie-sin-testigos/assets/voiceover.words.json",
+ "duration": 24.9,
+ "vo_pauses": [
+  [
+   21.45,
+   0.35
+  ]
+ ],
+ "no_captions": [
+  [
+   18.65,
+   21.85
+  ]
+ ],
+ "shots": [
+  {
+   "src": "reels/2026-12-20-birdie-sin-testigos/assets/hook/01-birdie.jpg",
+   "start": 0,
+   "end": 3.85,
+   "z": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.45,
+    0.5
+   ]
+  },
+  {
+   "src": "reels/2026-12-20-birdie-sin-testigos/assets/hook/02-pato.jpg",
+   "start": 3.85,
+   "end": 5.85,
+   "z": [
+    1.25,
+    1.25
+   ],
+   "pan": [
+    [
+     0.38,
+     0.42
+    ],
+    [
+     0.66,
+     0.6
+    ]
+   ]
+  },
+  {
+   "src": "reels/2026-12-20-birdie-sin-testigos/assets/hook/03-selfie.jpg",
+   "start": 5.85,
+   "end": 8.7,
+   "z": [
+    1.0,
+    1.15
+   ],
+   "focus": [
+    0.58,
+    0.28
+   ]
+  },
+  {
+   "src": "reels/2026-12-20-birdie-sin-testigos/assets/hook/04-quien-lo-vio.jpg",
+   "start": 8.7,
+   "end": 10.9,
+   "z": [
+    1.35,
+    1.42
+   ],
+   "focus": [
+    0.33,
+    0.36
+   ]
+  },
+  {
+   "src": "reels/2026-12-20-birdie-sin-testigos/assets/hook/04-quien-lo-vio.jpg",
+   "start": 10.9,
+   "end": 14.2,
+   "z": [
+    1.4,
+    1.55
+   ],
+   "focus": [
+    0.72,
+    0.33
+   ]
+  },
+  {
+   "src": "reels/2026-12-20-birdie-sin-testigos/assets/app/partidas-abiertas.png",
+   "start": 14.2,
+   "end": 17.15,
+   "screen": {
+    "crop_y": [
+     230,
+     230
+    ]
+   },
+   "band": true,
+   "spot": {
+    "rect": [
+     32,
+     560,
+     748,
+     1206
+    ],
+    "from": 14.55,
+    "ramp": 0.45,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "brand/app-screens/guia/unirme.webp",
+   "start": 17.15,
+   "end": 18.65,
+   "screen": {
+    "crop_y": [
+     302,
+     302
+    ]
+   },
+   "band": true,
+   "spot": {
+    "rect": [
+     30,
+     780,
+     750,
+     1295
+    ],
+    "from": 17.15,
+    "ramp": 0.3,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "brand/end-card/end-card.png",
+   "start": 18.65,
+   "end": 21.85,
+   "z": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "src": "reels/2026-12-20-birdie-sin-testigos/assets/hook/05-celebracion-edit.jpg",
+   "start": 21.85,
+   "end": 24.9,
+   "z": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.45,
+    0.4
+   ]
+  }
+ ]
+}
