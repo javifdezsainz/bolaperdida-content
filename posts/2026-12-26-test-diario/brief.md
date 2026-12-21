@@ -1,7 +1,7 @@
 # Test diario · semana 3 (sáb 26 – jue 31 dic 2026)
 
 Type: stories («Test del día», formato semanal aprobado por el dueño el 2026-12-09)
-Status: proposed (plan del lunes 2026-12-21) · sáb 26 – jue 31 dic (09:00 pregunta, 19:00 respuesta)
+Status: approved (dueño, 2026-12-21, «plan aprobado») · sáb 26 – jue 31 dic (09:00 pregunta, 19:00 respuesta)
 
 ## Preguntas
 | Día | Tema | Pregunta | A | B | C | Correcta | Explicación |

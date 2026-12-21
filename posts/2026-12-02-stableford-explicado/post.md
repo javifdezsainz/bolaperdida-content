@@ -2,9 +2,9 @@
 
 Ready-to-paste copy for publishing. **Source of truth for the published text**.
 
-- Status: approved (owner, 2026-12-02) · **ready** for Monday's plan (Wednesday carousel slot, 13:30 per calendar v1.2)
+- Status: approved · scheduled 2026-12-23 13:30 (plan del 21 dic aprobado)
 - Slides: `output/01.png … 08.png` in order (not `contact-sheet.jpg`)
-- Planned date: (assigned in the weekly plan)
+- Planned date: 2026-12-23 13:30
 - Posted:
 
 ## Instagram (carousel)
