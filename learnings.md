@@ -76,3 +76,8 @@ Long-term memory: what works, what doesn't, owner preferences. Newest first. Eac
 - **El reel corto de diálogo retiene más que el de remate de producto**: «¿Cuántos has hecho?» (23 s) 6,0 s de media vs «El rey de su grupo» 5,5 s. Confirma «humor primero, producto al final y breve».
 - **El Test del día da las primeras interacciones en stories** (3 en dos días, el resto en 0) con un alcance normal (9–11). La respuesta de las 19:00 llega a ~35 % menos gente que la pregunta de las 09:00.
 - 2026-12-14 (dueño): **«Publicar a las 20:00 es un poco tarde».** Reels y carruseles pasan al día: la prueba de franjas es ahora **11:00 contra 13:30** (carrusel, miércoles a las 13:30). Ver `brand/calendar.md` v1.2.
+
+## 2026-12-21 · Datos de la semana 3 (`metrics/2026-12-21-informe.md`)
+- **El formato lista de tipos de golfista es nuestro primer reel que sale de la cuenta**: «Los 7 golfistas» (mar 11:00) 1.234 visualizaciones, 1.105 cuentas con 63 seguidores, **12,6 s de visionado medio** (el doble de la media) y los primeros 7 compartidos. Cada tipo es un mini-gag de 2–3 s con número + nombre en pantalla; se comparte etiquetando al amigo. Repetir el esquema (parte 2, tipos de compañero).
+- **Mismo contenido, reel ≫ carrusel**: el texto de los 7 golfistas dio 25 cuentas como carrusel y 1.105 como reel. Los carruseles siguen en ~10–20 cuentas (tercera semana): pasar a 1 cada dos semanas y convertir en reel los carruseles con mejor texto.
+- **Incluso con 1.105 cuentas, 0 comentarios**: la pregunta del texto («¿cuál eres tú?») no se lee. Para pedir respuesta, ponerla en pantalla al final del reel.

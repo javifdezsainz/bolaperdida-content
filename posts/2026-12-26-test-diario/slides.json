@@ -1,0 +1,180 @@
+{
+ "format": "story",
+ "theme": "dark",
+ "slides": [
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Reglas",
+   "tagIcon": "flag",
+   "title": "Buscando tu bola en el rough, **la mueves sin querer**. ¿Qué pasa?",
+   "options": [
+    "Nada: la vuelves a colocar",
+    "1 golpe de penalidad",
+    "2 golpes de penalidad"
+   ],
+   "counter": false,
+   "note": "La respuesta, hoy a las **19:00**.",
+   "kicker": "Respóndenos A, B o C"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Reglas",
+   "tagIcon": "flag",
+   "title": "Buscando tu bola en el rough, **la mueves sin querer**. ¿Qué pasa?",
+   "options": [
+    "Nada: la vuelves a colocar",
+    "1 golpe de penalidad",
+    "2 golpes de penalidad"
+   ],
+   "counter": false,
+   "answer": 0,
+   "note": "**Sin penalidad** (regla 7.4): si la mueves sin querer al buscarla o identificarla, la repones donde estaba y sigues jugando.",
+   "kicker": "Mañana, otra a las 9:00"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Anécdotas",
+   "tagIcon": "star",
+   "title": "¿Cuántos años tenía Tiger Woods cuando ganó **su primer Masters?**",
+   "options": [
+    "21",
+    "25",
+    "19"
+   ],
+   "counter": false,
+   "note": "La respuesta, hoy a las **19:00**.",
+   "kicker": "Respóndenos A, B o C"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Anécdotas",
+   "tagIcon": "star",
+   "title": "¿Cuántos años tenía Tiger Woods cuando ganó **su primer Masters?**",
+   "options": [
+    "21",
+    "25",
+    "19"
+   ],
+   "counter": false,
+   "answer": 0,
+   "note": "**21 años**, en 1997: el campeón más joven del Masters. Y ganó con **12 golpes** de ventaja, el récord del torneo.",
+   "kicker": "Mañana, otra a las 9:00"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Curiosidades",
+   "tagIcon": "search",
+   "title": "¿Cuántos **hoyuelos** tiene una bola de golf?",
+   "options": [
+    "Entre 50 y 100",
+    "Entre 150 y 200",
+    "Entre 300 y 500"
+   ],
+   "counter": false,
+   "note": "La respuesta, hoy a las **19:00**.",
+   "kicker": "Respóndenos A, B o C"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Curiosidades",
+   "tagIcon": "search",
+   "title": "¿Cuántos **hoyuelos** tiene una bola de golf?",
+   "options": [
+    "Entre 50 y 100",
+    "Entre 150 y 200",
+    "Entre 300 y 500"
+   ],
+   "counter": false,
+   "answer": 2,
+   "note": "**Entre 300 y 500**, según el modelo. Gracias a ellos la bola vuela más lejos y más recta que una lisa.",
+   "kicker": "Mañana, otra a las 9:00"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Jugadores",
+   "tagIcon": "user-round",
+   "title": "¿Quién fue el capitán de Europa en la **Ryder Cup de Valderrama 1997?**",
+   "options": [
+    "Miguel Ángel Jiménez",
+    "Chema Olazábal",
+    "Seve Ballesteros"
+   ],
+   "counter": false,
+   "note": "La respuesta, hoy a las **19:00**.",
+   "kicker": "Respóndenos A, B o C"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Jugadores",
+   "tagIcon": "user-round",
+   "title": "¿Quién fue el capitán de Europa en la **Ryder Cup de Valderrama 1997?**",
+   "options": [
+    "Miguel Ángel Jiménez",
+    "Chema Olazábal",
+    "Seve Ballesteros"
+   ],
+   "counter": false,
+   "answer": 2,
+   "note": "**Seve Ballesteros**, en la primera Ryder Cup jugada en la Europa continental. Ganó Europa, 14,5 a 13,5.",
+   "kicker": "Mañana, otra a las 9:00"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Reglas",
+   "tagIcon": "flag",
+   "title": "En el búnker, **¿puedes tocar la arena** con el palo antes de pegar?",
+   "options": [
+    "Sí, sin problema",
+    "Solo en el swing de práctica",
+    "No: 2 golpes de penalidad"
+   ],
+   "counter": false,
+   "note": "La respuesta, hoy a las **19:00**.",
+   "kicker": "Respóndenos A, B o C"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Reglas",
+   "tagIcon": "flag",
+   "title": "En el búnker, **¿puedes tocar la arena** con el palo antes de pegar?",
+   "options": [
+    "Sí, sin problema",
+    "Solo en el swing de práctica",
+    "No: 2 golpes de penalidad"
+   ],
+   "counter": false,
+   "answer": 2,
+   "note": "**No: 2 golpes** (regla 12.2b). Ni apoyando el palo junto a la bola ni en el swing de práctica. Rastrillar, después.",
+   "kicker": "Mañana, otra a las 9:00"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Majors",
+   "tagIcon": "trophy",
+   "title": "¿Cuál es el **major más antiguo?**",
+   "options": [
+    "The Open (Open Británico)",
+    "El Masters",
+    "El US Open"
+   ],
+   "counter": false,
+   "note": "La respuesta, hoy a las **19:00**.",
+   "kicker": "Respóndenos A, B o C"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Test del día · Majors",
+   "tagIcon": "trophy",
+   "title": "¿Cuál es el **major más antiguo?**",
+   "options": [
+    "The Open (Open Británico)",
+    "El Masters",
+    "El US Open"
+   ],
+   "counter": false,
+   "answer": 0,
+   "note": "**The Open**, desde **1860** en Prestwick (Escocia). El US Open empezó en 1895 y el Masters, en 1934.",
+   "kicker": "Mañana, las 6 en el perfil"
+  }
+ ]
+}

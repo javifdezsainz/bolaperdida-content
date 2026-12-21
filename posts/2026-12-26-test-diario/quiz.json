@@ -1,0 +1,68 @@
+{
+ "week": 3,
+ "start": "2026-12-26",
+ "carousel": "posts/2027-01-01-test-semana-3",
+ "cta_comment": "4 de 6. Lo de los hoyuelos ni idea 🤯",
+ "questions": [
+  {
+   "slug": "mover-bola-buscando",
+   "theme": "Reglas",
+   "icon": "flag",
+   "title": "Buscando tu bola en el rough, **la mueves sin querer**. ¿Qué pasa?",
+   "options": ["Nada: la vuelves a colocar", "1 golpe de penalidad", "2 golpes de penalidad"],
+   "answer": 0,
+   "note": "**Sin penalidad** (regla 7.4): si la mueves sin querer al buscarla o identificarla, la repones donde estaba y sigues jugando.",
+   "source": "Regla 7.4 (randa.org/rog/the-rules-of-golf/rule-7; usga.org, players edition rule 7)"
+  },
+  {
+   "slug": "tiger-masters-1997",
+   "theme": "Anécdotas",
+   "icon": "star",
+   "title": "¿Cuántos años tenía Tiger Woods cuando ganó **su primer Masters?**",
+   "options": ["21", "25", "19"],
+   "answer": 0,
+   "note": "**21 años**, en 1997: el campeón más joven del Masters. Y ganó con **12 golpes** de ventaja, el récord del torneo.",
+   "source": "Masters 1997: Tiger Woods (nacido el 30-12-1975), −18, 12 golpes de ventaja, campeón más joven (masters.com; pgatour.com)"
+  },
+  {
+   "slug": "hoyuelos-bola",
+   "theme": "Curiosidades",
+   "icon": "search",
+   "title": "¿Cuántos **hoyuelos** tiene una bola de golf?",
+   "options": ["Entre 50 y 100", "Entre 150 y 200", "Entre 300 y 500"],
+   "answer": 2,
+   "note": "**Entre 300 y 500**, según el modelo. Gracias a ellos la bola vuela más lejos y más recta que una lisa.",
+   "source": "Diseño de bolas de golf: 300–500 hoyuelos según fabricante/modelo (usga.org equipment; golf.com)"
+  },
+  {
+   "slug": "ryder-valderrama-1997",
+   "theme": "Jugadores",
+   "icon": "user-round",
+   "title": "¿Quién fue el capitán de Europa en la **Ryder Cup de Valderrama 1997?**",
+   "options": ["Miguel Ángel Jiménez", "Chema Olazábal", "Seve Ballesteros"],
+   "answer": 2,
+   "note": "**Seve Ballesteros**, en la primera Ryder Cup jugada en la Europa continental. Ganó Europa, 14,5 a 13,5.",
+   "source": "Ryder Cup 1997, Valderrama (Sotogrande): capitán europeo Seve Ballesteros, Europa 14½–13½ (rydercup.com)"
+  },
+  {
+   "slug": "arena-bunker",
+   "theme": "Reglas",
+   "icon": "flag",
+   "title": "En el búnker, **¿puedes tocar la arena** con el palo antes de pegar?",
+   "options": ["Sí, sin problema", "Solo en el swing de práctica", "No: 2 golpes de penalidad"],
+   "answer": 2,
+   "note": "**No: 2 golpes** (regla 12.2b). Ni apoyando el palo junto a la bola ni en el swing de práctica. Rastrillar, después.",
+   "source": "Regla 12.2b(1) (randa.org/rog/the-rules-of-golf/rule-12; usga.org, players edition rule 12)"
+  },
+  {
+   "slug": "major-mas-antiguo",
+   "theme": "Majors",
+   "icon": "trophy",
+   "title": "¿Cuál es el **major más antiguo?**",
+   "options": ["The Open (Open Británico)", "El Masters", "El US Open"],
+   "answer": 0,
+   "note": "**The Open**, desde **1860** en Prestwick (Escocia). El US Open empezó en 1895 y el Masters, en 1934.",
+   "source": "The Open 1860 Prestwick (theopen.com); US Open 1895 (usga.org); Masters 1934 (masters.com)"
+  }
+ ]
+}

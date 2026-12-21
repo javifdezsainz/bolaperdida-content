@@ -1,0 +1,45 @@
+{
+ "format": "story",
+ "theme": "dark",
+ "slides": [
+  {
+   "layout": "recycle",
+   "title": "Busco compañero **de golf** 💚",
+   "post": "posts/2026-12-21-plan-semana/assets/ruben.jpg",
+   "kicker": "[[Nuevo reel en el perfil]]",
+   "counter": false
+  },
+  {
+   "layout": "recycle",
+   "title": "Con hándicap 36 **puedes ganar a un 6**",
+   "post": "posts/2026-12-02-stableford-explicado/output/01.png",
+   "kicker": "[[Nuevo carrusel 👆]]",
+   "counter": false
+  },
+  {
+   "layout": "recycle",
+   "title": "Birdie en el 7. **Testigos: cero.**",
+   "post": "posts/2026-12-21-plan-semana/assets/birdie.jpg",
+   "kicker": "[[Nuevo reel en el perfil]]",
+   "counter": false
+  },
+  {
+   "layout": "app",
+   "title": "¿Una partida para **bajar el turrón?** [[Este finde se juega]]",
+   "text": [
+    "Mira las partidas abiertas cerca de ti.",
+    "O propón la tuya: se apuntan golfistas de tu nivel.",
+    "**Gratis.** Enlace en la bio 👆"
+   ],
+   "screen": "posts/2026-12-21-plan-semana/assets/partidas-abiertas.png",
+   "counter": false
+  },
+  {
+   "layout": "recycle",
+   "title": "Por si te lo **perdiste** 👀",
+   "post": "posts/2026-12-21-plan-semana/assets/7-golfistas.jpg",
+   "kicker": "[[Los 7 golfistas 👆]]",
+   "counter": false
+  }
+ ]
+}

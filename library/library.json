@@ -1270,5 +1270,246 @@
   "evergreen": true,
   "status": "ready",
   "added": "2026-12-20"
+ },
+ {
+  "id": "story-test-mover-bola-buscando-pregunta",
+  "type": "story",
+  "title": "Test del día · Pregunta: «Buscando tu bola en el rough, la mueves sin querer. ¿Qué pasa?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-26-test-diario",
+  "files": [
+   "posts/2026-12-26-test-diario/output/01.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-21"
+ },
+ {
+  "id": "story-test-mover-bola-buscando-respuesta",
+  "type": "story",
+  "title": "Test del día · Respuesta: «Buscando tu bola en el rough, la mueves sin querer. ¿Qué pasa?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-26-test-diario",
+  "files": [
+   "posts/2026-12-26-test-diario/output/02.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-21"
+ },
+ {
+  "id": "story-test-tiger-masters-1997-pregunta",
+  "type": "story",
+  "title": "Test del día · Pregunta: «¿Cuántos años tenía Tiger Woods cuando ganó su primer Masters?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-26-test-diario",
+  "files": [
+   "posts/2026-12-26-test-diario/output/03.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-21"
+ },
+ {
+  "id": "story-test-tiger-masters-1997-respuesta",
+  "type": "story",
+  "title": "Test del día · Respuesta: «¿Cuántos años tenía Tiger Woods cuando ganó su primer Masters?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-26-test-diario",
+  "files": [
+   "posts/2026-12-26-test-diario/output/04.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-21"
+ },
+ {
+  "id": "story-test-hoyuelos-bola-pregunta",
+  "type": "story",
+  "title": "Test del día · Pregunta: «¿Cuántos hoyuelos tiene una bola de golf?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-26-test-diario",
+  "files": [
+   "posts/2026-12-26-test-diario/output/05.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-21"
+ },
+ {
+  "id": "story-test-hoyuelos-bola-respuesta",
+  "type": "story",
+  "title": "Test del día · Respuesta: «¿Cuántos hoyuelos tiene una bola de golf?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-26-test-diario",
+  "files": [
+   "posts/2026-12-26-test-diario/output/06.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-21"
+ },
+ {
+  "id": "story-test-ryder-valderrama-1997-pregunta",
+  "type": "story",
+  "title": "Test del día · Pregunta: «¿Quién fue el capitán de Europa en la Ryder Cup de Valderrama 1997?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-26-test-diario",
+  "files": [
+   "posts/2026-12-26-test-diario/output/07.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-21"
+ },
+ {
+  "id": "story-test-ryder-valderrama-1997-respuesta",
+  "type": "story",
+  "title": "Test del día · Respuesta: «¿Quién fue el capitán de Europa en la Ryder Cup de Valderrama 1997?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-26-test-diario",
+  "files": [
+   "posts/2026-12-26-test-diario/output/08.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-21"
+ },
+ {
+  "id": "story-test-arena-bunker-pregunta",
+  "type": "story",
+  "title": "Test del día · Pregunta: «En el búnker, ¿puedes tocar la arena con el palo antes de pegar?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-26-test-diario",
+  "files": [
+   "posts/2026-12-26-test-diario/output/09.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-21"
+ },
+ {
+  "id": "story-test-arena-bunker-respuesta",
+  "type": "story",
+  "title": "Test del día · Respuesta: «En el búnker, ¿puedes tocar la arena con el palo antes de pegar?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-26-test-diario",
+  "files": [
+   "posts/2026-12-26-test-diario/output/10.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-21"
+ },
+ {
+  "id": "story-test-major-mas-antiguo-pregunta",
+  "type": "story",
+  "title": "Test del día · Pregunta: «¿Cuál es el major más antiguo?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-26-test-diario",
+  "files": [
+   "posts/2026-12-26-test-diario/output/11.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-21"
+ },
+ {
+  "id": "story-test-major-mas-antiguo-respuesta",
+  "type": "story",
+  "title": "Test del día · Respuesta: «¿Cuál es el major más antiguo?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2026-12-26-test-diario",
+  "files": [
+   "posts/2026-12-26-test-diario/output/12.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-21"
+ },
+ {
+  "id": "carousel-test-semana-3",
+  "type": "carousel",
+  "title": "Test de la semana 3: ¿cuántas aciertas? (6 preguntas)",
+  "pillar": "know-how",
+  "status": "ready",
+  "folder": "posts/2027-01-01-test-semana-3",
+  "files": [
+   "posts/2027-01-01-test-semana-3/output/01.png",
+   "posts/2027-01-01-test-semana-3/output/02.png",
+   "posts/2027-01-01-test-semana-3/output/03.png",
+   "posts/2027-01-01-test-semana-3/output/04.png",
+   "posts/2027-01-01-test-semana-3/output/05.png",
+   "posts/2027-01-01-test-semana-3/output/06.png",
+   "posts/2027-01-01-test-semana-3/output/07.png",
+   "posts/2027-01-01-test-semana-3/output/08.png",
+   "posts/2027-01-01-test-semana-3/output/09.png"
+  ],
+  "post": "posts/2027-01-01-test-semana-3/brief.md",
+  "evergreen": false,
+  "added": "2026-12-21"
+ },
+ {
+  "id": "story-nuevo-reel-perfil-de-busqueda",
+  "type": "story",
+  "title": "«Busco compañero de golf 💚» Nuevo reel en el perfil",
+  "use": "support",
+  "status": "ready",
+  "folder": "posts/2026-12-21-plan-semana",
+  "files": [
+   "posts/2026-12-21-plan-semana/output/01.png"
+  ],
+  "for": "reel-perfil-de-busqueda",
+  "added": "2026-12-21"
+ },
+ {
+  "id": "story-nuevo-carrusel-stableford",
+  "type": "story",
+  "title": "«Con hándicap 36 puedes ganar a un 6» Nuevo carrusel 👆",
+  "use": "support",
+  "status": "ready",
+  "folder": "posts/2026-12-21-plan-semana",
+  "files": [
+   "posts/2026-12-21-plan-semana/output/02.png"
+  ],
+  "for": "carousel-stableford-explicado",
+  "added": "2026-12-21"
+ },
+ {
+  "id": "story-nuevo-reel-birdie-sin-testigos",
+  "type": "story",
+  "title": "«Birdie en el 7. Testigos: cero.» Nuevo reel en el perfil",
+  "use": "support",
+  "status": "ready",
+  "folder": "posts/2026-12-21-plan-semana",
+  "files": [
+   "posts/2026-12-21-plan-semana/output/03.png"
+  ],
+  "for": "reel-birdie-sin-testigos",
+  "added": "2026-12-21"
+ },
+ {
+  "id": "story-bajar-el-turron",
+  "type": "story",
+  "title": "«¿Una partida para bajar el turrón? Este finde se juega» (app, enlace en la bio)",
+  "use": "weekly",
+  "status": "ready",
+  "folder": "posts/2026-12-21-plan-semana",
+  "files": [
+   "posts/2026-12-21-plan-semana/output/04.png"
+  ],
+  "added": "2026-12-21"
+ },
+ {
+  "id": "story-por-si-te-lo-perdiste-7-golfistas",
+  "type": "story",
+  "title": "«Por si te lo perdiste 👀» Los 7 golfistas (reel)",
+  "use": "recycle",
+  "status": "ready",
+  "folder": "posts/2026-12-21-plan-semana",
+  "files": [
+   "posts/2026-12-21-plan-semana/output/05.png"
+  ],
+  "added": "2026-12-21"
  }
 ]

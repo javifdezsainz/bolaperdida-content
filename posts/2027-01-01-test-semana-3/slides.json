@@ -1,0 +1,130 @@
+{
+ "format": "feed",
+ "theme": "dark",
+ "slides": [
+  {
+   "layout": "cover",
+   "title": "Test de la semana: **¿cuántas aciertas?**",
+   "kicker": "[[6 preguntas]]",
+   "sub": "Reglas, majors y anécdotas. Apunta tus respuestas: las soluciones, al final."
+  },
+  {
+   "layout": "quiz",
+   "tag": "Pregunta 1/6",
+   "tagIcon": "flag",
+   "title": "Buscando tu bola en el rough, **la mueves sin querer**. ¿Qué pasa?",
+   "options": [
+    "Nada: la vuelves a colocar",
+    "1 golpe de penalidad",
+    "2 golpes de penalidad"
+   ],
+   "kicker": "Apunta tu respuesta y desliza"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Pregunta 2/6",
+   "tagIcon": "star",
+   "title": "¿Cuántos años tenía Tiger Woods cuando ganó **su primer Masters?**",
+   "options": [
+    "21",
+    "25",
+    "19"
+   ],
+   "kicker": "Apunta tu respuesta y desliza"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Pregunta 3/6",
+   "tagIcon": "search",
+   "title": "¿Cuántos **hoyuelos** tiene una bola de golf?",
+   "options": [
+    "Entre 50 y 100",
+    "Entre 150 y 200",
+    "Entre 300 y 500"
+   ],
+   "kicker": "Apunta tu respuesta y desliza"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Pregunta 4/6",
+   "tagIcon": "user-round",
+   "title": "¿Quién fue el capitán de Europa en la **Ryder Cup de Valderrama 1997?**",
+   "options": [
+    "Miguel Ángel Jiménez",
+    "Chema Olazábal",
+    "Seve Ballesteros"
+   ],
+   "kicker": "Apunta tu respuesta y desliza"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Pregunta 5/6",
+   "tagIcon": "flag",
+   "title": "En el búnker, **¿puedes tocar la arena** con el palo antes de pegar?",
+   "options": [
+    "Sí, sin problema",
+    "Solo en el swing de práctica",
+    "No: 2 golpes de penalidad"
+   ],
+   "kicker": "Apunta tu respuesta y desliza"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Pregunta 6/6",
+   "tagIcon": "trophy",
+   "title": "¿Cuál es el **major más antiguo?**",
+   "options": [
+    "The Open (Open Británico)",
+    "El Masters",
+    "El US Open"
+   ],
+   "kicker": "Apunta tu respuesta y desliza"
+  },
+  {
+   "layout": "answers",
+   "title": "**Soluciones**",
+   "kicker": "¿Cuántas has acertado?",
+   "rows": [
+    {
+     "n": 1,
+     "letter": "A",
+     "text": "Nada: la vuelves a colocar"
+    },
+    {
+     "n": 2,
+     "letter": "A",
+     "text": "21"
+    },
+    {
+     "n": 3,
+     "letter": "C",
+     "text": "Entre 300 y 500"
+    },
+    {
+     "n": 4,
+     "letter": "C",
+     "text": "Seve Ballesteros"
+    },
+    {
+     "n": 5,
+     "letter": "C",
+     "text": "No: 2 golpes de penalidad"
+    },
+    {
+     "n": 6,
+     "letter": "A",
+     "text": "The Open (Open Británico)"
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "title": "¿Cuántas has acertado? **Dilo en comentarios**",
+   "comment": {
+    "user": "@tu_compi_de_partida",
+    "text": "4 de 6. Lo de los hoyuelos ni idea 🤯"
+   },
+   "slogan": "Cada partida, **un torneo.**"
+  }
+ ]
+}
