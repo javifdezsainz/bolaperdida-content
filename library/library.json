@@ -1012,7 +1012,7 @@
   "type": "story",
   "title": "Test del día · Respuesta: «¿Cómo se llama hacer 3 bajo par en un hoyo?»",
   "use": "quiz",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-19-test-diario",
   "files": [
    "posts/2026-12-19-test-diario/output/06.png"
@@ -1022,7 +1022,12 @@
   "queue": [
    "2026-12-21-test-albatros-respuesta"
   ],
-  "next": "2026-12-21 19:00"
+  "published": [
+   {
+    "date": "2026-12-21T18:02:55+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4057201775991354985"
+   }
+  ]
  },
  {
   "id": "story-test-masters-olazabal-pregunta",
