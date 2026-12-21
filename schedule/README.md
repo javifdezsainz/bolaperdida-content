@@ -51,7 +51,7 @@ Se actualiza solo cada vez que se aprueba o publica algo (`tools/publish.py`). H
 | Dom 20/12 09:00 | 📱 Story | test mas majors nicklaus pregunta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4056175117243049290) | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
 | Dom 20/12 19:00 | 📱 Story | test mas majors nicklaus respuesta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4056476984841930946) | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
 | Dom 20/12 20:30 | 📱 Story | story por si te lo perdiste | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4056522251474271936) | [posts/2026-12-14-plan-semana](../posts/2026-12-14-plan-semana) |
-| Lun 21/12 09:00 | 📱 Story | test albatros pregunta | ⏳ Programado  |  | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
+| Lun 21/12 09:00 | 📱 Story | test albatros pregunta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4056899821117442356) | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
 | Lun 21/12 19:00 | 📱 Story | test albatros respuesta | ⏳ Programado  |  | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
 | Mar 22/12 09:00 | 📱 Story | test masters olazabal pregunta | ⏳ Programado  |  | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
 | Mar 22/12 19:00 | 📱 Story | test masters olazabal respuesta | ⏳ Programado  |  | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
