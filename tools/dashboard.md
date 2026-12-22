@@ -1,6 +1,6 @@
 # Instagram dashboard (claude.ai artifact)
 
-URL: https://claude.ai/artifact/94MV7CGvSNiGa2eJHoujze  ("Bola Perdida Instagram", Data/Dashboard type)
+URL: https://claude.ai/artifact/94MV7CGvSNiGa2eJHoujze  ("Bola Perdida Instagram", Data/Dashboard type) · slug for the claude-artifacts MCP tools: `4140f6f4-d2b2-4c93-b9fc-657a419bb5b7` (upload_asset with all four files in one call → db_list `datasets` → one db_write of four `update` ops with ifVersion)
 
 The page draws four attached JSON files (datasets in its store): `posts`, `followers`, `calendar`, `library`.
 They are copies, so they must be refreshed: every Monday report, after every automatic publication, **and whenever a chat registers a piece as ready or approves/schedules something** (CLAUDE.md rule).
