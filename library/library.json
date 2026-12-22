@@ -1542,7 +1542,7 @@
   "type": "story",
   "title": "«Busco compañero de golf 💚» Nuevo reel en el perfil",
   "use": "support",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-21-plan-semana",
   "files": [
    "posts/2026-12-21-plan-semana/output/01.png"
@@ -1552,7 +1552,12 @@
   "queue": [
    "2026-12-22-story-nuevo-reel"
   ],
-  "next": "2026-12-22 14:00"
+  "published": [
+   {
+    "date": "2026-12-22T13:02:50+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4057775513862500192"
+   }
+  ]
  },
  {
   "id": "story-nuevo-carrusel-stableford",
