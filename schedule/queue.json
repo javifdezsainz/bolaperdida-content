@@ -763,7 +763,11 @@
   "files": [
    "posts/2026-12-19-test-diario/output/08.png"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "18084896918418842",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4057926435079010291",
+  "published_at": "2026-12-22T18:02:40+0000",
+  "error": null
  },
  {
   "id": "2026-12-23-test-bandera-en-el-hoyo-pregunta",
