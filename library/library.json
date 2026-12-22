@@ -1295,12 +1295,17 @@
   ],
   "post": "reels/2026-12-20-perfil-de-busqueda/post.md",
   "evergreen": true,
-  "status": "scheduled",
+  "status": "published",
   "added": "2026-12-20",
   "queue": [
    "2026-12-22-reel-perfil-de-busqueda"
   ],
-  "next": "2026-12-22 13:30"
+  "published": [
+   {
+    "date": "2026-12-22T12:33:02+0000",
+    "link": "https://www.instagram.com/reel/DhQD5hCOURu/"
+   }
+  ]
  },
  {
   "id": "story-test-mover-bola-buscando-pregunta",

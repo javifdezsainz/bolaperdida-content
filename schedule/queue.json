@@ -733,8 +733,11 @@
   "files": [
    "reels/2026-12-20-perfil-de-busqueda/output/perfil-de-busqueda-final.mov"
   ],
-  "status": "approved",
-  "error": null
+  "status": "published",
+  "error": null,
+  "media_id": "18142583036509167",
+  "permalink": "https://www.instagram.com/reel/DhQD5hCOURu/",
+  "published_at": "2026-12-22T12:33:02+0000"
  },
  {
   "id": "2026-12-22-story-nuevo-reel",
