@@ -717,7 +717,11 @@
   "files": [
    "posts/2026-12-19-test-diario/output/07.png"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "18063839120563784",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4057624580079852784",
+  "published_at": "2026-12-22T08:02:57+0000",
+  "error": null
  },
  {
   "id": "2026-12-22-reel-perfil-de-busqueda",

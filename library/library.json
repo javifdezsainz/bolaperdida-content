@@ -1034,7 +1034,7 @@
   "type": "story",
   "title": "Test del día · Pregunta: «¿Cuántos Masters ganó Chema Olazábal?»",
   "use": "quiz",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-19-test-diario",
   "files": [
    "posts/2026-12-19-test-diario/output/07.png"
@@ -1044,7 +1044,12 @@
   "queue": [
    "2026-12-22-test-masters-olazabal-pregunta"
   ],
-  "next": "2026-12-22 09:00"
+  "published": [
+   {
+    "date": "2026-12-22T08:02:57+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4057624580079852784"
+   }
+  ]
  },
  {
   "id": "story-test-masters-olazabal-respuesta",
