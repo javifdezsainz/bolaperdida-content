@@ -51,39 +51,46 @@ Notas de edición:
 - Se enfada con el putter hablándole; ni lo tira ni lo rompe.
 - Un triple bogey no hunde la tarjeta en Stableford (0 puntos y al siguiente): celebrarlo es verosímil, en broma.
 
-## ChatGPT image prompts
-Una sola conversación: bloque 0 y luego cada imagen en orden. Si cambia la cara: «Mantén exactamente la misma cara, pelo y ropa que en la imagen anterior».
+## Estilo visual (v2, 2026-12-23)
+El owner ve las fotos realistas demasiado parecidas a los demás anuncios hechos con IA. Propuesta de Claude: **marionetas de fieltro originales** en un campo real (pendiente de prueba y OK). Personajes propios, nunca los de una serie existente; no se nombra ninguna serie ni estudio en prompts ni copy.
+
+## ChatGPT image prompts (marionetas, v2)
+Conversación nueva: bloque 0, después la **imagen 2 como prueba de estilo**, y si gusta, el resto. Si cambia un personaje: «Mantén exactamente la misma marioneta que en la imagen anterior».
 
 ### 0 · Personajes y estilo
-> Vamos a crear una serie de 6 fotografías verticales (formato 9:16) para un reel de humor sobre golf amateur. Mantén a los personajes idénticos en todas.
+> Vamos a crear una serie de 6 imágenes verticales (formato 9:16) para un reel de humor sobre golf amateur, protagonizado por marionetas de fieltro. Mantén a los personajes idénticos en todas.
 >
-> PROTAGONISTA: hombre español de unos 32 años, golfista amateur, pelo castaño oscuro rizado, barba corta, cara muy expresiva. Jersey de golf verde botella sobre polo blanco, pantalón gris, gorra blanca lisa. Es diestro: lleva el guante en la mano IZQUIERDA; en el green no lleva guante.
+> ESTILO: fotografía de marionetas de mano artesanales en un campo de golf real en España (pinos, encinas, luz baja de invierno). Tienen que parecer objetos físicos hechos a mano: fieltro con pelusa, costuras visibles, pelo de lana gruesa, ropa de punto en miniatura, boca grande de tela, brazos blandos. Palos y bolas de golf de verdad, un poco grandes para ellas. Encuadre de cintura para arriba siempre que se pueda. Luz natural, poca profundidad de campo. La gracia: están en situaciones muy dramáticas, tratadas con total seriedad, como en una película.
 >
-> SUS TRES NUEVOS COMPAÑEROS (imágenes 4, 5 y 6): NURIA, mujer de unos 30 años, coleta rubia, chaleco acolchado rojo; SAMUEL, hombre de unos 38 años, piel negra, gafas, jersey mostaza; PACO, hombre de unos 60 años, pelo blanco, bigote, jersey azul de rombos.
+> DISEÑO ORIGINAL: que no se parezcan a ninguna marioneta ni personaje existente de televisión o cine. Ojos de botón oscuros con cejas gruesas de lana, muy expresivas, y nariz triangular de fieltro.
 >
-> Ninguno debe parecerse a ningún famoso ni persona real.
+> PERSONAJES:
+> - PROTAGONISTA: fieltro turquesa, rizos de lana marrón, barba corta de lana, gorra blanca lisa, jersey verde botella sobre polo blanco. Es diestro: guante en la mano IZQUIERDA; en el green no lleva guante.
+> - NURIA: fieltro lavanda, coleta de lana naranja, chaleco acolchado rojo.
+> - SAMUEL: fieltro terracota, gafas redondas, pelo corto de lana negra, jersey mostaza.
+> - PACO: fieltro gris claro, pelo y gran bigote de lana blanca, jersey azul de rombos.
 >
-> ESTILO: fotografía realista y cinematográfica, como un fotograma de película, objetivo 35 mm, poca profundidad de campo, color natural y cálido, grano sutil. Campo de golf en España en un día soleado de invierno (pinos, encinas, lomas, luz baja). Tono de comedia, expresiones claras pero creíbles. Sin texto, sin logotipos ni marcas (tampoco en ropa, zapatillas, palos o bolsas), sin marcas de agua.
+> Sin texto, sin logotipos, sin marcas, sin marcas de agua. No se ven manos ni personas manejando las marionetas.
 >
 > Confírmame que lo has entendido y espera a que te pida la primera imagen.
 
 ### 1 · Bajar hándicap
-> Imagen 1 (vertical 9:16): el protagonista, solo, dentro de un búnker profundo junto al green, justo después de golpear. Una nube de arena en el aire y la bola todavía en la arena, a sus pies, bien visible. Él la mira con cara de «no puede ser». Guante en la mano izquierda. El campo vacío detrás. Plano medio-general, con cielo en el tercio superior.
+> Imagen 1 (vertical 9:16): la marioneta protagonista, sola, asoma de cintura para arriba en un búnker profundo, con el palo en las manos, justo después de golpear. Arena por los aires y sobre la gorra. La bola sigue en la arena, delante de ella, bien visible. La mira con las cejas hundidas, desolada. Guante en la mano izquierda. Campo vacío detrás y cielo en el tercio superior.
 
-### 2 · No enfadarme
-> Imagen 2 (vertical 9:16): en el green, el protagonista sostiene su putter en vertical frente a él, con la cabeza del palo a la altura de su cara, y lo mira muy de cerca y muy serio, como si le echara una bronca. Al fondo, la bola se ha quedado a un palmo del hoyo. Sin guante. Plano medio.
+### 2 · No enfadarme (prueba de estilo)
+> Imagen 2 (vertical 9:16): en el green, la marioneta protagonista sostiene su putter en vertical frente a ella, con la cabeza del palo a la altura de su cara, y lo mira nariz con nariz, muy seria, con las cejas fruncidas, como si le echara una bronca. Al fondo, desenfocada, la bola se ha quedado a un palmo del hoyo. Sin guante. Plano medio.
 
 ### 3 · No comprar más palos
-> Imagen 3 (vertical 9:16): en el tee, el protagonista abraza contra el pecho un driver nuevo y reluciente con un gran lazo rojo de regalo en la varilla. Mira de reojo a cámara con sonrisa culpable, como si le hubieran pillado. A su lado, su bolsa ya repleta de palos. Guante en la mano izquierda. Driver sin marcas. Plano medio.
+> Imagen 3 (vertical 9:16): en el tee, la marioneta protagonista abraza contra el pecho un driver nuevo y reluciente, casi tan grande como ella, con un gran lazo rojo de regalo. Mira de reojo a cámara con sonrisa culpable, como si la hubieran pillado. A su lado, su bolsa ya repleta de palos. Guante en la mano izquierda. Plano medio.
 
 ### 4 · Jugar más con gente
-> Imagen 4 (vertical 9:16): tee del hoyo 1 por la mañana. El protagonista, con sonrisa algo tímida, le da la mano a Nuria; Samuel y Paco, a su lado, le saludan con una sonrisa cálida. Se nota que se acaban de conocer. Los cuatro juntos en el mismo plano, cada uno con su bolsa. Plano medio-general.
+> Imagen 4 (vertical 9:16): tee del hoyo 1 por la mañana. La marioneta protagonista, con sonrisa tímida, le da la mano a Nuria; Samuel y Paco, a su lado, la saludan con calidez. Se nota que se acaban de conocer. Las cuatro muy juntas en el mismo plano, con sus bolsas detrás.
 
 ### 5 · ¡Triple bogey!
-> Imagen 5 (vertical 9:16): green del hoyo 18, luz dorada. Los cuatro celebran como si hubieran ganado un Mundial: Samuel y Paco levantan en hombros al protagonista, que ríe con los brazos en alto, y Nuria, a su lado, grita de alegría con los puños cerrados. La bola está dentro del hoyo y la bandera, lisa, al lado. Nadie lleva guante. Los cuatro muy juntos en el mismo plano, manos y brazos naturales. Deja cielo en el tercio superior.
+> Imagen 5 (vertical 9:16): green del hoyo 18, luz dorada. Las cuatro marionetas celebran como si hubieran ganado un Mundial: Samuel y Paco levantan en hombros a la protagonista, que ríe con la boca abierta y los brazos en alto; Nuria, a su lado, grita de alegría. La bola está dentro del hoyo, con la bandera lisa al lado. Nadie lleva guante. Todas en el mismo plano, con cielo en el tercio superior.
 
 ### 6 · Brindis (cierre)
-> Imagen 6 (vertical 9:16): terraza de la casa club al atardecer. Los mismos cuatro, alrededor de una mesa de madera, brindan riéndose a carcajadas como amigos de toda la vida; Paco pasa el brazo por los hombros del protagonista. Vasos sin marcas, tarjetas de golf en la mesa sin texto legible, el campo al fondo. Plano medio.
+> Imagen 6 (vertical 9:16): terraza de la casa club al atardecer. Las mismas cuatro marionetas, alrededor de una mesa de madera, brindan riéndose a carcajadas como amigas de toda la vida; Paco pasa el brazo por los hombros de la protagonista. Vasos sin marcas, tarjetas de golf sin texto legible, el campo al fondo. Plano medio.
 
 ## Assets needed
 - [ ] 6 imágenes ChatGPT (owner) → `assets/hook/01-bunker.jpg`, `02-putter.jpg`, `03-driver.jpg`, `04-presentacion.jpg`, `05-triple-bogey.jpg`, `06-brindis.jpg`
@@ -93,5 +100,6 @@ Una sola conversación: bloque 0 y luego cada imagen en orden. Si cambia la cara
 En `post.md`.
 
 ## Risks / rights
+- Marionetas originales: revisar cada imagen y descartar cualquier parecido con personajes existentes.
 - Personajes IA; sin marcas ni campos identificables. Revisar logos en zapatillas (pasó en «Birdie sin testigos»).
 - Pieza de temporada: si no sale antes del 6 de enero, guardar para 2028 o rehacer el gancho.
