@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour (topical) → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~30 s (locución v1: 30,5 s)
-- Status: **brief v2** · estilo (marionetas de fieltro) y voces elegidos por el owner 2026-12-23 · guion pendiente de OK (locución v1 enviada)
+- Status: **in production** · estilo, voces y habla de la marioneta OK (owner: «queda bien», 2026-12-23) · faltan imágenes
 - Backlog: R23
 - Ventana: 29 dic – 6 ene (caduca). Huecos posibles: mar 29 a las 11:00 o jue 31 a las 13:30.
 
@@ -21,7 +21,7 @@ Narrador **Martin Osborne** · Protagonista = **Pepe Joker** · Nuria = **Maite*
 
 | Time | Visual | Voiceover | On-screen text |
 |---|---|---|---|
-| 0–4 s | **Img 1** Búnker, solo, la bola no ha salido | Narrador: «Propósito uno: bajar hándicap. Hoyo uno… triple bogey.» | 1 · BAJAR HÁNDICAP → ✗ |
+| 0–4 s | **Img 1** Búnker, solo, apoyado en el wedge, marcas de varios intentos y la bola aún dentro | Narrador: «Propósito uno: bajar hándicap. Hoyo uno… triple bogey.» | 1 · BAJAR HÁNDICAP → ✗ |
 | 4–7.5 s | **Img 2** En el green, cara a cara con su putter | Narrador: «Dos: no enfadarme.» · Él, al putter: «Tú y yo tenemos que hablar.» | 2 · NO ENFADARME → ✗ |
 | 7.5–11 s | **Img 3** En el tee, abrazado a un driver nuevo con lazo | Narrador: «Tres: no comprar más palos.» · Él: «Este no cuenta… es de Navidad.» | 3 · NO COMPRAR MÁS PALOS → ✗ |
 | 11–13 s | **Img 4** Tee del 1, se presenta a tres desconocidos | Narrador: «Cuatro: jugar más con gente.» | 4 · JUGAR MÁS CON GENTE |
@@ -76,8 +76,8 @@ Conversación nueva: bloque 0, después la **imagen 2 como prueba de estilo**, y
 >
 > Confírmame que lo has entendido y espera a que te pida la primera imagen.
 
-### 1 · Bajar hándicap
-> Imagen 1 (vertical 9:16): la marioneta protagonista, sola, asoma de cintura para arriba en un búnker profundo, con el palo en las manos, justo después de golpear. Arena por los aires y sobre la gorra. La bola sigue en la arena, delante de ella, bien visible. La mira con las cejas hundidas, desolada. Guante en la mano izquierda. Campo vacío detrás y cielo en el tercio superior.
+### 1 · Bajar hándicap (v2)
+> Imagen 1 (vertical 9:16), nueva desde cero, sin partir de la anterior: la marioneta protagonista, sola, de pie en un búnker de green, quieta, después de varios intentos fallidos. NO está haciendo el swing ni tiene el palo levantado. Apoya la mano izquierda, con guante blanco, en el extremo de la empuñadura de su wedge, como si fuera un bastón: el palo está vertical, con la cabeza apoyada en la arena, la varilla recta y longitud real (le llega a la cintura). La mano derecha, sin guante, sobre la gorra, en gesto de desesperación. Mira hacia abajo, a la bola, con cejas hundidas y boca cerrada. La bola sigue en la arena, delante de sus pies. Alrededor de la bola, tres o cuatro marcas de golpes en la arena, de los intentos anteriores. Tiene arena en la gorra y en los hombros. Detrás, el labio del búnker con hierba, el green muy cerca y la bandera lisa, para que se vea lo poco que le faltaba. Se le ve de cuerpo casi entero. Cielo en el tercio superior.
 
 ### 2 · No enfadarme (prueba de estilo)
 > Imagen 2 (vertical 9:16): en el green, la marioneta protagonista sostiene su putter en vertical frente a ella, con la cabeza del palo a la altura de su cara, y lo mira nariz con nariz, muy seria, con las cejas fruncidas, como si le echara una bronca. Al fondo, desenfocada, la bola se ha quedado a un palmo del hoyo. Sin guante. Plano medio.
@@ -110,3 +110,4 @@ En `post.md`.
 - 2026-12-23 · `02-putter.jpg` recibida (prueba de estilo). **Referencia del protagonista**: fieltro turquesa, rizos y barba de lana marrón, nariz triangular naranja, ojos de botón, gorra blanca, jersey verde botella, polo blanco. Ceño fruncido, nariz pegada al putter, bola a un palmo del hoyo al fondo. Sin guante, sin logos; no recuerda a ningún personaje concreto. Captions (~75 %) sobre el jersey y la mano: OK; rótulo arriba, sobre el cielo y la gorra, sin tapar la cara. Montaje: empezar cerca de la cara y abrir/desplazar hacia la bola fallada.
 - Idea (pendiente de OK): segunda versión idéntica con la boca cerrada, `02b-putter-boca-cerrada.jpg`, para alternarlas y que la marioneta «hable» en «Tú y yo… tenemos que hablar». Igual en la 3 y la 5 (Nuria).
 - 2026-12-23 · `02b-putter-boca-cerrada.jpg` recibida: encuadre idéntico, solo cambia la boca. Prueba de habla: `output/prueba-putter-habla.mp4` con `tools/puppet_talk.py` (caja `30,585,505,1010`; pendiente de OK del owner). Pedir también boca cerrada para la 3 (protagonista) y la 5 (Nuria).
+- 2026-12-23 · Imagen 1 v1 **descartada por el owner** («un desastre, no es una imagen golfística»; `assets/hook/descartadas/01-bunker-v1.jpg`): palo empuñado como un bate, manos cambiadas (el guante debería ir arriba, junto al extremo de la empuñadura), varilla demasiado corta y postura imposible para una salida de búnker. v2: pose estática, sin swing.
