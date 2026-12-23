@@ -1,347 +1,92 @@
 [
  {
-  "word": "¿Quién",
-  "start": 0.39,
-  "end": 0.56
- },
- {
-  "word": "sale",
-  "start": 0.64,
-  "end": 0.8
- },
- {
-  "word": "primero?",
-  "start": 0.88,
-  "end": 1.43
- },
- {
-  "word": "Tú.",
-  "start": 1.69,
-  "end": 2.17
- },
- {
-  "word": "Como",
-  "start": 2.35,
-  "end": 2.51
- },
- {
-  "word": "siempre.",
-  "start": 2.67,
-  "end": 3.31
- },
- {
-  "word": "¿Con",
-  "start": 4.06,
-  "end": 4.3
- },
- {
-  "word": "quién",
-  "start": 4.38,
-  "end": 4.62
- },
- {
-  "word": "habla?",
-  "start": 4.74,
-  "end": 5.27
- },
- {
-  "word": "Con",
-  "start": 5.47,
-  "end": 5.71
- },
- {
-  "word": "la",
-  "start": 5.79,
-  "end": 5.87
- },
- {
-  "word": "funda",
-  "start": 5.95,
-  "end": 6.35
- },
- {
-  "word": "del",
-  "start": 6.47,
-  "end": 6.59
- },
- {
-  "word": "driver.",
-  "start": 6.91,
-  "end": 7.37
- },
- {
-  "word": "¿La",
-  "start": 8.35,
-  "end": 8.51
- },
- {
-  "word": "ves?",
-  "start": 8.71,
-  "end": 9.12
- },
- {
-  "word": "Tengo",
-  "start": 9.41,
-  "end": 9.65
- },
- {
-  "word": "la",
-  "start": 9.73,
-  "end": 9.81
- },
- {
-  "word": "cabeza",
-  "start": 9.85,
-  "end": 10.29
- },
- {
-  "word": "llena",
-  "start": 10.37,
-  "end": 10.69
- },
- {
-  "word": "de",
-  "start": 10.73,
-  "end": 10.77
- },
- {
-  "word": "algodón.",
-  "start": 10.85,
-  "end": 11.51
- },
- {
-  "word": "Apunta",
-  "start": 12.37,
-  "end": 12.77
- },
- {
-  "word": "un",
-  "start": 12.85,
-  "end": 12.93
- },
- {
-  "word": "cinco.",
-  "start": 13.01,
-  "end": 13.46
- },
- {
-  "word": "He",
-  "start": 13.83,
-  "end": 13.91
- },
- {
-  "word": "contado",
-  "start": 14.07,
-  "end": 14.39
- },
- {
-  "word": "siete.",
-  "start": 14.47,
-  "end": 15.15
- },
- {
-  "word": "¡Eres",
-  "start": 16.02,
-  "end": 16.34
- },
- {
-  "word": "de",
-  "start": 16.42,
-  "end": 16.5
- },
- {
-  "word": "peluche!",
-  "start": 16.58,
-  "end": 17.31
- },
- {
-  "word": "Pero",
-  "start": 17.641,
-  "end": 17.89
- },
- {
-  "word": "sé",
-  "start": 17.97,
-  "end": 18.13
- },
- {
-  "word": "contar.",
-  "start": 18.21,
-  "end": 18.97
- },
- {
-  "word": "¿Y",
-  "start": 19.742,
-  "end": 19.83
- },
- {
-  "word": "si",
-  "start": 19.91,
-  "end": 20.07
- },
- {
-  "word": "juegas",
-  "start": 20.15,
-  "end": 20.55
- },
- {
-  "word": "con",
-  "start": 20.63,
-  "end": 20.71
- },
- {
-  "word": "gente?",
-  "start": 20.79,
-  "end": 21.29
- },
- {
-  "word": "¿Gente?",
-  "start": 21.64,
-  "end": 22.37
- },
- {
-  "word": "Sí.",
-  "start": 22.73,
-  "end": 23.13
- },
- {
-  "word": "De",
-  "start": 23.37,
-  "end": 23.45
- },
- {
-  "word": "la",
-  "start": 23.53,
-  "end": 23.61
- },
- {
-  "word": "que",
-  "start": 23.65,
-  "end": 23.69
- },
- {
-  "word": "paga",
-  "start": 23.77,
-  "end": 23.93
- },
- {
-  "word": "cervezas.",
-  "start": 24.01,
-  "end": 24.71
- },
- {
   "word": "En",
-  "start": 25.575,
-  "end": 25.724
+  "start": 22.815,
+  "end": 22.964
  },
  {
   "word": "Bola",
-  "start": 25.762,
-  "end": 25.874
+  "start": 23.002,
+  "end": 23.114
  },
  {
   "word": "Perdida",
-  "start": 25.949,
-  "end": 26.322
+  "start": 23.189,
+  "end": 23.562
  },
  {
   "word": "encuentras",
-  "start": 26.397,
-  "end": 26.846
+  "start": 23.637,
+  "end": 24.086
  },
  {
   "word": "partidas",
-  "start": 26.958,
-  "end": 27.294
+  "start": 24.198,
+  "end": 24.534
  },
  {
   "word": "con",
-  "start": 27.407,
-  "end": 27.519
+  "start": 24.647,
+  "end": 24.759
  },
  {
   "word": "gente",
-  "start": 27.619,
-  "end": 27.818
+  "start": 24.859,
+  "end": 25.058
  },
  {
   "word": "de",
-  "start": 27.855,
-  "end": 27.893
+  "start": 25.095,
+  "end": 25.133
  },
  {
   "word": "tu",
-  "start": 27.967,
-  "end": 28.042
+  "start": 25.207,
+  "end": 25.282
  },
  {
   "word": "nivel.",
-  "start": 28.192,
-  "end": 28.528
+  "start": 25.432,
+  "end": 25.768
  },
  {
   "word": "¡Crea",
-  "start": 28.855,
-  "end": 28.939
+  "start": 26.095,
+  "end": 26.179
  },
  {
   "word": "tu",
-  "start": 29.014,
-  "end": 29.089
+  "start": 26.254,
+  "end": 26.329
  },
  {
   "word": "cuenta",
-  "start": 29.189,
-  "end": 29.388
+  "start": 26.429,
+  "end": 26.628
  },
  {
   "word": "gratis",
-  "start": 29.575,
-  "end": 29.762
+  "start": 26.815,
+  "end": 27.002
  },
  {
   "word": "en",
-  "start": 29.874,
-  "end": 29.986
+  "start": 27.114,
+  "end": 27.226
  },
  {
   "word": "bolaperdida",
-  "start": 30.061,
-  "end": 30.734
+  "start": 27.301,
+  "end": 27.974
  },
  {
   "word": "punto",
-  "start": 30.771,
-  "end": 31.033
+  "start": 28.011,
+  "end": 28.273
  },
  {
   "word": "es!",
-  "start": 31.107,
-  "end": 31.5
- },
- {
-  "word": "¿El",
-  "start": 33.51,
-  "end": 33.67
- },
- {
-  "word": "tuyo",
-  "start": 33.75,
-  "end": 34.07
- },
- {
-  "word": "también",
-  "start": 34.123,
-  "end": 34.39
- },
- {
-  "word": "habla",
-  "start": 34.47,
-  "end": 34.63
- },
- {
-  "word": "solo?",
-  "start": 34.71,
-  "end": 35.12
+  "start": 28.347,
+  "end": 28.871
  }
 ]

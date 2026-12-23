@@ -1,15 +1,1 @@
-01-el|7QQzpAyzlKTVrRzQJmTE|[cheerful] ¿Quién sale primero?
-02-mulligan-b|nMvZRihyU408YNgNXHuX|[deadpan, grumpy] Tú. Como siempre.
-03-ella|F0l0zg5A8H7I6s7HBQb9|[whispers, puzzled] ¿Con quién habla?
-04-pareja|VS8EG6AwAt596OVil44L|[whispers, deadpan] Con la funda del driver.
-05-el|7QQzpAyzlKTVrRzQJmTE|[hopeful] ¿La ves?
-06-mulligan|nMvZRihyU408YNgNXHuX|[deadpan, grumpy] Tengo la cabeza llena de algodón.
-07-el|7QQzpAyzlKTVrRzQJmTE|[casual, innocent] Apunta un cinco.
-08-mulligan|nMvZRihyU408YNgNXHuX|[dry, sceptical] He contado siete.
-09-el|7QQzpAyzlKTVrRzQJmTE|[annoyed] ¡Eres de peluche!
-10-mulligan|nMvZRihyU408YNgNXHuX|[proud, dignified] Pero sé contar.
-11-mulligan|nMvZRihyU408YNgNXHuX|[thoughtful, warm] ¿Y si juegas con gente?
-12-el|7QQzpAyzlKTVrRzQJmTE|[in disbelief] ¿Gente?
-13-mulligan|nMvZRihyU408YNgNXHuX|[matter-of-fact] Sí. De la que paga cervezas.
 14-narrador|D7dkYvH17OKLgp4SLulf|[warm, upbeat] En Bola Perdida encuentras partidas con gente de tu nivel. [energetic] ¡Crea tu cuenta gratis en bolaperdida punto es!
-15-mulligan|nMvZRihyU408YNgNXHuX|[whispers, conspiratorial] ¿El tuyo también habla solo?

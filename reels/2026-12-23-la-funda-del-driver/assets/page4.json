@@ -1,39 +1,41 @@
 {
  "panels": [
   {
-   "src": "reels/2026-12-23-la-funda-del-driver/assets/hook/v7-con-gente.jpg",
+   "src": "reels/2026-12-23-la-funda-del-driver/assets/hook/v6-loma.jpg",
    "box": [
     50,
-    255,
+    400,
     980,
-    625
-   ]
-  },
-  {
-   "src": "reels/2026-12-23-la-funda-del-driver/assets/hook/v8-remate.jpg",
-   "box": [
-    50,
-    905,
-    980,
-    615
+    900
    ],
-   "pad_top": 60,
    "focus": [
-    0.5,
-    0
+    0.475,
+    0.5
    ],
    "balloons": [
     {
-     "text": "¿EL TUYO TAMBIÉN\nHABLA SOLO?",
+     "text": "¿Y SI JUEGAS\nCON GENTE?",
      "at": [
-      345,
-      1000
+      640,
+      545
      ],
      "tail": [
-      352,
-      1165
+      585,
+      860
      ],
-     "size": 62
+     "size": 76
+    },
+    {
+     "text": "¿GENTE?",
+     "at": [
+      225,
+      650
+     ],
+     "tail": [
+      275,
+      748
+     ],
+     "size": 76
     }
    ]
   }

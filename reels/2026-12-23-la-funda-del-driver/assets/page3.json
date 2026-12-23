@@ -1,12 +1,47 @@
 {
  "panels": [
   {
-   "src": "reels/2026-12-23-la-funda-del-driver/assets/hook/v5-cara-a-cara.jpg",
+   "src": "reels/2026-12-23-la-funda-del-driver/assets/hook/v4-tarjeta.jpg",
    "box": [
     50,
     255,
     980,
     625
+   ],
+   "balloons": [
+    {
+     "text": "APUNTA UN CINCO.",
+     "at": [
+      665,
+      318
+     ],
+     "tail": [
+      390,
+      365
+     ],
+     "size": 62
+    },
+    {
+     "text": "HE CONTADO\nSIETE.",
+     "at": [
+      815,
+      440
+     ],
+     "tail": [
+      728,
+      545
+     ],
+     "size": 62
+    }
+   ]
+  },
+  {
+   "src": "reels/2026-12-23-la-funda-del-driver/assets/hook/v5-cara-a-cara.jpg",
+   "box": [
+    50,
+    905,
+    980,
+    615
    ],
    "pad_top": 90,
    "focus": [
@@ -18,11 +53,11 @@
      "text": "¡ERES DE PELUCHE!",
      "at": [
       335,
-      325
+      975
      ],
      "tail": [
       440,
-      432
+      1082
      ],
      "size": 62
     },
@@ -30,58 +65,11 @@
      "text": "PERO SÉ CONTAR.",
      "at": [
       775,
-      440
+      1090
      ],
      "tail": [
       800,
-      565
-     ],
-     "size": 62
-    }
-   ]
-  },
-  {
-   "src": "reels/2026-12-23-la-funda-del-driver/assets/hook/v6-loma.jpg",
-   "box": [
-    50,
-    905,
-    980,
-    615
-   ],
-   "balloons": [
-    {
-     "text": "¿Y SI JUEGAS\nCON GENTE?",
-     "at": [
-      425,
-      1000
-     ],
-     "tail": [
-      548,
-      1222
-     ],
-     "size": 62
-    },
-    {
-     "text": "¿GENTE?",
-     "at": [
-      185,
-      1118
-     ],
-     "tail": [
-      290,
-      1190
-     ],
-     "size": 62
-    },
-    {
-     "text": "SÍ. DE LA QUE\nPAGA CERVEZAS.",
-     "at": [
-      800,
-      1120
-     ],
-     "tail": [
-      608,
-      1258
+      1215
      ],
      "size": 62
     }

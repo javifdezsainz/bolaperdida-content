@@ -12,31 +12,19 @@
     {
      "text": "¿LA VES?",
      "at": [
-      215,
+      225,
       335
      ],
      "tail": [
       330,
       440
      ],
-     "size": 62
-    },
-    {
-     "text": "TENGO LA CABEZA\nLLENA DE ALGODÓN.",
-     "at": [
-      735,
-      415
-     ],
-     "tail": [
-      745,
-      552
-     ],
-     "size": 62
+     "size": 68
     }
    ]
   },
   {
-   "src": "reels/2026-12-23-la-funda-del-driver/assets/hook/v4-tarjeta.jpg",
+   "src": "reels/2026-12-23-la-funda-del-driver/assets/hook/v3b-ojos-boton.jpg",
    "box": [
     50,
     905,
@@ -45,26 +33,14 @@
    ],
    "balloons": [
     {
-     "text": "APUNTA UN CINCO.",
+     "text": "TENGO LOS OJOS DE BOTÓN.",
      "at": [
-      665,
-      968
+      520,
+      975
      ],
      "tail": [
-      390,
-      1015
-     ],
-     "size": 62
-    },
-    {
-     "text": "HE CONTADO\nSIETE.",
-     "at": [
-      815,
+      487,
       1090
-     ],
-     "tail": [
-      728,
-      1195
      ],
      "size": 62
     }

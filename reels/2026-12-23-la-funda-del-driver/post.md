@@ -1,7 +1,7 @@
 # Post: La funda del driver
 
 - Status: draft
-- Video: `output/la-funda-del-driver-v1.mp4` (v1, sin música)
+- Video: `output/la-funda-del-driver-v2.mp4` (v2, sin música)
 - Planned date: a partir del 7 ene 2027
 - Posted: —
 

@@ -8,4 +8,7 @@
 - Owner (con la V1): «necesitamos que se entienda que Mulligan es la funda del driver, así que tiene que haber alguna viñeta donde haya más gente y se vea claramente qué pasa». → La V2 deja de ser muda: una pareja lo ve hablar con el palo, «¿Con quién habla?» «Con la funda del driver.» La V1 pasa a «Tú. Como siempre.» para no adelantar el descubrimiento.
 
 ## v1 (2026-12-23)
-- Enviada. Pendiente de feedback: voces, ritmo (36,4 s) y chistes.
+- Owner: «la voz en off no funciona, dejemos sólo los textos menos en la de Bola Perdida». 1) Vuelve «los ojos de botón» en lugar del algodón. 2) Ese remate va en una segunda viñeta: «cada página va con su punchline». 3) Las dos viñetas de la tarjeta, juntas en una página. 4) Fuera «Sí, de la que paga cervezas»: no aporta; «¿Gente?» queda solo, melancólico, en una única viñeta.
+
+## v2 (2026-12-23)
+- Todo lo anterior aplicado. Risas eliminadas con las voces; queda el paso de hoja, muy bajo. Pendiente de feedback.
