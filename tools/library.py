@@ -61,7 +61,8 @@ def backlog_rows(lines):
     st = fo = None
     for n, ln in enumerate(lines):
         if not ln.startswith("|"):
-            st = fo = None
+            if ln.strip():  # a blank line inside a table must not hide the rows below it
+                st = fo = None
             continue
         cells = ln.split("|")
         heads = [c.strip().lower() for c in cells]
