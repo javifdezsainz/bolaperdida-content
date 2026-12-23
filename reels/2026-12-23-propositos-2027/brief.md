@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour (topical) → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~25 s
-- Status: **brief v1, script pending owner OK** (idea chosen by the owner 2026-12-23)
+- Status: **brief v2** · estilo elegido (marionetas de fieltro, owner 2026-12-23) · guion pendiente de OK
 - Backlog: R23
 - Ventana: 29 dic – 6 ene (caduca). Huecos posibles: mar 29 a las 11:00 o jue 31 a las 13:30.
 
@@ -52,7 +52,7 @@ Notas de edición:
 - Un triple bogey no hunde la tarjeta en Stableford (0 puntos y al siguiente): celebrarlo es verosímil, en broma.
 
 ## Estilo visual (v2, 2026-12-23)
-El owner ve las fotos realistas demasiado parecidas a los demás anuncios hechos con IA. Propuesta de Claude: **marionetas de fieltro originales** en un campo real (pendiente de prueba y OK). Personajes propios, nunca los de una serie existente; no se nombra ninguna serie ni estudio en prompts ni copy.
+El owner ve las fotos realistas demasiado parecidas a los demás anuncios hechos con IA. **Elegido por el owner (2026-12-23): marionetas de fieltro originales** en un campo real. Pendiente: imagen 2 como prueba. Personajes propios, nunca los de una serie existente; no se nombra ninguna serie ni estudio en prompts ni copy.
 
 ## ChatGPT image prompts (marionetas, v2)
 Conversación nueva: bloque 0, después la **imagen 2 como prueba de estilo**, y si gusta, el resto. Si cambia un personaje: «Mantén exactamente la misma marioneta que en la imagen anterior».
