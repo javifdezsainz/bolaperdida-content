@@ -3,8 +3,8 @@
 - Date: 2026-12-23
 - Pillar: 1 · Humour (topical) → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
-- Target length: ~25 s
-- Status: **brief v2** · estilo elegido (marionetas de fieltro, owner 2026-12-23) · guion pendiente de OK
+- Target length: ~30 s (locución v1: 30,5 s)
+- Status: **brief v2** · estilo (marionetas de fieltro) y voces elegidos por el owner 2026-12-23 · guion pendiente de OK (locución v1 enviada)
 - Backlog: R23
 - Ventana: 29 dic – 6 ene (caduca). Huecos posibles: mar 29 a las 11:00 o jue 31 a las 13:30.
 
@@ -17,7 +17,7 @@ Tres propósitos de golfista que se rompen enseguida, y uno que sí se cumple: j
 - En pantalla: rótulo «1 · BAJAR HÁNDICAP», que recibe una ✗ con «triple bogey».
 
 ## Script / voiceover
-Narrador **Martin Osborne** · Él = **Dani** · Compañera = **Marta**. `eleven_v4`, stability 0.3, una toma por línea.
+Narrador **Martin Osborne** · Protagonista = **Pepe Joker** · Nuria = **Maite**. `eleven_v4`, stability 0.3, una toma por línea.
 
 | Time | Visual | Voiceover | On-screen text |
 |---|---|---|---|
@@ -30,16 +30,16 @@ Narrador **Martin Osborne** · Él = **Dani** · Compañera = **Marta**. `eleven
 | 20–22.5 s | End card | Narrador: «Crea tu cuenta gratis en bolaperdida punto es…» | CADA PARTIDA, UN TORNEO. · bolaperdida.es |
 | 22.5–25 s | **Img 6** Brindis de los cuatro en la terraza | Narrador: «¡y haz de cada partida un torneo!» | — |
 
-**Voces (owner, 2026-12-23):** con marionetas de fieltro, voces cómicas para los personajes. Casting pendiente: 3–4 opciones para el protagonista con «Tú y yo tenemos que hablar» y «Este no cuenta… es de Navidad», y 2 para Nuria con «¡TRIPLE BOGEY!». Propuesta de Claude: el narrador sigue siendo Martin Osborne, serio, como contraste. Voces originales, sin imitar a ningún personaje existente.
+**Voces (elegidas por el owner, 2026-12-23):** protagonista = **Pepe Joker** `VS8EG6AwAt596OVil44L` · Nuria = **Maite** `xIAbv0BYZ5cojoDC3CXk` · narrador = **Martin Osborne**, serio, como contraste (propuesta de Claude). Montaje: `assets/stitch_vo.py`.
 
 **Texto VO (para TTS):**
 > 1 Narrador: [upbeat, confident] Propósito uno: bajar hándicap. [pause] [deadpan] Hoyo uno… triple bogey.
 > 2 Narrador: [confident] Dos: no enfadarme.
-> 3 Dani: [frustrated, whispers] Tú y yo tenemos que hablar.
+> 3 Pepe Joker: [frustrated, whispers] Tú y yo tenemos que hablar.
 > 4 Narrador: [confident] Tres: no comprar más palos.
-> 5 Dani: [nervous] Este no cuenta… [proud] es de Navidad.
+> 5 Pepe Joker: [nervous] Este no cuenta… [proud] es de Navidad.
 > 6 Narrador: [warm] Cuatro: jugar más con gente. [upbeat] En Bola Perdida buscas una partida… y te apuntas.
-> 7 Marta: [euphoric, shouting] ¡TRIPLE BOGEY!
+> 7 Maite: [euphoric, shouting] ¡TRIPLE BOGEY!
 > 8 Narrador: [warm, amused] Este sí lo cumples. [upbeat, energetic] Crea tu cuenta gratis en bolaperdida punto es… [confident] ¡y haz de cada partida un torneo!
 
 Notas de edición:
@@ -96,7 +96,7 @@ Conversación nueva: bloque 0, después la **imagen 2 como prueba de estilo**, y
 
 ## Assets needed
 - [ ] 6 imágenes ChatGPT (owner) → `assets/hook/01-bunker.jpg`, `02-putter.jpg`, `03-driver.jpg`, `04-presentacion.jpg`, `05-triple-bogey.jpg`, `06-brindis.jpg`
-- [ ] VO (Claude) · [ ] pantallas app (reutilizar `../2026-12-20-birdie-sin-testigos/assets/app/`) · [ ] rótulos ✗/✓ · [ ] end card
+- [x] VO v1 (Claude, pendiente de OK) · [ ] pantallas app (reutilizar `../2026-12-20-birdie-sin-testigos/assets/app/`) · [ ] rótulos ✗/✓ · [ ] end card
 
 ## Caption, hashtags, CTA
 En `post.md`.

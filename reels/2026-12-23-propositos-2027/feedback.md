@@ -1,0 +1,6 @@
+# Feedback: Propósitos 2027
+
+## 2026-12-23
+- Owner: las fotos realistas se parecen a los demás anuncios con IA → marionetas de fieltro originales.
+- Owner: con marionetas hace falta una voz cómica → casting de 8 voces; elige **Pepe Joker** (protagonista) y **Maite** (Nuria).
+- Locución v1: 30,5 s (`output/voz-v1-animatica.mp4`, rótulos provisionales). Narrador a ×1,07 y silencios internos recortados. Pendiente de OK.
