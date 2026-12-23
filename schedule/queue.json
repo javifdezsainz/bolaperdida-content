@@ -777,7 +777,11 @@
   "files": [
    "posts/2026-12-19-test-diario/output/09.png"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "18126062272981882",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4058349326862466104",
+  "published_at": "2026-12-23T08:02:46+0000",
+  "error": null
  },
  {
   "id": "2026-12-23-carousel-stableford-explicado",
