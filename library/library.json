@@ -1579,7 +1579,7 @@
   "type": "story",
   "title": "«Con hándicap 36 puedes ganar a un 6» Nuevo carrusel 👆",
   "use": "support",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-21-plan-semana",
   "files": [
    "posts/2026-12-21-plan-semana/output/02.png"
@@ -1589,7 +1589,12 @@
   "queue": [
    "2026-12-23-story-nuevo-carrusel"
   ],
-  "next": "2026-12-23 14:00"
+  "published": [
+   {
+    "date": "2026-12-23T13:02:48+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4058500282296097808"
+   }
+  ]
  },
  {
   "id": "story-nuevo-reel-birdie-sin-testigos",
