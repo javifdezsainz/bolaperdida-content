@@ -13,3 +13,4 @@
 ## v2 (2026-12-23)
 - Todo lo anterior aplicado. Risas eliminadas con las voces; queda el paso de hoja, muy bajo. **Owner: aprobada.**
 - Música del owner (CapCut) recibida: voz sobre música 17,8 dB de mediana, correcta. Claude sube la música 6 dB en las páginas sin voz y quita un fotograma negro final.
+- Owner: **versión final y texto aprobados**, para el plan del lunes.
