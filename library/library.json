@@ -1105,7 +1105,7 @@
   "type": "story",
   "title": "Test del día · Respuesta: «Pateas desde el green con la bandera puesta y la bola le da. ¿Qué pasa?»",
   "use": "quiz",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-19-test-diario",
   "files": [
    "posts/2026-12-19-test-diario/output/10.png"
@@ -1115,7 +1115,12 @@
   "queue": [
    "2026-12-23-test-bandera-en-el-hoyo-respuesta"
   ],
-  "next": "2026-12-23 19:00"
+  "published": [
+   {
+    "date": "2026-12-23T18:02:52+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4058651303915387708"
+   }
+  ]
  },
  {
   "id": "story-test-chaqueta-verde-pregunta",
