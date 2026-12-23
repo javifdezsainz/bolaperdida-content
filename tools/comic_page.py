@@ -4,7 +4,7 @@
   python3 tools/comic_page.py page.json out.png
 
 page.json: {"panels": [{"src": "img.jpg" | null, "note": "text if src is null", "box": [x, y, w, h],
-  "focus": [0.5, 0.5], "balloons": [{"text": "LINE 1\\nLINE 2", "at": [cx, cy], "tail": [x, y], "size": 60}]}]}
+  "focus": [0.5, 0.5], "pad_top": 0 (extra sky, image px), "balloons": [{"text": "LINE 1\\nLINE 2", "at": [cx, cy], "tail": [x, y], "size": 60}]}]}
 All coordinates are page pixels. Keep panels inside y 250-1520 (Instagram safe area) and text >= 56 px.
 """
 import json, sys, math, random
@@ -43,12 +43,21 @@ def balloon(d, b, seed):
     d.multiline_text((cx, cy), b["text"], fill=INK, stroke_fill=INK, anchor="mm", **kw)
 
 
+def pad_top(im, n, band=50):
+    """Add n px of sky by mirroring the blank top band, to make room for balloons."""
+    if not n: return im
+    out = Image.new("RGB", (im.width, im.height + n)); out.paste(im, (0, n)); src = im.crop((0, 0, im.width, band)); y, flip = n, True
+    while y > 0:
+        y -= band; out.paste(ImageOps.flip(src) if flip else src, (0, y)); flip = not flip
+    return out
+
+
 def render(page):
     im = Image.new("RGB", (1080 * S, 1920 * S), PAPER); d = ImageDraw.Draw(im)
     for i, p in enumerate(page["panels"]):
         x, y, w, h = (v * S for v in p["box"])
         if p.get("src"):
-            im.paste(ImageOps.fit(Image.open(p["src"]).convert("RGB"), (w, h), Image.LANCZOS, centering=p.get("focus", [.5, .5])), (x, y))
+            im.paste(ImageOps.fit(pad_top(Image.open(p["src"]).convert("RGB"), p.get("pad_top", 0)), (w, h), Image.LANCZOS, centering=p.get("focus", [.5, .5])), (x, y))
         else:
             d.rectangle((x, y, x + w, y + h), fill=(232, 228, 216))
             d.multiline_text((x + w / 2, y + h * .7), p.get("note", ""), font=ImageFont.truetype(FONT, 40 * S), fill=(120, 115, 100), anchor="mm", align="center")

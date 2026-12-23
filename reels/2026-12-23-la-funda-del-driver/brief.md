@@ -100,13 +100,13 @@ Conversación nueva: bloque 0, después la **viñeta 1 como prueba de estilo**; 
 > Viñeta 6 (horizontal 3:2): atardecer en una loma del campo, cielo muy amplio en acuarela naranja y malva. El golfista y Mulligan, VIVO, están sentados juntos en la hierba, vistos de tres cuartos, con las caras visibles. Mulligan mira al horizonte, pensativo; el golfista gira la cabeza hacia él, sorprendido. La bolsa de palos descansa tumbada al lado. Ambiente tranquilo y algo melancólico.
 
 ### V7 · Con gente
-> Viñeta 7 (horizontal 3:2): el golfista ríe a carcajadas con tres personas nuevas en el tee: una mujer de unos 35 años con coleta pelirroja y polo amarillo, un hombre de unos 30 con gafas y jersey granate, y una mujer de unos 40 con pelo corto negro y chaleco blanco. Los cuatro, en el plano medio, con todas las caras visibles. En primer término, dos bolsas de palos juntas: en una, Mulligan en versión PELUCHE, inerte; en la otra, la funda de un conejo de peluche color crema con cuello de punto rojo. Las dos fundas miran al frente.
+> Viñeta 7 (horizontal 3:2): el golfista ríe a carcajadas con tres personas nuevas en el tee: una mujer de unos 35 años con coleta pelirroja y polo amarillo, un hombre de unos 30 con gafas y jersey granate, y una mujer de unos 40 con pelo corto negro y chaleco blanco. Los cuatro de cintura para arriba, en segundo término, con todas las caras visibles. En primer término, abajo, dos bolsas de palos juntas, de las que asoman dos drivers con su funda puesta: en la de la izquierda, Mulligan en versión PELUCHE, idéntico a la viñeta 2 (cabeza de tejón, ojos de botón, funda de punto verde); en la de la derecha, un conejo de peluche color crema con funda de punto roja. Las dos fundas inertes, mirando al frente.
 
 ### V8 · Remate
-> Viñeta 8 (horizontal 3:2): primer plano de las dos fundas de la imagen anterior, encajadas en sus palos dentro de las bolsas. Mulligan sigue siendo pequeño y de peluche, pero ha girado los ojos y una ceja hacia el conejo, en plan confidencia. El conejo lo mira de reojo, con cara de llevar años aguantando. Al fondo, muy difuminados, los cuatro golfistas riendo.
+> Viñeta 8 (horizontal 3:2): primer plano de las dos fundas de la viñeta 7, puestas en sus drivers, que asoman de las bolsas. Siguen siendo fundas de peluche sobre un palo, pero han cobrado vida: Mulligan, a la izquierda, gira la cabeza hacia el conejo y lo mira con una ceja levantada, en plan confidencia, ahora con los ojos blancos con pupila de la viñeta 1. El conejo, a la derecha, lo mira de reojo con cara de llevar años aguantando, con el mismo tipo de ojos. Al fondo, muy pequeños y difuminados, los cuatro golfistas riendo.
 
 ## Assets needed
-- [x] V1 `assets/hook/v1-tee.jpg` (referencia de personajes y estilo) · [ ] V2 a V8
+- [x] V1 `assets/hook/v1-tee.jpg` (referencia de personajes y estilo) · [x] V2 `assets/hook/v2-realidad.jpg` · [ ] V3 a V8
 - [ ] VO (Claude) · [ ] páginas, viñetas y bocadillos animados (Claude) · [ ] app: partidas abiertas · [ ] end card
 
 ## Music / sound
@@ -121,4 +121,5 @@ Borrador en `post.md`.
 
 ## Production notes
 - 2026-12-23 · V1 recibida. Guante en la izquierda, sin logos, personajes originales. Mulligan vivo sale con ojos blancos (no de botón) y jersey completo: se adopta, y los ojos de botón quedan solo para el peluche; por eso cambia el chiste de la V3.
-- Prueba de página: `output/prueba-pagina-1.png` (`assets/page1.json`). La V2 es un marcador hasta tener la imagen.
+- Prueba de página: `output/prueba-pagina-1.png` (`assets/page1.json`). V1 y V2 montadas.
+- 2026-12-23 · V2 recibida: funda sobre la varilla clarísima, guante en la izquierda, sin logos. Le faltaba aire arriba para dos bocadillos: `pad_top` añade cielo en el montaje.
