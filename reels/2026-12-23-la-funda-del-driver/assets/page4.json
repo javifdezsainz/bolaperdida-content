@@ -1,0 +1,43 @@
+{
+ "panels": [
+  {
+   "src": "reels/2026-12-23-la-funda-del-driver/assets/hook/v6-loma.jpg",
+   "box": [
+    50,
+    400,
+    980,
+    900
+   ],
+   "focus": [
+    0.475,
+    0.5
+   ],
+   "balloons": [
+    {
+     "text": "¿Y SI JUEGAS\nCON GENTE?",
+     "at": [
+      640,
+      545
+     ],
+     "tail": [
+      585,
+      860
+     ],
+     "size": 76
+    },
+    {
+     "text": "¿GENTE?",
+     "at": [
+      225,
+      650
+     ],
+     "tail": [
+      275,
+      748
+     ],
+     "size": 76
+    }
+   ]
+  }
+ ]
+}

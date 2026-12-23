@@ -1,0 +1,50 @@
+{
+ "panels": [
+  {
+   "src": "reels/2026-12-23-la-funda-del-driver/assets/hook/v3-rough.jpg",
+   "box": [
+    50,
+    255,
+    980,
+    625
+   ],
+   "balloons": [
+    {
+     "text": "¿LA VES?",
+     "at": [
+      225,
+      335
+     ],
+     "tail": [
+      330,
+      440
+     ],
+     "size": 68
+    }
+   ]
+  },
+  {
+   "src": "reels/2026-12-23-la-funda-del-driver/assets/hook/v3b-ojos-boton.jpg",
+   "box": [
+    50,
+    905,
+    980,
+    615
+   ],
+   "balloons": [
+    {
+     "text": "TENGO LOS OJOS DE BOTÓN.",
+     "at": [
+      520,
+      975
+     ],
+     "tail": [
+      487,
+      1090
+     ],
+     "size": 62
+    }
+   ]
+  }
+ ]
+}

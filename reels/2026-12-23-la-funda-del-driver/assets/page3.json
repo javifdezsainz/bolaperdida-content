@@ -1,0 +1,79 @@
+{
+ "panels": [
+  {
+   "src": "reels/2026-12-23-la-funda-del-driver/assets/hook/v4-tarjeta.jpg",
+   "box": [
+    50,
+    255,
+    980,
+    625
+   ],
+   "balloons": [
+    {
+     "text": "APUNTA UN CINCO.",
+     "at": [
+      665,
+      318
+     ],
+     "tail": [
+      390,
+      365
+     ],
+     "size": 62
+    },
+    {
+     "text": "HE CONTADO\nSIETE.",
+     "at": [
+      815,
+      440
+     ],
+     "tail": [
+      728,
+      545
+     ],
+     "size": 62
+    }
+   ]
+  },
+  {
+   "src": "reels/2026-12-23-la-funda-del-driver/assets/hook/v5-cara-a-cara.jpg",
+   "box": [
+    50,
+    905,
+    980,
+    615
+   ],
+   "pad_top": 90,
+   "focus": [
+    0.5,
+    0
+   ],
+   "balloons": [
+    {
+     "text": "¡ERES DE PELUCHE!",
+     "at": [
+      335,
+      975
+     ],
+     "tail": [
+      440,
+      1082
+     ],
+     "size": 62
+    },
+    {
+     "text": "PERO SÉ CONTAR.",
+     "at": [
+      775,
+      1090
+     ],
+     "tail": [
+      800,
+      1215
+     ],
+     "size": 62
+    }
+   ]
+  }
+ ]
+}

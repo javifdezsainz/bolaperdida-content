@@ -1659,5 +1659,20 @@
   "status": "ready",
   "notes": "De temporada: publicar entre el 29 dic y el 6 ene. Proponer en el plan del lunes 28 para el jueves 31 a las 13:30",
   "added": "2026-12-23"
+ },
+ {
+  "id": "reel-la-funda-del-driver",
+  "type": "reel",
+  "title": "La funda del driver (cómic)",
+  "pillar": "community",
+  "folder": "reels/2026-12-23-la-funda-del-driver",
+  "files": [
+   "reels/2026-12-23-la-funda-del-driver/output/la-funda-del-driver-final.mov"
+  ],
+  "post": "reels/2026-12-23-la-funda-del-driver/post.md",
+  "evergreen": false,
+  "status": "ready",
+  "notes": "Proponer en el plan del lunes 4 ene para el jueves 7 a las 11:00 (no antes: comparte tema con «Birdie sin testigos», del 24 dic). La app enseña partidas del sáb 9 ene: si sale más tarde, cambiar esa pantalla",
+  "added": "2026-12-23"
  }
 ]
