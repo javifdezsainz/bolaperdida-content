@@ -12,16 +12,16 @@
 Un golfista juega siempre solo y habla con la funda de su driver, un tejón de peluche gruñón que solo está vivo para él. Hasta el tejón le pide que juegue con gente. Cuando por fin lo hace, el peluche vuelve a ser un peluche… o eso parece.
 
 ## Hook (first 1–2 s)
-Página de cómic en blanco; la primera viñeta ya está dibujada en el primer fotograma y salta el bocadillo: «¿Quién sale primero?» «Tú. Yo soy la funda del driver.»
+Página de cómic en blanco; la primera viñeta ya está dibujada en el primer fotograma y salta el bocadillo: «¿Quién sale primero?» «Tú. Como siempre.» La viñeta 2 desvela que el tejón es la funda del driver.
 
 ## Script / voiceover
 **Se lee como un cómic (owner, 2026-12-23):** 4 páginas de 2 viñetas apiladas, con marco de tinta y calle blanca. Las viñetas entran una a una, en orden de lectura, y la anterior se queda a la vista. Cada bocadillo aparece cuando se oye la frase. Entre páginas, paso de hoja.
 
 | Time | Página · viñeta | Bocadillos (y voz) |
 |---|---|---|
-| 0–4,5 s | **P1 · V1** Tee del 1, los dos de pie | Él: «¿Quién sale primero?» · Mulligan: «Tú. Yo soy la funda del driver.» |
-| 4,5–6 s | **P1 · V2** Realidad: él solo, hablándole a la bolsa | (viñeta muda) |
-| 6–9,5 s | **P2 · V3** Rough, buscando la bola | Él: «¿La ves?» · Mulligan: «Tengo los ojos de botón.» |
+| 0–3 s | **P1 · V1** Tee del 1, los dos de pie | Él: «¿Quién sale primero?» · Mulligan: «Tú. Como siempre.» |
+| 3–6 s | **P1 · V2** La realidad vista desde fuera: él le habla a su driver, con la funda de tejón puesta; detrás, una pareja de golfistas lo mira | Golfista A: «¿Con quién habla?» · Golfista B: «Con la funda del driver.» |
+| 6–9,5 s | **P2 · V3** Rough, buscando la bola | Él: «¿La ves?» · Mulligan: «Tengo la cabeza llena de algodón.» |
 | 9,5–12,5 s | **P2 · V4** Junto al green, Mulligan con la tarjeta | Él: «Apunta un cinco.» · Mulligan: «He contado siete.» |
 | 12,5–15 s | **P3 · V5** Primer plano, cara a cara | Él: «Eres de peluche.» · Mulligan: «Pero sé contar.» |
 | 15–20 s | **P3 · V6** Loma al atardecer | Mulligan: «¿Y si juegas con gente?» · Él: «¿Gente?» · Mulligan: «Sí. De la que paga cervezas.» |
@@ -32,9 +32,11 @@ Página de cómic en blanco; la primera viñeta ya está dibujada en el primer f
 
 **Texto VO (para TTS, una toma por frase):**
 > Él: [cheerful] ¿Quién sale primero?
-> Mulligan: [deadpan, grumpy] Tú. [pause] Yo soy la funda del driver.
+> Mulligan: [deadpan, grumpy] Tú. [pause] Como siempre.
+> Golfista A (mujer): [whispers, puzzled] ¿Con quién habla?
+> Golfista B (hombre): [whispers, deadpan] Con la funda del driver.
 > Él: [hopeful] ¿La ves?
-> Mulligan: [deadpan] Tengo los ojos de botón.
+> Mulligan: [deadpan] Tengo la cabeza llena de algodón.
 > Él: [casual] Apunta un cinco.
 > Mulligan: [dry] He contado siete.
 > Él: [annoyed] Eres de peluche.
@@ -45,13 +47,13 @@ Página de cómic en blanco; la primera viñeta ya está dibujada en el primer f
 > Narrador: [upbeat] En Bola Perdida encuentras partidas con gente de tu nivel. [energetic] ¡Crea tu cuenta gratis en bolaperdida punto es!
 > Mulligan: [whispers, conspiratorial] ¿El tuyo también habla solo?
 
-**Voces (propuesta, ya aprobadas en otros reels):** él = **Dani** · Mulligan = **Gaspar** (ronca, gruñona) · narrador = **Martin Osborne**.
+**Voces (propuesta, ya aprobadas en otros reels):** él = **Dani** · Mulligan = **Gaspar** (ronca, gruñona) · pareja de la V2 = **Marta** y **Pepe Joker** · narrador = **Martin Osborne**.
 
 ## Estilo visual
 Tira cómica clásica de prensa: tinta negra a pincel, acuarela suave, mucho blanco de papel, expresiones sencillas.
 - **Maquetación (la monta Claude):** viñetas de unos 960×620 px, entre y 250 y y 1520 (zona segura); papel blanco roto alrededor. Marcos y bocadillos con trazo de tinta algo irregular.
-- **Bocadillos en lugar de captions** en las páginas de cómic: letra manuscrita de cómic (licencia libre, por elegir), ≥ 56 px, frases cortas, nunca sobre las caras; primero el de la izquierda/arriba. En la app, captions de marca normales. La IA no escribe texto.
-- **Vivo / peluche:** vivo = grande, de pie, expresivo. Peluche = pequeño, inerte, encajado en el driver. Mismas marcas y mismo cuello verde para que se entienda que es él.
+- **Bocadillos en lugar de captions** en las páginas de cómic: letra Patrick Hand (OFL, `brand/fonts/comic/`), montada con `tools/comic_page.py`, ≥ 56 px, frases cortas, nunca sobre las caras; primero el de la izquierda/arriba. En la app, captions de marca normales. La IA no escribe texto.
+- **Vivo / peluche:** vivo = grande, de pie, expresivo. Peluche = pequeño, inerte, encajado en el driver. Mismas marcas y mismo jersey verde para que se entienda que es él.
 
 ## Rigor golfístico
 - Diestro: guante en la mano izquierda; en el green y al apuntar, sin guante.
@@ -71,7 +73,7 @@ Conversación nueva: bloque 0, después la **viñeta 1 como prueba de estilo**; 
 >
 > PERSONAJES:
 > - EL GOLFISTA: hombre adulto de unos 33 años, alto y desgarbado, pelo castaño oscuro corto, barba corta, nariz grande, visera blanca lisa, polo azul claro liso, pantalón beige, zapatos de golf blancos sin marcas. Es diestro: guante blanco solo en la mano IZQUIERDA.
-> - MULLIGAN: un tejón de peluche, que es la funda del driver del golfista. Cabeza redonda blanca con dos franjas negras que cruzan los ojos, ojos de botón negros, orejas pequeñas, cejas gruesas de gruñón, cuerpo gris rechoncho y un cuello alto de punto verde botella liso. Tiene dos versiones: VIVO (de pie, llega a la cintura del golfista, expresivo) y PELUCHE (pequeño, inerte, encajado sobre la cabeza del driver dentro de la bolsa).
+> - MULLIGAN: un tejón de peluche, que es la funda del driver del golfista. Cabeza redonda blanca con dos franjas negras que cruzan los ojos, orejas pequeñas, cejas gruesas de gruñón, cuerpo gris rechoncho y un jersey de cuello alto de punto verde botella liso. Tiene dos versiones: VIVO (de pie, llega a la cintura del golfista, expresivo, ojos blancos con pupila) y PELUCHE (pequeño, inerte, con ojos de botón negros, encajado sobre la cabeza del driver dentro de la bolsa).
 >
 > COMPOSICIÓN: el tercio superior de cada imagen siempre despejado (cielo o papel en blanco), porque ahí irán los bocadillos. Personajes grandes, en los dos tercios inferiores, el golfista a la izquierda y Mulligan a la derecha siempre que salgan juntos. Se verán pequeñas en un móvil: pocos elementos y siluetas claras.
 >
@@ -83,10 +85,10 @@ Conversación nueva: bloque 0, después la **viñeta 1 como prueba de estilo**; 
 > Viñeta 1 (horizontal 3:2): tee del hoyo 1 a primera hora, campo de golf español con pinos y encinas. El golfista está de pie, apoyado con las dos manos en su driver como si fuera un bastón, con la cabeza del palo en el suelo, y mira hacia abajo a Mulligan con una sonrisa amable. Mulligan, VIVO, está a su lado de brazos cruzados y le devuelve la mirada, muy serio. Se ven los dos de cuerpo entero, juntos y a la misma distancia de la cámara. Guante solo en la mano izquierda. No hay nadie más.
 
 ### V2 · La realidad
-> Viñeta 2 (horizontal 3:2): el mismo tee, visto desde más lejos. El golfista está solo, inclinado hacia su bolsa de palos, hablándole con una sonrisa. De la bolsa asoma Mulligan en versión PELUCHE, pequeño e inerte, encajado sobre un palo. Alrededor, el campo vacío y silencioso. La escena debe resultar un poco ridícula y un poco tierna.
+> Viñeta 2 (horizontal 3:2): el mismo tee de la viñeta 1, pero ahora vemos la realidad. A la izquierda, en primer término, el golfista sostiene su driver en vertical delante de él, con la cabeza del palo ARRIBA, a la altura de su cara, y le habla con la misma sonrisa amable. La cabeza del driver está cubierta por su funda: Mulligan en versión PELUCHE, del tamaño real de una funda (poco más grande que un puño), blando, inerte, con ojos de botón negros y el mismo jersey de punto verde, que se alarga como un calcetín y abraza la varilla. Tiene que verse clarísimo que es una funda de peluche puesta en un palo de golf: se ve la varilla entera saliendo por debajo hasta la empuñadura. A la derecha, unos pasos detrás, una pareja de golfistas espera su turno y lo mira: una mujer de unos 40 años con gorra blanca lisa y polo rosa, desconcertada, y un hombre de unos 45 con polo verde claro, inexpresivo, que se inclina hacia ella para susurrarle. Las tres caras visibles. Mulligan VIVO no aparece. Guante solo en la mano izquierda del golfista.
 
 ### V3 · La bola en el rough
-> Viñeta 3 (horizontal 3:2): hierba muy alta. El golfista está agachado, apartando la hierba con las manos, y mira a Mulligan esperanzado. Mulligan, VIVO, asoma a su lado entre la hierba hasta el pecho y mira de frente a la cámara, inexpresivo, con sus ojos de botón bien visibles. Las dos caras juntas y a la misma altura. No se ve ninguna bola ni ningún palo.
+> Viñeta 3 (horizontal 3:2): hierba muy alta. El golfista está agachado, apartando la hierba con las manos, y mira a Mulligan esperanzado. Mulligan, VIVO, asoma a su lado entre la hierba hasta el pecho y mira de frente a la cámara, inexpresivo, con la mirada perdida. Las dos caras juntas y a la misma altura. No se ve ninguna bola ni ningún palo.
 
 ### V4 · La tarjeta
 > Viñeta 4 (horizontal 3:2): junto a un green con una bandera roja lisa. Mulligan, VIVO, está sentado sobre la bolsa de palos tumbada y sostiene una tarjeta de golf sin texto legible y un lápiz diminuto; mira al golfista con una ceja levantada, sin creerle. El golfista, de pie a su lado y sin guante, se rasca la nuca y mira hacia otro lado, disimulando. Sin palos en las manos.
@@ -104,11 +106,11 @@ Conversación nueva: bloque 0, después la **viñeta 1 como prueba de estilo**; 
 > Viñeta 8 (horizontal 3:2): primer plano de las dos fundas de la imagen anterior, encajadas en sus palos dentro de las bolsas. Mulligan sigue siendo pequeño y de peluche, pero ha girado los ojos y una ceja hacia el conejo, en plan confidencia. El conejo lo mira de reojo, con cara de llevar años aguantando. Al fondo, muy difuminados, los cuatro golfistas riendo.
 
 ## Assets needed
-- [ ] Imágenes ChatGPT: V1 (prueba) a V8
+- [x] V1 `assets/hook/v1-tee.jpg` (referencia de personajes y estilo) · [ ] V2 a V8
 - [ ] VO (Claude) · [ ] páginas, viñetas y bocadillos animados (Claude) · [ ] app: partidas abiertas · [ ] end card
 
 ## Music / sound
-Sin música en la entrega (CapCut). Sugerencia: contrabajo y piano juguetón; silencio total en la V2 y antes del remate; sonido de papel al pasar la hoja.
+Sin música en la entrega (CapCut). Sugerencia: contrabajo y piano juguetón; silencio total antes del remate; sonido de papel al pasar la hoja.
 
 ## Caption, hashtags, CTA
 Borrador en `post.md`.
@@ -116,3 +118,7 @@ Borrador en `post.md`.
 ## Risks / rights
 - Referencia del owner: una tira clásica muy conocida. Se toma solo el lenguaje gráfico general (tinta, acuarela, amigo imaginario). **Nada de niño, tigre, camiseta de rayas, trineo o carrito**, y no se nombra la tira ni a su autor en prompts, copy ni hashtags.
 - Revisar cada imagen: descartar parecidos con personajes existentes, logos y firmas inventadas.
+
+## Production notes
+- 2026-12-23 · V1 recibida. Guante en la izquierda, sin logos, personajes originales. Mulligan vivo sale con ojos blancos (no de botón) y jersey completo: se adopta, y los ojos de botón quedan solo para el peluche; por eso cambia el chiste de la V3.
+- Prueba de página: `output/prueba-pagina-1.png` (`assets/page1.json`). La V2 es un marcador hasta tener la imagen.

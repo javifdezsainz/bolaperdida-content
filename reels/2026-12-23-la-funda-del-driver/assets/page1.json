@@ -1,0 +1,8 @@
+{"panels": [
+ {"src": "reels/2026-12-23-la-funda-del-driver/assets/hook/v1-tee.jpg", "box": [50, 255, 980, 625], "balloons": [
+  {"text": "¿QUIÉN SALE\nPRIMERO?", "at": [660, 352], "tail": [440, 372], "size": 64},
+  {"text": "TÚ. COMO\nSIEMPRE.", "at": [860, 520], "tail": [688, 620], "size": 64}]},
+ {"src": null, "note": "(viñeta 2, por dibujar)\nÉl habla con su driver, con la funda puesta.\nDetrás, dos golfistas lo miran.", "box": [50, 905, 980, 615], "balloons": [
+  {"text": "¿CON QUIÉN\nHABLA?", "at": [490, 1010], "tail": [660, 1130], "size": 64},
+  {"text": "CON LA FUNDA\nDEL DRIVER.", "at": [820, 1080], "tail": [850, 1210], "size": 64}]}
+]}

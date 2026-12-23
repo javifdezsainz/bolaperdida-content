@@ -5,3 +5,4 @@
 - Opciones: «La funda del driver», «Planeta Búnker», «Filosofía en buggy». **Elige «La funda del driver».**
 - Cambios de Claude sobre el guion elegido, pendientes de OK: viñeta muda V2 (la realidad) y «siete» en lugar de «ocho» (el ocho ya es el chiste de «Propósitos 2027»).
 - Owner: «que sea un cómic, que se lea como un cómic». → 4 páginas de 2 viñetas con marcos y bocadillos, que entran en orden de lectura; imágenes en horizontal 3:2 en vez de 9:16 a pantalla completa. Viñeta nueva V5 (cara a cara).
+- Owner (con la V1): «necesitamos que se entienda que Mulligan es la funda del driver, así que tiene que haber alguna viñeta donde haya más gente y se vea claramente qué pasa». → La V2 deja de ser muda: una pareja lo ve hablar con el palo, «¿Con quién habla?» «Con la funda del driver.» La V1 pasa a «Tú. Como siempre.» para no adelantar el descubrimiento.
