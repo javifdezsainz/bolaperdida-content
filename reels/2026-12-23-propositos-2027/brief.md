@@ -30,6 +30,8 @@ Narrador **Martin Osborne** · Él = **Dani** · Compañera = **Marta**. `eleven
 | 20–22.5 s | End card | Narrador: «Crea tu cuenta gratis en bolaperdida punto es…» | CADA PARTIDA, UN TORNEO. · bolaperdida.es |
 | 22.5–25 s | **Img 6** Brindis de los cuatro en la terraza | Narrador: «¡y haz de cada partida un torneo!» | — |
 
+**Voces (owner, 2026-12-23):** con marionetas de fieltro, voces cómicas para los personajes. Casting pendiente: 3–4 opciones para el protagonista con «Tú y yo tenemos que hablar» y «Este no cuenta… es de Navidad», y 2 para Nuria con «¡TRIPLE BOGEY!». Propuesta de Claude: el narrador sigue siendo Martin Osborne, serio, como contraste. Voces originales, sin imitar a ningún personaje existente.
+
 **Texto VO (para TTS):**
 > 1 Narrador: [upbeat, confident] Propósito uno: bajar hándicap. [pause] [deadpan] Hoyo uno… triple bogey.
 > 2 Narrador: [confident] Dos: no enfadarme.
