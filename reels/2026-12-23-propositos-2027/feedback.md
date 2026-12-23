@@ -20,3 +20,4 @@
 - `output/propositos-2027-v2.mp4`: 32,3 s, −16,1 LUFS, solo voz.
 - «Triple bogey» → «ocho golpes» / «¡OTRO OCHO!» (nuevas tomas 01 y 07).
 - Lista manuscrita que se subraya y se tacha (`list` en `build_reel.py`, fuente Caveat Brush, OFL). Sustituye a los rótulos con número y sello.
+- 2026-12-23 · **Owner: «Apruebo vídeo y texto»** (v2). Conocía el aviso de parecido de ChatGPT. Siguiente: export con música → `duck_music.py check` → `ready`.

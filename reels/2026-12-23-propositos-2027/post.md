@@ -1,7 +1,7 @@
 # Post: Propósitos 2027
 
-- Status: draft (caption pending owner approval)
-- Video: `output/propositos-2027-v2.mp4` (voice only; music pending)
+- Status: approved (video v2 + caption, owner 2026-12-23) · waiting for the music export
+- Video: `output/propositos-2027-v2.mp4` (voice-only edit master; the owner adds the music in CapCut)
 - Planned date: TBD (window 29 Dec – 6 Jan)
 - Posted: —
 
