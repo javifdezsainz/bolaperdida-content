@@ -1,6 +1,6 @@
 # Post: La funda del driver
 
-- Status: draft
+- Status: draft · video v2 approved (owner, 2026-12-23); caption and music pending
 - Video: `output/la-funda-del-driver-v2.mp4` (v2, sin música)
 - Planned date: a partir del 7 ene 2027
 - Posted: —

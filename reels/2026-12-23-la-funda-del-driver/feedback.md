@@ -11,4 +11,4 @@
 - Owner: «la voz en off no funciona, dejemos sólo los textos menos en la de Bola Perdida». 1) Vuelve «los ojos de botón» en lugar del algodón. 2) Ese remate va en una segunda viñeta: «cada página va con su punchline». 3) Las dos viñetas de la tarjeta, juntas en una página. 4) Fuera «Sí, de la que paga cervezas»: no aporta; «¿Gente?» queda solo, melancólico, en una única viñeta.
 
 ## v2 (2026-12-23)
-- Todo lo anterior aplicado. Risas eliminadas con las voces; queda el paso de hoja, muy bajo. Pendiente de feedback.
+- Todo lo anterior aplicado. Risas eliminadas con las voces; queda el paso de hoja, muy bajo. **Owner: aprobada.** Falta la música.
