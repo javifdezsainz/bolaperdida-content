@@ -1,9 +1,9 @@
 # Post: Propósitos 2027
 
-- Status: approved (video + caption, owner 2026-12-23) · final mix sent to the owner, waiting for the date
+- Status: approved · ready for the Monday 28 Dec plan (owner, 2026-12-23)
 - **Video to upload: `output/propositos-2027-final.mov`** (owner's CapCut music, re-ducked: VO over music median 13.1 → 22.8 dB; black tail trimmed, 32.3 s).
 - `output/propositos-2027-capcut-original.mov`: owner's export. `output/propositos-2027-v2.mp4`: voice-only edit master.
-- Planned date: TBD (window 29 Dec – 6 Jan)
+- Planned date: propose Thu 31 Dec 13:30 (window 29 Dec – 6 Jan)
 - Posted: —
 
 ## Instagram Reels

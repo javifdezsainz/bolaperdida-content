@@ -25,3 +25,4 @@
 ## Música de CapCut (2026-12-23)
 - `output/propositos-2027-capcut-original.mov`: imagen igual a la v2; voz sobre música mediana 13,1 dB, 40/167 ventanas < 10 dB; 0,1 s en negro al final.
 - `duck_music.py fix --hook-end 4.4` → `output/propositos-2027-final.mov`: mediana 22,8 dB, 5/167 < 10 dB; sin negro al final. Enviada al owner.
+- 2026-12-23 · **Owner: «Para el plan del lunes»** → `ready` en la biblioteca; proponer jue 31 dic 13:30.
