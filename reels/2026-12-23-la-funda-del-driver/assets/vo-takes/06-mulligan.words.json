@@ -1,0 +1,32 @@
+[
+ {
+  "word": "Tengo",
+  "start": 0.08,
+  "end": 0.32
+ },
+ {
+  "word": "la",
+  "start": 0.4,
+  "end": 0.48
+ },
+ {
+  "word": "cabeza",
+  "start": 0.52,
+  "end": 0.96
+ },
+ {
+  "word": "llena",
+  "start": 1.04,
+  "end": 1.36
+ },
+ {
+  "word": "de",
+  "start": 1.4,
+  "end": 1.44
+ },
+ {
+  "word": "algodón.",
+  "start": 1.52,
+  "end": 2.32
+ }
+]

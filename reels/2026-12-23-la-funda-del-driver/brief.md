@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~30 s
-- Status: approved (idea y guion base elegidos por el owner, 2026-12-23) · brief y prueba de estilo pendientes de OK
+- Status: review · v1 enviada al owner (2026-12-23), `output/la-funda-del-driver-v1.mp4`, 36,4 s, sin música
 - Backlog: R28
 - Fecha: sin caducidad. Comparte tema con «Birdie sin testigos» (24 dic): dejar al menos dos semanas entre los dos (a partir del 7 ene).
 
@@ -106,8 +106,7 @@ Conversación nueva: bloque 0, después la **viñeta 1 como prueba de estilo**; 
 > Viñeta 8 (horizontal 3:2): primer plano de las dos fundas de la viñeta 7, puestas en sus drivers, que asoman de las bolsas. Siguen siendo fundas de peluche sobre un palo, pero han cobrado vida: Mulligan, a la izquierda, gira la cabeza hacia el conejo y lo mira con una ceja levantada, en plan confidencia, ahora con los ojos blancos con pupila de la viñeta 1. El conejo, a la derecha, lo mira de reojo con cara de llevar años aguantando, con el mismo tipo de ojos. Al fondo, muy pequeños y difuminados, los cuatro golfistas riendo.
 
 ## Assets needed
-- [x] V1 `assets/hook/v1-tee.jpg` (referencia de personajes y estilo) · [x] V2 `assets/hook/v2-realidad.jpg` · [ ] V3 a V8
-- [ ] VO (Claude) · [ ] páginas, viñetas y bocadillos animados (Claude) · [ ] app: partidas abiertas · [ ] end card
+- [x] Imágenes V1–V8 en `assets/hook/` · [x] VO (`assets/vo-takes/`, textos en `assets/tomas.txt`) · [x] efectos: hoja y risas (`assets/sfx/`, ElevenLabs) · [x] páginas (`assets/page1–4.json`) · [x] app · [x] end card
 
 ## Music / sound
 Sin música en la entrega (CapCut). Sugerencia: contrabajo y piano juguetón; silencio total antes del remate; sonido de papel al pasar la hoja.
@@ -121,5 +120,8 @@ Borrador en `post.md`.
 
 ## Production notes
 - 2026-12-23 · V1 recibida. Guante en la izquierda, sin logos, personajes originales. Mulligan vivo sale con ojos blancos (no de botón) y jersey completo: se adopta, y los ojos de botón quedan solo para el peluche; por eso cambia el chiste de la V3.
-- Prueba de página: `output/prueba-pagina-1.png` (`assets/page1.json`). V1 y V2 montadas.
 - 2026-12-23 · V2 recibida: funda sobre la varilla clarísima, guante en la izquierda, sin logos. Le faltaba aire arriba para dos bocadillos: `pad_top` añade cielo en el montaje.
+- 2026-12-23 · V3 a V8 recibidas y aceptadas: personajes consistentes, sin logos, guante en la izquierda y sin guante junto al green.
+- Montaje: `python3 …/assets/stitch_vo.py` (une voces y efectos, escribe `marks.json`) y después `python3 …/assets/build_comic.py NOMBRE` (páginas, bocadillos y paso de hoja con `tools/comic_page.py`; app y end card con `build_reel.py`).
+- La captura de la app muestra partidas del sábado 9 ENE: si el reel sale después de esa fecha, cambiarla.
+- La clave de ElevenLabs no tiene permiso de transcripción: las voces no se han comprobado por esa vía; las valida el owner de oído.

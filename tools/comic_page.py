@@ -67,5 +67,49 @@ def render(page):
     return im.resize((1080, 1920), Image.LANCZOS)
 
 
+class Animator:
+    """Frames of one page: panels fade in with a small push, balloons pop out of their tail.
+    panel_at = [t, ...]; balloon_at = [[t, ...], ...] (absolute seconds, one list per panel)."""
+    def __init__(self, page, panel_at, balloon_at):
+        blank = lambda p: {**p, "balloons": []}
+        self.paper = Image.new("RGB", (1080, 1920), PAPER); self.items = []; self.cache = {}
+        full = render({"panels": [blank(p) for p in page["panels"]]})
+        for i, p in enumerate(page["panels"]):
+            x, y, w, h = p["box"]; m = 9; box = (x - m, y - m, x + w + m, y + h + m)
+            self.items.append((panel_at[i], .22, "panel", full.crop(box).convert("RGBA"), box[:2], None))
+            for j, b in enumerate(p.get("balloons", [])):
+                ly = Image.new("RGBA", (1080 * S, 1920 * S), (255, 255, 255, 0)); balloon(ImageDraw.Draw(ly), b, 10 * i + j)
+                ly = ly.resize((1080, 1920), Image.LANCZOS); bb = ly.getbbox()
+                self.items.append((balloon_at[i][j], .15, "balloon", ly.crop(bb), bb[:2], b["tail"]))
+        self.items.sort(key=lambda v: v[0])
+
+    def frame(self, t):
+        ks = tuple(round(min(max((t - a) / d, 0), 1), 3) for a, d, *_ in self.items)
+        if ks in self.cache: return self.cache[ks].copy()
+        f = self.paper.copy()
+        for k, (_, _, kind, im, (x, y), tail) in zip(ks, self.items):
+            if k <= 0: continue
+            e = 1 - (1 - k) ** 3
+            if kind == "panel":
+                if k < 1: im = im.copy(); im.putalpha(im.getchannel("A").point(lambda v: int(v * e)))
+                f.paste(im, (x, y + int(24 * (1 - e))), im)
+            else:
+                z = 1 if k == 1 else .35 + .72 * e if k < .8 else 1.04
+                g = im.resize((max(1, round(im.width * z)), max(1, round(im.height * z))), Image.LANCZOS) if z != 1 else im
+                f.paste(g, (round(tail[0] + (x - tail[0]) * z), round(tail[1] + (y - tail[1]) * z)), g)
+        self.cache = {ks: f}
+        return f.copy()
+
+
+def turn(old, new, k):
+    """Page turn: the new page slides in from the right over the old one, with a soft shadow. k = 0..1"""
+    e = k * k * (3 - 2 * k); x = round(1080 * (1 - e)); f = Image.new("RGB", (1080, 1920)); f.paste(old, (-round(300 * e), 0))
+    if x > 0:
+        sh = Image.linear_gradient("L").rotate(90).resize((90, 1920)).point(lambda v: v * 110 // 255)
+        f.paste((20, 20, 20), (x - 90, 0), sh)
+    f.paste(new, (x, 0))
+    return f
+
+
 if __name__ == "__main__":
     render(json.load(open(sys.argv[1]))).save(sys.argv[2])

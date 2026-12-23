@@ -1,0 +1,74 @@
+{
+ "panels": [
+  {
+   "src": "reels/2026-12-23-la-funda-del-driver/assets/hook/v3-rough.jpg",
+   "box": [
+    50,
+    255,
+    980,
+    625
+   ],
+   "balloons": [
+    {
+     "text": "¿LA VES?",
+     "at": [
+      215,
+      335
+     ],
+     "tail": [
+      330,
+      440
+     ],
+     "size": 62
+    },
+    {
+     "text": "TENGO LA CABEZA\nLLENA DE ALGODÓN.",
+     "at": [
+      735,
+      415
+     ],
+     "tail": [
+      745,
+      552
+     ],
+     "size": 62
+    }
+   ]
+  },
+  {
+   "src": "reels/2026-12-23-la-funda-del-driver/assets/hook/v4-tarjeta.jpg",
+   "box": [
+    50,
+    905,
+    980,
+    615
+   ],
+   "balloons": [
+    {
+     "text": "APUNTA UN CINCO.",
+     "at": [
+      665,
+      968
+     ],
+     "tail": [
+      390,
+      1015
+     ],
+     "size": 62
+    },
+    {
+     "text": "HE CONTADO\nSIETE.",
+     "at": [
+      815,
+      1090
+     ],
+     "tail": [
+      728,
+      1195
+     ],
+     "size": 62
+    }
+   ]
+  }
+ ]
+}

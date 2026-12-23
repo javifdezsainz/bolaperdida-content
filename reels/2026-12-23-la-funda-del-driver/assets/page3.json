@@ -1,0 +1,91 @@
+{
+ "panels": [
+  {
+   "src": "reels/2026-12-23-la-funda-del-driver/assets/hook/v5-cara-a-cara.jpg",
+   "box": [
+    50,
+    255,
+    980,
+    625
+   ],
+   "pad_top": 90,
+   "focus": [
+    0.5,
+    0
+   ],
+   "balloons": [
+    {
+     "text": "¡ERES DE PELUCHE!",
+     "at": [
+      335,
+      325
+     ],
+     "tail": [
+      440,
+      432
+     ],
+     "size": 62
+    },
+    {
+     "text": "PERO SÉ CONTAR.",
+     "at": [
+      775,
+      440
+     ],
+     "tail": [
+      800,
+      565
+     ],
+     "size": 62
+    }
+   ]
+  },
+  {
+   "src": "reels/2026-12-23-la-funda-del-driver/assets/hook/v6-loma.jpg",
+   "box": [
+    50,
+    905,
+    980,
+    615
+   ],
+   "balloons": [
+    {
+     "text": "¿Y SI JUEGAS\nCON GENTE?",
+     "at": [
+      425,
+      1000
+     ],
+     "tail": [
+      548,
+      1222
+     ],
+     "size": 62
+    },
+    {
+     "text": "¿GENTE?",
+     "at": [
+      185,
+      1118
+     ],
+     "tail": [
+      290,
+      1190
+     ],
+     "size": 62
+    },
+    {
+     "text": "SÍ. DE LA QUE\nPAGA CERVEZAS.",
+     "at": [
+      800,
+      1120
+     ],
+     "tail": [
+      608,
+      1258
+     ],
+     "size": 62
+    }
+   ]
+  }
+ ]
+}
