@@ -38,6 +38,9 @@ Timeline JSON:
 - "talk": {"src": "abierta.jpg", "box": [x0, y0, x1, y1] (px), "from": s, "to": s} makes a puppet talk: "src" of the shot = mouth
   closed, talk.src = same picture with the mouth open; only the box is swapped, following the voice (tools/puppet_talk.py).
 - "stamp": {"ok": false, "at": s} pops a red ✗ / lime ✓ badge at the right end of the tag. "confetti": true = brand confetti.
+- "list" shots: a handwritten paper list over the blurred "src": {"list": {"title": "...", "items": [...], "done": [0], "strike": 1,
+  "strike_at": s, "hl": 2, "hl_at": s, "check": 3, "check_at": s}}: "done" already crossed out, "strike" gets crossed out live,
+  "hl" lime highlighter on the current item, "check" gets a ✓. (0-based indexes, absolute seconds.)
 - Captions: 1–3 words per chunk, Barlow caps, white, active word in a lime box (#C8F25A, text #0B3D2E), at y≈1440.
 Frames are drawn with Pillow and piped to ffmpeg (H.264 + AAC, 30 fps). The VO is loudness-normalised to -16 LUFS / -1.5 dBTP.
 """
@@ -154,6 +157,63 @@ def spotlight(f, sh, t):
     if k > 0.5:
         ImageDraw.Draw(f).rounded_rectangle(nr, rad, outline=LIME, width=8)
     return f
+
+
+HAND = "brand/fonts/caveat-brush.ttf"
+
+
+def _wobble(i, x0, x1, y):
+    import math
+    return [(x, y + 5 * math.sin(x / 47 + i * 2) + 3 * math.sin(x / 19 + i) - (x - x0) * .025) for x in range(int(x0), int(x1) + 1, 6)]
+
+
+def list_frame(sh, t):
+    L = sh["list"]; q = 2
+    if "_bg" not in sh:
+        im = photo_frame({"src": sh["src"], "z": [1.12, 1.12], "focus": sh.get("focus", [.5, .5])}, 0).filter(ImageFilter.GaussianBlur(16))
+        sh["_bg"] = Image.blend(im, Image.new("RGB", (W, H), (7, 20, 15)), .28)
+    # settled frames are identical: reuse them (drawing the page at 2x is slow)
+    marks = [(sh["start"], .22)] + [(L[k], d) for k, d in (("hl_at", .3), ("strike_at", .28), ("check_at", .25)) if k in L]
+    key = tuple(round(min(max((t - a) / d, 0), 1), 4) for a, d in marks) + (t >= L.get("check_at", 1e9),)
+    if sh.get("_key") == key:
+        return sh["_last"].copy()
+    f = sh["_bg"].copy()
+    pw, ph = 900, 960
+    pg = Image.new("RGBA", (pw * q, ph * q), (250, 246, 232, 255)); d = ImageDraw.Draw(pg)
+    tf, itf = ImageFont.truetype(HAND, 104 * q), ImageFont.truetype(HAND, 76 * q)
+    ink, red = (24, 44, 38), (222, 52, 58)
+    top, step = 300, 160
+    for k in range(5):
+        d.line((0, (top + 58 + k * step - step) * q, pw * q, (top + 58 + k * step - step) * q), fill=(190, 210, 215), width=3 * q)
+    d.line((92 * q, 0, 92 * q, ph * q), fill=(236, 170, 165), width=3 * q)
+    d.text((120 * q, 62 * q), L["title"], font=tf, fill=ink)
+    for k, it in enumerate(L["items"]):
+        cy = (top + k * step) * q; x = 120 * q; tw = d.textlength(it, font=itf)
+        if L.get("hl") == k:
+            g = ease(min(max((t - L.get("hl_at", sh["start"])) / .3, 0), 1))
+            if g > 0:
+                d.rounded_rectangle((x - 16 * q, cy - 46 * q, x - 16 * q + (tw + 32 * q) * g, cy + 50 * q), 18 * q, fill=LIME)
+        num = f"{k + 1}"
+        d.text((46 * q, cy), num, font=itf, fill=red, anchor="mm")
+        d.text((x, cy), it, font=itf, fill=ink, anchor="lm")
+        g = 1 if k in L.get("done", []) else ease(min(max((t - L["strike_at"]) / .28, 0), 1)) if L.get("strike") == k else 0
+        if g > 0:
+            pts = _wobble(k, x - 18 * q, x - 18 * q + (tw + 36 * q) * g, cy + 6 * q)
+            if len(pts) > 1:
+                d.line(pts, fill=red, width=11 * q, joint="curve")
+        if L.get("check") == k and t >= L["check_at"]:
+            g = ease(min((t - L["check_at"]) / .25, 1)); a, b, c = (x + tw + 26 * q, cy + 4 * q), (x + tw + 52 * q, cy + 34 * q), (x + tw + 106 * q, cy - 46 * q)
+            m = min(g / .35, 1); d.line([a, (a[0] + (b[0] - a[0]) * m, a[1] + (b[1] - a[1]) * m)], fill=(20, 130, 80), width=15 * q)
+            if g > .35:
+                m = (g - .35) / .65; d.line([b, (b[0] + (c[0] - b[0]) * m, b[1] + (c[1] - b[1]) * m)], fill=(20, 130, 80), width=15 * q)
+    e = 1 - ease(min((t - sh["start"]) / .22, 1)) if not L.get("still") else 0  # slides up into place
+    pg = pg.rotate(1.6, Image.BICUBIC, expand=True); pg = pg.resize((pg.width // q, pg.height // q), Image.LANCZOS)
+    x, y = (W - pg.width) // 2, 330 + int(260 * e)
+    a = Image.new("L", (W, H), 0); a.paste(pg.getchannel("A").point(lambda v: v * 120 // 255), (x + 8, y + 22))
+    f.paste((0, 0, 0), (0, 0), a.filter(ImageFilter.GaussianBlur(20)))
+    f.paste(pg, (x, y), pg)
+    sh["_key"], sh["_last"] = key, f
+    return f.copy()
 
 
 def card_frame(sh, p):
@@ -422,7 +482,7 @@ def main():
         t = i / FPS
         sh = next(s for s in tl["shots"] if s["start"] <= t < s["end"]) if t < tl["shots"][-1]["end"] else tl["shots"][-1]
         p = (t - sh["start"]) / (sh["end"] - sh["start"])
-        f = frames_frame(sh, t) if "frames" in sh else card_frame(sh, p) if "card" in sh else screen_frame(sh, p) if "screen" in sh else photo_frame(sh, min(p, 1), any(sh is tl["shots"][k] and i < len(m) and m[i] for k, m in mouths.items()))
+        f = list_frame(sh, t) if "list" in sh else frames_frame(sh, t) if "frames" in sh else card_frame(sh, p) if "card" in sh else screen_frame(sh, p) if "screen" in sh else photo_frame(sh, min(p, 1), any(sh is tl["shots"][k] and i < len(m) and m[i] for k, m in mouths.items()))
         if sh.get("confetti"):
             confetti(f, t - sh["start"])
         if "spot" in sh and "screen" in sh:

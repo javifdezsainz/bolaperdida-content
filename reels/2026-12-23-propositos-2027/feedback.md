@@ -14,3 +14,9 @@
 - Marionetas que hablan (`talk` en `build_reel.py`), rótulos con placa verde y sello ✗/✓ (`stamp`), confeti de marca (`confetti`).
 - Subtítulos dentro de la zona segura; imagen 4 con cielo ampliado arriba e imagen 5 subida 130 px en el cierre.
 - Pendiente: OK del owner al vídeo y al texto de `post.md`; aviso de parecido de ChatGPT comunicado (decide el owner).
+- Owner sobre la v1: «no se entiende lo de Triple Bogey… estaría bien tener imágenes como una lista que se van tachando los propósitos para darle más contexto».
+
+## v2 (2026-12-23)
+- `output/propositos-2027-v2.mp4`: 32,3 s, −16,1 LUFS, solo voz.
+- «Triple bogey» → «ocho golpes» / «¡OTRO OCHO!» (nuevas tomas 01 y 07).
+- Lista manuscrita que se subraya y se tacha (`list` en `build_reel.py`, fuente Caveat Brush, OFL). Sustituye a los rótulos con número y sello.

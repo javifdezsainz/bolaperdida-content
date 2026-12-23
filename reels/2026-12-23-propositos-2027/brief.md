@@ -4,42 +4,44 @@
 - Pillar: 1 · Humour (topical) → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~30 s (locución v1: 30,5 s)
-- Status: **review** · v1 enviada al owner (`output/propositos-2027-v1.mp4`, 31 s)
+- Status: **review** · v2 enviada al owner (`output/propositos-2027-v2.mp4`, 32,3 s)
 - Backlog: R23
 - Ventana: 29 dic – 6 ene (caduca). Huecos posibles: mar 29 a las 11:00 o jue 31 a las 13:30.
 
 ## Concept
-Tres propósitos de golfista que se rompen enseguida, y uno que sí se cumple: jugar más con gente. El chiste se cierra solo: el **triple bogey** del hoyo 1, a solas, es un drama; el mismo **triple bogey** con el grupo nuevo se celebra como un Mundial. No cambia el golf, cambia con quién lo juegas.
+Tres propósitos de golfista que se rompen enseguida, y uno que sí se cumple: jugar más con gente. El chiste se cierra solo: los **ocho golpes** del hoyo 1, a solas, son un drama; **otro ocho** con el grupo nuevo se celebra como un Mundial. No cambia el golf, cambia con quién lo juegas.
 
 ## Hook (first 1–2 s)
-- Visual: él en el búnker, solo, arena por los aires y la bola todavía a sus pies.
-- VO desde el fotograma 1: «Propósito uno: bajar hándicap.»
-- En pantalla: rótulo «1 · BAJAR HÁNDICAP», que recibe una ✗ con «triple bogey».
+- Lista manuscrita «Propósitos 2027» sobre el búnker desenfocado; se subraya «Bajar hándicap» mientras el narrador lo dice.
 
-## Script / voiceover
-Narrador **Martin Osborne** · Protagonista = **Pepe Joker** · Nuria = **Maite**. `eleven_v4`, stability 0.3, una toma por línea.
+## Script / voiceover (v2, montada en `timeline.json`)
+La lista es el hilo: se tacha el propósito roto, se subraya el siguiente y al final solo el cuarto recibe ✓.
 
-| Time | Visual | Voiceover | On-screen text |
-|---|---|---|---|
-| 0–4 s | **Img 1a** La bola, clavada en el talud a la altura de su cara → corte en «Hoyo uno…» a **Img 1b** Tumbado en la arena junto a la bola, derrotado | Narrador: «Propósito uno: bajar hándicap. Hoyo uno… triple bogey.» | 1 · BAJAR HÁNDICAP → ✗ |
-| 4–7.5 s | **Img 2** En el green, cara a cara con su putter | Narrador: «Dos: no enfadarme.» · Él, al putter: «Tú y yo tenemos que hablar.» | 2 · NO ENFADARME → ✗ |
-| 7.5–11 s | **Img 3** En el tee, abrazado a un driver nuevo con lazo | Narrador: «Tres: no comprar más palos.» · Él: «Este no cuenta… es de Navidad.» | 3 · NO COMPRAR MÁS PALOS → ✗ |
-| 11–13 s | **Img 4** Tee del 1, se presenta a tres desconocidos | Narrador: «Cuatro: jugar más con gente.» | 4 · JUGAR MÁS CON GENTE |
-| 13–16 s | **App** Partidas abiertas (`spot`) → Unirme | Narrador: «En Bola Perdida buscas una partida… y te apuntas.» | — |
-| 16–20 s | **Img 5** Green, el grupo celebra como si fuera un Mundial | Compañera: «¡Triple bogey!» + ~1 s para ver la celebración · Narrador: «Este sí lo cumples.» | 4 · JUGAR MÁS CON GENTE → ✓ |
-| 20–22.5 s | End card | Narrador: «Crea tu cuenta gratis en bolaperdida punto es…» | CADA PARTIDA, UN TORNEO. · bolaperdida.es |
-| 22.5–25 s | **Img 5** otra vez, con confeti (el brindis se bloqueó en ChatGPT) | Narrador: «¡y haz de cada partida un torneo!» | — |
+| Time | Visual | Voiceover |
+|---|---|---|
+| 0–2,4 s | **Lista**: subrayado el 1 | Narrador: «Propósito uno: bajar hándicap.» |
+| 2,4–4,5 s | Img 1a → 1b, búnker | Narrador: «Hoyo uno… ocho golpes.» |
+| 4,5–6,9 s | **Lista**: tacha el 1, subraya el 2 | Narrador: «Dos: no enfadarme.» |
+| 6,9–10,2 s | Img 2, la bronca al putter | Pepe Joker: «Tú y yo… tenemos que hablar.» |
+| 10,2–13,1 s | **Lista**: tacha el 2, subraya el 3 | Narrador: «Tres: no comprar más palos.» |
+| 13,1–16,1 s | Img 3, el driver con lazo | Pepe Joker: «Este no cuenta… ¡es de Navidad!» |
+| 16,1–18,7 s | **Lista**: tacha el 3, subraya el 4 | Narrador: «Cuatro: jugar más con gente.» |
+| 18,7–21,9 s | Img 4 → app (partidas abiertas → jugadores) | Narrador: «En Bola Perdida buscas una partida… y te apuntas.» |
+| 21,9–25,2 s | Img 5: Nuria grita → corte al grupo, confeti | Maite: «¡OTRO OCHO!» |
+| 25,2–26,9 s | **Lista**: ✓ en el 4 | Narrador: «Este sí lo cumples.» |
+| 26,9–29,7 s | End card | Narrador: «Crea tu cuenta gratis en bolaperdida punto es…» |
+| 29,7–32,3 s | Img 5, confeti | Narrador: «¡y haz de cada partida un torneo!» |
 
 **Voces (elegidas por el owner, 2026-12-23):** protagonista = **Pepe Joker** `VS8EG6AwAt596OVil44L` · Nuria = **Maite** `xIAbv0BYZ5cojoDC3CXk` · narrador = **Martin Osborne**, serio, como contraste (propuesta de Claude). Montaje: `assets/stitch_vo.py`.
 
 **Texto VO (para TTS):**
-> 1 Narrador: [upbeat, confident] Propósito uno: bajar hándicap. [pause] [deadpan] Hoyo uno… triple bogey.
+> 1 Narrador: [upbeat, confident] Propósito uno: bajar hándicap. [pause] [deadpan] Hoyo uno… ocho golpes.
 > 2 Narrador: [confident] Dos: no enfadarme.
 > 3 Pepe Joker: [frustrated, whispers] Tú y yo tenemos que hablar.
 > 4 Narrador: [confident] Tres: no comprar más palos.
 > 5 Pepe Joker: [nervous] Este no cuenta… [proud] es de Navidad.
 > 6 Narrador: [warm] Cuatro: jugar más con gente. [upbeat] En Bola Perdida buscas una partida… y te apuntas.
-> 7 Maite: [euphoric, shouting] ¡TRIPLE BOGEY!
+> 7 Maite: [euphoric, shouting] ¡OTRO OCHO! [laughs]
 > 8 Narrador: [warm, amused] Este sí lo cumples. [upbeat, energetic] Crea tu cuenta gratis en bolaperdida punto es… [confident] ¡y haz de cada partida un torneo!
 
 Notas de edición:

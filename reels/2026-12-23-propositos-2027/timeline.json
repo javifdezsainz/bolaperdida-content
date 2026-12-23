@@ -1,64 +1,93 @@
 {
- "out": "reels/2026-12-23-propositos-2027/output/propositos-2027-v1.mp4",
+ "out": "reels/2026-12-23-propositos-2027/output/propositos-2027-v2.mp4",
  "voiceover": "reels/2026-12-23-propositos-2027/assets/voiceover.mp3",
  "words": "reels/2026-12-23-propositos-2027/assets/voiceover.words.json",
- "duration": 31.0,
+ "duration": 32.3,
  "vo_pauses": [
   [
-   25.29,
+   26.57,
    0.35
   ]
  ],
  "no_captions": [
   [
-   25.6,
-   28.42
+   0,
+   2.42
+  ],
+  [
+   4.5,
+   6.85
+  ],
+  [
+   10.2,
+   13.05
+  ],
+  [
+   16.12,
+   18.72
+  ],
+  [
+   26.85,
+   29.7
   ]
  ],
  "shots": [
   {
    "src": "reels/2026-12-23-propositos-2027/assets/hook/01a-talud.jpg",
    "start": 0,
-   "end": 2.45,
+   "end": 2.42,
+   "list": {
+    "title": "Propósitos 2027",
+    "items": [
+     "Bajar hándicap",
+     "No enfadarme",
+     "No comprar más palos",
+     "Jugar más con gente"
+    ],
+    "hl": 0,
+    "hl_at": 0.55,
+    "still": true
+   }
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/01a-talud.jpg",
+   "start": 2.42,
+   "end": 3.36,
    "z": [
     1.0,
-    1.08
+    1.05
    ],
    "focus": [
     0.6,
     0.45
-   ],
-   "tag": {
-    "num": "1",
-    "name": "BAJAR HÁNDICAP",
-    "right": 830,
-    "plate": true
-   },
-   "tag_y": 345
+   ]
   },
   {
    "src": "reels/2026-12-23-propositos-2027/assets/hook/01b-tumbado.jpg",
-   "start": 2.45,
-   "end": 4.72,
+   "start": 3.36,
+   "end": 4.5,
    "z": [
     1.0,
-    1.06
+    1.05
    ],
-   "focus": [
-    0.5,
-    0.5
-   ],
-   "cap_y": 1510,
-   "tag": {
-    "num": "1",
-    "name": "BAJAR HÁNDICAP",
-    "right": 830,
-    "plate": true
-   },
-   "tag_y": 345,
-   "stamp": {
-    "ok": false,
-    "at": 3.95
+   "cap_y": 1510
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/02b-putter-boca-cerrada.jpg",
+   "start": 4.5,
+   "end": 6.85,
+   "list": {
+    "title": "Propósitos 2027",
+    "items": [
+     "Bajar hándicap",
+     "No enfadarme",
+     "No comprar más palos",
+     "Jugar más con gente"
+    ],
+    "strike": 0,
+    "strike_at": 4.72,
+    "hl": 1,
+    "hl_at": 5.05
    }
   },
   {
@@ -71,26 +100,19 @@
      505,
      1010
     ],
-    "from": 6.6,
-    "to": 9.75
+    "from": 6.85,
+    "to": 10.0
    },
-   "start": 4.72,
-   "end": 8.3,
+   "start": 6.85,
+   "end": 8.62,
    "z": [
     1.0,
-    1.06
+    1.04
    ],
    "focus": [
     0.45,
     0.4
-   ],
-   "tag": {
-    "num": "2",
-    "name": "NO ENFADARME",
-    "right": 830,
-    "plate": true
-   },
-   "tag_y": 345
+   ]
   },
   {
    "src": "reels/2026-12-23-propositos-2027/assets/hook/02b-putter-boca-cerrada.jpg",
@@ -102,11 +124,11 @@
      505,
      1010
     ],
-    "from": 6.6,
-    "to": 9.75
+    "from": 6.85,
+    "to": 10.0
    },
-   "start": 8.3,
-   "end": 10.12,
+   "start": 8.62,
+   "end": 10.2,
    "z": [
     1.32,
     1.38
@@ -120,17 +142,27 @@
      0.46,
      0.42
     ]
-   ],
-   "tag": {
-    "num": "2",
-    "name": "NO ENFADARME",
-    "right": 830,
-    "plate": true
-   },
-   "tag_y": 345,
-   "stamp": {
-    "ok": false,
-    "at": 9.55
+   ]
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/03b-driver-boca-cerrada.jpg",
+   "start": 10.2,
+   "end": 13.05,
+   "list": {
+    "title": "Propósitos 2027",
+    "items": [
+     "Bajar hándicap",
+     "No enfadarme",
+     "No comprar más palos",
+     "Jugar más con gente"
+    ],
+    "done": [
+     0
+    ],
+    "strike": 1,
+    "strike_at": 10.42,
+    "hl": 2,
+    "hl_at": 10.75
    }
   },
   {
@@ -143,26 +175,19 @@
      640,
      890
     ],
-    "from": 12.6,
-    "to": 15.5
+    "from": 13.05,
+    "to": 15.95
    },
-   "start": 10.12,
-   "end": 12.66,
+   "start": 13.05,
+   "end": 14.62,
    "z": [
     1.0,
-    1.05
+    1.04
    ],
    "focus": [
     0.5,
     0.4
-   ],
-   "tag": {
-    "num": "3",
-    "name": "NO COMPRAR MÁS PALOS",
-    "right": 830,
-    "plate": true
-   },
-   "tag_y": 345
+   ]
   },
   {
    "src": "reels/2026-12-23-propositos-2027/assets/hook/03b-driver-boca-cerrada.jpg",
@@ -174,11 +199,11 @@
      640,
      890
     ],
-    "from": 12.6,
-    "to": 15.5
+    "from": 13.05,
+    "to": 15.95
    },
-   "start": 12.66,
-   "end": 15.9,
+   "start": 14.62,
+   "end": 16.12,
    "z": [
     1.25,
     1.32
@@ -192,39 +217,43 @@
      0.5,
      0.42
     ]
-   ],
-   "tag": {
-    "num": "3",
-    "name": "NO COMPRAR MÁS PALOS",
-    "right": 830,
-    "plate": true
-   },
-   "tag_y": 345,
-   "stamp": {
-    "ok": false,
-    "at": 15.2
+   ]
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/04-presentacion.jpg",
+   "start": 16.12,
+   "end": 18.72,
+   "list": {
+    "title": "Propósitos 2027",
+    "items": [
+     "Bajar hándicap",
+     "No enfadarme",
+     "No comprar más palos",
+     "Jugar más con gente"
+    ],
+    "done": [
+     0,
+     1
+    ],
+    "strike": 2,
+    "strike_at": 16.34,
+    "hl": 3,
+    "hl_at": 16.7
    }
   },
   {
-   "src": "reels/2026-12-23-propositos-2027/assets/hook/04-presentacion-cielo.jpg",
-   "start": 15.9,
-   "end": 18.15,
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/04-presentacion.jpg",
+   "start": 18.72,
+   "end": 19.56,
    "z": [
     1.0,
-    1.0
-   ],
-   "tag": {
-    "num": "4",
-    "name": "JUGAR MÁS CON GENTE",
-    "right": 830,
-    "plate": true
-   },
-   "tag_y": 345
+    1.04
+   ]
   },
   {
    "src": "reels/2026-12-23-propositos-2027/assets/app/partidas-abiertas-enero.png",
-   "start": 18.15,
-   "end": 20.13,
+   "start": 19.56,
+   "end": 20.76,
    "screen": {
     "crop_y": [
      230,
@@ -239,15 +268,15 @@
      748,
      1206
     ],
-    "from": 18.4,
-    "ramp": 0.4,
+    "from": 19.6,
+    "ramp": 0.3,
     "zoom": 1.0
    }
   },
   {
    "src": "brand/app-screens/guia/unirme.webp",
-   "start": 20.13,
-   "end": 21.17,
+   "start": 20.76,
+   "end": 21.85,
    "screen": {
     "crop_y": [
      302,
@@ -262,7 +291,7 @@
      750,
      1295
     ],
-    "from": 20.13,
+    "from": 20.76,
     "ramp": 0.25,
     "zoom": 1.0
    }
@@ -277,11 +306,11 @@
      660,
      1365
     ],
-    "from": 21.2,
-    "to": 22.85
+    "from": 21.9,
+    "to": 23.5
    },
-   "start": 21.17,
-   "end": 22.85,
+   "start": 21.85,
+   "end": 23.5,
    "z": [
     1.5,
     1.6
@@ -299,11 +328,11 @@
   },
   {
    "src": "reels/2026-12-23-propositos-2027/assets/hook/05-triple-bogey.jpg",
-   "start": 22.85,
-   "end": 23.95,
+   "start": 23.5,
+   "end": 25.2,
    "z": [
     1.0,
-    1.05
+    1.06
    ],
    "focus": [
     0.5,
@@ -313,38 +342,31 @@
   },
   {
    "src": "reels/2026-12-23-propositos-2027/assets/hook/05-triple-bogey.jpg",
-   "start": 23.95,
-   "end": 25.6,
-   "z": [
-    1.85,
-    1.95
-   ],
-   "pan": [
-    [
-     0.46,
-     0.3
+   "start": 25.2,
+   "end": 26.85,
+   "list": {
+    "title": "Propósitos 2027",
+    "items": [
+     "Bajar hándicap",
+     "No enfadarme",
+     "No comprar más palos",
+     "Jugar más con gente"
     ],
-    [
-     0.46,
-     0.3
-    ]
-   ],
-   "tag": {
-    "num": "4",
-    "name": "JUGAR MÁS CON GENTE",
-    "right": 830,
-    "plate": true
-   },
-   "tag_y": 1215,
-   "stamp": {
-    "ok": true,
-    "at": 24.75
+    "done": [
+     0,
+     1,
+     2
+    ],
+    "hl": 3,
+    "hl_at": 25.2,
+    "check": 3,
+    "check_at": 25.95
    }
   },
   {
    "src": "brand/end-card/end-card.png",
-   "start": 25.6,
-   "end": 28.42,
+   "start": 26.85,
+   "end": 29.7,
    "z": [
     1.0,
     1.0
@@ -352,8 +374,8 @@
   },
   {
    "src": "reels/2026-12-23-propositos-2027/assets/hook/05-cierre.jpg",
-   "start": 28.42,
-   "end": 31.0,
+   "start": 29.7,
+   "end": 32.3,
    "z": [
     1.0,
     1.05

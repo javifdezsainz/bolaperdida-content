@@ -2,7 +2,7 @@
 import json,subprocess,re,os,array
 A=os.path.dirname(os.path.abspath(__file__));SR=44100
 # (toma, pausa después, silencio interno máximo)
-TAKES=[("01-narrador",.4,.2),("02-narrador",.1,.12),("03-pepe",.55,.4),("04-narrador",.1,.12),("05-pepe",.6,.3),("06-narrador",.2,.15),("07-maite",.9,.3),("08-narrador",.3,.15)]
+TAKES=[("01-narrador-v2",.6,.2),("02-narrador",.15,.12),("03-pepe",.7,.4),("04-narrador",.15,.12),("05-pepe",.75,.3),("06-narrador",.2,.15),("07-maite-v2",.95,.3),("08-narrador",.3,.15)]
 def cortes(x,mx):
     """Tramos (ini,fin) que se quitan del centro de cada silencio más largo que mx."""
     w=SR//100;q=[max(map(abs,x[i:i+w]),default=0)<250 for i in range(0,len(x),w)]+[False];r=[];i=None
