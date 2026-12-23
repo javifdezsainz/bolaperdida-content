@@ -947,6 +947,18 @@
    "reuse": "No",
    "remix": false,
    "notes": ""
+  },
+  {
+   "id": "reel-propositos-2027",
+   "type": "Reel",
+   "title": "Propósitos 2027 (marionetas)",
+   "use": "community",
+   "status": "Lista",
+   "when": "",
+   "link": "",
+   "reuse": "No",
+   "remix": true,
+   "notes": "De temporada: publicar entre el 29 dic y el 6 ene. Proponer en el plan del lunes 28 para el jueves 31 a las 13:30"
   }
  ],
  "meta": [

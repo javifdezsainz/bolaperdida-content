@@ -4,10 +4,11 @@ Todo lo **producido**: lo que está listo para el plan del lunes, lo programado 
 
 🟢 Lista (esperando plan) · ⏳ Programada · ✅ Publicada · ♻️ Reutilizable
 
-## Reels · 0 listos
+## Reels · 1 listos
 
 | Tipo | Pieza | Uso / pilar | Estado | Fecha | Enlace | Carpeta | Notas |
 |---|---|---|---|---|---|---|---|
+| 🎬 Reel | Propósitos 2027 (marionetas)  | community | 🟢 Lista |  |  | [reels/2026-12-23-propositos-2027](../reels/2026-12-23-propositos-2027) | De temporada: publicar entre el 29 dic y el 6 ene. Proponer en el plan del lunes 28 para el jueves 31 a las 13:30 |
 | 🎬 Reel | Birdie sin testigos ♻️ | community | ⏳ Programada | 2026-12-24 11:00 |  | [reels/2026-12-20-birdie-sin-testigos](../reels/2026-12-20-birdie-sin-testigos) |  |
 | 🎬 Reel | Los 7 golfistas que todos conocemos ♻️ | humour | ✅ Publicada | 2026-12-15T10:03 | [ver](https://www.instagram.com/reel/Dg9xPbMPxcT/) | [reels/2026-12-11-7-golfistas](../reels/2026-12-11-7-golfistas) |  |
 | 🎬 Reel | ¿Cuántos has hecho? «Un cuatro» ♻️ | humour | ✅ Publicada | 2026-12-08T12:33 | [ver](https://www.instagram.com/reel/DgsA1CWgtxQ/) | [reels/2026-12-02-cuantos-has-hecho](../reels/2026-12-02-cuantos-has-hecho) |  |

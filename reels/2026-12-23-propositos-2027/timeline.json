@@ -1,0 +1,391 @@
+{
+ "out": "reels/2026-12-23-propositos-2027/output/propositos-2027-v2.mp4",
+ "voiceover": "reels/2026-12-23-propositos-2027/assets/voiceover.mp3",
+ "words": "reels/2026-12-23-propositos-2027/assets/voiceover.words.json",
+ "duration": 32.3,
+ "vo_pauses": [
+  [
+   26.57,
+   0.35
+  ]
+ ],
+ "no_captions": [
+  [
+   0,
+   2.42
+  ],
+  [
+   4.5,
+   6.85
+  ],
+  [
+   10.2,
+   13.05
+  ],
+  [
+   16.12,
+   18.72
+  ],
+  [
+   26.85,
+   29.7
+  ]
+ ],
+ "shots": [
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/01a-talud.jpg",
+   "start": 0,
+   "end": 2.42,
+   "list": {
+    "title": "Propósitos 2027",
+    "items": [
+     "Bajar hándicap",
+     "No enfadarme",
+     "No comprar más palos",
+     "Jugar más con gente"
+    ],
+    "hl": 0,
+    "hl_at": 0.55,
+    "still": true
+   }
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/01a-talud.jpg",
+   "start": 2.42,
+   "end": 3.36,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.6,
+    0.45
+   ]
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/01b-tumbado.jpg",
+   "start": 3.36,
+   "end": 4.5,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "cap_y": 1510
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/02b-putter-boca-cerrada.jpg",
+   "start": 4.5,
+   "end": 6.85,
+   "list": {
+    "title": "Propósitos 2027",
+    "items": [
+     "Bajar hándicap",
+     "No enfadarme",
+     "No comprar más palos",
+     "Jugar más con gente"
+    ],
+    "strike": 0,
+    "strike_at": 4.72,
+    "hl": 1,
+    "hl_at": 5.05
+   }
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/02b-putter-boca-cerrada.jpg",
+   "talk": {
+    "src": "reels/2026-12-23-propositos-2027/assets/hook/02-putter.jpg",
+    "box": [
+     30,
+     585,
+     505,
+     1010
+    ],
+    "from": 6.85,
+    "to": 10.0
+   },
+   "start": 6.85,
+   "end": 8.62,
+   "z": [
+    1.0,
+    1.04
+   ],
+   "focus": [
+    0.45,
+    0.4
+   ]
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/02b-putter-boca-cerrada.jpg",
+   "talk": {
+    "src": "reels/2026-12-23-propositos-2027/assets/hook/02-putter.jpg",
+    "box": [
+     30,
+     585,
+     505,
+     1010
+    ],
+    "from": 6.85,
+    "to": 10.0
+   },
+   "start": 8.62,
+   "end": 10.2,
+   "z": [
+    1.32,
+    1.38
+   ],
+   "pan": [
+    [
+     0.46,
+     0.42
+    ],
+    [
+     0.46,
+     0.42
+    ]
+   ]
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/03b-driver-boca-cerrada.jpg",
+   "start": 10.2,
+   "end": 13.05,
+   "list": {
+    "title": "Propósitos 2027",
+    "items": [
+     "Bajar hándicap",
+     "No enfadarme",
+     "No comprar más palos",
+     "Jugar más con gente"
+    ],
+    "done": [
+     0
+    ],
+    "strike": 1,
+    "strike_at": 10.42,
+    "hl": 2,
+    "hl_at": 10.75
+   }
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/03b-driver-boca-cerrada.jpg",
+   "talk": {
+    "src": "reels/2026-12-23-propositos-2027/assets/hook/03-driver.jpg",
+    "box": [
+     205,
+     570,
+     640,
+     890
+    ],
+    "from": 13.05,
+    "to": 15.95
+   },
+   "start": 13.05,
+   "end": 14.62,
+   "z": [
+    1.0,
+    1.04
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ]
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/03b-driver-boca-cerrada.jpg",
+   "talk": {
+    "src": "reels/2026-12-23-propositos-2027/assets/hook/03-driver.jpg",
+    "box": [
+     205,
+     570,
+     640,
+     890
+    ],
+    "from": 13.05,
+    "to": 15.95
+   },
+   "start": 14.62,
+   "end": 16.12,
+   "z": [
+    1.25,
+    1.32
+   ],
+   "pan": [
+    [
+     0.5,
+     0.42
+    ],
+    [
+     0.5,
+     0.42
+    ]
+   ]
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/04-presentacion.jpg",
+   "start": 16.12,
+   "end": 18.72,
+   "list": {
+    "title": "Propósitos 2027",
+    "items": [
+     "Bajar hándicap",
+     "No enfadarme",
+     "No comprar más palos",
+     "Jugar más con gente"
+    ],
+    "done": [
+     0,
+     1
+    ],
+    "strike": 2,
+    "strike_at": 16.34,
+    "hl": 3,
+    "hl_at": 16.7
+   }
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/04-presentacion.jpg",
+   "start": 18.72,
+   "end": 19.56,
+   "z": [
+    1.0,
+    1.04
+   ]
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/app/partidas-abiertas-enero.png",
+   "start": 19.56,
+   "end": 20.76,
+   "screen": {
+    "crop_y": [
+     230,
+     230
+    ]
+   },
+   "band": true,
+   "spot": {
+    "rect": [
+     32,
+     560,
+     748,
+     1206
+    ],
+    "from": 19.6,
+    "ramp": 0.3,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "brand/app-screens/guia/unirme.webp",
+   "start": 20.76,
+   "end": 21.85,
+   "screen": {
+    "crop_y": [
+     302,
+     302
+    ]
+   },
+   "band": true,
+   "spot": {
+    "rect": [
+     30,
+     780,
+     750,
+     1295
+    ],
+    "from": 20.76,
+    "ramp": 0.25,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/05b-nuria-boca-cerrada.jpg",
+   "talk": {
+    "src": "reels/2026-12-23-propositos-2027/assets/hook/05-triple-bogey.jpg",
+    "box": [
+     340,
+     1115,
+     660,
+     1365
+    ],
+    "from": 21.9,
+    "to": 23.5
+   },
+   "start": 21.85,
+   "end": 23.5,
+   "z": [
+    1.5,
+    1.6
+   ],
+   "pan": [
+    [
+     0.52,
+     0.76
+    ],
+    [
+     0.52,
+     0.76
+    ]
+   ]
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/05-triple-bogey.jpg",
+   "start": 23.5,
+   "end": 25.2,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "confetti": true
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/05-triple-bogey.jpg",
+   "start": 25.2,
+   "end": 26.85,
+   "list": {
+    "title": "Propósitos 2027",
+    "items": [
+     "Bajar hándicap",
+     "No enfadarme",
+     "No comprar más palos",
+     "Jugar más con gente"
+    ],
+    "done": [
+     0,
+     1,
+     2
+    ],
+    "hl": 3,
+    "hl_at": 25.2,
+    "check": 3,
+    "check_at": 25.95
+   }
+  },
+  {
+   "src": "brand/end-card/end-card.png",
+   "start": 26.85,
+   "end": 29.7,
+   "z": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/05-cierre.jpg",
+   "start": 29.7,
+   "end": 32.3,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "cap_y": 1470,
+   "confetti": true
+  }
+ ]
+}

@@ -1644,5 +1644,20 @@
    "2026-12-27-story-por-si-te-lo-perdiste"
   ],
   "next": "2026-12-27 20:30"
+ },
+ {
+  "id": "reel-propositos-2027",
+  "type": "reel",
+  "title": "Propósitos 2027 (marionetas)",
+  "pillar": "community",
+  "folder": "reels/2026-12-23-propositos-2027",
+  "files": [
+   "reels/2026-12-23-propositos-2027/output/propositos-2027-final.mov"
+  ],
+  "post": "reels/2026-12-23-propositos-2027/post.md",
+  "evergreen": false,
+  "status": "ready",
+  "notes": "De temporada: publicar entre el 29 dic y el 6 ene. Proponer en el plan del lunes 28 para el jueves 31 a las 13:30",
+  "added": "2026-12-23"
  }
 ]
