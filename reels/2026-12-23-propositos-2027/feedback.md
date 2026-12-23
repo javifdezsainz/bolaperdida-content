@@ -21,3 +21,7 @@
 - «Triple bogey» → «ocho golpes» / «¡OTRO OCHO!» (nuevas tomas 01 y 07).
 - Lista manuscrita que se subraya y se tacha (`list` en `build_reel.py`, fuente Caveat Brush, OFL). Sustituye a los rótulos con número y sello.
 - 2026-12-23 · **Owner: «Apruebo vídeo y texto»** (v2). Conocía el aviso de parecido de ChatGPT. Siguiente: export con música → `duck_music.py check` → `ready`.
+
+## Música de CapCut (2026-12-23)
+- `output/propositos-2027-capcut-original.mov`: imagen igual a la v2; voz sobre música mediana 13,1 dB, 40/167 ventanas < 10 dB; 0,1 s en negro al final.
+- `duck_music.py fix --hook-end 4.4` → `output/propositos-2027-final.mov`: mediana 22,8 dB, 5/167 < 10 dB; sin negro al final. Enviada al owner.

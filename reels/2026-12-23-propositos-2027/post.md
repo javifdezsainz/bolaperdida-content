@@ -1,7 +1,8 @@
 # Post: Propósitos 2027
 
-- Status: approved (video v2 + caption, owner 2026-12-23) · waiting for the music export
-- Video: `output/propositos-2027-v2.mp4` (voice-only edit master; the owner adds the music in CapCut)
+- Status: approved (video + caption, owner 2026-12-23) · final mix sent to the owner, waiting for the date
+- **Video to upload: `output/propositos-2027-final.mov`** (owner's CapCut music, re-ducked: VO over music median 13.1 → 22.8 dB; black tail trimmed, 32.3 s).
+- `output/propositos-2027-capcut-original.mov`: owner's export. `output/propositos-2027-v2.mp4`: voice-only edit master.
 - Planned date: TBD (window 29 Dec – 6 Jan)
 - Posted: —
 

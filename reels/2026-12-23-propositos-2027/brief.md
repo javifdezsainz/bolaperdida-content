@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour (topical) → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~30 s (locución v1: 30,5 s)
-- Status: **vídeo v2 y texto aprobados por el owner (2026-12-23)** · falta la música (export de CapCut) para registrarla como `ready`
+- Status: **vídeo v2 y texto aprobados (2026-12-23)** · mezcla final con música enviada (`output/propositos-2027-final.mov`) · falta decidir fecha
 - Backlog: R23
 - Ventana: 29 dic – 6 ene (caduca). Huecos posibles: mar 29 a las 11:00 o jue 31 a las 13:30.
 
