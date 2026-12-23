@@ -98,7 +98,7 @@ Conversación nueva: bloque 0, después la **imagen 2 como prueba de estilo**, y
 > Imagen 6 (vertical 9:16): terraza de la casa club al atardecer. Las mismas cuatro marionetas, alrededor de una mesa de madera, brindan riéndose a carcajadas como amigas de toda la vida; Paco pasa el brazo por los hombros de la protagonista. Vasos sin marcas, tarjetas de golf sin texto legible, el campo al fondo. Plano medio.
 
 ## Assets needed
-- [ ] 6 imágenes ChatGPT (owner; recibidas: 01a, 01b, 02 y 02b) → `assets/hook/01-bunker.jpg`, `02-putter.jpg`, `03-driver.jpg`, `04-presentacion.jpg`, `05-triple-bogey.jpg`, `06-brindis.jpg`
+- [ ] 6 imágenes ChatGPT (owner; recibidas: 01a, 01b, 02, 02b, 03 y 03b) → `assets/hook/01-bunker.jpg`, `02-putter.jpg`, `03-driver.jpg`, `04-presentacion.jpg`, `05-triple-bogey.jpg`, `06-brindis.jpg`
 - [x] VO v1 (Claude, pendiente de OK) · [ ] pantallas app (reutilizar `../2026-12-20-birdie-sin-testigos/assets/app/`) · [ ] rótulos ✗/✓ · [ ] end card
 
 ## Caption, hashtags, CTA
@@ -116,3 +116,4 @@ En `post.md`.
 - 2026-12-23 · Imagen 1 v1 **descartada por el owner** («un desastre, no es una imagen golfística»; `assets/hook/descartadas/01-bunker-v1.jpg`): palo empuñado como un bate, manos cambiadas (el guante debería ir arriba, junto al extremo de la empuñadura), varilla demasiado corta y postura imposible para una salida de búnker. v2: pose estática, sin swing.
 - 2026-12-23 · Imagen 1 v2 **descartada por el owner**: el jugador y la bola no están en el mismo plano, y las marionetas no tienen pies (`assets/hook/descartadas/01-bunker-v2.jpg`). v3: la bola se lleva a la altura de la cara (enterrada en el talud, situación real de golf). La 4 y la 5 se reescriben de cintura para arriba y sin bola en el suelo.
 - 2026-12-23 · `01a-talud.jpg` y `01b-tumbado.jpg` recibidas y aceptadas; propuesta: usar las dos. **1a** en «Propósito uno: bajar hándicap», **1b** en «Hoyo uno… triple bogey» (corte ≈ 2,5 s). Bola y cara en el mismo plano, guante en la izquierda en ambas, bandera roja lisa, sin logos. En 1b la bola cae en la zona de captions (~75 %): bajarlas con `cap_y` o reencuadrar. Rótulo arriba, sobre el cielo. Detalle: aquí los ojos tienen blanco y en la 2 son botones negros; pedir la 3 con los ojos de estas.
+- 2026-12-23 · `03-driver.jpg` (boca abierta) y `03b-driver-boca-cerrada.jpg` recibidas y aceptadas. Sonrisa culpable, guante en la izquierda, driver con lazo, bolsa llena, sin logos; mismo encuadre en las dos. Prueba de habla: `output/prueba-driver-habla.mp4` (caja `205,570,640,890`). Captions sobre el jersey: OK.
