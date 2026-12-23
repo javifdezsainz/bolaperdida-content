@@ -95,7 +95,7 @@ Conversación nueva: bloque 0, después la **imagen 2 como prueba de estilo**, y
 > Imagen 6 (vertical 9:16): terraza de la casa club al atardecer. Las mismas cuatro marionetas, alrededor de una mesa de madera, brindan riéndose a carcajadas como amigas de toda la vida; Paco pasa el brazo por los hombros de la protagonista. Vasos sin marcas, tarjetas de golf sin texto legible, el campo al fondo. Plano medio.
 
 ## Assets needed
-- [ ] 6 imágenes ChatGPT (owner) → `assets/hook/01-bunker.jpg`, `02-putter.jpg`, `03-driver.jpg`, `04-presentacion.jpg`, `05-triple-bogey.jpg`, `06-brindis.jpg`
+- [ ] 6 imágenes ChatGPT (owner; recibida: 02) → `assets/hook/01-bunker.jpg`, `02-putter.jpg`, `03-driver.jpg`, `04-presentacion.jpg`, `05-triple-bogey.jpg`, `06-brindis.jpg`
 - [x] VO v1 (Claude, pendiente de OK) · [ ] pantallas app (reutilizar `../2026-12-20-birdie-sin-testigos/assets/app/`) · [ ] rótulos ✗/✓ · [ ] end card
 
 ## Caption, hashtags, CTA
@@ -105,3 +105,7 @@ En `post.md`.
 - Marionetas originales: revisar cada imagen y descartar cualquier parecido con personajes existentes.
 - Personajes IA; sin marcas ni campos identificables. Revisar logos en zapatillas (pasó en «Birdie sin testigos»).
 - Pieza de temporada: si no sale antes del 6 de enero, guardar para 2028 o rehacer el gancho.
+
+## Production notes
+- 2026-12-23 · `02-putter.jpg` recibida (prueba de estilo). **Referencia del protagonista**: fieltro turquesa, rizos y barba de lana marrón, nariz triangular naranja, ojos de botón, gorra blanca, jersey verde botella, polo blanco. Ceño fruncido, nariz pegada al putter, bola a un palmo del hoyo al fondo. Sin guante, sin logos; no recuerda a ningún personaje concreto. Captions (~75 %) sobre el jersey y la mano: OK; rótulo arriba, sobre el cielo y la gorra, sin tapar la cara. Montaje: empezar cerca de la cara y abrir/desplazar hacia la bola fallada.
+- Idea (pendiente de OK): segunda versión idéntica con la boca cerrada, `02b-putter-boca-cerrada.jpg`, para alternarlas y que la marioneta «hable» en «Tú y yo… tenemos que hablar». Igual en la 3 y la 5 (Nuria).
