@@ -179,7 +179,7 @@
   "type": "carousel",
   "title": "Stableford explicado: con hándicap 36 puedes ganar a un 6",
   "pillar": "know-how",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-02-stableford-explicado",
   "files": [
    "posts/2026-12-02-stableford-explicado/output/01.png",
@@ -197,7 +197,12 @@
   "queue": [
    "2026-12-23-carousel-stableford-explicado"
   ],
-  "next": "2026-12-23 13:30"
+  "published": [
+   {
+    "date": "2026-12-23T12:34:25+0000",
+    "link": "https://www.instagram.com/p/DhSo4JPDVtR/"
+   }
+  ]
  },
  {
   "id": "carousel-traductor-amateur",

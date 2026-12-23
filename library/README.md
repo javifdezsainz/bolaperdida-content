@@ -20,11 +20,11 @@ Todo lo **producido**: lo que está listo para el plan del lunes, lo programado 
 
 | Tipo | Pieza | Uso / pilar | Estado | Fecha | Enlace | Carpeta | Notas |
 |---|---|---|---|---|---|---|---|
-| 📸 Carrusel | Stableford explicado: con hándicap 36 puedes ganar a un 6 ♻️ | know-how | ⏳ Programada | 2026-12-23 13:30 |  | [posts/2026-12-02-stableford-explicado](../posts/2026-12-02-stableford-explicado) |  |
 | 📸 Carrusel | Test de la semana 2: ¿cuántas aciertas? (6 preguntas)  | know-how | ⏳ Programada | 2026-12-25 09:00 |  | [posts/2026-12-25-test-semana-2](../posts/2026-12-25-test-semana-2) |  |
 | 📸 Carrusel | Test de la semana 3: ¿cuántas aciertas? (6 preguntas)  | know-how | ⏳ Programada | 2027-01-01 09:00 |  | [posts/2027-01-01-test-semana-3](../posts/2027-01-01-test-semana-3) |  |
 | 📸 Carrusel | Los 7 golfistas que te encuentras en cualquier partida ♻️ | humour | ✅ Publicada | 2026-12-02T19:07 | [ver](https://www.instagram.com/p/DgdRI9Hl_1R/) | [posts/2026-12-02-7-golfistas](../posts/2026-12-02-7-golfistas) |  |
 | 📸 Carrusel | Organizar una partida: antes 63 mensajes, ahora 3 pasos ♻️ | app | ✅ Publicada | 2026-12-16T12:33 | [ver](https://www.instagram.com/p/DhAnMLVD2ls/) | [posts/2026-12-02-organiza-tu-partida](../posts/2026-12-02-organiza-tu-partida) | Publicar después del reel «El grupo de WhatsApp» (mismo chat) |
+| 📸 Carrusel | Stableford explicado: con hándicap 36 puedes ganar a un 6 ♻️ | know-how | ✅ Publicada | 2026-12-23T12:34 | [ver](https://www.instagram.com/p/DhSo4JPDVtR/) | [posts/2026-12-02-stableford-explicado](../posts/2026-12-02-stableford-explicado) |  |
 | 📸 Carrusel | Test de la semana 1: ¿cuántas aciertas? (6 preguntas)  | know-how | ✅ Publicada | 2026-12-18T08:03 | [ver](https://www.instagram.com/p/DhFR6IJFWYh/) | [posts/2026-12-18-test-semana-1](../posts/2026-12-18-test-semana-1) |  |
 | 📸 Carrusel | Lo que dice el amateur… y lo que significa ♻️ | humour | ✅ Publicada | 2026-12-09T19:04 | [ver](https://www.instagram.com/p/DgvSXxyF9bn/) | [posts/2026-12-02-traductor-amateur](../posts/2026-12-02-traductor-amateur) |  |
 

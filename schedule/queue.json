@@ -799,8 +799,11 @@
    "posts/2026-12-02-stableford-explicado/output/07.png",
    "posts/2026-12-02-stableford-explicado/output/08.png"
   ],
-  "status": "approved",
-  "error": null
+  "status": "published",
+  "error": null,
+  "media_id": "18447377041179363",
+  "permalink": "https://www.instagram.com/p/DhSo4JPDVtR/",
+  "published_at": "2026-12-23T12:34:25+0000"
  },
  {
   "id": "2026-12-23-story-nuevo-carrusel",
