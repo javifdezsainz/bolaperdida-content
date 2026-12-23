@@ -7,3 +7,10 @@
 - Prueba de habla (`output/prueba-putter-habla.mp4`): «queda bien».
 - Imagen 1 v1 (búnker): «un desastre, no es una imagen golfística» → v2 sin swing.
 - Imagen 1 v2: «el jugador y la bola no están en el mismo plano… estas marionetas no tienen pies» → v3 con la bola a la altura de la cara.
+- Imagen 6 (brindis): ChatGPT la bloquea dos veces por parecido con contenido de terceros, también en versión solo manos → se cierra con la celebración.
+
+## v1 (2026-12-23)
+- `output/propositos-2027-v1.mp4`: 31,0 s, 1080×1920, 30 fps, −16,2 LUFS, solo voz (la música la pone el owner en CapCut).
+- Marionetas que hablan (`talk` en `build_reel.py`), rótulos con placa verde y sello ✗/✓ (`stamp`), confeti de marca (`confetti`).
+- Subtítulos dentro de la zona segura; imagen 4 con cielo ampliado arriba e imagen 5 subida 130 px en el cierre.
+- Pendiente: OK del owner al vídeo y al texto de `post.md`; aviso de parecido de ChatGPT comunicado (decide el owner).

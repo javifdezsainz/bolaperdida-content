@@ -1,0 +1,369 @@
+{
+ "out": "reels/2026-12-23-propositos-2027/output/propositos-2027-v1.mp4",
+ "voiceover": "reels/2026-12-23-propositos-2027/assets/voiceover.mp3",
+ "words": "reels/2026-12-23-propositos-2027/assets/voiceover.words.json",
+ "duration": 31.0,
+ "vo_pauses": [
+  [
+   25.29,
+   0.35
+  ]
+ ],
+ "no_captions": [
+  [
+   25.6,
+   28.42
+  ]
+ ],
+ "shots": [
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/01a-talud.jpg",
+   "start": 0,
+   "end": 2.45,
+   "z": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.6,
+    0.45
+   ],
+   "tag": {
+    "num": "1",
+    "name": "BAJAR HÁNDICAP",
+    "right": 830,
+    "plate": true
+   },
+   "tag_y": 345
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/01b-tumbado.jpg",
+   "start": 2.45,
+   "end": 4.72,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "cap_y": 1510,
+   "tag": {
+    "num": "1",
+    "name": "BAJAR HÁNDICAP",
+    "right": 830,
+    "plate": true
+   },
+   "tag_y": 345,
+   "stamp": {
+    "ok": false,
+    "at": 3.95
+   }
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/02b-putter-boca-cerrada.jpg",
+   "talk": {
+    "src": "reels/2026-12-23-propositos-2027/assets/hook/02-putter.jpg",
+    "box": [
+     30,
+     585,
+     505,
+     1010
+    ],
+    "from": 6.6,
+    "to": 9.75
+   },
+   "start": 4.72,
+   "end": 8.3,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.45,
+    0.4
+   ],
+   "tag": {
+    "num": "2",
+    "name": "NO ENFADARME",
+    "right": 830,
+    "plate": true
+   },
+   "tag_y": 345
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/02b-putter-boca-cerrada.jpg",
+   "talk": {
+    "src": "reels/2026-12-23-propositos-2027/assets/hook/02-putter.jpg",
+    "box": [
+     30,
+     585,
+     505,
+     1010
+    ],
+    "from": 6.6,
+    "to": 9.75
+   },
+   "start": 8.3,
+   "end": 10.12,
+   "z": [
+    1.32,
+    1.38
+   ],
+   "pan": [
+    [
+     0.46,
+     0.42
+    ],
+    [
+     0.46,
+     0.42
+    ]
+   ],
+   "tag": {
+    "num": "2",
+    "name": "NO ENFADARME",
+    "right": 830,
+    "plate": true
+   },
+   "tag_y": 345,
+   "stamp": {
+    "ok": false,
+    "at": 9.55
+   }
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/03b-driver-boca-cerrada.jpg",
+   "talk": {
+    "src": "reels/2026-12-23-propositos-2027/assets/hook/03-driver.jpg",
+    "box": [
+     205,
+     570,
+     640,
+     890
+    ],
+    "from": 12.6,
+    "to": 15.5
+   },
+   "start": 10.12,
+   "end": 12.66,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "tag": {
+    "num": "3",
+    "name": "NO COMPRAR MÁS PALOS",
+    "right": 830,
+    "plate": true
+   },
+   "tag_y": 345
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/03b-driver-boca-cerrada.jpg",
+   "talk": {
+    "src": "reels/2026-12-23-propositos-2027/assets/hook/03-driver.jpg",
+    "box": [
+     205,
+     570,
+     640,
+     890
+    ],
+    "from": 12.6,
+    "to": 15.5
+   },
+   "start": 12.66,
+   "end": 15.9,
+   "z": [
+    1.25,
+    1.32
+   ],
+   "pan": [
+    [
+     0.5,
+     0.42
+    ],
+    [
+     0.5,
+     0.42
+    ]
+   ],
+   "tag": {
+    "num": "3",
+    "name": "NO COMPRAR MÁS PALOS",
+    "right": 830,
+    "plate": true
+   },
+   "tag_y": 345,
+   "stamp": {
+    "ok": false,
+    "at": 15.2
+   }
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/04-presentacion-cielo.jpg",
+   "start": 15.9,
+   "end": 18.15,
+   "z": [
+    1.0,
+    1.0
+   ],
+   "tag": {
+    "num": "4",
+    "name": "JUGAR MÁS CON GENTE",
+    "right": 830,
+    "plate": true
+   },
+   "tag_y": 345
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/app/partidas-abiertas-enero.png",
+   "start": 18.15,
+   "end": 20.13,
+   "screen": {
+    "crop_y": [
+     230,
+     230
+    ]
+   },
+   "band": true,
+   "spot": {
+    "rect": [
+     32,
+     560,
+     748,
+     1206
+    ],
+    "from": 18.4,
+    "ramp": 0.4,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "brand/app-screens/guia/unirme.webp",
+   "start": 20.13,
+   "end": 21.17,
+   "screen": {
+    "crop_y": [
+     302,
+     302
+    ]
+   },
+   "band": true,
+   "spot": {
+    "rect": [
+     30,
+     780,
+     750,
+     1295
+    ],
+    "from": 20.13,
+    "ramp": 0.25,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/05b-nuria-boca-cerrada.jpg",
+   "talk": {
+    "src": "reels/2026-12-23-propositos-2027/assets/hook/05-triple-bogey.jpg",
+    "box": [
+     340,
+     1115,
+     660,
+     1365
+    ],
+    "from": 21.2,
+    "to": 22.85
+   },
+   "start": 21.17,
+   "end": 22.85,
+   "z": [
+    1.5,
+    1.6
+   ],
+   "pan": [
+    [
+     0.52,
+     0.76
+    ],
+    [
+     0.52,
+     0.76
+    ]
+   ]
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/05-triple-bogey.jpg",
+   "start": 22.85,
+   "end": 23.95,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "confetti": true
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/05-triple-bogey.jpg",
+   "start": 23.95,
+   "end": 25.6,
+   "z": [
+    1.85,
+    1.95
+   ],
+   "pan": [
+    [
+     0.46,
+     0.3
+    ],
+    [
+     0.46,
+     0.3
+    ]
+   ],
+   "tag": {
+    "num": "4",
+    "name": "JUGAR MÁS CON GENTE",
+    "right": 830,
+    "plate": true
+   },
+   "tag_y": 1215,
+   "stamp": {
+    "ok": true,
+    "at": 24.75
+   }
+  },
+  {
+   "src": "brand/end-card/end-card.png",
+   "start": 25.6,
+   "end": 28.42,
+   "z": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/hook/05-cierre.jpg",
+   "start": 28.42,
+   "end": 31.0,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ],
+   "cap_y": 1470,
+   "confetti": true
+  }
+ ]
+}

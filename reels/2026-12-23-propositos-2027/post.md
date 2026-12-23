@@ -1,7 +1,7 @@
 # Post: Propósitos 2027
 
 - Status: draft (caption pending owner approval)
-- Video: pending
+- Video: `output/propositos-2027-v1.mp4` (voice only; music pending)
 - Planned date: TBD (window 29 Dec – 6 Jan)
 - Posted: —
 
@@ -33,7 +33,7 @@ Etiqueta a quien ya tiene el driver nuevo en el maletero 😂
 ```
 
 ### Cover
-- Frame / time: TBD (img 5, celebration)
+- Frame / time: 23.6 s (the group celebrating, no captions)
 
 ### Link
 - Bio / stories: `bolaperdida.es/?utm_source=instagram&utm_medium=reel&utm_campaign=propositos-2027`

@@ -25,7 +25,8 @@ Timeline JSON:
   (holds the last one). For animations built outside this tool (e.g. a mock app with swipes); captions still go on top.
 - "card" shots show a 780-wide app screenshot on brand green, panned vertically from crop_y[0] to crop_y[1].
 - "label": small lime-on-green tag top-left (y 290); "label_y" (per shot or timeline) moves it, e.g. 1180 just above the captions.
-- "tag": {"num": "3", "name": "EL DE LAS EXCUSAS"} big lime number + white caps name (list reels); "tag_y" = block centre (default 1180).
+- "tag": {"num": "3", "name": "EL DE LAS EXCUSAS"} big lime number + white caps name (list reels); "tag_y" = block centre (default 1180);
+  "plate": true puts the name on a green plate, "right" = max x of the name.
 - Optional per shot: "crop": [x0, y0, x1, y1] (0..1) uses only that part of the image (e.g. one photo of a collage);
   "cap_y": caption centre y for this shot (default 1440); "title": {"lines": ["INVICTO DESDE *2019*"], "y": 330, "size": 150,
   "from": 12.4, "until": 13.0, "accent": "#E5484D"} big Barlow 800 on-screen text (words in *stars* in lime, or in "accent"),
@@ -34,6 +35,9 @@ Timeline JSON:
   (sentence case, Barlow 700 ~60 px, white with dark outline, at "sub_y" (default 1430), wrapped to 2 lines, no lime box);
   per shot "timer": {"t0": 171, "t1": 180, "from": 0, "until": 4.6, "x": 80, "y": 300, "size": 120} draws a ticking
   m:ss stopwatch from t0 to t1 seconds (blinks red once it reaches t1).
+- "talk": {"src": "abierta.jpg", "box": [x0, y0, x1, y1] (px), "from": s, "to": s} makes a puppet talk: "src" of the shot = mouth
+  closed, talk.src = same picture with the mouth open; only the box is swapped, following the voice (tools/puppet_talk.py).
+- "stamp": {"ok": false, "at": s} pops a red ✗ / lime ✓ badge at the right end of the tag. "confetti": true = brand confetti.
 - Captions: 1–3 words per chunk, Barlow caps, white, active word in a lime box (#C8F25A, text #0B3D2E), at y≈1440.
 Frames are drawn with Pillow and piped to ffmpeg (H.264 + AAC, 30 fps). The VO is loudness-normalised to -16 LUFS / -1.5 dBTP.
 """
@@ -71,8 +75,20 @@ def load(src, crop=None):
     return _cache[key]
 
 
-def photo_frame(sh, p):
-    im = load(sh["src"], sh.get("crop"))
+def opened(sh):
+    """Closed-mouth picture with only the mouth box taken from the open-mouth one (feathered edge)."""
+    if "_open" not in sh:
+        c, o = load(sh["src"]), load(sh["talk"]["src"])
+        o = o.resize(c.size, Image.LANCZOS)
+        x0, y0, x1, y1 = sh["talk"]["box"]
+        m = Image.new("L", c.size, 0)
+        ImageDraw.Draw(m).rectangle((x0 + 24, y0 + 24, x1 - 24, y1 - 24), fill=255)
+        sh["_open"] = Image.composite(o, c, m.filter(ImageFilter.GaussianBlur(11)))
+    return sh["_open"]
+
+
+def photo_frame(sh, p, mouth=False):
+    im = opened(sh) if mouth else load(sh["src"], sh.get("crop"))
     s = max(W / im.width, H / im.height)
     z0, z1 = sh.get("z", [1.0, 1.06])
     z = z0 + (z1 - z0) * ease(p)
@@ -180,7 +196,7 @@ def tag(f, spec, y=1180):
     x = 60
     d.text((x - l, y - (t + b) / 2), num, font=nf, fill=LIME, stroke_width=8, stroke_fill=(7, 20, 15))
     # name: wrap to 2 lines in the space right of the number
-    maxw = W - 60 - (x + nw + 34)
+    maxw = spec.get("right", W - 60) - (x + nw + 34)
     words, lines, cur = spec["name"].split(), [], ""
     for w in words:
         test = (cur + " " + w).strip()
@@ -191,10 +207,48 @@ def tag(f, spec, y=1180):
     lines.append(cur)
     lh = 78
     ty = y - lh * len(lines) / 2
+    if spec.get("plate"):  # brand-green plate behind the name (light backgrounds)
+        tw = max(d.textlength(ln, font=tf) for ln in lines)
+        d.rounded_rectangle((x + nw + 12, ty - 14, x + nw + 34 + tw + 24, ty + lh * len(lines) + 14), 20, fill=DGREEN)
     for i, ln in enumerate(lines):
         l2, t2, r2, b2 = d.textbbox((0, 0), ln, font=tf)
         d.text((x + nw + 34 - l2, ty + i * lh + (lh - (b2 - t2)) / 2 - t2), ln, font=tf, fill=WHITE,
-               stroke_width=6, stroke_fill=(7, 20, 15))
+               stroke_width=0 if spec.get("plate") else 6, stroke_fill=(7, 20, 15))
+
+
+def stamp(f, spec, t, y=1180):
+    """Round badge that pops in at spec["at"]: red with a white ✗, or lime with a green ✓."""
+    k = (t - spec["at"]) / 0.2
+    if k < 0:
+        return
+    s = 1.0 if k >= 1 else 1.7 - 0.7 * ease(k)
+    q, S = 3, 170  # supersampled for clean diagonals
+    b = Image.new("RGBA", (S * q, S * q), (0, 0, 0, 0)); d = ImageDraw.Draw(b)
+    col, ink = (LIME, DGREEN) if spec["ok"] else ((229, 72, 77), WHITE)
+    d.ellipse((6, 6, S * q - 6, S * q - 6), fill=col, outline=(7, 20, 15), width=18)
+    u = S * q / 100
+    segs = [[(27, 53), (43, 69), (74, 35)]] if spec["ok"] else [[(32, 32), (68, 68)], [(68, 32), (32, 68)]]
+    for sg in segs:
+        pts = [(a * u, c * u) for a, c in sg]
+        d.line(pts, fill=ink, width=int(11 * u), joint="curve")
+        for a, c in pts:
+            d.ellipse((a - 5.5 * u, c - 5.5 * u, a + 5.5 * u, c + 5.5 * u), fill=ink)
+    b = b.resize((int(S * s), int(S * s)), Image.LANCZOS)
+    if k < 1:
+        b.putalpha(b.getchannel("A").point(lambda v: int(v * min(1, .35 + k))))
+    f.paste(b, (spec.get("x", 930) - b.width // 2, y - b.height // 2), b)
+
+
+def confetti(f, t, n=90):
+    import math, random
+    r = random.Random(7); d = ImageDraw.Draw(f)
+    for i in range(n):
+        x0, v, w, ph = r.uniform(0, W), r.uniform(330, 620), r.uniform(14, 26), r.uniform(0, 6.28)
+        y = (r.uniform(-1500, H) + v * t) % (H + 80) - 40
+        x = x0 + 40 * math.sin(2.2 * t + ph); a = 3.5 * t + ph; h = w * .55 * abs(math.cos(4 * t + ph)) + 3
+        c, s_ = math.cos(a), math.sin(a)
+        d.polygon([(x + p_ * c - q_ * s_, y + p_ * s_ + q_ * c) for p_, q_ in ((-w, -h), (w, -h), (w, h), (-w, h))],
+                  fill=(LIME, WHITE, (207, 227, 217), (229, 72, 77))[i % 4])
 
 
 def title(f, spec):
@@ -353,6 +407,12 @@ def main():
     vo_norm = tl["out"].replace(".mp4", ".vo.wav")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", vo_src, "-af",
                     "loudnorm=I=-16:TP=-1.5:LRA=11,aresample=48000", "-ar", "48000", vo_norm], check=True)
+    mouths = {}
+    if any("talk" in s for s in tl["shots"]):
+        from puppet_talk import flaps
+        for k, s in enumerate(tl["shots"]):
+            if "talk" in s:
+                mouths[k] = flaps(vo_norm, FPS, talk=(s["talk"].get("from", s["start"]), s["talk"].get("to", s["end"])))
     ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
                            "-r", str(FPS), "-i", "-", "-i", vo_norm, "-filter_complex", f"[1:a]apad=whole_dur={dur}[a]",
                            "-map", "0:v", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "18",
@@ -362,11 +422,15 @@ def main():
         t = i / FPS
         sh = next(s for s in tl["shots"] if s["start"] <= t < s["end"]) if t < tl["shots"][-1]["end"] else tl["shots"][-1]
         p = (t - sh["start"]) / (sh["end"] - sh["start"])
-        f = frames_frame(sh, t) if "frames" in sh else card_frame(sh, p) if "card" in sh else screen_frame(sh, p) if "screen" in sh else photo_frame(sh, min(p, 1))
+        f = frames_frame(sh, t) if "frames" in sh else card_frame(sh, p) if "card" in sh else screen_frame(sh, p) if "screen" in sh else photo_frame(sh, min(p, 1), any(sh is tl["shots"][k] and i < len(m) and m[i] for k, m in mouths.items()))
+        if sh.get("confetti"):
+            confetti(f, t - sh["start"])
         if "spot" in sh and "screen" in sh:
             f = spotlight(f, sh, t)
         if sh.get("tag"):
             tag(f, sh["tag"], sh.get("tag_y", tl.get("tag_y", 1180)))
+        if sh.get("stamp"):
+            stamp(f, sh["stamp"], t, sh.get("tag_y", tl.get("tag_y", 1180)))
         if sh.get("label"):
             label(f, sh["label"], sh.get("label_y", tl.get("label_y", 290)))
         tts = sh.get("title") or []

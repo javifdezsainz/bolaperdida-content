@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour (topical) → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~30 s (locución v1: 30,5 s)
-- Status: **in production** · estilo, voces y habla de la marioneta OK (owner: «queda bien», 2026-12-23) · faltan imágenes
+- Status: **review** · v1 enviada al owner (`output/propositos-2027-v1.mp4`, 31 s)
 - Backlog: R23
 - Ventana: 29 dic – 6 ene (caduca). Huecos posibles: mar 29 a las 11:00 o jue 31 a las 13:30.
 
@@ -28,7 +28,7 @@ Narrador **Martin Osborne** · Protagonista = **Pepe Joker** · Nuria = **Maite*
 | 13–16 s | **App** Partidas abiertas (`spot`) → Unirme | Narrador: «En Bola Perdida buscas una partida… y te apuntas.» | — |
 | 16–20 s | **Img 5** Green, el grupo celebra como si fuera un Mundial | Compañera: «¡Triple bogey!» + ~1 s para ver la celebración · Narrador: «Este sí lo cumples.» | 4 · JUGAR MÁS CON GENTE → ✓ |
 | 20–22.5 s | End card | Narrador: «Crea tu cuenta gratis en bolaperdida punto es…» | CADA PARTIDA, UN TORNEO. · bolaperdida.es |
-| 22.5–25 s | **Img 6** Brindis: solo las cuatro manos de fieltro chocando los vasos | Narrador: «¡y haz de cada partida un torneo!» | — |
+| 22.5–25 s | **Img 5** otra vez, con confeti (el brindis se bloqueó en ChatGPT) | Narrador: «¡y haz de cada partida un torneo!» | — |
 
 **Voces (elegidas por el owner, 2026-12-23):** protagonista = **Pepe Joker** `VS8EG6AwAt596OVil44L` · Nuria = **Maite** `xIAbv0BYZ5cojoDC3CXk` · narrador = **Martin Osborne**, serio, como contraste (propuesta de Claude). Montaje: `assets/stitch_vo.py`.
 
@@ -98,8 +98,8 @@ Conversación nueva: bloque 0, después la **imagen 2 como prueba de estilo**, y
 > (v2, solo manos) Imagen 6 (vertical 9:16): primer plano de un brindis en la terraza de la casa club al atardecer, luz dorada. Solo se ven cuatro manos de fieltro y sus mangas de punto, que entran desde los lados y chocan cuatro vasos de cerveza en el centro: mano turquesa con manga verde botella, mano lavanda con manga color crema, mano terracota con manga mostaza y mano gris con manga azul de rombos. No aparece ninguna cara ni cuerpo. Espuma y gotas salpicando. Debajo, una mesa de madera con una bola de golf, un lápiz pequeño y una tarjeta de golf sin texto legible. Al fondo, desenfocados, el green y una bandera roja lisa. Texturas artesanales: fieltro con pelusa y costuras visibles. Sin texto, sin logotipos ni marcas. Cielo en el tercio superior.
 
 ## Assets needed
-- [ ] 6 imágenes ChatGPT (owner; recibidas: 01a, 01b, 02, 02b, 03, 03b, 04, 05 y 05b) → `assets/hook/01-bunker.jpg`, `02-putter.jpg`, `03-driver.jpg`, `04-presentacion.jpg`, `05-triple-bogey.jpg`, `06-brindis.jpg`
-- [x] VO v1 (Claude, pendiente de OK) · [ ] pantallas app (reutilizar `../2026-12-20-birdie-sin-testigos/assets/app/`) · [ ] rótulos ✗/✓ · [ ] end card
+- [x] Imágenes ChatGPT (01a, 01b, 02, 02b, 03, 03b, 04, 05, 05b). La 6 (brindis) no se usa: bloqueada dos veces por ChatGPT; el cierre reutiliza la 5.
+- [x] VO v1 (Claude, pendiente de OK) · [x] pantallas app (`assets/app/partidas-abiertas-enero.png`: la de «Birdie», con la fecha de demo cambiada de 21 NOV a sábado 9 ENE) · [x] rótulos ✗/✓ · [x] end card
 
 ## Caption, hashtags, CTA
 En `post.md`.
