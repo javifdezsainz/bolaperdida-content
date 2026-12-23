@@ -1,0 +1,62 @@
+[
+ {
+  "word": "Tú",
+  "start": 0.081,
+  "end": 0.321
+ },
+ {
+  "word": "y",
+  "start": 0.401,
+  "end": 0.481
+ },
+ {
+  "word": "yo…",
+  "start": 0.641,
+  "end": 1.241
+ },
+ {
+  "word": "tenemos",
+  "start": 1.601,
+  "end": 2.081
+ },
+ {
+  "word": "que",
+  "start": 2.161,
+  "end": 2.201
+ },
+ {
+  "word": "hablar.",
+  "start": 2.241,
+  "end": 2.681
+ },
+ {
+  "word": "Este",
+  "start": 3.761,
+  "end": 4.081
+ },
+ {
+  "word": "no",
+  "start": 4.161,
+  "end": 4.241
+ },
+ {
+  "word": "cuenta…",
+  "start": 4.281,
+  "end": 4.801
+ },
+ {
+  "word": "¡es",
+  "start": 5.025,
+  "end": 5.201
+ },
+ {
+  "word": "de",
+  "start": 5.281,
+  "end": 5.361
+ },
+ {
+  "word": "Navidad!",
+  "start": 5.481,
+  "end": 6.241
+ }
+]
