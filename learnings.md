@@ -3,6 +3,7 @@
 Long-term memory: what works, what doesn't, owner preferences. Newest first. Each entry: date, lesson, source (owner feedback / metrics / reel).
 
 ## Style & preferences
+- 2026-12-23: **Puppets have no feet: bring the ball up to them.** With a waist-up puppet, a ball on the ground always lands on a different plane from the player. Design the shot so the ball is at face or hand height (plugged in a bunker wall, puppet lying down), or leave the ball out. (owner, Propósitos 2027)
 - 2026-12-23: **Don't ask the image AI for a swing or a club in mid-air**: grip, shaft length and posture come out wrong and a golfer sees it at once (owner on the bunker image: «un desastre, no es una imagen golfística»). Ask for a **static pose before or after the shot** (leaning on the club, looking at the ball) and spell out the golf details: which hand is gloved and where it goes, club head on the ground, real shaft length. Check these before accepting an image. (owner, Propósitos 2027)
 - 2026-12-23: **Puppets can talk**: two identical images (mouth open / closed) + `tools/puppet_talk.py` follow the voice. Owner on the test: «queda bien». (Propósitos 2027)
 - 2026-12-23: **Photo-real AI stills look like most ads on Instagram right now** (owner: «nuestras imágenes son muy parecidas a la mayoría de anuncios»). Look for a distinctive visual style per piece; propose style options with the brief, always with original characters. (owner, Propósitos 2027)

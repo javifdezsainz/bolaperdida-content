@@ -21,7 +21,7 @@ Narrador **Martin Osborne** · Protagonista = **Pepe Joker** · Nuria = **Maite*
 
 | Time | Visual | Voiceover | On-screen text |
 |---|---|---|---|
-| 0–4 s | **Img 1** Búnker, solo, apoyado en el wedge, marcas de varios intentos y la bola aún dentro | Narrador: «Propósito uno: bajar hándicap. Hoyo uno… triple bogey.» | 1 · BAJAR HÁNDICAP → ✗ |
+| 0–4 s | **Img 1** Búnker profundo: la bola, clavada en la pared de arena, a la altura de su cara | Narrador: «Propósito uno: bajar hándicap. Hoyo uno… triple bogey.» | 1 · BAJAR HÁNDICAP → ✗ |
 | 4–7.5 s | **Img 2** En el green, cara a cara con su putter | Narrador: «Dos: no enfadarme.» · Él, al putter: «Tú y yo tenemos que hablar.» | 2 · NO ENFADARME → ✗ |
 | 7.5–11 s | **Img 3** En el tee, abrazado a un driver nuevo con lazo | Narrador: «Tres: no comprar más palos.» · Él: «Este no cuenta… es de Navidad.» | 3 · NO COMPRAR MÁS PALOS → ✗ |
 | 11–13 s | **Img 4** Tee del 1, se presenta a tres desconocidos | Narrador: «Cuatro: jugar más con gente.» | 4 · JUGAR MÁS CON GENTE |
@@ -76,8 +76,11 @@ Conversación nueva: bloque 0, después la **imagen 2 como prueba de estilo**, y
 >
 > Confírmame que lo has entendido y espera a que te pida la primera imagen.
 
-### 1 · Bajar hándicap (v2)
-> Imagen 1 (vertical 9:16), nueva desde cero, sin partir de la anterior: la marioneta protagonista, sola, de pie en un búnker de green, quieta, después de varios intentos fallidos. NO está haciendo el swing ni tiene el palo levantado. Apoya la mano izquierda, con guante blanco, en el extremo de la empuñadura de su wedge, como si fuera un bastón: el palo está vertical, con la cabeza apoyada en la arena, la varilla recta y longitud real (le llega a la cintura). La mano derecha, sin guante, sobre la gorra, en gesto de desesperación. Mira hacia abajo, a la bola, con cejas hundidas y boca cerrada. La bola sigue en la arena, delante de sus pies. Alrededor de la bola, tres o cuatro marcas de golpes en la arena, de los intentos anteriores. Tiene arena en la gorra y en los hombros. Detrás, el labio del búnker con hierba, el green muy cerca y la bandera lisa, para que se vea lo poco que le faltaba. Se le ve de cuerpo casi entero. Cielo en el tercio superior.
+### 1 · Bajar hándicap (v3: bola enterrada en el talud)
+> Imagen 1 (vertical 9:16), nueva desde cero, sin partir de las anteriores: un búnker muy profundo, con una pared de arena casi vertical a la derecha de la imagen, rematada arriba por un borde de hierba. La bola de golf está clavada en esa pared de arena, medio enterrada, A LA ALTURA DE LA CARA de la marioneta. La marioneta protagonista está de pie justo al lado, pegada a la pared, y se ve de cintura para arriba: cara y bola muy juntas, a menos de un palmo, a la misma distancia de la cámara y las dos perfectamente enfocadas. Mira la bola de reojo con las cejas hundidas y la boca cerrada, resignada, con las dos manos en las mejillas (guante blanco solo en la mano izquierda). Arena en la gorra y en los hombros. Sin ningún palo en la imagen. Arriba, sobre el borde de hierba, asoma la bandera lisa del hoyo, muy cerca. Cámara a la altura de los ojos de la marioneta. No hay ninguna otra bola. Cielo en el tercio superior.
+
+**Alternativa (tumbado):**
+> Imagen 1 (vertical 9:16), nueva desde cero: la marioneta protagonista está tumbada boca abajo en la arena de un búnker, de frente a la cámara, con la barbilla apoyada en los brazos cruzados. La bola está en la arena, justo al lado de su cara, a la misma distancia de la cámara y las dos perfectamente enfocadas. Mira la bola de reojo, derrotada, boca cerrada. Guante blanco solo en la mano izquierda. Arena en la gorra. Cámara a ras de arena. Detrás, desenfocados, el borde de hierba y la bandera lisa. Sin ningún palo. Cielo en el tercio superior.
 
 ### 2 · No enfadarme (prueba de estilo)
 > Imagen 2 (vertical 9:16): en el green, la marioneta protagonista sostiene su putter en vertical frente a ella, con la cabeza del palo a la altura de su cara, y lo mira nariz con nariz, muy seria, con las cejas fruncidas, como si le echara una bronca. Al fondo, desenfocada, la bola se ha quedado a un palmo del hoyo. Sin guante. Plano medio.
@@ -86,10 +89,10 @@ Conversación nueva: bloque 0, después la **imagen 2 como prueba de estilo**, y
 > Imagen 3 (vertical 9:16): en el tee, la marioneta protagonista abraza contra el pecho un driver nuevo y reluciente, casi tan grande como ella, con un gran lazo rojo de regalo. Mira de reojo a cámara con sonrisa culpable, como si la hubieran pillado. A su lado, su bolsa ya repleta de palos. Guante en la mano izquierda. Plano medio.
 
 ### 4 · Jugar más con gente
-> Imagen 4 (vertical 9:16): tee del hoyo 1 por la mañana. La marioneta protagonista, con sonrisa tímida, le da la mano a Nuria; Samuel y Paco, a su lado, la saludan con calidez. Se nota que se acaban de conocer. Las cuatro muy juntas en el mismo plano, con sus bolsas detrás.
+> Imagen 4 (vertical 9:16): tee del hoyo 1 por la mañana. La marioneta protagonista, con sonrisa tímida, le da la mano a Nuria; Samuel y Paco, a su lado, la saludan con calidez. Se nota que se acaban de conocer. Las cuatro de cintura para arriba, muy juntas y a la misma distancia de la cámara, con las bolsas de palos a su lado. No se ve ninguna bola.
 
 ### 5 · ¡Triple bogey!
-> Imagen 5 (vertical 9:16): green del hoyo 18, luz dorada. Las cuatro marionetas celebran como si hubieran ganado un Mundial: Samuel y Paco levantan en hombros a la protagonista, que ríe con la boca abierta y los brazos en alto; Nuria, a su lado, grita de alegría. La bola está dentro del hoyo, con la bandera lisa al lado. Nadie lleva guante. Todas en el mismo plano, con cielo en el tercio superior.
+> Imagen 5 (vertical 9:16): green del hoyo 18, luz dorada. Las cuatro marionetas celebran como si hubieran ganado un Mundial: Samuel y Paco levantan en hombros a la protagonista, que ríe con la boca abierta y los brazos en alto; Nuria, a su lado, grita de alegría. Paco agarra con la mano libre el mástil de la bandera, lisa. Nadie lleva guante. Se ven de cintura para arriba, muy juntas y a la misma distancia de la cámara; no se ve el hoyo ni ninguna bola. Cielo en el tercio superior.
 
 ### 6 · Brindis (cierre)
 > Imagen 6 (vertical 9:16): terraza de la casa club al atardecer. Las mismas cuatro marionetas, alrededor de una mesa de madera, brindan riéndose a carcajadas como amigas de toda la vida; Paco pasa el brazo por los hombros de la protagonista. Vasos sin marcas, tarjetas de golf sin texto legible, el campo al fondo. Plano medio.
@@ -111,3 +114,4 @@ En `post.md`.
 - Idea (pendiente de OK): segunda versión idéntica con la boca cerrada, `02b-putter-boca-cerrada.jpg`, para alternarlas y que la marioneta «hable» en «Tú y yo… tenemos que hablar». Igual en la 3 y la 5 (Nuria).
 - 2026-12-23 · `02b-putter-boca-cerrada.jpg` recibida: encuadre idéntico, solo cambia la boca. Prueba de habla: `output/prueba-putter-habla.mp4` con `tools/puppet_talk.py` (caja `30,585,505,1010`; pendiente de OK del owner). Pedir también boca cerrada para la 3 (protagonista) y la 5 (Nuria).
 - 2026-12-23 · Imagen 1 v1 **descartada por el owner** («un desastre, no es una imagen golfística»; `assets/hook/descartadas/01-bunker-v1.jpg`): palo empuñado como un bate, manos cambiadas (el guante debería ir arriba, junto al extremo de la empuñadura), varilla demasiado corta y postura imposible para una salida de búnker. v2: pose estática, sin swing.
+- 2026-12-23 · Imagen 1 v2 **descartada por el owner**: el jugador y la bola no están en el mismo plano, y las marionetas no tienen pies (`assets/hook/descartadas/01-bunker-v2.jpg`). v3: la bola se lleva a la altura de la cara (enterrada en el talud, situación real de golf). La 4 y la 5 se reescriben de cintura para arriba y sin bola en el suelo.
