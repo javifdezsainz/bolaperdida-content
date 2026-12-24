@@ -1149,7 +1149,7 @@
   "type": "story",
   "title": "Test del día · Respuesta: «¿Qué se lleva el ganador del Masters de Augusta?»",
   "use": "quiz",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-19-test-diario",
   "files": [
    "posts/2026-12-19-test-diario/output/12.png"
@@ -1159,7 +1159,12 @@
   "queue": [
    "2026-12-24-test-chaqueta-verde-respuesta"
   ],
-  "next": "2026-12-24 19:00"
+  "published": [
+   {
+    "date": "2026-12-24T18:02:36+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4059376014627269183"
+   }
+  ]
  },
  {
   "id": "carousel-test-semana-2",
