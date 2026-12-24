@@ -842,7 +842,11 @@
   "files": [
    "posts/2026-12-19-test-diario/output/11.png"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "18134639303511756",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4059074044929886109",
+  "published_at": "2026-12-24T08:02:47+0000",
+  "error": null
  },
  {
   "id": "2026-12-24-reel-birdie-sin-testigos",

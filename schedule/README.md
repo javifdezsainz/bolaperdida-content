@@ -61,7 +61,7 @@ Se actualiza solo cada vez que se aprueba o publica algo (`tools/publish.py`). H
 | Mié 23/12 13:30 | 📸 Carrusel | carousel stableford explicado | ✅ Publicado  | [ver](https://www.instagram.com/p/DhSo4JPDVtR/) | [posts/2026-12-02-stableford-explicado](../posts/2026-12-02-stableford-explicado) |
 | Mié 23/12 14:00 | 📱 Story | story nuevo carrusel | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4058500282296097808) | [posts/2026-12-21-plan-semana](../posts/2026-12-21-plan-semana) |
 | Mié 23/12 19:00 | 📱 Story | test bandera en el hoyo respuesta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4058651303915387708) | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
-| Jue 24/12 09:00 | 📱 Story | test chaqueta verde pregunta | ⏳ Programado  |  | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
+| Jue 24/12 09:00 | 📱 Story | test chaqueta verde pregunta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4059074044929886109) | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
 | Jue 24/12 11:00 | 🎬 Reel | reel birdie sin testigos | ⏳ Programado  |  | [reels/2026-12-20-birdie-sin-testigos](../reels/2026-12-20-birdie-sin-testigos) |
 | Jue 24/12 11:30 | 📱 Story | story nuevo reel | ⏳ Programado  |  | [posts/2026-12-21-plan-semana](../posts/2026-12-21-plan-semana) |
 | Jue 24/12 19:00 | 📱 Story | test chaqueta verde respuesta | ⏳ Programado  |  | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
