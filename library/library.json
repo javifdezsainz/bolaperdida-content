@@ -1616,7 +1616,7 @@
   "type": "story",
   "title": "«Birdie en el 7. Testigos: cero.» Nuevo reel en el perfil",
   "use": "support",
-  "status": "scheduled",
+  "status": "ready",
   "folder": "posts/2026-12-21-plan-semana",
   "files": [
    "posts/2026-12-21-plan-semana/output/03.png"
@@ -1625,8 +1625,7 @@
   "added": "2026-12-21",
   "queue": [
    "2026-12-24-story-nuevo-reel"
-  ],
-  "next": "2026-12-24 11:30"
+  ]
  },
  {
   "id": "story-bajar-el-turron",

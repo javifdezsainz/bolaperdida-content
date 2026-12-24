@@ -63,7 +63,7 @@ Se actualiza solo cada vez que se aprueba o publica algo (`tools/publish.py`). H
 | Mié 23/12 19:00 | 📱 Story | test bandera en el hoyo respuesta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4058651303915387708) | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
 | Jue 24/12 09:00 | 📱 Story | test chaqueta verde pregunta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4059074044929886109) | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
 | Jue 24/12 11:00 | 🎬 Reel | reel birdie sin testigos | ✅ Publicado  | [ver](https://www.instagram.com/reel/DhU8VbEKco2/) | [reels/2026-12-20-birdie-sin-testigos](../reels/2026-12-20-birdie-sin-testigos) |
-| Jue 24/12 11:30 | 📱 Story | story nuevo reel | ⏳ Programado  |  | [posts/2026-12-21-plan-semana](../posts/2026-12-21-plan-semana) |
+| Jue 24/12 11:30 | 📱 Story | story nuevo reel | ⏭️ No hizo falta (lo compartiste tú)  |  | [posts/2026-12-21-plan-semana](../posts/2026-12-21-plan-semana) |
 | Jue 24/12 19:00 | 📱 Story | test chaqueta verde respuesta | ⏳ Programado  |  | [posts/2026-12-19-test-diario](../posts/2026-12-19-test-diario) |
 | Vie 25/12 09:00 | 📸 Carrusel | carousel test semana 2 | ⏳ Programado  |  | [posts/2026-12-25-test-semana-2](../posts/2026-12-25-test-semana-2) |
 | Vie 25/12 14:00 | 📱 Story | story bajar el turron | ⏳ Programado  |  | [posts/2026-12-21-plan-semana](../posts/2026-12-21-plan-semana) |
