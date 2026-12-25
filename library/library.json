@@ -1642,7 +1642,7 @@
   "type": "story",
   "title": "«¿Una partida para bajar el turrón? Este finde se juega» (app, enlace en la bio)",
   "use": "weekly",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-21-plan-semana",
   "files": [
    "posts/2026-12-21-plan-semana/output/04.png"
@@ -1651,7 +1651,12 @@
   "queue": [
    "2026-12-25-story-bajar-el-turron"
   ],
-  "next": "2026-12-25 14:00"
+  "published": [
+   {
+    "date": "2026-12-25T13:02:44+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4059949797109227885"
+   }
+  ]
  },
  {
   "id": "story-por-si-te-lo-perdiste-7-golfistas",
