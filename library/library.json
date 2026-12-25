@@ -1171,7 +1171,7 @@
   "type": "carousel",
   "title": "Test de la semana 2: ¿cuántas aciertas? (6 preguntas)",
   "pillar": "know-how",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-25-test-semana-2",
   "files": [
    "posts/2026-12-25-test-semana-2/output/01.png",
@@ -1190,7 +1190,12 @@
   "queue": [
    "2026-12-25-carousel-test-semana-2"
   ],
-  "next": "2026-12-25 09:00"
+  "published": [
+   {
+    "date": "2026-12-25T08:04:56+0000",
+    "link": "https://www.instagram.com/p/DhXToHaJeHA/"
+   }
+  ]
  },
  {
   "id": "story-nuevo-reel-7-golfistas",
