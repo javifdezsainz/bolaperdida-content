@@ -1352,7 +1352,7 @@
   "type": "story",
   "title": "Test del día · Pregunta: «Buscando tu bola en el rough, la mueves sin querer. ¿Qué pasa?»",
   "use": "quiz",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-26-test-diario",
   "files": [
    "posts/2026-12-26-test-diario/output/01.png"
@@ -1362,7 +1362,12 @@
   "queue": [
    "2026-12-26-test-mover-bola-buscando-pregunta"
   ],
-  "next": "2026-12-26 09:00"
+  "published": [
+   {
+    "date": "2026-12-26T08:02:55+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4060523744267256045"
+   }
+  ]
  },
  {
   "id": "story-test-mover-bola-buscando-respuesta",

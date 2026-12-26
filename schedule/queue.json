@@ -938,7 +938,11 @@
   "files": [
    "posts/2026-12-26-test-diario/output/01.png"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "17930685279446726",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4060523744267256045",
+  "published_at": "2026-12-26T08:02:55+0000",
+  "error": null
  },
  {
   "id": "2026-12-26-story-que-tal-la-vuelta",
