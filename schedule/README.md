@@ -69,7 +69,7 @@ Se actualiza solo cada vez que se aprueba o publica algo (`tools/publish.py`). H
 | Vie 25/12 14:00 | 📱 Story | story bajar el turron | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4059949797109227885) | [posts/2026-12-21-plan-semana](../posts/2026-12-21-plan-semana) |
 | Sáb 26/12 09:00 | 📱 Story | test mover bola buscando pregunta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4060523744267256045) | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |
 | Sáb 26/12 18:00 | 📱 Story | story que tal la vuelta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4060795485632249450) | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |
-| Sáb 26/12 19:00 | 📱 Story | test mover bola buscando respuesta | ⏳ Programado  |  | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |
+| Sáb 26/12 19:00 | 📱 Story | test mover bola buscando respuesta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4060825585223423243) | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |
 | Dom 27/12 09:00 | 📱 Story | test tiger masters 1997 pregunta | ⏳ Programado  |  | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |
 | Dom 27/12 19:00 | 📱 Story | test tiger masters 1997 respuesta | ⏳ Programado  |  | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |
 | Dom 27/12 20:30 | 📱 Story | story por si te lo perdiste | ⏳ Programado  |  | [posts/2026-12-21-plan-semana](../posts/2026-12-21-plan-semana) |

@@ -1379,7 +1379,7 @@
   "type": "story",
   "title": "Test del día · Respuesta: «Buscando tu bola en el rough, la mueves sin querer. ¿Qué pasa?»",
   "use": "quiz",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-26-test-diario",
   "files": [
    "posts/2026-12-26-test-diario/output/02.png"
@@ -1389,7 +1389,12 @@
   "queue": [
    "2026-12-26-test-mover-bola-buscando-respuesta"
   ],
-  "next": "2026-12-26 19:00"
+  "published": [
+   {
+    "date": "2026-12-26T18:02:46+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4060825585223423243"
+   }
+  ]
  },
  {
   "id": "story-test-tiger-masters-1997-pregunta",
