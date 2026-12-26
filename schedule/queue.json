@@ -953,8 +953,11 @@
    "posts/2026-12-03-banco-stories/output/03.png"
   ],
   "caption": "",
-  "status": "approved",
-  "error": null
+  "status": "published",
+  "error": null,
+  "media_id": "17919483144578244",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4060795485632249450",
+  "published_at": "2026-12-26T17:02:58+0000"
  },
  {
   "id": "2026-12-26-test-mover-bola-buscando-respuesta",
