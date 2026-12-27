@@ -1688,7 +1688,7 @@
   "type": "story",
   "title": "«Por si te lo perdiste 👀» Los 7 golfistas (reel)",
   "use": "recycle",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-21-plan-semana",
   "files": [
    "posts/2026-12-21-plan-semana/output/05.png"
@@ -1697,7 +1697,12 @@
   "queue": [
    "2026-12-27-story-por-si-te-lo-perdiste"
   ],
-  "next": "2026-12-27 20:30"
+  "published": [
+   {
+    "date": "2026-12-27T19:32:53+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4061595694008189166"
+   }
+  ]
  },
  {
   "id": "reel-propositos-2027",
