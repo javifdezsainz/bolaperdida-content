@@ -981,7 +981,11 @@
   "files": [
    "posts/2026-12-26-test-diario/output/03.png"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "18134606755883537",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4061248444617571053",
+  "published_at": "2026-12-27T08:02:46+0000",
+  "error": null
  },
  {
   "id": "2026-12-27-test-tiger-masters-1997-respuesta",

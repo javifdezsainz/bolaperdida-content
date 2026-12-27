@@ -1401,7 +1401,7 @@
   "type": "story",
   "title": "Test del día · Pregunta: «¿Cuántos años tenía Tiger Woods cuando ganó su primer Masters?»",
   "use": "quiz",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-26-test-diario",
   "files": [
    "posts/2026-12-26-test-diario/output/03.png"
@@ -1411,7 +1411,12 @@
   "queue": [
    "2026-12-27-test-tiger-masters-1997-pregunta"
   ],
-  "next": "2026-12-27 09:00"
+  "published": [
+   {
+    "date": "2026-12-27T08:02:46+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4061248444617571053"
+   }
+  ]
  },
  {
   "id": "story-test-tiger-masters-1997-respuesta",
