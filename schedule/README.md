@@ -71,7 +71,7 @@ Se actualiza solo cada vez que se aprueba o publica algo (`tools/publish.py`). H
 | Sáb 26/12 18:00 | 📱 Story | story que tal la vuelta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4060795485632249450) | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |
 | Sáb 26/12 19:00 | 📱 Story | test mover bola buscando respuesta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4060825585223423243) | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |
 | Dom 27/12 09:00 | 📱 Story | test tiger masters 1997 pregunta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4061248444617571053) | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |
-| Dom 27/12 19:00 | 📱 Story | test tiger masters 1997 respuesta | ⏳ Programado  |  | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |
+| Dom 27/12 19:00 | 📱 Story | test tiger masters 1997 respuesta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4061550395607837769) | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |
 | Dom 27/12 20:30 | 📱 Story | story por si te lo perdiste | ⏳ Programado  |  | [posts/2026-12-21-plan-semana](../posts/2026-12-21-plan-semana) |
 | Lun 28/12 09:00 | 📱 Story | test hoyuelos bola pregunta | ⏳ Programado  |  | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |
 | Lun 28/12 19:00 | 📱 Story | test hoyuelos bola respuesta | ⏳ Programado  |  | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |
