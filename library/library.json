@@ -1467,7 +1467,7 @@
   "type": "story",
   "title": "Test del día · Respuesta: «¿Cuántos hoyuelos tiene una bola de golf?»",
   "use": "quiz",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-26-test-diario",
   "files": [
    "posts/2026-12-26-test-diario/output/06.png"
@@ -1477,7 +1477,12 @@
   "queue": [
    "2026-12-28-test-hoyuelos-bola-respuesta"
   ],
-  "next": "2026-12-28 19:00"
+  "published": [
+   {
+    "date": "2026-12-28T18:02:46+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4062275204659720282"
+   }
+  ]
  },
  {
   "id": "story-test-ryder-valderrama-1997-pregunta",
