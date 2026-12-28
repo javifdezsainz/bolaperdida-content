@@ -1,0 +1,143 @@
+# Reel: La gran evasión
+
+- Date: 2026-12-28
+- Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
+- Platform(s): Instagram Reels (primary)
+- Target length: ~30 s
+- Status: idea elegida por el owner (2026-12-28); guion y personajes pendientes de su OK
+- Backlog: R33
+- Hueco propuesto: mar 5 ene, 11:00 (víspera de la comida de Reyes; el plan del 28 dic pide un segundo reel para esa semana). Las imágenes no llevan nada navideño, así que la pieza no caduca.
+
+> «La gran evasión» es solo el título de trabajo: coincide con el de una película, así que no aparece en pantalla, ni en el texto, ni en los prompts.
+
+## Concept
+Cuatro amigos se fugan de una comida familiar interminable cavando un túnel con un sand wedge. Salen al amanecer en el búnker del hoyo 1… y falta uno: se quedó por el postre. En la app, alguien ocupa su sitio.
+
+## Hook (first 1–2 s)
+Raúl, en una mesa abarrotada, mira a cámara de reojo con la servilleta al cuello. Narrador, muy serio: «Comida familiar. Cuarta hora.» Sin título en pantalla: los subtítulos ya son el hook.
+
+## Script / voiceover
+| Time | Visual | Voiceover | On-screen text |
+|---|---|---|---|
+| 0–3 s | Img 1b, la mesa: acercamiento lento a Raúl | Narrador: «Comida familiar. Cuarta hora.» | — |
+| 3–5 s | Img 1 / 1b, Raúl habla | Raúl, susurrando: «Hay que salir de aquí.» | — |
+| 5–8,5 s | Img 2, el plan en la servilleta; recorrido por la línea de puntos | Inés: «¿Y si preguntan?» · Raúl: «Que hemos ido al baño.» | — |
+| 8,5–12 s | Img 3, el túnel | Narrador: «Toda la noche cavando. Con un sand wedge.» | — |
+| 12–16 s | Img 4 / 4b, salen en el búnker al amanecer. Un segundo de silencio entre las dos frases | Inés: «¿Estamos todos?» · Raúl: «Falta uno.» | — |
+| 16–18 s | Img 5, corte seco a Toño con su flan | (silencio) | — |
+| 18–22 s | App, partidas abiertas, `spot` en «3/4 jugadores» | Narrador: «¿Os falta uno? Proponed la partida en Bola Perdida… y se apunta alguien.» | — |
+| 22–23,5 s | Img 6, los tres llenos de tierra y Lola impecable | (silencio) | — |
+| 23,5–26,5 s | End card | Narrador: «Crea tu cuenta gratis en bolaperdida punto es.» | — |
+| 26,5–28,5 s | Img 6, más cerca | Narrador: «Los amigos no se dejan atrás…» | — |
+| 28,5–31 s | Img 5b, Toño con el plato vacío | Narrador: «salvo que haya postre.» | ¿QUIÉN SE QUEDA EN TU GRUPO? |
+
+**Voces (propuesta):** narrador = Martin Osborne, tono de documental serio · Raúl = Pepe Joker · Inés = Maite.
+
+**Texto VO (para TTS):**
+> 1 Narrador: [deadpan, dramatic] Comida familiar. [pause] Cuarta hora.
+> 2 Raúl: [whispers, desperate] Hay que salir de aquí.
+> 3 Inés: [whispers, nervous] ¿Y si preguntan?
+> 4 Raúl: [whispers, confident] Que hemos ido al baño.
+> 5 Narrador: [dramatic] Toda la noche cavando. [pause] [deadpan] Con un sand wedge.
+> 6 Inés: [relieved, out of breath] ¿Estamos todos?
+> 7 Raúl: [grave] Falta uno.
+> 8 Narrador: [warm] ¿Os falta uno? [upbeat] Proponed la partida en Bola Perdida… ¡y se apunta alguien!
+> 9 Narrador: [upbeat, energetic] ¡Crea tu cuenta gratis en bolaperdida punto es!
+> 10 Narrador: [solemn] Los amigos no se dejan atrás… [pause] [amused] salvo que haya postre.
+
+Notas de edición:
+- Dejar aire en los dos gags visuales: «Falta uno» → flan, y el plato vacío del final.
+- El cierre es el remate del postre; «Cada partida, un torneo» ya va escrito en el end card.
+- Safe zones: nada por encima de 250 px ni por debajo de 1520 px. Sin música (CapCut).
+
+## Rigor golfístico
+- Una comida que va por la cuarta hora acaba casi de noche: por eso cavan toda la noche y salen al amanecer, con luz para jugar.
+- Nadie golpea ni empuña un palo para jugar: el sand wedge es una pala.
+- Partida de 4: tres amigos + Lola. La captura de la app dice «3/4 jugadores», justo lo que cuenta la historia.
+- Rastrillo junto al agujero del búnker (guiño para golfistas; se remata en el texto).
+- Lola es diestra: guante en la mano izquierda.
+
+## Estilo visual
+Figuras de plastilina hechas a mano, como fotogramas de animación artesanal, en decorados en miniatura. Personajes originales de 30–40 años. Ojos de bolita negra, sin blanco, para alejarlos de diseños conocidos (ChatGPT bloqueó una imagen de «Propósitos 2027» por parecido).
+
+## ChatGPT image prompts
+Conversación nueva: bloque 0, después la imagen 1 como prueba de estilo y, si gusta, el resto en orden.
+
+### 0 · Personajes y estilo
+```
+Vamos a crear una serie de imágenes verticales (formato 9:16) para un reel de humor sobre golf amateur, protagonizado por figuras de plastilina. Mantén a los personajes idénticos en todas.
+
+ESTILO: fotografía de figuras de plastilina hechas a mano en decorados en miniatura. Tienen que parecer objetos físicos: plastilina mate con huellas de dedos y pequeñas imperfecciones, ropa modelada también en plastilina, atrezo en miniatura. Luz de cine, poca profundidad de campo. La gracia: viven una situación ridícula con total seriedad, como en una película de fugas. Expresiones contenidas y creíbles, sin muecas.
+
+DISEÑO ORIGINAL: que no se parezcan a ningún personaje existente de cine o televisión. Personas de proporciones casi naturales, cabeza solo un poco grande, ojos pequeños de bolita negra sin parte blanca, cejas finas separadas, boca pequeña.
+
+PERSONAJES:
+- RAÚL, 35 años: pelo castaño despeinado, barba corta, jersey mostaza sobre camisa blanca, servilleta blanca de tela metida en el cuello.
+- INÉS, 33 años: melena corta pelirroja y rizada, jersey azul marino con lunares blancos.
+- ÓSCAR, 38 años: cabeza rapada, gafas redondas, camisa burdeos.
+- TOÑO, 36 años: pelo rubio con raya al lado, bigote rubio, camisa celeste y pajarita verde.
+- LOLA, 34 años: trenza morena larga, visera blanca lisa, polo blanco y chaleco verde oscuro. Solo sale en la imagen 6.
+
+Deja aire en la parte de arriba y no pongas caras en el tercio inferior, porque ahí van los subtítulos. Sin texto, sin logotipos, sin marcas, sin marcas de agua.
+
+Confírmame que lo has entendido y espera a que te pida la primera imagen.
+```
+
+### 1 · La mesa (prueba de estilo)
+```
+Imagen 1 (vertical 9:16): comedor de una casa familiar, una comida que no se acaba nunca. En primer término y en el centro, RAÚL sentado a la mesa, de pecho para arriba, inclinado hacia la cámara, susurra con la boca entreabierta y mira de reojo hacia un lado, desesperado pero disimulando. Sentados justo detrás de él, muy juntos y con la cara visible, INÉS, ÓSCAR y TOÑO le escuchan en tensión. Al fondo, desenfocados, varios familiares mayores de plastilina hablan todos a la vez y gesticulan. La mesa está llena de platos sucios, copas, tazas de café y migas. Luz cálida de lámpara y, por la ventana, última luz de la tarde. Sin adornos navideños.
+```
+
+### 1b · La mesa, boca cerrada
+```
+Repite exactamente la imagen anterior: mismo encuadre, misma luz, mismos personajes y mismas posturas. El único cambio: RAÚL tiene la boca cerrada.
+```
+
+### 2 · El plan en la servilleta
+```
+Imagen 2 (vertical 9:16): debajo de la mesa, a escondidas, bajo un mantel blanco que cuelga a los lados. Vista desde arriba: cuatro manos de plastilina sujetan una servilleta blanca de papel extendida, que ocupa el centro de la imagen y se ve entera y enfocada. Las mangas son mostaza, azul marino con lunares blancos, burdeos y celeste. En la servilleta hay un plano dibujado a bolígrafo azul, torpe, como de un niño: arriba una mesa con sillas, una línea de puntos que baja haciendo curvas como un túnel, y al final un búnker y una bandera de golf. Una de las manos señala la bandera con un bolígrafo. Una linterna pequeña ilumina el plano y el resto queda en penumbra. El dibujo no lleva ninguna letra ni número.
+```
+
+### 3 · El túnel
+```
+Imagen 3 (vertical 9:16): dentro de un túnel estrecho excavado en la tierra, de noche, con raíces y piedras de plastilina. En primer término, RAÚL, de cintura para arriba, agotado y muy digno, con la cara y el jersey manchados de tierra y la servilleta todavía en el cuello. Sostiene en vertical delante del pecho, con las dos manos, un sand wedge: un palo de golf de varilla metálica larga, con la cabeza hacia arriba, a la altura de su cara, ancha, muy inclinada y cubierta de tierra. No está golpeando ni cavando: está parado, mirando la cabeza del palo con respeto. Justo detrás, INÉS con una linterna que ilumina la escena y ÓSCAR con un cubo lleno de tierra, los dos con la cara visible. No aparece TOÑO. No hay ninguna bola.
+```
+
+### 4 · El búnker, bocas abiertas
+```
+Imagen 4 (vertical 9:16): amanecer en un campo de golf en miniatura, con pinos y encinas y luz dorada muy baja. En el centro de un búnker de arena clara hay un agujero recién abierto y de él asoman, de pecho para arriba y muy juntos, INÉS a la izquierda, RAÚL en el centro y ÓSCAR a la derecha, llenos de tierra y arena. INÉS mira a RAÚL y habla con la boca entreabierta, aliviada. RAÚL mira hacia el agujero, serio, también con la boca entreabierta. ÓSCAR, con la boca cerrada, se limpia las gafas. Las tres caras a la misma distancia de la cámara y enfocadas. Junto al agujero, sobre la arena, un rastrillo de búnker. Al fondo, desenfocados, el green y una bandera roja lisa. No aparece TOÑO. No hay palos ni bolas. Cielo en el tercio superior.
+```
+
+### 4b · El búnker, bocas cerradas
+```
+Repite exactamente la imagen anterior: mismo encuadre, misma luz, mismos personajes y mismas posturas. El único cambio: INÉS y RAÚL tienen la boca cerrada.
+```
+
+### 5 · El que se quedó
+```
+Imagen 5 (vertical 9:16): el mismo comedor de la imagen 1, a la mañana siguiente, con luz de sol entrando por la ventana. En el centro, TOÑO, sentado a la mesa, de pecho para arriba, limpísimo y completamente feliz, con los ojos cerrados y una sonrisa pequeña, saborea una cucharada. Delante de él, bien visible y enfocado, un flan enorme y brillante con caramelo, al que solo le falta una cucharada. A su lado, tres sillas vacías. Al fondo, desenfocados, los mismos familiares mayores siguen hablando y gesticulando, con la misma ropa que el día anterior. Sin adornos navideños.
+```
+
+### 5b · El plato vacío
+```
+Repite exactamente la imagen anterior: mismo encuadre, misma luz y mismos personajes. Cambios: el plato del flan está vacío, solo con un poco de caramelo, y TOÑO mira a cámara con una sonrisa satisfecha y la cucharilla levantada.
+```
+
+### 6 · La cuarta jugadora
+```
+Imagen 6 (vertical 9:16): tee del hoyo 1 por la mañana, sol bajo. Cuatro personajes de cintura para arriba, muy juntos, a la misma distancia de la cámara y con todas las caras visibles y enfocadas. En el centro, RAÚL, lleno de tierra y con la servilleta todavía en el cuello, le da la mano a LOLA, que está impecable, con su visera blanca, su polo blanco y su chaleco verde oscuro. Ella sonríe, divertida, mirando la tierra del jersey de él. A los lados, INÉS y ÓSCAR, también llenos de tierra, sonríen y saludan con la mano. LOLA es diestra: lleva un guante blanco de golf solo en la mano izquierda y saluda con la derecha, sin guante. Nadie más lleva guante. Detrás de LOLA, su bolsa de palos, lisa y sin marcas. No aparece TOÑO. No se ve ninguna bola. Cielo en el tercio superior.
+```
+
+## Assets needed
+- [ ] Imágenes ChatGPT (owner): 1, 1b, 2, 3, 4, 4b, 5, 5b, 6
+- [ ] VO (Claude; necesita el entorno «Bola Perdida content»)
+- [x] App: `reels/2026-12-23-propositos-2027/assets/app/partidas-abiertas-enero.png` (demo, sábado 9 ene, 3/4 jugadores). Rehacer la fecha si se publica después del 8 ene.
+- [x] End card: `brand/end-card/end-card.png`
+
+## Caption, hashtags, CTA
+En `post.md`.
+
+## Risks / rights
+- Personajes originales: revisar cada imagen y descartar parecidos con personajes conocidos.
+- No usar el título de trabajo en nada publicado.
+- Revisar logos en ropa, visera y bolsa.
