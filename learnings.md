@@ -3,6 +3,7 @@
 Long-term memory: what works, what doesn't, owner preferences. Newest first. Each entry: date, lesson, source (owner feedback / metrics / reel).
 
 ## Style & preferences
+- 2026-12-28: **In image prompts, spell out «búnker»**: ChatGPT drew a military bunker. Write «búnker de golf: hoyo de arena con forma de riñón, sin ningún edificio». (Claude's review, La gran evasión)
 - 2026-12-23: **Comic-strip reels are read, not heard**: no character voices, only balloons; the narrator speaks just in the Bola Perdida part. **Every page carries its own punchline** in its last panel (setup above, punchline below), and an emotional line («¿Gente?») gets one big panel alone, with no joke after it. Cut any balloon that adds nothing. Tool: `tools/comic_page.py`. (owner, La funda del driver v1)
 - 2026-12-23: **If the punchline is a golf term, it must be understood without explanation**: «triple bogey» didn't land; «ocho golpes» → «¡otro ocho!» does (a plain number, repeated). And **a list reel needs the list on screen**: show all the items, cross them out as they fail (`list` shots in `build_reel.py`), so the viewer always knows where they are. (owner, Propósitos 2027 v1)
 - 2026-12-23: **Puppets have no feet: bring the ball up to them.** With a waist-up puppet, a ball on the ground always lands on a different plane from the player. Design the shot so the ball is at face or hand height (plugged in a bunker wall, puppet lying down), or leave the ball out. (owner, Propósitos 2027)
