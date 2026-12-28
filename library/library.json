@@ -1971,5 +1971,24 @@
   "post": "posts/2027-01-08-test-semana-4/brief.md",
   "evergreen": false,
   "added": "2026-12-28"
+ },
+ {
+  "id": "reel-la-gran-evasion",
+  "type": "reel",
+  "title": "La gran evasión (plastilina; título de trabajo)",
+  "pillar": "humour",
+  "folder": "reels/2026-12-28-la-gran-evasion",
+  "files": [
+   "reels/2026-12-28-la-gran-evasion/output/la-gran-evasion-final.mp4"
+  ],
+  "post": "reels/2026-12-28-la-gran-evasion/post.md",
+  "evergreen": false,
+  "status": "scheduled",
+  "notes": "La app enseña partidas del sáb 9 ene",
+  "added": "2026-12-28",
+  "queue": [
+   "2026-12-29-reel-tunel-sand-wedge"
+  ],
+  "next": "2026-12-29 11:00"
  }
 ]
