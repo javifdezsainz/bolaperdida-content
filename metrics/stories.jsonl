@@ -107,3 +107,6 @@
 {"captured_at": "2026-12-27T20:35:31Z", "id": "18122907872158978", "posted": "2026-12-27T19:32:53+0000", "type": "IMAGE"}
 {"captured_at": "2026-12-27T20:35:31Z", "id": "18104423090660591", "posted": "2026-12-27T18:02:51+0000", "type": "IMAGE"}
 {"captured_at": "2026-12-27T20:35:31Z", "id": "18134606755883537", "posted": "2026-12-27T08:02:46+0000", "type": "IMAGE", "reach": 9, "views": 9, "replies": 0, "shares": 0, "total_interactions": 1, "follows": 0, "profile_visits": 0, "navigation": {"swipe_forward": 2, "tap_forward": 7}}
+{"captured_at": "2026-12-28T08:35:37Z", "id": "18132652534666828", "posted": "2026-12-28T08:02:50+0000", "type": "IMAGE"}
+{"captured_at": "2026-12-28T08:35:37Z", "id": "18122907872158978", "posted": "2026-12-27T19:32:53+0000", "type": "IMAGE", "reach": 5, "views": 6, "replies": 0, "shares": 0, "total_interactions": 0, "follows": 0, "profile_visits": 0, "navigation": {"tap_exit": 1, "tap_forward": 4}}
+{"captured_at": "2026-12-28T08:35:37Z", "id": "18104423090660591", "posted": "2026-12-27T18:02:51+0000", "type": "IMAGE", "reach": 7, "views": 8, "replies": 0, "shares": 0, "total_interactions": 0, "follows": 0, "profile_visits": 0, "navigation": {"swipe_forward": 1, "tap_forward": 6}}
