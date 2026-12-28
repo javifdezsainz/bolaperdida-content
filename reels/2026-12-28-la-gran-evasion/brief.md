@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~30 s
-- Status: idea elegida por el owner (2026-12-28); guion y personajes pendientes de su OK
+- Status: idea elegida por el owner (2026-12-28); personajes confirmados (personas de plastilina + animales secundarios); guion pendiente de su OK
 - Backlog: R33
 - Hueco propuesto: mar 5 ene, 11:00 (víspera de la comida de Reyes; el plan del 28 dic pide un segundo reel para esa semana). Las imágenes no llevan nada navideño, así que la pieza no caduca.
 
@@ -12,6 +12,8 @@
 
 ## Concept
 Cuatro amigos se fugan de una comida familiar interminable cavando un túnel con un sand wedge. Salen al amanecer en el búnker del hoyo 1… y falta uno: se quedó por el postre. En la app, alguien ocupa su sitio.
+
+**Animales secundarios (idea del owner, 2026-12-28):** una paloma, una ardilla y un pato, testigos mudos y muy serios de la fuga. No hablan ni llevan ropa. La paloma vigila la comida, la ardilla se encuentra el túnel en su casa y el pato los ve salir desde el lago.
 
 ## Hook (first 1–2 s)
 Raúl, en una mesa abarrotada, mira a cámara de reojo con la servilleta al cuello. Narrador, muy serio: «Comida familiar. Cuarta hora.» Sin título en pantalla: los subtítulos ya son el hook.
@@ -55,6 +57,7 @@ Notas de edición:
 - Nadie golpea ni empuña un palo para jugar: el sand wedge es una pala.
 - Partida de 4: tres amigos + Lola. La captura de la app dice «3/4 jugadores», justo lo que cuenta la historia.
 - Rastrillo junto al agujero del búnker (guiño para golfistas; se remata en el texto).
+- El pato está en el lago, detrás del búnker: nada que estorbe el juego.
 - Lola es diestra: guante en la mano izquierda.
 
 ## Estilo visual
@@ -78,6 +81,12 @@ PERSONAJES:
 - TOÑO, 36 años: pelo rubio con raya al lado, bigote rubio, camisa celeste y pajarita verde.
 - LOLA, 34 años: trenza morena larga, visera blanca lisa, polo blanco y chaleco verde oscuro. Solo sale en la imagen 6.
 
+ANIMALES SECUNDARIOS, también de plastilina, de tamaño real respecto a las personas, sin ropa y sin gestos humanos. Observan todo muy serios, y esa es su gracia:
+- UNA PALOMA gris.
+- UNA ARDILLA rojiza con la cola muy tupida.
+- UN PATO de cabeza verde y pico amarillo.
+Solo aparecen en las imágenes en las que te los pida.
+
 Deja aire en la parte de arriba y no pongas caras en el tercio inferior, porque ahí van los subtítulos. Sin texto, sin logotipos, sin marcas, sin marcas de agua.
 
 Confírmame que lo has entendido y espera a que te pida la primera imagen.
@@ -85,7 +94,7 @@ Confírmame que lo has entendido y espera a que te pida la primera imagen.
 
 ### 1 · La mesa (prueba de estilo)
 ```
-Imagen 1 (vertical 9:16): comedor de una casa familiar, una comida que no se acaba nunca. En primer término y en el centro, RAÚL sentado a la mesa, de pecho para arriba, inclinado hacia la cámara, susurra con la boca entreabierta y mira de reojo hacia un lado, desesperado pero disimulando. Sentados justo detrás de él, muy juntos y con la cara visible, INÉS, ÓSCAR y TOÑO le escuchan en tensión. Al fondo, desenfocados, varios familiares mayores de plastilina hablan todos a la vez y gesticulan. La mesa está llena de platos sucios, copas, tazas de café y migas. Luz cálida de lámpara y, por la ventana, última luz de la tarde. Sin adornos navideños.
+Imagen 1 (vertical 9:16): comedor de una casa familiar, una comida que no se acaba nunca. En primer término y en el centro, RAÚL sentado a la mesa, de pecho para arriba, inclinado hacia la cámara, susurra con la boca entreabierta y mira de reojo hacia un lado, desesperado pero disimulando. Sentados justo detrás de él, muy juntos y con la cara visible, INÉS, ÓSCAR y TOÑO le escuchan en tensión. Al fondo, desenfocados, varios familiares mayores de plastilina hablan todos a la vez y gesticulan. La mesa está llena de platos sucios, copas, tazas de café y migas. Luz cálida de lámpara y, por la ventana, última luz de la tarde. En el alféizar, por fuera del cristal, la PALOMA observa la comida muy seria. Sin adornos navideños.
 ```
 
 ### 1b · La mesa, boca cerrada
@@ -100,12 +109,12 @@ Imagen 2 (vertical 9:16): debajo de la mesa, a escondidas, bajo un mantel blanco
 
 ### 3 · El túnel
 ```
-Imagen 3 (vertical 9:16): dentro de un túnel estrecho excavado en la tierra, de noche, con raíces y piedras de plastilina. En primer término, RAÚL, de cintura para arriba, agotado y muy digno, con la cara y el jersey manchados de tierra y la servilleta todavía en el cuello. Sostiene en vertical delante del pecho, con las dos manos, un sand wedge: un palo de golf de varilla metálica larga, con la cabeza hacia arriba, a la altura de su cara, ancha, muy inclinada y cubierta de tierra. No está golpeando ni cavando: está parado, mirando la cabeza del palo con respeto. Justo detrás, INÉS con una linterna que ilumina la escena y ÓSCAR con un cubo lleno de tierra, los dos con la cara visible. No aparece TOÑO. No hay ninguna bola.
+Imagen 3 (vertical 9:16): dentro de un túnel estrecho excavado en la tierra, de noche, con raíces y piedras de plastilina. En primer término, RAÚL, de cintura para arriba, agotado y muy digno, con la cara y el jersey manchados de tierra y la servilleta todavía en el cuello. Sostiene en vertical delante del pecho, con las dos manos, un sand wedge: un palo de golf de varilla metálica larga, con la cabeza hacia arriba, a la altura de su cara, ancha, muy inclinada y cubierta de tierra. No está golpeando ni cavando: está parado, mirando la cabeza del palo con respeto. Justo detrás, INÉS con una linterna que ilumina la escena y ÓSCAR con un cubo lleno de tierra, los dos con la cara visible. A un lado, a la altura de la cara de RAÚL, la ARDILLA asoma de su madriguera en la pared del túnel, abrazada a una bellota, y le mira fijamente, molesta por la visita. No aparece TOÑO. No hay ninguna bola.
 ```
 
 ### 4 · El búnker, bocas abiertas
 ```
-Imagen 4 (vertical 9:16): amanecer en un campo de golf en miniatura, con pinos y encinas y luz dorada muy baja. En el centro de un búnker de arena clara hay un agujero recién abierto y de él asoman, de pecho para arriba y muy juntos, INÉS a la izquierda, RAÚL en el centro y ÓSCAR a la derecha, llenos de tierra y arena. INÉS mira a RAÚL y habla con la boca entreabierta, aliviada. RAÚL mira hacia el agujero, serio, también con la boca entreabierta. ÓSCAR, con la boca cerrada, se limpia las gafas. Las tres caras a la misma distancia de la cámara y enfocadas. Junto al agujero, sobre la arena, un rastrillo de búnker. Al fondo, desenfocados, el green y una bandera roja lisa. No aparece TOÑO. No hay palos ni bolas. Cielo en el tercio superior.
+Imagen 4 (vertical 9:16): amanecer en un campo de golf en miniatura, con pinos y encinas y luz dorada muy baja. En el centro de un búnker de arena clara hay un agujero recién abierto y de él asoman, de pecho para arriba y muy juntos, INÉS a la izquierda, RAÚL en el centro y ÓSCAR a la derecha, llenos de tierra y arena. INÉS mira a RAÚL y habla con la boca entreabierta, aliviada. RAÚL mira hacia el agujero, serio, también con la boca entreabierta. ÓSCAR, con la boca cerrada, se limpia las gafas. Las tres caras a la misma distancia de la cámara y enfocadas. Junto al agujero, sobre la arena, un rastrillo de búnker. En el borde de hierba del búnker, la ARDILLA los mira con su bellota. Detrás, un lago pequeño con el PATO flotando, girado hacia ellos, muy serio y reconocible. Al fondo, desenfocados, el green y una bandera roja lisa. No aparece TOÑO. No hay palos ni bolas. Cielo en el tercio superior.
 ```
 
 ### 4b · El búnker, bocas cerradas
@@ -115,17 +124,17 @@ Repite exactamente la imagen anterior: mismo encuadre, misma luz, mismos persona
 
 ### 5 · El que se quedó
 ```
-Imagen 5 (vertical 9:16): el mismo comedor de la imagen 1, a la mañana siguiente, con luz de sol entrando por la ventana. En el centro, TOÑO, sentado a la mesa, de pecho para arriba, limpísimo y completamente feliz, con los ojos cerrados y una sonrisa pequeña, saborea una cucharada. Delante de él, bien visible y enfocado, un flan enorme y brillante con caramelo, al que solo le falta una cucharada. A su lado, tres sillas vacías. Al fondo, desenfocados, los mismos familiares mayores siguen hablando y gesticulando, con la misma ropa que el día anterior. Sin adornos navideños.
+Imagen 5 (vertical 9:16): el mismo comedor de la imagen 1, a la mañana siguiente, con luz de sol entrando por la ventana. En el centro, TOÑO, sentado a la mesa, de pecho para arriba, limpísimo y completamente feliz, con los ojos cerrados y una sonrisa pequeña, saborea una cucharada. Delante de él, bien visible y enfocado, un flan enorme y brillante con caramelo, al que solo le falta una cucharada. A su lado, tres sillas vacías. En el respaldo de la más cercana está posada la PALOMA, mirando el flan fijamente. Al fondo, desenfocados, los mismos familiares mayores siguen hablando y gesticulando, con la misma ropa que el día anterior. Sin adornos navideños.
 ```
 
 ### 5b · El plato vacío
 ```
-Repite exactamente la imagen anterior: mismo encuadre, misma luz y mismos personajes. Cambios: el plato del flan está vacío, solo con un poco de caramelo, y TOÑO mira a cámara con una sonrisa satisfecha y la cucharilla levantada.
+Repite exactamente la imagen anterior: mismo encuadre, misma luz y mismos personajes. Cambios: el plato del flan está vacío, solo con un poco de caramelo, y TOÑO mira a cámara con una sonrisa satisfecha y la cucharilla levantada. La PALOMA mira ahora el plato vacío.
 ```
 
 ### 6 · La cuarta jugadora
 ```
-Imagen 6 (vertical 9:16): tee del hoyo 1 por la mañana, sol bajo. Cuatro personajes de cintura para arriba, muy juntos, a la misma distancia de la cámara y con todas las caras visibles y enfocadas. En el centro, RAÚL, lleno de tierra y con la servilleta todavía en el cuello, le da la mano a LOLA, que está impecable, con su visera blanca, su polo blanco y su chaleco verde oscuro. Ella sonríe, divertida, mirando la tierra del jersey de él. A los lados, INÉS y ÓSCAR, también llenos de tierra, sonríen y saludan con la mano. LOLA es diestra: lleva un guante blanco de golf solo en la mano izquierda y saluda con la derecha, sin guante. Nadie más lleva guante. Detrás de LOLA, su bolsa de palos, lisa y sin marcas. No aparece TOÑO. No se ve ninguna bola. Cielo en el tercio superior.
+Imagen 6 (vertical 9:16): tee del hoyo 1 por la mañana, sol bajo. Cuatro personajes de cintura para arriba, muy juntos, a la misma distancia de la cámara y con todas las caras visibles y enfocadas. En el centro, RAÚL, lleno de tierra y con la servilleta todavía en el cuello, le da la mano a LOLA, que está impecable, con su visera blanca, su polo blanco y su chaleco verde oscuro. Ella sonríe, divertida, mirando la tierra del jersey de él. A los lados, INÉS y ÓSCAR, también llenos de tierra, sonríen y saludan con la mano. LOLA es diestra: lleva un guante blanco de golf solo en la mano izquierda y saluda con la derecha, sin guante. Nadie más lleva guante. Detrás de LOLA, su bolsa de palos, lisa y sin marcas, con la ARDILLA asomando por arriba entre los palos. No aparece TOÑO. No se ve ninguna bola. Cielo en el tercio superior.
 ```
 
 ## Assets needed
