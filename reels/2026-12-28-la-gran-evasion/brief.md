@@ -138,7 +138,7 @@ Imagen 6 (vertical 9:16): tee del hoyo 1 por la mañana, sol bajo. Cuatro person
 ```
 
 ## Assets needed
-- [ ] Imágenes ChatGPT (owner): 1, 1b, 2, 3, 4, 4b, 5, 5b, 6
+- [x] Imágenes ChatGPT (owner): 1, 1b, 2, 3, 4, 4b, 5, 5b, 6
 - [ ] VO (Claude; necesita el entorno «Bola Perdida content»)
 - [x] App: `reels/2026-12-23-propositos-2027/assets/app/partidas-abiertas-enero.png` (demo, sábado 9 ene, 3/4 jugadores). Rehacer la fecha si se publica después del 8 ene.
 - [x] End card: `brand/end-card/end-card.png`
@@ -161,7 +161,8 @@ En `post.md`.
 - 2026-12-28 · Imagen 2 v1 recibida, **provisional** (`assets/hook/provisionales/02-servilleta-v1.png`): manos, mangas, linterna y encuadre bien, pero el plano lleva un búnker militar en vez de uno de arena. Se ha propuesto a Javi rehacerla (prompt corregido aquí arriba); espera a la nueva o a que diga que vale. Subtítulos (~75 %) justo por debajo de la servilleta: no tapan el dibujo.
 - 2026-12-28 · Imagen 6 v1 recibida, **utilizable y provisional** (`assets/hook/provisionales/06-cuarta-jugadora-v1.png`): los cuatro con ojos de bolita, guante de Lola en la mano izquierda, apretón con la derecha sin guante, sin bola. Se ha propuesto a Javi una pasada más: ardilla seria, y Lola y su guante limpios y sin marca. Lola lleva coleta en vez de trenza: se acepta (solo sale aquí). Montaje: encuadrar por encima del poste con el 1 y subir los subtítulos si tapan el apretón de manos.
 - 2026-12-28 · `02-servilleta.png` (v2) recibida y válida; sustituye a la provisional. Búnker de arena con la línea del túnel terminando dentro, bandera al lado, sin texto. La linterna de arriba a la izquierda no la sujeta nadie: encuadrar desde y ≈ 360 px de la imagen (recorte de unos 738×1312, centrado en x ≈ 470) y recorrer la línea de la mesa al búnker sin subir de ahí. Subtítulos a la altura normal: caen en la zona oscura bajo la servilleta.
+- 2026-12-28 · `06-cuarta-jugadora.png` (v2) recibida y válida; sustituye a la provisional. Ardilla enfadada en la bolsa, Lola impecable y guante liso en la izquierda. En «Los amigos no se dejan atrás…» acercarse al apretón de manos y a la ardilla.
 
 ### Estado para montar (2026-12-28)
-- Listas: 01 + 01c, 02, 03, 04 + 04c, 05, 05b. La 6 vale tal cual (`provisionales/06-cuarta-jugadora-v1.png`); si llega una nueva, usarla.
+- Imágenes completas: 01 + 01c, 02, 03, 04 + 04c, 05, 05b, 06. No usar nada de `provisionales/`.
 - Falta: OK de Javi al guion, voces (entorno «Bola Perdida content») y montaje.
