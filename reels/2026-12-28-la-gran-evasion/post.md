@@ -1,7 +1,7 @@
 # Post: La gran evasión (título de trabajo, no publicar)
 
-- Status: draft (texto pendiente del OK del owner)
-- Video: `output/la-gran-evasion-v1.mp4` (v1, sin aprobar)
+- Status: texto aprobado (owner, 2026-12-28); vídeo pendiente de confirmar de oído la pronunciación corregida
+- Video: `output/la-gran-evasion-final.mp4` (con música)
 - Planned date: propuesta mar 5 ene 2027, 11:00
 - Posted: —
 

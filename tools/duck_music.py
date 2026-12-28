@@ -4,6 +4,9 @@
 Usage:
   python3 tools/duck_music.py check <capcut.mov> <vo-only.mp4>
   python3 tools/duck_music.py fix   <capcut.mov> <vo-only.mp4> <out.mov> [--hook-end 4.2] [--hook-db -5] [--music-db 0]
+  python3 tools/duck_music.py swap  <capcut> <old-vo.mp4> <out.mp4> --new <new-vo.mp4> [same options]
+  (swap = fix, but puts the music under a corrected VO: picture and voice come from --new, only the music from CapCut.
+   Both VO renders must have the same timing and length as the CapCut edit.)
   (--music-db: overall music gain before ducking, for exports where the music bed itself is too loud)
 
 How: the VO-only render is aligned to the CapCut mix (cross-correlation) and subtracted, which leaves the music.
@@ -65,8 +68,18 @@ def main():
     music, v, lag = split(mix, vo)
     print(f"alignment lag {lag / SR:.3f} s")
     report(music, v, "CapCut mix")
-    if mode != "fix":
+    if mode not in ("fix", "swap"):
         return
+    if mode == "swap":
+        new_src = args[args.index("--new") + 1]
+        m0, v0 = rd(mix), rd(vo)[:, 0]
+        if abs(lag) > 48:
+            sys.exit("swap needs the CapCut edit in sync with the VO render")
+        g = float(np.dot(v, v) / max(np.dot(v0[:len(v)], v), 1e-9))
+        old = np.zeros(len(m0)); k = min(len(m0), len(v0)); old[:k] = v0[:k]
+        music = m0 - g * old[:, None]  # keeps the music tail after the old VO ends
+        nv = os.path.join(tmp, "new.wav"); wav(new_src, nv, 1); nv = rd(nv)[:, 0]
+        v = np.zeros(len(m0)); k = min(len(m0), len(nv)); v[:k] = g * nv[:k]
     out = args[0]
     hook_end = float(args[args.index("--hook-end") + 1]) if "--hook-end" in args else 4.2
     hook_db = float(args[args.index("--hook-db") + 1]) if "--hook-db" in args else -5.0
@@ -81,8 +94,8 @@ def main():
                     "[m][sc]sidechaincompress=threshold=0.05:ratio=3:attack=15:release=350:knee=4[d];[d][vo]amix=inputs=2:normalize=0[o]",
                     "-map", "[o]", dp], check=True)
     d = rd(dp); report(d - np.stack([v, v], 1)[:len(d)], v[:len(d)], "Re-ducked")
-    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", mix_src, "-i", dp, "-map", "0:v", "-map", "1:a", "-c:v", "copy",
-                    "-tag:v", "hvc1", "-af", "volume=0.5dB,alimiter=limit=0.89", "-c:a", "aac", "-b:a", "192k", "-ar", str(SR),
+    subprocess.run(["ffmpeg", "-loglevel", "error", "-y", "-i", new_src if mode == "swap" else mix_src, "-i", dp, "-map", "0:v", "-map", "1:a",
+                    "-c:v", "copy", *([] if mode == "swap" else ["-tag:v", "hvc1"]), "-af", "volume=0.5dB,alimiter=limit=0.89", "-c:a", "aac", "-b:a", "192k", "-ar", str(SR),
                     "-shortest", "-movflags", "+faststart", out], check=True)
     print(out)
 

@@ -34,11 +34,11 @@ shots = [
  {"src": I + "06-cuarta-jugadora.png", "start": lola, "end": card, "z": [1.0, 1.04], "focus": [.6, .55]},
  {"src": "brand/end-card/end-card.png", "start": card, "end": amigos, "z": [1.0, 1.0]},
  {"src": I + "06-cuarta-jugadora.png", "start": amigos, "end": plato, "z": [1.45, 1.52], "pan": [[.58, .655], [.58, .657]], "cap_y": 1505},
- {"src": I + "05b-plato-vacio.png", "start": plato, "end": r(postre + 1.9), "z": [1.0, 1.04], "focus": [.45, .6], "cap_y": 1170,
+ {"src": I + "05b-plato-vacio.png", "start": plato, "end": 34.55, "z": [1.0, 1.04], "focus": [.45, .6], "cap_y": 1170,
   "title": {"lines": ["¿QUIÉN SE QUEDA", "EN *TU* *GRUPO?*"], "y": 270, "size": 118, "from": r(postre + .2)}},
 ]
 for x in shots: x["start"], x["end"] = r(x["start"]), r(x["end"])
-tl = {"out": f"{R}/output/la-gran-evasion-v1.mp4", "voiceover": f"{R}/assets/voiceover.mp3", "words": f"{R}/assets/voiceover.words.json",
+tl = {"out": f"{R}/output/la-gran-evasion-v2.mp4", "voiceover": f"{R}/assets/voiceover.mp3", "words": f"{R}/assets/voiceover.words.json",
       "duration": shots[-1]["end"], "no_captions": [[r(card), r(amigos)]], "shots": shots}
 json.dump(tl, open(f"{R}/timeline.json", "w"), ensure_ascii=False, indent=1)
 for x in shots: print(x["start"], x["end"], x["src"].split("/")[-1])

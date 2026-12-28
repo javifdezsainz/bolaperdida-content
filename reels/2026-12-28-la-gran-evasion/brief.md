@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~30 s
-- Status: idea elegida por el owner (2026-12-28); personajes confirmados (personas de plastilina + animales secundarios); guion aprobado (owner, 2026-12-28: «ok»); v1 montada, en revisión
+- Status: idea elegida por el owner (2026-12-28); personajes confirmados (personas de plastilina + animales secundarios); guion aprobado (owner, 2026-12-28: «ok»); final con música, falta confirmar de oído la pronunciación
 - Backlog: R33
 - Hueco propuesto: mar 5 ene, 11:00 (víspera de la comida de Reyes; el plan del 28 dic pide un segundo reel para esa semana). Las imágenes no llevan nada navideño, así que la pieza no caduca.
 
