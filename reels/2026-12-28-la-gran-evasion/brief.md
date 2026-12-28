@@ -150,3 +150,6 @@ En `post.md`.
 - Personajes originales: revisar cada imagen y descartar parecidos con personajes conocidos.
 - No usar el título de trabajo en nada publicado.
 - Revisar logos en ropa, visera y bolsa.
+
+## Production notes
+- 2026-12-28 · `01-mesa.png` recibida (prueba de estilo; revisión de Claude: válida). **Referencia de personajes**: ojos de bolita negra, nariz grande redondeada, plastilina mate; Raúl con mano junto a la boca y servilleta al cuello. Los cuatro reconocibles, paloma en la ventana, sin logos ni texto. Subtítulos (~75 %) sobre platos y mantel, sin tapar caras.
