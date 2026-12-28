@@ -1,0 +1,52 @@
+[
+ {
+  "word": "Los",
+  "start": 0.08,
+  "end": 0.24
+ },
+ {
+  "word": "amigos",
+  "start": 0.32,
+  "end": 0.88
+ },
+ {
+  "word": "no",
+  "start": 1.2,
+  "end": 1.28
+ },
+ {
+  "word": "se",
+  "start": 1.36,
+  "end": 1.44
+ },
+ {
+  "word": "dejan",
+  "start": 1.52,
+  "end": 1.84
+ },
+ {
+  "word": "atrás…",
+  "start": 1.96,
+  "end": 2.36
+ },
+ {
+  "word": "salvo",
+  "start": 3.2,
+  "end": 3.52
+ },
+ {
+  "word": "que",
+  "start": 3.6,
+  "end": 3.68
+ },
+ {
+  "word": "haya",
+  "start": 3.76,
+  "end": 3.92
+ },
+ {
+  "word": "postre.",
+  "start": 4.0,
+  "end": 4.72
+ }
+]

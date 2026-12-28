@@ -1,0 +1,343 @@
+{
+ "out": "reels/2026-12-28-la-gran-evasion/output/la-gran-evasion-v1.mp4",
+ "voiceover": "reels/2026-12-28-la-gran-evasion/assets/voiceover.mp3",
+ "words": "reels/2026-12-28-la-gran-evasion/assets/voiceover.words.json",
+ "duration": 34.31,
+ "no_captions": [
+  [
+   25.003,
+   28.15
+  ]
+ ],
+ "shots": [
+  {
+   "src": "reels/2026-12-28-la-gran-evasion/assets/hook/01c-mesa-boca-cerrada-montaje.png",
+   "start": 0,
+   "end": 2.89,
+   "z": [
+    1.0,
+    1.14
+   ],
+   "focus": [
+    0.47,
+    0.5
+   ]
+  },
+  {
+   "src": "reels/2026-12-28-la-gran-evasion/assets/hook/01c-mesa-boca-cerrada-montaje.png",
+   "talk": {
+    "src": "reels/2026-12-28-la-gran-evasion/assets/hook/01-mesa.png",
+    "box": [
+     380,
+     790,
+     585,
+     960
+    ],
+    "from": 2.98,
+    "to": 4.47
+   },
+   "start": 2.89,
+   "end": 4.72,
+   "z": [
+    1.42,
+    1.5
+   ],
+   "pan": [
+    [
+     0.47,
+     0.47
+    ],
+    [
+     0.47,
+     0.47
+    ]
+   ]
+  },
+  {
+   "src": "reels/2026-12-28-la-gran-evasion/assets/hook/02-servilleta.png",
+   "crop": [
+    0.107,
+    0.2153,
+    0.8916,
+    1
+   ],
+   "start": 4.72,
+   "end": 8.698,
+   "z": [
+    1.15,
+    1.15
+   ],
+   "pan": [
+    [
+     0.5,
+     0.435
+    ],
+    [
+     0.5,
+     0.56
+    ]
+   ]
+  },
+  {
+   "src": "reels/2026-12-28-la-gran-evasion/assets/hook/03-tunel.png",
+   "start": 8.698,
+   "end": 10.885,
+   "z": [
+    1.4,
+    1.35
+   ],
+   "pan": [
+    [
+     0.36,
+     0.5
+    ],
+    [
+     0.38,
+     0.5
+    ]
+   ]
+  },
+  {
+   "src": "reels/2026-12-28-la-gran-evasion/assets/hook/03-tunel.png",
+   "start": 10.885,
+   "end": 11.735,
+   "z": [
+    1.35,
+    1.35
+   ],
+   "pan": [
+    [
+     0.38,
+     0.5
+    ],
+    [
+     0.63,
+     0.42
+    ]
+   ]
+  },
+  {
+   "src": "reels/2026-12-28-la-gran-evasion/assets/hook/03-tunel.png",
+   "start": 11.735,
+   "end": 12.81,
+   "z": [
+    1.35,
+    1.4
+   ],
+   "pan": [
+    [
+     0.63,
+     0.42
+    ],
+    [
+     0.64,
+     0.41
+    ]
+   ]
+  },
+  {
+   "src": "reels/2026-12-28-la-gran-evasion/assets/hook/04c-bunker-boca-cerrada-montaje.png",
+   "talk": {
+    "src": "reels/2026-12-28-la-gran-evasion/assets/hook/04-bunker.png",
+    "box": [
+     212,
+     1058,
+     306,
+     1146
+    ],
+    "from": 13.23,
+    "to": 15.05
+   },
+   "start": 12.81,
+   "end": 15.35,
+   "z": [
+    1.0,
+    1.04
+   ],
+   "focus": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "src": "reels/2026-12-28-la-gran-evasion/assets/hook/04c-bunker-boca-cerrada-montaje.png",
+   "talk": {
+    "src": "reels/2026-12-28-la-gran-evasion/assets/hook/04-bunker.png",
+    "box": [
+     435,
+     1070,
+     575,
+     1178
+    ],
+    "from": 15.62,
+    "to": 16.89
+   },
+   "start": 15.35,
+   "end": 17.39,
+   "z": [
+    1.4,
+    1.46
+   ],
+   "pan": [
+    [
+     0.52,
+     0.62
+    ],
+    [
+     0.52,
+     0.62
+    ]
+   ]
+  },
+  {
+   "src": "reels/2026-12-28-la-gran-evasion/assets/hook/05-flan.png",
+   "start": 17.39,
+   "end": 19.097,
+   "z": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.48,
+    0.6
+   ]
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/app/partidas-abiertas-enero.png",
+   "start": 19.097,
+   "end": 20.111,
+   "screen": {
+    "crop_y": [
+     40,
+     40
+    ]
+   },
+   "band": true,
+   "cap_y": 1450,
+   "spot": {
+    "rect": [
+     32,
+     749,
+     748,
+     963
+    ],
+    "from": 19.346999999999998,
+    "ramp": 0.25,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/app/partidas-abiertas-enero.png",
+   "start": 20.111,
+   "end": 22.134,
+   "screen": {
+    "crop_y": [
+     40,
+     40
+    ]
+   },
+   "band": true,
+   "cap_y": 1450,
+   "spot": {
+    "rect": [
+     306,
+     253,
+     636,
+     341
+    ],
+    "from": 20.111,
+    "ramp": 0.25,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/app/partidas-abiertas-enero.png",
+   "start": 22.134,
+   "end": 23.64,
+   "screen": {
+    "crop_y": [
+     40,
+     40
+    ]
+   },
+   "band": true,
+   "cap_y": 1450,
+   "spot": {
+    "rect": [
+     32,
+     749,
+     748,
+     963
+    ],
+    "from": 22.134,
+    "ramp": 0.25,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "reels/2026-12-28-la-gran-evasion/assets/hook/06-cuarta-jugadora.png",
+   "start": 23.64,
+   "end": 25.003,
+   "z": [
+    1.0,
+    1.04
+   ],
+   "focus": [
+    0.6,
+    0.55
+   ]
+  },
+  {
+   "src": "brand/end-card/end-card.png",
+   "start": 25.003,
+   "end": 28.15,
+   "z": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "src": "reels/2026-12-28-la-gran-evasion/assets/hook/06-cuarta-jugadora.png",
+   "start": 28.15,
+   "end": 30.991,
+   "z": [
+    1.45,
+    1.52
+   ],
+   "pan": [
+    [
+     0.58,
+     0.655
+    ],
+    [
+     0.58,
+     0.657
+    ]
+   ],
+   "cap_y": 1505
+  },
+  {
+   "src": "reels/2026-12-28-la-gran-evasion/assets/hook/05b-plato-vacio.png",
+   "start": 30.991,
+   "end": 34.31,
+   "z": [
+    1.0,
+    1.04
+   ],
+   "focus": [
+    0.45,
+    0.6
+   ],
+   "cap_y": 1170,
+   "title": {
+    "lines": [
+     "¿QUIÉN SE QUEDA",
+     "EN *TU* *GRUPO?*"
+    ],
+    "y": 270,
+    "size": 118,
+    "from": 32.61
+   }
+  }
+ ]
+}

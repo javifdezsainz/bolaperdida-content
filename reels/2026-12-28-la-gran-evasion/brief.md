@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~30 s
-- Status: idea elegida por el owner (2026-12-28); personajes confirmados (personas de plastilina + animales secundarios); guion aprobado (owner, 2026-12-28: «ok»); en producción
+- Status: idea elegida por el owner (2026-12-28); personajes confirmados (personas de plastilina + animales secundarios); guion aprobado (owner, 2026-12-28: «ok»); v1 montada, en revisión
 - Backlog: R33
 - Hueco propuesto: mar 5 ene, 11:00 (víspera de la comida de Reyes; el plan del 28 dic pide un segundo reel para esa semana). Las imágenes no llevan nada navideño, así que la pieza no caduca.
 
@@ -139,7 +139,7 @@ Imagen 6 (vertical 9:16): tee del hoyo 1 por la mañana, sol bajo. Cuatro person
 
 ## Assets needed
 - [x] Imágenes ChatGPT (owner): 1, 1b, 2, 3, 4, 4b, 5, 5b, 6
-- [ ] VO (Claude; necesita el entorno «Bola Perdida content»)
+- [x] VO (`assets/voiceover.mp3`)
 - [x] App: `reels/2026-12-23-propositos-2027/assets/app/partidas-abiertas-enero.png` (demo, sábado 9 ene, 3/4 jugadores). Rehacer la fecha si se publica después del 8 ene.
 - [x] End card: `brand/end-card/end-card.png`
 
@@ -166,4 +166,4 @@ En `post.md`.
 ### Estado para montar (2026-12-28)
 - Imágenes completas: 01 + 01c, 02, 03, 04 + 04c, 05, 05b, 06. No usar nada de `provisionales/`.
 - Guion aprobado por Javi (2026-12-28).
-- Falta: voces (entorno «Bola Perdida content»), montaje, y OK de Javi al vídeo y al texto de `post.md`, que aún es una propuesta.
+- v1 montada (ver `feedback.md`). Falta: OK de Javi al vídeo y al texto de `post.md`, que aún es una propuesta.

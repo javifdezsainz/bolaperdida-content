@@ -1,0 +1,302 @@
+[
+ {
+  "word": "Comida",
+  "start": 0.224,
+  "end": 0.473
+ },
+ {
+  "word": "familiar.",
+  "start": 0.548,
+  "end": 1.221
+ },
+ {
+  "word": "Cuarta",
+  "start": 1.938,
+  "end": 2.237
+ },
+ {
+  "word": "hora.",
+  "start": 2.312,
+  "end": 2.71
+ },
+ {
+  "word": "Hay",
+  "start": 3.01,
+  "end": 3.25
+ },
+ {
+  "word": "que",
+  "start": 3.33,
+  "end": 3.41
+ },
+ {
+  "word": "salir",
+  "start": 3.53,
+  "end": 3.81
+ },
+ {
+  "word": "de",
+  "start": 3.85,
+  "end": 3.89
+ },
+ {
+  "word": "aquí.",
+  "start": 4.01,
+  "end": 4.42
+ },
+ {
+  "word": "¿Y",
+  "start": 4.92,
+  "end": 5.06
+ },
+ {
+  "word": "si",
+  "start": 5.14,
+  "end": 5.3
+ },
+ {
+  "word": "preguntan?",
+  "start": 5.38,
+  "end": 6.35
+ },
+ {
+  "word": "Que",
+  "start": 6.67,
+  "end": 6.83
+ },
+ {
+  "word": "hemos",
+  "start": 6.87,
+  "end": 7.23
+ },
+ {
+  "word": "ido",
+  "start": 7.35,
+  "end": 7.47
+ },
+ {
+  "word": "al",
+  "start": 7.55,
+  "end": 7.63
+ },
+ {
+  "word": "baño.",
+  "start": 7.75,
+  "end": 8.24
+ },
+ {
+  "word": "Toda",
+  "start": 8.848,
+  "end": 9.019
+ },
+ {
+  "word": "la",
+  "start": 9.094,
+  "end": 9.169
+ },
+ {
+  "word": "noche",
+  "start": 9.243,
+  "end": 9.617
+ },
+ {
+  "word": "cavando.",
+  "start": 9.655,
+  "end": 10.253
+ },
+ {
+  "word": "Con",
+  "start": 10.985,
+  "end": 11.023
+ },
+ {
+  "word": "un",
+  "start": 11.097,
+  "end": 11.172
+ },
+ {
+  "word": "sand",
+  "start": 11.247,
+  "end": 11.546
+ },
+ {
+  "word": "wedge.",
+  "start": 11.621,
+  "end": 12.15
+ },
+ {
+  "word": "¿Estamos",
+  "start": 13.26,
+  "end": 13.74
+ },
+ {
+  "word": "todos?",
+  "start": 13.82,
+  "end": 14.49
+ },
+ {
+  "word": "Falta",
+  "start": 15.65,
+  "end": 16.13
+ },
+ {
+  "word": "uno.",
+  "start": 16.21,
+  "end": 16.89
+ },
+ {
+  "word": "¿Os",
+  "start": 19.197,
+  "end": 19.24
+ },
+ {
+  "word": "falta",
+  "start": 19.277,
+  "end": 19.539
+ },
+ {
+  "word": "uno?",
+  "start": 19.613,
+  "end": 19.912
+ },
+ {
+  "word": "Proponed",
+  "start": 20.191,
+  "end": 20.49
+ },
+ {
+  "word": "la",
+  "start": 20.527,
+  "end": 20.565
+ },
+ {
+  "word": "partida",
+  "start": 20.64,
+  "end": 21.013
+ },
+ {
+  "word": "en",
+  "start": 21.088,
+  "end": 21.163
+ },
+ {
+  "word": "Bola",
+  "start": 21.238,
+  "end": 21.387
+ },
+ {
+  "word": "Perdida…",
+  "start": 21.462,
+  "end": 22.16
+ },
+ {
+  "word": "¡y",
+  "start": 22.184,
+  "end": 22.284
+ },
+ {
+  "word": "se",
+  "start": 22.359,
+  "end": 22.434
+ },
+ {
+  "word": "apunta",
+  "start": 22.509,
+  "end": 22.808
+ },
+ {
+  "word": "alguien!",
+  "start": 22.883,
+  "end": 23.44
+ },
+ {
+  "word": "¡Crea",
+  "start": 25.103,
+  "end": 25.264
+ },
+ {
+  "word": "tu",
+  "start": 25.339,
+  "end": 25.414
+ },
+ {
+  "word": "cuenta",
+  "start": 25.451,
+  "end": 25.713
+ },
+ {
+  "word": "gratis",
+  "start": 25.9,
+  "end": 26.087
+ },
+ {
+  "word": "en",
+  "start": 26.199,
+  "end": 26.311
+ },
+ {
+  "word": "bolaperdida",
+  "start": 26.386,
+  "end": 27.059
+ },
+ {
+  "word": "punto",
+  "start": 27.096,
+  "end": 27.358
+ },
+ {
+  "word": "es!",
+  "start": 27.507,
+  "end": 27.87
+ },
+ {
+  "word": "Los",
+  "start": 28.3,
+  "end": 28.449
+ },
+ {
+  "word": "amigos",
+  "start": 28.524,
+  "end": 29.047
+ },
+ {
+  "word": "no",
+  "start": 29.271,
+  "end": 29.346
+ },
+ {
+  "word": "se",
+  "start": 29.421,
+  "end": 29.496
+ },
+ {
+  "word": "dejan",
+  "start": 29.571,
+  "end": 29.87
+ },
+ {
+  "word": "atrás…",
+  "start": 29.982,
+  "end": 30.356
+ },
+ {
+  "word": "salvo",
+  "start": 31.141,
+  "end": 31.44
+ },
+ {
+  "word": "que",
+  "start": 31.514,
+  "end": 31.589
+ },
+ {
+  "word": "haya",
+  "start": 31.664,
+  "end": 31.814
+ },
+ {
+  "word": "postre.",
+  "start": 31.888,
+  "end": 32.41
+ }
+]
