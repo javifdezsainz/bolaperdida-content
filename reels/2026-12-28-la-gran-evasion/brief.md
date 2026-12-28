@@ -153,3 +153,4 @@ En `post.md`.
 
 ## Production notes
 - 2026-12-28 · `01-mesa.png` recibida (prueba de estilo; revisión de Claude: válida). **Referencia de personajes**: ojos de bolita negra, nariz grande redondeada, plastilina mate; Raúl con mano junto a la boca y servilleta al cuello. Los cuatro reconocibles, paloma en la ventana, sin logos ni texto. Subtítulos (~75 %) sobre platos y mantel, sin tapar caras.
+- 2026-12-28 · `01b-mesa-boca-cerrada.png` recibida y válida. Fuera de la boca hay cambios pequeños (pendiente de Inés, pan, familiares) que parpadearían al alternar. Para montar se usa `01c-mesa-boca-cerrada-montaje.png`: la imagen 1 con solo la boca de la 1b, sin costura visible. Pareja para `puppet_talk.py`: cerrada = 01c, abierta = 01 (caja `380,790,585,960`).
