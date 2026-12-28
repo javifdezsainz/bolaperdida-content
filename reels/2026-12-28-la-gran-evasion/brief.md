@@ -4,9 +4,9 @@
 - Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~30 s
-- Status: idea elegida por el owner (2026-12-28); personajes confirmados (personas de plastilina + animales secundarios); guion aprobado (owner, 2026-12-28: «ok»); final con música, falta confirmar de oído la pronunciación
+- Status: idea elegida por el owner (2026-12-28); personajes confirmados (personas de plastilina + animales secundarios); guion aprobado (owner, 2026-12-28: «ok»); final aprobado (owner, 2026-12-29)
 - Backlog: R33
-- Hueco propuesto: mar 5 ene, 11:00 (víspera de la comida de Reyes; el plan del 28 dic pide un segundo reel para esa semana). Las imágenes no llevan nada navideño, así que la pieza no caduca.
+- Publicación: mar 29 dic, 11:00 (aprobada). Hueco propuesto al principio: mar 5 ene, 11:00 (víspera de la comida de Reyes; el plan del 28 dic pide un segundo reel para esa semana). Las imágenes no llevan nada navideño, así que la pieza no caduca.
 
 > «La gran evasión» es solo el título de trabajo: coincide con el de una película, así que no aparece en pantalla, ni en el texto, ni en los prompts.
 
@@ -166,4 +166,4 @@ En `post.md`.
 ### Estado para montar (2026-12-28)
 - Imágenes completas: 01 + 01c, 02, 03, 04 + 04c, 05, 05b, 06. No usar nada de `provisionales/`.
 - Guion aprobado por Javi (2026-12-28).
-- v1 montada (ver `feedback.md`). Falta: OK de Javi al vídeo y al texto de `post.md`, que aún es una propuesta.
+- Vídeo final y texto aprobados (ver `feedback.md`).

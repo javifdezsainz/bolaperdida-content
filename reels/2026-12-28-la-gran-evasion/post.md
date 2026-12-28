@@ -1,8 +1,8 @@
 # Post: La gran evasión (título de trabajo, no publicar)
 
-- Status: texto aprobado (owner, 2026-12-28); vídeo pendiente de confirmar de oído la pronunciación corregida
+- Status: vídeo y texto aprobados (owner, 2026-12-29: «It’s ok the audio. Let’s do put it today at 11.00»)
 - Video: `output/la-gran-evasion-final.mp4` (con música)
-- Planned date: propuesta mar 5 ene 2027, 11:00
+- Planned date: mar 29 dic 2026, 11:00 (aprobado)
 - Posted: —
 
 ## Instagram Reels
