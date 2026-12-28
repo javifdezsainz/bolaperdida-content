@@ -1,0 +1,130 @@
+{
+ "format": "feed",
+ "theme": "dark",
+ "slides": [
+  {
+   "layout": "cover",
+   "title": "Test de la semana: **¿cuántas aciertas?**",
+   "kicker": "[[6 preguntas]]",
+   "sub": "Reglas, majors y anécdotas. Apunta tus respuestas: las soluciones, al final."
+  },
+  {
+   "layout": "quiz",
+   "tag": "Pregunta 1/6",
+   "tagIcon": "flag",
+   "title": "Tu bola se va **fuera de límites.** ¿Qué haces?",
+   "options": [
+    "1 golpe y repites desde donde pegaste",
+    "Dropas donde salió, sin penalidad",
+    "Pierdes el hoyo"
+   ],
+   "kicker": "Apunta tu respuesta y desliza"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Pregunta 2/6",
+   "tagIcon": "trophy",
+   "title": "¿Cuál fue el **primer major** de Seve Ballesteros?",
+   "options": [
+    "El Masters de 1980",
+    "El Open Británico de 1979",
+    "El US Open de 1983"
+   ],
+   "kicker": "Apunta tu respuesta y desliza"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Pregunta 3/6",
+   "tagIcon": "search",
+   "title": "¿Cuánto mide **de diámetro el hoyo?**",
+   "options": [
+    "88 mm",
+    "98 mm",
+    "108 mm"
+   ],
+   "kicker": "Apunta tu respuesta y desliza"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Pregunta 4/6",
+   "tagIcon": "user-round",
+   "title": "¿Cuántos majors ha ganado **Sergio García?**",
+   "options": [
+    "1",
+    "2",
+    "Ninguno"
+   ],
+   "kicker": "Apunta tu respuesta y desliza"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Pregunta 5/6",
+   "tagIcon": "flag",
+   "title": "Tu bola se queda **colgando del borde** del hoyo. ¿Cuánto puedes esperar?",
+   "options": [
+    "5 segundos",
+    "10 segundos",
+    "Lo que haga falta"
+   ],
+   "kicker": "Apunta tu respuesta y desliza"
+  },
+  {
+   "layout": "quiz",
+   "tag": "Pregunta 6/6",
+   "tagIcon": "star",
+   "title": "¿Con cuántos golpes de ventaja ganó Tiger **el US Open de 2000?**",
+   "options": [
+    "8",
+    "12",
+    "15"
+   ],
+   "kicker": "Apunta tu respuesta y desliza"
+  },
+  {
+   "layout": "answers",
+   "title": "**Soluciones**",
+   "kicker": "¿Cuántas has acertado?",
+   "rows": [
+    {
+     "n": 1,
+     "letter": "A",
+     "text": "1 golpe y repites desde donde pegaste"
+    },
+    {
+     "n": 2,
+     "letter": "B",
+     "text": "El Open Británico de 1979"
+    },
+    {
+     "n": 3,
+     "letter": "C",
+     "text": "108 mm"
+    },
+    {
+     "n": 4,
+     "letter": "A",
+     "text": "1"
+    },
+    {
+     "n": 5,
+     "letter": "B",
+     "text": "10 segundos"
+    },
+    {
+     "n": 6,
+     "letter": "C",
+     "text": "15"
+    }
+   ]
+  },
+  {
+   "layout": "cta",
+   "title": "¿Cuántas has acertado? **Dilo en comentarios**",
+   "comment": {
+    "user": "@tu_compi_de_partida",
+    "text": "5 de 6. Lo del hoyo no me lo sabía 😅"
+   },
+   "slogan": "Cada partida, **un torneo.**"
+  }
+ ]
+}

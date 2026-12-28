@@ -87,3 +87,8 @@ Long-term memory: what works, what doesn't, owner preferences. Newest first. Eac
 - **El formato lista de tipos de golfista es nuestro primer reel que sale de la cuenta**: «Los 7 golfistas» (mar 11:00) 1.234 visualizaciones, 1.105 cuentas con 63 seguidores, **12,6 s de visionado medio** (el doble de la media) y los primeros 7 compartidos. Cada tipo es un mini-gag de 2–3 s con número + nombre en pantalla; se comparte etiquetando al amigo. Repetir el esquema (parte 2, tipos de compañero).
 - **Mismo contenido, reel ≫ carrusel**: el texto de los 7 golfistas dio 25 cuentas como carrusel y 1.105 como reel. Los carruseles siguen en ~10–20 cuentas (tercera semana): pasar a 1 cada dos semanas y convertir en reel los carruseles con mejor texto.
 - **Incluso con 1.105 cuentas, 0 comentarios**: la pregunta del texto («¿cuál eres tú?») no se lee. Para pedir respuesta, ponerla en pantalla al final del reel.
+
+## 2026-12-28 · Datos de la semana 4 (`metrics/2026-12-28-informe.md`)
+- **Primer reel en estilo 3D («Perfil de búsqueda») por debajo de todos los foto-reales**: 79 visualizaciones frente a 160–218 de «Sin cobertura» y «Birdie sin testigos» en la misma franja o semana, con buena retención (6,7 s). La distribución, no el contenido, falla; esperar a «Propósitos 2027» (marionetas) y «La funda del driver» (cómic) antes de decidir.
+- **Las stories de app con gancho de temporada llegan más**: «¿Una partida para bajar el turrón?» 11 cuentas frente a 6–8 de las genéricas.
+

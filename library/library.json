@@ -1733,5 +1733,233 @@
   "status": "ready",
   "notes": "Proponer en el plan del lunes 4 ene para el jueves 7 a las 11:00 (no antes: comparte tema con «Birdie sin testigos», del 24 dic). La app enseña partidas del sáb 9 ene: si sale más tarde, cambiar esa pantalla",
   "added": "2026-12-23"
+ },
+ {
+  "id": "story-por-si-te-lo-perdiste-stableford",
+  "type": "story",
+  "title": "«Con hándicap 36 puedes ganar a un 6» Por si te lo perdiste (carrusel)",
+  "use": "recycle",
+  "status": "ready",
+  "evergreen": true,
+  "folder": "posts/2026-12-28-plan-semana",
+  "files": [
+   "posts/2026-12-28-plan-semana/output/01.png"
+  ],
+  "added": "2026-12-28"
+ },
+ {
+  "id": "story-nuevo-reel-propositos-2027",
+  "type": "story",
+  "title": "«Propósito nº 1: bajar hándicap» Nuevo reel en el perfil",
+  "use": "support",
+  "status": "ready",
+  "folder": "posts/2026-12-28-plan-semana",
+  "files": [
+   "posts/2026-12-28-plan-semana/output/02.png"
+  ],
+  "for": "reel-propositos-2027",
+  "added": "2026-12-28"
+ },
+ {
+  "id": "story-primera-partida-del-ano",
+  "type": "story",
+  "title": "«Primera partida del año 🥂 ¿Quién se apunta?» (app, enlace en la bio)",
+  "use": "weekly",
+  "status": "ready",
+  "folder": "posts/2026-12-28-plan-semana",
+  "files": [
+   "posts/2026-12-28-plan-semana/output/03.png"
+  ],
+  "added": "2026-12-28"
+ },
+ {
+  "id": "story-por-si-te-lo-perdiste-birdie",
+  "type": "story",
+  "title": "«Por si te lo perdiste 👀» Birdie sin testigos (reel)",
+  "use": "recycle",
+  "status": "ready",
+  "folder": "posts/2026-12-28-plan-semana",
+  "files": [
+   "posts/2026-12-28-plan-semana/output/04.png"
+  ],
+  "added": "2026-12-28"
+ },
+ {
+  "id": "story-test-fuera-de-limites-pregunta",
+  "type": "story",
+  "title": "Test del día · Pregunta: «Tu bola se va fuera de límites. ¿Qué haces?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2027-01-02-test-diario",
+  "files": [
+   "posts/2027-01-02-test-diario/output/01.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "story-test-fuera-de-limites-respuesta",
+  "type": "story",
+  "title": "Test del día · Respuesta: «Tu bola se va fuera de límites. ¿Qué haces?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2027-01-02-test-diario",
+  "files": [
+   "posts/2027-01-02-test-diario/output/02.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "story-test-primer-major-seve-pregunta",
+  "type": "story",
+  "title": "Test del día · Pregunta: «¿Cuál fue el primer major de Seve Ballesteros?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2027-01-02-test-diario",
+  "files": [
+   "posts/2027-01-02-test-diario/output/03.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "story-test-primer-major-seve-respuesta",
+  "type": "story",
+  "title": "Test del día · Respuesta: «¿Cuál fue el primer major de Seve Ballesteros?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2027-01-02-test-diario",
+  "files": [
+   "posts/2027-01-02-test-diario/output/04.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "story-test-diametro-hoyo-pregunta",
+  "type": "story",
+  "title": "Test del día · Pregunta: «¿Cuánto mide de diámetro el hoyo?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2027-01-02-test-diario",
+  "files": [
+   "posts/2027-01-02-test-diario/output/05.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "story-test-diametro-hoyo-respuesta",
+  "type": "story",
+  "title": "Test del día · Respuesta: «¿Cuánto mide de diámetro el hoyo?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2027-01-02-test-diario",
+  "files": [
+   "posts/2027-01-02-test-diario/output/06.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "story-test-majors-sergio-pregunta",
+  "type": "story",
+  "title": "Test del día · Pregunta: «¿Cuántos majors ha ganado Sergio García?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2027-01-02-test-diario",
+  "files": [
+   "posts/2027-01-02-test-diario/output/07.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "story-test-majors-sergio-respuesta",
+  "type": "story",
+  "title": "Test del día · Respuesta: «¿Cuántos majors ha ganado Sergio García?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2027-01-02-test-diario",
+  "files": [
+   "posts/2027-01-02-test-diario/output/08.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "story-test-bola-colgando-hoyo-pregunta",
+  "type": "story",
+  "title": "Test del día · Pregunta: «Tu bola se queda colgando del borde del hoyo. ¿Cuánto puedes esperar?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2027-01-02-test-diario",
+  "files": [
+   "posts/2027-01-02-test-diario/output/09.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "story-test-bola-colgando-hoyo-respuesta",
+  "type": "story",
+  "title": "Test del día · Respuesta: «Tu bola se queda colgando del borde del hoyo. ¿Cuánto puedes esperar?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2027-01-02-test-diario",
+  "files": [
+   "posts/2027-01-02-test-diario/output/10.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "story-test-tiger-us-open-2000-pregunta",
+  "type": "story",
+  "title": "Test del día · Pregunta: «¿Con cuántos golpes de ventaja ganó Tiger el US Open de 2000?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2027-01-02-test-diario",
+  "files": [
+   "posts/2027-01-02-test-diario/output/11.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "story-test-tiger-us-open-2000-respuesta",
+  "type": "story",
+  "title": "Test del día · Respuesta: «¿Con cuántos golpes de ventaja ganó Tiger el US Open de 2000?»",
+  "use": "quiz",
+  "status": "ready",
+  "folder": "posts/2027-01-02-test-diario",
+  "files": [
+   "posts/2027-01-02-test-diario/output/12.png"
+  ],
+  "evergreen": false,
+  "added": "2026-12-28"
+ },
+ {
+  "id": "carousel-test-semana-4",
+  "type": "carousel",
+  "title": "Test de la semana 4: ¿cuántas aciertas? (6 preguntas)",
+  "pillar": "know-how",
+  "status": "ready",
+  "folder": "posts/2027-01-08-test-semana-4",
+  "files": [
+   "posts/2027-01-08-test-semana-4/output/01.png",
+   "posts/2027-01-08-test-semana-4/output/02.png",
+   "posts/2027-01-08-test-semana-4/output/03.png",
+   "posts/2027-01-08-test-semana-4/output/04.png",
+   "posts/2027-01-08-test-semana-4/output/05.png",
+   "posts/2027-01-08-test-semana-4/output/06.png",
+   "posts/2027-01-08-test-semana-4/output/07.png",
+   "posts/2027-01-08-test-semana-4/output/08.png",
+   "posts/2027-01-08-test-semana-4/output/09.png"
+  ],
+  "post": "posts/2027-01-08-test-semana-4/brief.md",
+  "evergreen": false,
+  "added": "2026-12-28"
  }
 ]

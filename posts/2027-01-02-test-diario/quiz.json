@@ -1,0 +1,68 @@
+{
+ "week": 4,
+ "start": "2027-01-02",
+ "carousel": "posts/2027-01-08-test-semana-4",
+ "cta_comment": "5 de 6. Lo del hoyo no me lo sabía 😅",
+ "questions": [
+  {
+   "slug": "fuera-de-limites",
+   "theme": "Reglas",
+   "icon": "flag",
+   "title": "Tu bola se va **fuera de límites.** ¿Qué haces?",
+   "options": ["1 golpe y repites desde donde pegaste", "Dropas donde salió, sin penalidad", "Pierdes el hoyo"],
+   "answer": 0,
+   "note": "**Golpe y distancia** (regla 18.2): 1 golpe de penalidad y vuelves a jugar desde donde pegaste. Si dudas, pega una provisional.",
+   "source": "Regla 18.2 (randa.org/rog/the-rules-of-golf/rule-18; usga.org, players edition rule 18)"
+  },
+  {
+   "slug": "primer-major-seve",
+   "theme": "Majors",
+   "icon": "trophy",
+   "title": "¿Cuál fue el **primer major** de Seve Ballesteros?",
+   "options": ["El Masters de 1980", "El Open Británico de 1979", "El US Open de 1983"],
+   "answer": 1,
+   "note": "**El Open de 1979**, en Royal Lytham, con 22 años. Al año siguiente ganó el Masters. Nunca ganó el US Open.",
+   "source": "The Open 1979 (Royal Lytham & St Annes), Seve Ballesteros (theopen.com); Masters 1980 (masters.com)"
+  },
+  {
+   "slug": "diametro-hoyo",
+   "theme": "Curiosidades",
+   "icon": "search",
+   "title": "¿Cuánto mide **de diámetro el hoyo?**",
+   "options": ["88 mm", "98 mm", "108 mm"],
+   "answer": 2,
+   "note": "**108 mm** (4¼ pulgadas), según las Reglas. Desde 1891 no ha cambiado. Sí, a veces parece más pequeño.",
+   "source": "Reglas de Golf, Definiciones: Hoyo, 108 mm de diámetro (randa.org/rog/definitions; usga.org)"
+  },
+  {
+   "slug": "majors-sergio",
+   "theme": "Jugadores",
+   "icon": "user-round",
+   "title": "¿Cuántos majors ha ganado **Sergio García?**",
+   "options": ["1", "2", "Ninguno"],
+   "answer": 0,
+   "note": "**1**: el Masters de 2017, tras un desempate con Justin Rose. Lo consiguió en su major número 74.",
+   "source": "Masters 2017: Sergio García gana en el desempate a Justin Rose; era su 74.º major (masters.com; pgatour.com)"
+  },
+  {
+   "slug": "bola-colgando-hoyo",
+   "theme": "Reglas",
+   "icon": "flag",
+   "title": "Tu bola se queda **colgando del borde** del hoyo. ¿Cuánto puedes esperar?",
+   "options": ["5 segundos", "10 segundos", "Lo que haga falta"],
+   "answer": 1,
+   "note": "**10 segundos** (regla 13.3a), después de llegar al hoyo sin retrasos. Si cae más tarde, cuenta un golpe más.",
+   "source": "Regla 13.3a (randa.org/rog/the-rules-of-golf/rule-13; usga.org, players edition rule 13)"
+  },
+  {
+   "slug": "tiger-us-open-2000",
+   "theme": "Anécdotas",
+   "icon": "star",
+   "title": "¿Con cuántos golpes de ventaja ganó Tiger **el US Open de 2000?**",
+   "options": ["8", "12", "15"],
+   "answer": 2,
+   "note": "**15 golpes**, en Pebble Beach: el récord de ventaja en un major. Fue el único bajo par del torneo.",
+   "source": "US Open 2000, Pebble Beach: Tiger Woods −12, 15 golpes de ventaja, récord en majors (usga.org; pgatour.com)"
+  }
+ ]
+}
