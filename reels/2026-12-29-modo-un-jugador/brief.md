@@ -4,56 +4,46 @@
 - Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~28 s
-- Status: historia y estilo elegidos por el owner (2026-12-29); guion propuesto, sin aprobar
+- Status: historia y estilo elegidos por el owner (2026-12-29); guion v2 propuesto, sin aprobar
 - Backlog: R34
 - Fecha: sin decidir. Hueco libre conocido: mar 5 ene 2027, 11:00.
 
 ## Concept
-Un golfista elige siempre «1 jugador». Pierde las bolas en el lago y cae ante el jefe final, el búnker. En la app desbloquea el modo de cuatro jugadores: el búnker sigue ganando, pero ahora se ríen cuatro.
+Un golfista elige siempre «1 jugador». Pierde las bolas en el lago y cae ante el jefe final: el putt de medio metro. Jugando solo, nadie te lo da. Con gente, basta una palabra: «Dada».
 
 ## Hook (first 1–2 s)
 Menú de videojuego clásico, reconocible desde el primer fotograma: «1 JUGADOR / 4 JUGADORES», con el cursor parpadeando. Se elige 1. Al lado del golfista, tres huecos vacíos.
 
-## Script / voiceover
-| Time | Visual | Voiceover | On-screen text (lo monta Claude) |
+## Script (v2)
+Cambios del owner (2026-12-29) sobre la v1: el búnker como jefe final no le convence y duda de que la voz en off pegue con el formato. **Propuesta: se juega y se lee, sin voz, hasta la app** (como «La funda del driver»). La voz solo en la app y la tarjeta final sigue pendiente de su OK.
+
+| Time | Visual | Texto en pantalla | Sonido |
 |---|---|---|---|
-| 0–4 s | Img 1, menú. El cursor duda, baja a 4 y vuelve a 1 | Narrador: «¿Un jugador… o cuatro?» · Golfista: «Uno. Como siempre.» | 1 JUGADOR / 4 JUGADORES |
-| 4–9 s | Img 2, el lago. Dos «plof», con aire entre ellos | Narrador: «Nivel uno: el lago. Tienes tres bolas.» (plof, plof) «Tienes una.» | BOLAS ×3 → ×2 → ×1 |
-| 9–15,5 s | Img 3, el búnker con cara de jefe. Barra de vida llena; sube el contador de golpes y la barra no se mueve. Img 3b en el quinto | Narrador: «Jefe final: el búnker.» (cinco golpes) «Cinco golpes. Ni un rasguño.» | BÚNKER ▮▮▮▮▮ · GOLPE 1…5 |
-| 15,5–18,5 s | Img 4, solo al atardecer | Narrador: «Fin de la partida. ¿Continuar?» · Golfista: «¿Otra vez solo?» | GAME OVER · ¿CONTINUAR? |
-| 18,5–23 s | App, partidas abiertas, `spot` en los jugadores | Narrador: «En Bola Perdida encuentras gente de tu nivel. ¡Modo cuatro jugadores, desbloqueado!» | — |
-| 23–25,5 s | End card | Narrador: «¡Crea tu cuenta gratis en bolaperdida punto es!» | — |
-| 25,5–29 s | Img 5, los cuatro en el mismo búnker. La barra del jefe pierde un solo píxel | Narrador: «El búnker sigue ganando. Pero ahora os reís cuatro.» | GOLPE 6 · BÚNKER ▮▮▮▮▮ |
+| 0–4 s | Img 1, menú. El cursor baja a 4, duda y vuelve a 1 | 1 JUGADOR / 4 JUGADORES → «COMO SIEMPRE» | cursor |
+| 4–8,5 s | Img 2, el lago | NIVEL 1: EL LAGO · BOLAS ×3 → ×2 → ×1 | dos «plof» |
+| 8,5–11 s | Img 3, el green. Entrada de jefe: la pantalla tiembla y se oscurece… y la cámara baja hasta la bola, junto al hoyo | ¡JEFE FINAL! → EL PUTT DE MEDIO METRO | alarma, silencio |
+| 11–16 s | Img 3. Cada fallo deja la bola más lejos | 0,5 m → FALLO → 0,7 m → FALLO → 1,2 m | golpe, error |
+| 16–18,5 s | Img 4, solo al atardecer | GAME OVER · ¿CONTINUAR? | melodía de derrota |
+| 18,5–22,5 s | App, partidas abiertas | Narrador: «En Bola Perdida encuentras gente de tu nivel. ¡Modo cuatro jugadores, desbloqueado!» | voz |
+| 22,5–25 s | End card | Narrador: «¡Crea tu cuenta gratis en bolaperdida punto es!» | voz |
+| 25–29 s | Img 5, los cuatro en el green, la bola otra vez a medio metro | EL PUTT DE MEDIO METRO, 0,5 m · Carmen: «Dada.» → ¡JEFE DERROTADO! | silencio, fanfarria |
 
-**Voces (propuesta):** narrador = Martin Osborne, locutor de recreativa muy solemne · golfista = Dani (30–40 años).
-
-**Texto VO (para TTS):**
-> 1 Narrador: [dramatic, game announcer] ¿Un jugador… [pause] o cuatro?
-> 2 Golfista: [deadpan] Uno. Como siempre.
-> 3 Narrador: [dramatic] Nivel uno: el lago. [confident] Tienes tres bolas.
-> 4 Narrador: [deadpan] Tienes una.
-> 5 Narrador: [ominous] Jefe final… ¡el BÁNKER!
-> 6 Narrador: [deadpan] Cinco golpes. [pause] Ni un rasguño.
-> 7 Narrador: [solemn] Fin de la partida. [pause] ¿Continuar?
-> 8 Golfista: [sighs] ¿Otra vez solo?
-> 9 Narrador: [warm] En Bola Perdida encuentras gente de tu nivel. [excited] ¡Modo cuatro jugadores, desbloqueado!
-> 10 Narrador: [upbeat, energetic] ¡Crea tu cuenta gratis en bolaperdida punto es!
-> 11 Narrador: [solemn] El bánker sigue ganando. [pause] [amused] Pero ahora os reís cuatro.
-
-(«bánker» solo en el TTS; en los subtítulos, «búnker».)
+**Texto VO (para TTS), Martin Osborne:**
+> 1 [warm] En Bola Perdida encuentras gente de tu nivel. [excited] ¡Modo cuatro jugadores, desbloqueado!
+> 2 [upbeat, energetic] ¡Crea tu cuenta gratis en bolaperdida punto es!
 
 Notas de edición:
-- Menús, marcadores y barras los dibuja Claude con una tipografía de píxel libre (OFL): la IA no escribe texto.
-- Pasar todas las imágenes por la misma rejilla de píxeles y paleta, para que parezcan del mismo juego.
-- Efectos cortos de 8 bits generados por Claude (cursor, plof, golpe). Sin música: la pone el owner en CapCut.
-- Dejar silencio en los dos «plof» y entre golpes: el chiste está en el marcador.
+- Menús, marcadores, bola y hoyo los dibuja Claude; tipografía de píxel libre (OFL). La IA no escribe texto.
+- Todas las imágenes por la misma rejilla de píxeles y paleta.
+- Efectos cortos de 8 bits generados por Claude, sin música (CapCut).
+- Silencio antes de «EL PUTT DE MEDIO METRO» y antes de «Dada»: ahí están los chistes.
 - Todo entre y 250 y y 1520.
 
 ## Rigor golfístico
-- Poses estáticas, sin swings. En el búnker, el palo va al hombro, sin apoyar en la arena.
-- Diestro: guante blanco solo en la mano izquierda.
+- «Dada» solo vale en match play y en partidas amistosas; en Stableford hay que embocar. Aquí es una partida amistosa: no hablar de liga ni de puntos en esa escena.
+- En el green, sin guante. Putter, poses estáticas, sin swings.
 - Partida de cuatro como máximo.
-- En la imagen final se ríen con él, y él también: nunca de él.
+- Se ríen con él, nunca de él.
 
 ## Estilo visual
 Videojuego clásico en pixel art, de vista lateral, con paleta limitada y colores vivos. Personajes, escenarios e interfaz originales; no citar ni imitar ningún juego.
@@ -94,26 +84,21 @@ Imagen 2 (vertical 9:16): NICO de cuerpo entero, a la izquierda, de pie en la or
 
 ### 3 · El jefe final
 ```
-Imagen 3 (vertical 9:16): un búnker de golf gigantesco, es decir, un hoyo de arena clara con forma de riñón y una pared de arena muy alta coronada de hierba, sin ningún edificio. La pared de arena forma una cara enorme de jefe final: dos huecos en sombra como ojos con el ceño fruncido y una grieta ancha como boca, imponente y un poco cómica. Abajo, en el centro de la arena, NICO de cuerpo entero, pequeño frente a la pared, de perfil, mirándola desafiante. Está quieto y lleva un sand wedge apoyado en el hombro, sin tocar la arena. Delante de él, una bola blanca medio hundida en la arena. Cielo dramático morado y naranja en el tercio superior. Sin texto ni números.
-```
-
-### 3b · Cinco golpes después
-```
-Repite exactamente la imagen anterior: mismo encuadre, mismo búnker, misma luz y misma bola en el mismo sitio. Cambios: NICO está cubierto de arena de la cabeza a los pies, con los hombros caídos y agotado, todavía con el palo al hombro, y la cara de la pared de arena sonríe un poco, satisfecha.
+Imagen 3 (vertical 9:16): un green de golf amplio y liso, visto de lado y ligeramente desde arriba. NICO de cuerpo entero, a la izquierda, de pie y quieto, sujeta un putter en vertical con la cabeza apoyada en el suelo y mira muy tenso hacia el centro del green, como si tuviera delante a un enemigo enorme. No lleva guante en ninguna mano. El centro y la derecha del green están completamente vacíos: no hay bola, ni hoyo, ni bandera, porque los añadiré yo. Cielo dramático morado y naranja, con nubes de tormenta, en el tercio superior. Sin texto ni números.
 ```
 
 ### 4 · Fin de la partida
 ```
-Imagen 4 (vertical 9:16): atardecer en el campo de golf, luz azul y violeta. NICO, cubierto de arena, sentado solo en el borde de hierba del búnker, con los codos en las rodillas, visto de frente y centrado. Mira al suelo, cansado y algo melancólico. A su lado, su bolsa de palos lisa. A su alrededor, mucho espacio vacío: no hay nadie más. Al fondo, la bandera roja lisa y los pinos en silueta. Cielo en el tercio superior con las primeras estrellas. Sin texto ni números.
+Imagen 4 (vertical 9:16): atardecer en el campo de golf, luz azul y violeta. NICO sentado solo en la hierba junto al green, con los codos en las rodillas, visto de frente y centrado. Mira al suelo, cansado y algo melancólico. No lleva guante. A su lado, su bolsa de palos lisa. A su alrededor, mucho espacio vacío: no hay nadie más. Al fondo, pinos en silueta. Cielo en el tercio superior con las primeras estrellas. Sin texto ni números.
 ```
 
 ### 5 · Cuatro jugadores
 ```
-Imagen 5 (vertical 9:16): el mismo búnker gigante de la imagen 3, con la misma cara en la pared de arena, ahora con las cejas levantadas, sorprendida. Luz alegre de mañana. En la arena, NICO, cubierto de arena, se ríe a carcajadas con el sand wedge al hombro; delante de él, la bola blanca sigue medio hundida. Muy cerca, sobre el borde de hierba más bajo, CARMEN, HUGO y ALBA se ríen con él, de pie, de cuerpo entero y con las caras visibles; ALBA sujeta un rastrillo de búnker. Nadie está golpeando. Los cuatro, a un tamaño parecido y en la franja central de la imagen. Cielo azul en el tercio superior. Sin texto ni números.
+Imagen 5 (vertical 9:16): el mismo green de la imagen 3, ahora con luz alegre de mañana. A la izquierda, NICO de cuerpo entero, de pie, con el putter en vertical y la cabeza del palo apoyada en el suelo, sonríe aliviado. A la derecha, de pie, muy juntos y de cuerpo entero, CARMEN, HUGO y ALBA le miran y se ríen con él; CARMEN levanta una mano con la palma abierta, como diciendo que no hace falta que tire. Nadie lleva guante. Los cuatro, a un tamaño parecido y en la franja central. El suelo entre NICO y los demás está vacío: no hay bola, ni hoyo, ni bandera, porque los añadiré yo. Cielo azul en el tercio superior. Sin texto ni números.
 ```
 
 ## Assets needed
-- [ ] Imágenes ChatGPT (owner): 1, 2, 3, 3b, 4, 5
+- [ ] Imágenes ChatGPT (owner): 1, 2, 3, 4, 5
 - [ ] VO (tras aprobar el guion)
 - [ ] Tipografía de píxel OFL con acentos, ¿ y ¡
 - [ ] App: `reels/2026-12-23-propositos-2027/assets/app/partidas-abiertas-enero.png` (demo, sábado 9 ene). Rehacer la fecha si se publica después del 8 ene.
