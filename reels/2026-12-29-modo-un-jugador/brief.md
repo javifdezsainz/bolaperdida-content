@@ -3,33 +3,35 @@
 - Date: 2026-12-29
 - Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
-- Target length: ~28 s
-- Status: historia y estilo elegidos por el owner (2026-12-29); guion v2 propuesto, sin aprobar
+- Target length: ~30 s
+- Status: historia y estilo elegidos por el owner (2026-12-29); guion v3 propuesto, sin aprobar
 - Backlog: R34
 - Fecha: sin decidir. Hueco libre conocido: mar 5 ene 2027, 11:00.
 
 ## Concept
-Un golfista elige siempre «1 jugador». Pierde las bolas en el lago y cae ante el jefe final: el putt de medio metro. Jugando solo, nadie te lo da. Con gente, basta una palabra: «Dada».
+Un golfista elige siempre «1 jugador». Pierde las bolas en el lago y cae en el último nivel: el putt de medio metro. Jugando solo, nadie te lo da. Con gente, basta una palabra: «Dada».
 
 ## Hook (first 1–2 s)
 Menú de videojuego clásico, reconocible desde el primer fotograma: «1 JUGADOR / 4 JUGADORES», con el cursor parpadeando. Se elige 1. Al lado del golfista, tres huecos vacíos.
 
-## Script (v2)
+## Script (v3)
+v3 (owner, 2026-12-29): «jefe final» no se entiende sin jugar a videojuegos → «ÚLTIMO NIVEL» / «¡NIVEL SUPERADO!». Le gusta «¿CONTINUAR?» parpadeando a la espera y que ahí se elija el multijugador, que da paso a la app.
+
 Cambios del owner (2026-12-29) sobre la v1: el búnker como jefe final no le convence y duda de que la voz en off pegue con el formato. **Propuesta: se juega y se lee, sin voz, hasta la app** (como «La funda del driver»). La voz solo en la app y la tarjeta final sigue pendiente de su OK.
 
 | Time | Visual | Texto en pantalla | Sonido |
 |---|---|---|---|
 | 0–4 s | Img 1, menú. El cursor baja a 4, duda y vuelve a 1 | 1 JUGADOR / 4 JUGADORES → «COMO SIEMPRE» | cursor |
 | 4–8,5 s | Img 2, el lago | NIVEL 1: EL LAGO · BOLAS ×3 → ×2 → ×1 | dos «plof» |
-| 8,5–11 s | Img 3, el green. Entrada de jefe: la pantalla tiembla y se oscurece… y la cámara baja hasta la bola, junto al hoyo | ¡JEFE FINAL! → EL PUTT DE MEDIO METRO | alarma, silencio |
+| 8,5–11 s | Img 3, el green. La pantalla tiembla y se oscurece… y la cámara baja hasta la bola, junto al hoyo | ÚLTIMO NIVEL → EL PUTT DE MEDIO METRO | alarma, silencio |
 | 11–16 s | Img 3. Cada fallo deja la bola más lejos | 0,5 m → FALLO → 0,7 m → FALLO → 1,2 m | golpe, error |
-| 16–18,5 s | Img 4, solo al atardecer | GAME OVER · ¿CONTINUAR? | melodía de derrota |
-| 18,5–22,5 s | App, partidas abiertas | Narrador: «En Bola Perdida encuentras gente de tu nivel. ¡Modo cuatro jugadores, desbloqueado!» | voz |
-| 22,5–25 s | End card | Narrador: «¡Crea tu cuenta gratis en bolaperdida punto es!» | voz |
-| 25–29 s | Img 5, los cuatro en el green, la bola otra vez a medio metro | EL PUTT DE MEDIO METRO, 0,5 m · Carmen: «Dada.» → ¡JEFE DERROTADO! | silencio, fanfarria |
+| 16–21 s | Img 4, solo al atardecer. «¿CONTINUAR?» parpadea y espera, con cuenta atrás. Sale el menú: el cursor está en 1, duda y baja a 4. Se elige | GAME OVER → ¿CONTINUAR? 9… 8… 7… → 1 JUGADOR / **4 JUGADORES** | derrota, tictac, cursor, confirmación |
+| 21–24 s | App, partidas abiertas | Narrador: «En Bola Perdida encuentras gente de tu nivel para jugar.» | voz |
+| 24–26,5 s | End card | Narrador: «¡Crea tu cuenta gratis en bolaperdida punto es!» | voz |
+| 26,5–30,5 s | Img 5, los cuatro en el green, la bola otra vez a medio metro | EL PUTT DE MEDIO METRO, 0,5 m · Carmen: «Dada.» → ¡NIVEL SUPERADO! | silencio, fanfarria |
 
 **Texto VO (para TTS), Martin Osborne:**
-> 1 [warm] En Bola Perdida encuentras gente de tu nivel. [excited] ¡Modo cuatro jugadores, desbloqueado!
+> 1 [warm, upbeat] En Bola Perdida encuentras gente de tu nivel para jugar.
 > 2 [upbeat, energetic] ¡Crea tu cuenta gratis en bolaperdida punto es!
 
 Notas de edición:
@@ -82,7 +84,7 @@ Imagen 1 (vertical 9:16): pantalla de selección de personaje de un videojuego d
 Imagen 2 (vertical 9:16): NICO de cuerpo entero, a la izquierda, de pie en la orilla de hierba de un lago grande que ocupa la parte derecha y el primer término. Está quieto, con los brazos caídos y un palo en la mano, la cabeza del palo apoyada en la hierba, mirando el agua con cara de resignación contenida. En el agua, unos círculos concéntricos donde acaba de hundirse algo; no se ve ninguna bola. Un pato de cabeza verde flota cerca y mira los círculos, muy serio. Detrás, pinos y una bandera roja lisa al otro lado del lago. Cielo azul en el tercio superior. Sin texto ni números.
 ```
 
-### 3 · El jefe final
+### 3 · El último nivel
 ```
 Imagen 3 (vertical 9:16): un green de golf amplio y liso, visto de lado y ligeramente desde arriba. NICO de cuerpo entero, a la izquierda, de pie y quieto, sujeta un putter en vertical con la cabeza apoyada en el suelo y mira muy tenso hacia el centro del green, como si tuviera delante a un enemigo enorme. No lleva guante en ninguna mano. El centro y la derecha del green están completamente vacíos: no hay bola, ni hoyo, ni bandera, porque los añadiré yo. Cielo dramático morado y naranja, con nubes de tormenta, en el tercio superior. Sin texto ni números.
 ```
