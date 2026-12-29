@@ -2,8 +2,8 @@
 
 - Status: vídeo y texto aprobados (owner, 2026-12-29: «It’s ok the audio. Let’s do put it today at 11.00»)
 - Video: `output/la-gran-evasion-final.mp4` (con música)
-- Planned date: mar 29 dic 2026, 11:00 (aprobado)
-- Posted: —
+- Planned date: mar 29 dic 2026, 11:00
+- Posted: mar 29 dic 2026, 11:01 · https://www.instagram.com/reel/Dhh0Gk9PBr6/ (texto sin cambios)
 
 ## Instagram Reels
 ### Caption
