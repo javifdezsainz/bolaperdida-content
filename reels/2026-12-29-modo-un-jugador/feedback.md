@@ -26,4 +26,4 @@
 - `output/modo-un-jugador-final.mov`: imagen idéntica a la v4 fotograma a fotograma, 1080x1920, 30 fps. Voz 15–17 dB por encima de la música (objetivo ≥ 10): bien.
 - Los efectos del juego quedan casi al nivel de la música (0–5 dB). Alternativa: `modo-un-jugador-final-efectos.mp4`, misma música, imagen y voz, con los efectos 6 dB más altos hasta el segundo 23.
 - Owner: «La mía, en la otra la música casi no se oye». **Vídeo final aprobado: `modo-un-jugador-final.mov`**; la alternativa se descarta.
-- Falta: OK explícito al texto y al primer comentario, y la fecha.
+- Owner: «Si», «Todo ok»: aprobados el texto, el primer comentario y la fecha (mar 5 ene 2027, 11:00).

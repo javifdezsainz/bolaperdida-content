@@ -1,8 +1,8 @@
 # Post: Modo un jugador
 
-- Status: borrador; vídeo final elegido por el owner (2026-12-29: «La mía»). Pendiente: OK al texto, al primer comentario y a la fecha
+- Status: vídeo, texto, primer comentario y fecha aprobados (owner, 2026-12-29: «Si» / «Todo ok»)
 - Video: `output/modo-un-jugador-final.mov` (con música)
-- Planned date: sin decidir (hueco libre conocido: mar 5 ene 2027, 11:00)
+- Planned date: mar 5 ene 2027, 11:00
 - Posted:
 
 ## Instagram Reels
