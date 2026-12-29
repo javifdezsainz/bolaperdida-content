@@ -4,12 +4,12 @@ Todo lo **producido**: lo que está listo para el plan del lunes, lo programado 
 
 🟢 Lista (esperando plan) · ⏳ Programada · ✅ Publicada · ♻️ Reutilizable
 
-## Reels · 2 listos
+## Reels · 1 listos
 
 | Tipo | Pieza | Uso / pilar | Estado | Fecha | Enlace | Carpeta | Notas |
 |---|---|---|---|---|---|---|---|
 | 🎬 Reel | La funda del driver (cómic)  | community | 🟢 Lista |  |  | [reels/2026-12-23-la-funda-del-driver](../reels/2026-12-23-la-funda-del-driver) | Proponer en el plan del lunes 4 ene para el jueves 7 a las 11:00 (no antes: comparte tema con «Birdie sin testigos», del 24 dic). La app enseña partidas del sáb 9 ene: si sale más tarde, cambiar esa pantalla |
-| 🎬 Reel | Propósitos 2027 (marionetas)  | community | 🟢 Lista |  |  | [reels/2026-12-23-propositos-2027](../reels/2026-12-23-propositos-2027) | De temporada: publicar entre el 29 dic y el 6 ene. Proponer en el plan del lunes 28 para el jueves 31 a las 13:30 |
+| 🎬 Reel | Propósitos 2027 (marionetas)  | community | ⏳ Programada | 2026-12-31 13:30 |  | [reels/2026-12-23-propositos-2027](../reels/2026-12-23-propositos-2027) | De temporada: publicar entre el 29 dic y el 6 ene. Proponer en el plan del lunes 28 para el jueves 31 a las 13:30 |
 | 🎬 Reel | Los 7 golfistas que todos conocemos ♻️ | humour | ✅ Publicada | 2026-12-15T10:03 | [ver](https://www.instagram.com/reel/Dg9xPbMPxcT/) | [reels/2026-12-11-7-golfistas](../reels/2026-12-11-7-golfistas) |  |
 | 🎬 Reel | Birdie sin testigos ♻️ | community | ✅ Publicada | 2026-12-24T10:03 | [ver](https://www.instagram.com/reel/DhU8VbEKco2/) | [reels/2026-12-20-birdie-sin-testigos](../reels/2026-12-20-birdie-sin-testigos) |  |
 | 🎬 Reel | ¿Cuántos has hecho? «Un cuatro» ♻️ | humour | ✅ Publicada | 2026-12-08T12:33 | [ver](https://www.instagram.com/reel/DgsA1CWgtxQ/) | [reels/2026-12-02-cuantos-has-hecho](../reels/2026-12-02-cuantos-has-hecho) |  |
@@ -19,12 +19,12 @@ Todo lo **producido**: lo que está listo para el plan del lunes, lo programado 
 | 🎬 Reel | Perfil de búsqueda (busco compañero de golf) ♻️ | community | ✅ Publicada | 2026-12-22T12:33 | [ver](https://www.instagram.com/reel/DhQD5hCOURu/) | [reels/2026-12-20-perfil-de-busqueda](../reels/2026-12-20-perfil-de-busqueda) |  |
 | 🎬 Reel | Sin cobertura en el hoyo 12 ♻️ | humour | ✅ Publicada | 2026-12-17T12:33 | [ver](https://www.instagram.com/reel/DhDL72YRmRy/) | [reels/2026-12-02-sin-cobertura](../reels/2026-12-02-sin-cobertura) |  |
 
-## Carruseles · 1 listos
+## Carruseles · 0 listos
 
 | Tipo | Pieza | Uso / pilar | Estado | Fecha | Enlace | Carpeta | Notas |
 |---|---|---|---|---|---|---|---|
-| 📸 Carrusel | Test de la semana 4: ¿cuántas aciertas? (6 preguntas)  | know-how | 🟢 Lista |  |  | [posts/2027-01-08-test-semana-4](../posts/2027-01-08-test-semana-4) |  |
 | 📸 Carrusel | Test de la semana 3: ¿cuántas aciertas? (6 preguntas)  | know-how | ⏳ Programada | 2027-01-01 09:00 |  | [posts/2027-01-01-test-semana-3](../posts/2027-01-01-test-semana-3) |  |
+| 📸 Carrusel | Test de la semana 4: ¿cuántas aciertas? (6 preguntas)  | know-how | ⏳ Programada | 2027-01-08 09:00 |  | [posts/2027-01-08-test-semana-4](../posts/2027-01-08-test-semana-4) |  |
 | 📸 Carrusel | Los 7 golfistas que te encuentras en cualquier partida ♻️ | humour | ✅ Publicada | 2026-12-02T19:07 | [ver](https://www.instagram.com/p/DgdRI9Hl_1R/) | [posts/2026-12-02-7-golfistas](../posts/2026-12-02-7-golfistas) |  |
 | 📸 Carrusel | Organizar una partida: antes 63 mensajes, ahora 3 pasos ♻️ | app | ✅ Publicada | 2026-12-16T12:33 | [ver](https://www.instagram.com/p/DhAnMLVD2ls/) | [posts/2026-12-02-organiza-tu-partida](../posts/2026-12-02-organiza-tu-partida) | Publicar después del reel «El grupo de WhatsApp» (mismo chat) |
 | 📸 Carrusel | Stableford explicado: con hándicap 36 puedes ganar a un 6 ♻️ | know-how | ✅ Publicada | 2026-12-23T12:34 | [ver](https://www.instagram.com/p/DhSo4JPDVtR/) | [posts/2026-12-02-stableford-explicado](../posts/2026-12-02-stableford-explicado) |  |
@@ -32,37 +32,37 @@ Todo lo **producido**: lo que está listo para el plan del lunes, lo programado 
 | 📸 Carrusel | Test de la semana 2: ¿cuántas aciertas? (6 preguntas)  | know-how | ✅ Publicada | 2026-12-25T08:04 | [ver](https://www.instagram.com/p/DhXToHaJeHA/) | [posts/2026-12-25-test-semana-2](../posts/2026-12-25-test-semana-2) |  |
 | 📸 Carrusel | Lo que dice el amateur… y lo que significa ♻️ | humour | ✅ Publicada | 2026-12-09T19:04 | [ver](https://www.instagram.com/p/DgvSXxyF9bn/) | [posts/2026-12-02-traductor-amateur](../posts/2026-12-02-traductor-amateur) |  |
 
-## Stories · 23 listos
+## Stories · 6 listos
 
 | Tipo | Pieza | Uso / pilar | Estado | Fecha | Enlace | Carpeta | Notas |
 |---|---|---|---|---|---|---|---|
-| 📱 Story | «¿Hoyo 12 sin cobertura?» La tarjeta se envía sola ♻️ | app | 🟢 Lista |  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |  |
 | 📱 Story | «¿Ya estás en el tee? Jugar ahora» (QR) ♻️ | app | 🟢 Lista |  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |  |
 | 📱 Story | «Los 7 golfistas que todos conocemos» Nuevo reel en el perfil  | apoyo | 🟢 Lista |  |  | [posts/2026-12-14-plan-semana](../posts/2026-12-14-plan-semana) |  |
 | 📱 Story | «Birdie en el 7. Testigos: cero.» Nuevo reel en el perfil  | apoyo | 🟢 Lista |  |  | [posts/2026-12-21-plan-semana](../posts/2026-12-21-plan-semana) |  |
 | 📱 Story | «63 mensajes… Nuevo reel en el perfil»  | apoyo | 🟢 Lista |  |  | [posts/2026-12-03-stories-semana](../posts/2026-12-03-stories-semana) |  |
-| 📱 Story | «Propósito nº 1: bajar hándicap» Nuevo reel en el perfil  | apoyo | 🟢 Lista |  |  | [posts/2026-12-28-plan-semana](../posts/2026-12-28-plan-semana) |  |
 | 📱 Story | «Invicto desde 2019. Contra los mismos tres.» Nuevo reel en el perfil  | apoyo | 🟢 Lista |  |  | [posts/2026-12-07-plan-semana](../posts/2026-12-07-plan-semana) |  |
 | 📱 Story | «Por si te lo perdiste 👀» (plantilla: cambiar la portada del post) ♻️ | re-publicación | 🟢 Lista |  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) | Ejemplo con la portada de C1; para cada uso, cambiar "post" del slide R1 en slides.json y re-renderizar (brief.md) |
-| 📱 Story | «Por si te lo perdiste 👀» Birdie sin testigos (reel)  | re-publicación | 🟢 Lista |  |  | [posts/2026-12-28-plan-semana](../posts/2026-12-28-plan-semana) |  |
-| 📱 Story | «Con hándicap 36 puedes ganar a un 6» Por si te lo perdiste (carrusel) ♻️ | re-publicación | 🟢 Lista |  |  | [posts/2026-12-28-plan-semana](../posts/2026-12-28-plan-semana) |  |
-| 📱 Story | «Primera partida del año 🥂 ¿Quién se apunta?» (app, enlace en la bio)  | semanal | 🟢 Lista |  |  | [posts/2026-12-28-plan-semana](../posts/2026-12-28-plan-semana) |  |
-| 📱 Story | Test del día · Pregunta: «Tu bola se queda colgando del borde del hoyo. ¿Cuánto puedes esperar?»  | test del día | 🟢 Lista |  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |  |
-| 📱 Story | Test del día · Respuesta: «Tu bola se queda colgando del borde del hoyo. ¿Cuánto puedes esperar?»  | test del día | 🟢 Lista |  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |  |
-| 📱 Story | Test del día · Pregunta: «¿Cuánto mide de diámetro el hoyo?»  | test del día | 🟢 Lista |  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |  |
-| 📱 Story | Test del día · Respuesta: «¿Cuánto mide de diámetro el hoyo?»  | test del día | 🟢 Lista |  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |  |
-| 📱 Story | Test del día · Pregunta: «Tu bola se va fuera de límites. ¿Qué haces?»  | test del día | 🟢 Lista |  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |  |
-| 📱 Story | Test del día · Respuesta: «Tu bola se va fuera de límites. ¿Qué haces?»  | test del día | 🟢 Lista |  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |  |
-| 📱 Story | Test del día · Pregunta: «¿Cuántos majors ha ganado Sergio García?»  | test del día | 🟢 Lista |  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |  |
-| 📱 Story | Test del día · Respuesta: «¿Cuántos majors ha ganado Sergio García?»  | test del día | 🟢 Lista |  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |  |
-| 📱 Story | Test del día · Pregunta: «¿Cuál fue el primer major de Seve Ballesteros?»  | test del día | 🟢 Lista |  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |  |
-| 📱 Story | Test del día · Respuesta: «¿Cuál fue el primer major de Seve Ballesteros?»  | test del día | 🟢 Lista |  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |  |
-| 📱 Story | Test del día · Pregunta: «¿Con cuántos golpes de ventaja ganó Tiger el US Open de 2000?»  | test del día | 🟢 Lista |  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |  |
-| 📱 Story | Test del día · Respuesta: «¿Con cuántos golpes de ventaja ganó Tiger el US Open de 2000?»  | test del día | 🟢 Lista |  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |  |
+| 📱 Story | «¿Hoyo 12 sin cobertura?» La tarjeta se envía sola ♻️ | app | ⏳ Programada | 2027-01-02 18:00 |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |  |
+| 📱 Story | «Propósito nº 1: bajar hándicap» Nuevo reel en el perfil  | apoyo | ⏳ Programada | 2026-12-31 14:00 |  | [posts/2026-12-28-plan-semana](../posts/2026-12-28-plan-semana) |  |
+| 📱 Story | «Por si te lo perdiste 👀» Birdie sin testigos (reel)  | re-publicación | ⏳ Programada | 2027-01-03 20:30 |  | [posts/2026-12-28-plan-semana](../posts/2026-12-28-plan-semana) |  |
+| 📱 Story | «Con hándicap 36 puedes ganar a un 6» Por si te lo perdiste (carrusel) ♻️ | re-publicación | ⏳ Programada | 2026-12-30 14:00 |  | [posts/2026-12-28-plan-semana](../posts/2026-12-28-plan-semana) |  |
+| 📱 Story | «Primera partida del año 🥂 ¿Quién se apunta?» (app, enlace en la bio)  | semanal | ⏳ Programada | 2027-01-01 14:00 |  | [posts/2026-12-28-plan-semana](../posts/2026-12-28-plan-semana) |  |
 | 📱 Story | Test del día · Pregunta: «En el búnker, ¿puedes tocar la arena con el palo antes de pegar?»  | test del día | ⏳ Programada | 2026-12-30 09:00 |  | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |  |
 | 📱 Story | Test del día · Respuesta: «En el búnker, ¿puedes tocar la arena con el palo antes de pegar?»  | test del día | ⏳ Programada | 2026-12-30 19:00 |  | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |  |
+| 📱 Story | Test del día · Pregunta: «Tu bola se queda colgando del borde del hoyo. ¿Cuánto puedes esperar?»  | test del día | ⏳ Programada | 2027-01-06 09:00 |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |  |
+| 📱 Story | Test del día · Respuesta: «Tu bola se queda colgando del borde del hoyo. ¿Cuánto puedes esperar?»  | test del día | ⏳ Programada | 2027-01-06 19:00 |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |  |
+| 📱 Story | Test del día · Pregunta: «¿Cuánto mide de diámetro el hoyo?»  | test del día | ⏳ Programada | 2027-01-04 09:00 |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |  |
+| 📱 Story | Test del día · Respuesta: «¿Cuánto mide de diámetro el hoyo?»  | test del día | ⏳ Programada | 2027-01-04 19:00 |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |  |
+| 📱 Story | Test del día · Pregunta: «Tu bola se va fuera de límites. ¿Qué haces?»  | test del día | ⏳ Programada | 2027-01-02 09:00 |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |  |
+| 📱 Story | Test del día · Respuesta: «Tu bola se va fuera de límites. ¿Qué haces?»  | test del día | ⏳ Programada | 2027-01-02 19:00 |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |  |
 | 📱 Story | Test del día · Pregunta: «¿Cuál es el major más antiguo?»  | test del día | ⏳ Programada | 2026-12-31 09:00 |  | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |  |
 | 📱 Story | Test del día · Respuesta: «¿Cuál es el major más antiguo?»  | test del día | ⏳ Programada | 2026-12-31 19:00 |  | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |  |
+| 📱 Story | Test del día · Pregunta: «¿Cuántos majors ha ganado Sergio García?»  | test del día | ⏳ Programada | 2027-01-05 09:00 |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |  |
+| 📱 Story | Test del día · Respuesta: «¿Cuántos majors ha ganado Sergio García?»  | test del día | ⏳ Programada | 2027-01-05 19:00 |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |  |
+| 📱 Story | Test del día · Pregunta: «¿Cuál fue el primer major de Seve Ballesteros?»  | test del día | ⏳ Programada | 2027-01-03 09:00 |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |  |
+| 📱 Story | Test del día · Respuesta: «¿Cuál fue el primer major de Seve Ballesteros?»  | test del día | ⏳ Programada | 2027-01-03 19:00 |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |  |
+| 📱 Story | Test del día · Pregunta: «¿Con cuántos golpes de ventaja ganó Tiger el US Open de 2000?»  | test del día | ⏳ Programada | 2027-01-07 09:00 |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |  |
+| 📱 Story | Test del día · Respuesta: «¿Con cuántos golpes de ventaja ganó Tiger el US Open de 2000?»  | test del día | ⏳ Programada | 2027-01-07 19:00 |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |  |
 | 📱 Story | «Los 7, con todo detalle. Está en el perfil 👆» (portada del carrusel) ♻️ | re-publicación | ✅ Publicada | 2026-12-06T20:43 | [ver](https://www.instagram.com/stories/bolaperdida.golf/4046411052937402078) | [posts/2026-12-06-cual-eres-lista](../posts/2026-12-06-cual-eres-lista) |  |
 | 📱 Story | «¿Una partida para bajar el turrón? Este finde se juega» (app, enlace en la bio)  | semanal | ✅ Publicada | 2026-12-25T13:02 | [ver](https://www.instagram.com/stories/bolaperdida.golf/4059949797109227885) | [posts/2026-12-21-plan-semana](../posts/2026-12-21-plan-semana) |  |
 | 📱 Story | «¿Cuál de los 7 golfistas eres tú? Respóndenos 1-7»  | pregunta | ✅ Publicada | 2026-12-06T19:30 | [ver](https://www.instagram.com/stories/bolaperdida.golf/4046374409049004565) | [posts/2026-12-03-stories-semana](../posts/2026-12-03-stories-semana) |  |

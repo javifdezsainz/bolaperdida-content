@@ -1059,6 +1059,22 @@
   "error": null
  },
  {
+  "id": "2026-12-29-reel-tunel-sand-wedge",
+  "when": "2026-12-29 11:00",
+  "type": "reel",
+  "library": "reel-la-gran-evasion",
+  "cover_ms": 13000,
+  "files": [
+   "reels/2026-12-28-la-gran-evasion/output/la-gran-evasion-final.mp4"
+  ],
+  "caption": "🍮 CUATRO HORAS DE COMIDA. UN TÚNEL. UN SAND WEDGE.\n\nEl plan era perfecto.\nSalimos en el búnker del 1 (sí, lo rastrillamos).\nSolo falló una cosa: había flan.\n\nSi a tu grupo también le falta uno, en Bola Perdida encuentras jugadores de golf amateur de tu nivel, en toda España. Propones la partida y se apuntan. GRATIS.\n\n👉 Crea tu cuenta en bolaperdida.es (enlace en la bio)\n\n¿Quién de tu grupo se queda por el postre? Etiquétalo 👇\n\nCada partida, un torneo.\n\n#BolaPerdida #GolfAmateur #GolfEspaña #HumorGolf",
+  "status": "published",
+  "media_id": "17964848865265267",
+  "permalink": "https://www.instagram.com/reel/Dhh0Gk9PBr6/",
+  "published_at": "2026-12-29T10:01:28+0000",
+  "error": null
+ },
+ {
   "id": "2026-12-29-test-ryder-valderrama-1997-respuesta",
   "when": "2026-12-29 19:00",
   "type": "story",
@@ -1083,6 +1099,18 @@
   "status": "approved"
  },
  {
+  "id": "2026-12-30-story-por-si-te-lo-perdiste-stableford",
+  "when": "2026-12-30 14:00",
+  "type": "story",
+  "library": "story-por-si-te-lo-perdiste-stableford",
+  "files": [
+   "posts/2026-12-28-plan-semana/output/01.png"
+  ],
+  "caption": "",
+  "status": "approved",
+  "error": null
+ },
+ {
   "id": "2026-12-30-test-arena-bunker-respuesta",
   "when": "2026-12-30 19:00",
   "type": "story",
@@ -1101,6 +1129,32 @@
    "posts/2026-12-26-test-diario/output/11.png"
   ],
   "status": "approved"
+ },
+ {
+  "id": "2026-12-31-reel-propositos-2027",
+  "when": "2026-12-31 13:30",
+  "type": "reel",
+  "library": "reel-propositos-2027",
+  "caption": "🎯 PROPÓSITO Nº 1: BAJAR HÁNDICAP. DURÓ UN HOYO.\n\nEl de no enfadarte, hasta el primer green.\nEl de no comprar más palos… bueno, ese driver era de Navidad. 🎁\n\nPero hay uno que sí se cumple: jugar más con gente. En Bola Perdida encuentras partidas de golf amateur en toda España, de tu nivel, y te apuntas. GRATIS.\n\n👉 Crea tu cuenta en bolaperdida.es (enlace en la bio)\n\n¿Cuál rompes tú primero: 1, 2 o 3? 👇\n\nCada partida, un torneo.\n\n#BolaPerdida #GolfAmateur #GolfEspaña #HumorGolf",
+  "cover_ms": 24000,
+  "files": [
+   "reels/2026-12-23-propositos-2027/output/propositos-2027-final.mov"
+  ],
+  "status": "approved",
+  "error": null
+ },
+ {
+  "id": "2026-12-31-story-nuevo-reel",
+  "when": "2026-12-31 14:00",
+  "type": "story",
+  "library": "story-nuevo-reel-propositos-2027",
+  "skip_if_shared": "2026-12-31-reel-propositos-2027",
+  "files": [
+   "posts/2026-12-28-plan-semana/output/02.png"
+  ],
+  "caption": "",
+  "status": "approved",
+  "error": null
  },
  {
   "id": "2026-12-31-test-major-mas-antiguo-respuesta",
@@ -1132,19 +1186,178 @@
   "caption": "🧠 ¿CUÁNTAS ACIERTAS? TEST DE LA SEMANA 3\n\nDos reglas que se saltan todos los sábados, un récord de Tiger y una Ryder muy nuestra. 6 preguntas para empezar el año 🥂\nResponde antes de deslizar y apunta tus respuestas.\n\nCada mañana sale una pregunta nueva en nuestras stories. Y en Bola Perdida encuentras partidas con golfistas de tu nivel por toda España, gratis.\n\n👇 Dinos en comentarios cuántas has acertado (0-6). Y mándaselo al compañero que siempre apoya el palo en el búnker.\n\nCada partida, un torneo.\n\n#BolaPerdida #GolfAmateur #GolfEspaña #ReglasDeGolf #TestDeGolf"
  },
  {
-  "id": "2026-12-29-reel-tunel-sand-wedge",
-  "when": "2026-12-29 11:00",
-  "type": "reel",
-  "library": "reel-la-gran-evasion",
-  "cover_ms": 13000,
+  "id": "2027-01-01-story-primera-partida",
+  "when": "2027-01-01 14:00",
+  "type": "story",
+  "library": "story-primera-partida-del-ano",
   "files": [
-   "reels/2026-12-28-la-gran-evasion/output/la-gran-evasion-final.mp4"
+   "posts/2026-12-28-plan-semana/output/03.png"
   ],
-  "caption": "🍮 CUATRO HORAS DE COMIDA. UN TÚNEL. UN SAND WEDGE.\n\nEl plan era perfecto.\nSalimos en el búnker del 1 (sí, lo rastrillamos).\nSolo falló una cosa: había flan.\n\nSi a tu grupo también le falta uno, en Bola Perdida encuentras jugadores de golf amateur de tu nivel, en toda España. Propones la partida y se apuntan. GRATIS.\n\n👉 Crea tu cuenta en bolaperdida.es (enlace en la bio)\n\n¿Quién de tu grupo se queda por el postre? Etiquétalo 👇\n\nCada partida, un torneo.\n\n#BolaPerdida #GolfAmateur #GolfEspaña #HumorGolf",
-  "status": "published",
-  "media_id": "17964848865265267",
-  "permalink": "https://www.instagram.com/reel/Dhh0Gk9PBr6/",
-  "published_at": "2026-12-29T10:01:28+0000",
+  "caption": "",
+  "status": "approved",
   "error": null
+ },
+ {
+  "id": "2027-01-02-test-fuera-de-limites-pregunta",
+  "when": "2027-01-02 09:00",
+  "type": "story",
+  "library": "story-test-fuera-de-limites-pregunta",
+  "files": [
+   "posts/2027-01-02-test-diario/output/01.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2027-01-02-story-hoyo-12-sin-cobertura",
+  "when": "2027-01-02 18:00",
+  "type": "story",
+  "library": "story-hoyo-12-sin-cobertura",
+  "files": [
+   "posts/2026-12-03-banco-stories/output/04.png"
+  ],
+  "caption": "",
+  "status": "approved",
+  "error": null
+ },
+ {
+  "id": "2027-01-02-test-fuera-de-limites-respuesta",
+  "when": "2027-01-02 19:00",
+  "type": "story",
+  "library": "story-test-fuera-de-limites-respuesta",
+  "files": [
+   "posts/2027-01-02-test-diario/output/02.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2027-01-03-test-primer-major-seve-pregunta",
+  "when": "2027-01-03 09:00",
+  "type": "story",
+  "library": "story-test-primer-major-seve-pregunta",
+  "files": [
+   "posts/2027-01-02-test-diario/output/03.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2027-01-03-test-primer-major-seve-respuesta",
+  "when": "2027-01-03 19:00",
+  "type": "story",
+  "library": "story-test-primer-major-seve-respuesta",
+  "files": [
+   "posts/2027-01-02-test-diario/output/04.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2027-01-03-story-por-si-te-lo-perdiste",
+  "when": "2027-01-03 20:30",
+  "type": "story",
+  "library": "story-por-si-te-lo-perdiste-birdie",
+  "files": [
+   "posts/2026-12-28-plan-semana/output/04.png"
+  ],
+  "caption": "",
+  "status": "approved",
+  "error": null
+ },
+ {
+  "id": "2027-01-04-test-diametro-hoyo-pregunta",
+  "when": "2027-01-04 09:00",
+  "type": "story",
+  "library": "story-test-diametro-hoyo-pregunta",
+  "files": [
+   "posts/2027-01-02-test-diario/output/05.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2027-01-04-test-diametro-hoyo-respuesta",
+  "when": "2027-01-04 19:00",
+  "type": "story",
+  "library": "story-test-diametro-hoyo-respuesta",
+  "files": [
+   "posts/2027-01-02-test-diario/output/06.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2027-01-05-test-majors-sergio-pregunta",
+  "when": "2027-01-05 09:00",
+  "type": "story",
+  "library": "story-test-majors-sergio-pregunta",
+  "files": [
+   "posts/2027-01-02-test-diario/output/07.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2027-01-05-test-majors-sergio-respuesta",
+  "when": "2027-01-05 19:00",
+  "type": "story",
+  "library": "story-test-majors-sergio-respuesta",
+  "files": [
+   "posts/2027-01-02-test-diario/output/08.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2027-01-06-test-bola-colgando-hoyo-pregunta",
+  "when": "2027-01-06 09:00",
+  "type": "story",
+  "library": "story-test-bola-colgando-hoyo-pregunta",
+  "files": [
+   "posts/2027-01-02-test-diario/output/09.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2027-01-06-test-bola-colgando-hoyo-respuesta",
+  "when": "2027-01-06 19:00",
+  "type": "story",
+  "library": "story-test-bola-colgando-hoyo-respuesta",
+  "files": [
+   "posts/2027-01-02-test-diario/output/10.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2027-01-07-test-tiger-us-open-2000-pregunta",
+  "when": "2027-01-07 09:00",
+  "type": "story",
+  "library": "story-test-tiger-us-open-2000-pregunta",
+  "files": [
+   "posts/2027-01-02-test-diario/output/11.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2027-01-07-test-tiger-us-open-2000-respuesta",
+  "when": "2027-01-07 19:00",
+  "type": "story",
+  "library": "story-test-tiger-us-open-2000-respuesta",
+  "files": [
+   "posts/2027-01-02-test-diario/output/12.png"
+  ],
+  "status": "approved"
+ },
+ {
+  "id": "2027-01-08-carousel-test-semana-4",
+  "when": "2027-01-08 09:00",
+  "type": "carousel",
+  "library": "carousel-test-semana-4",
+  "files": [
+   "posts/2027-01-08-test-semana-4/output/01.png",
+   "posts/2027-01-08-test-semana-4/output/02.png",
+   "posts/2027-01-08-test-semana-4/output/03.png",
+   "posts/2027-01-08-test-semana-4/output/04.png",
+   "posts/2027-01-08-test-semana-4/output/05.png",
+   "posts/2027-01-08-test-semana-4/output/06.png",
+   "posts/2027-01-08-test-semana-4/output/07.png",
+   "posts/2027-01-08-test-semana-4/output/08.png",
+   "posts/2027-01-08-test-semana-4/output/09.png"
+  ],
+  "status": "approved",
+  "caption": "🧠 ¿CUÁNTAS ACIERTAS? TEST DE LA SEMANA 4\n\nDos reglas que salen en cualquier partida, el primer major de Seve y el récord más bestia de Tiger. 6 preguntas para empezar 2027 con buen pie ⛳\nResponde antes de deslizar y apunta tus respuestas.\n\nCada mañana sale una pregunta nueva en nuestras stories. Y en Bola Perdida encuentras partidas con golfistas de tu nivel por toda España, gratis.\n\n👇 Dinos en comentarios cuántas has acertado (0-6). Y mándaselo al que siempre espera un minuto a que caiga la bola.\n\nCada partida, un torneo.\n\n#BolaPerdida #GolfAmateur #GolfEspaña #ReglasDeGolf #TestDeGolf"
  }
 ]

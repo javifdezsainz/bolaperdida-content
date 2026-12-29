@@ -79,7 +79,26 @@ Se actualiza solo cada vez que se aprueba o publica algo (`tools/publish.py`). H
 | Mar 29/12 11:00 | 🎬 Reel | reel tunel sand wedge | ✅ Publicado  | [ver](https://www.instagram.com/reel/Dhh0Gk9PBr6/) | [reels/2026-12-28-la-gran-evasion](../reels/2026-12-28-la-gran-evasion) |
 | Mar 29/12 19:00 | 📱 Story | test ryder valderrama 1997 respuesta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4063000105389472711) | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |
 | Mié 30/12 09:00 | 📱 Story | test arena bunker pregunta | ⏳ Programado  |  | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |
+| Mié 30/12 14:00 | 📱 Story | story por si te lo perdiste stableford | ⏳ Programado  |  | [posts/2026-12-28-plan-semana](../posts/2026-12-28-plan-semana) |
 | Mié 30/12 19:00 | 📱 Story | test arena bunker respuesta | ⏳ Programado  |  | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |
 | Jue 31/12 09:00 | 📱 Story | test major mas antiguo pregunta | ⏳ Programado  |  | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |
+| Jue 31/12 13:30 | 🎬 Reel | reel propositos 2027 | ⏳ Programado  |  | [reels/2026-12-23-propositos-2027](../reels/2026-12-23-propositos-2027) |
+| Jue 31/12 14:00 | 📱 Story | story nuevo reel | ⏳ Programado  |  | [posts/2026-12-28-plan-semana](../posts/2026-12-28-plan-semana) |
 | Jue 31/12 19:00 | 📱 Story | test major mas antiguo respuesta | ⏳ Programado  |  | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |
 | Vie 01/01 09:00 | 📸 Carrusel | carousel test semana 3 | ⏳ Programado  |  | [posts/2027-01-01-test-semana-3](../posts/2027-01-01-test-semana-3) |
+| Vie 01/01 14:00 | 📱 Story | story primera partida | ⏳ Programado  |  | [posts/2026-12-28-plan-semana](../posts/2026-12-28-plan-semana) |
+| Sáb 02/01 09:00 | 📱 Story | test fuera de limites pregunta | ⏳ Programado  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |
+| Sáb 02/01 18:00 | 📱 Story | story hoyo 12 sin cobertura | ⏳ Programado  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |
+| Sáb 02/01 19:00 | 📱 Story | test fuera de limites respuesta | ⏳ Programado  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |
+| Dom 03/01 09:00 | 📱 Story | test primer major seve pregunta | ⏳ Programado  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |
+| Dom 03/01 19:00 | 📱 Story | test primer major seve respuesta | ⏳ Programado  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |
+| Dom 03/01 20:30 | 📱 Story | story por si te lo perdiste | ⏳ Programado  |  | [posts/2026-12-28-plan-semana](../posts/2026-12-28-plan-semana) |
+| Lun 04/01 09:00 | 📱 Story | test diametro hoyo pregunta | ⏳ Programado  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |
+| Lun 04/01 19:00 | 📱 Story | test diametro hoyo respuesta | ⏳ Programado  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |
+| Mar 05/01 09:00 | 📱 Story | test majors sergio pregunta | ⏳ Programado  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |
+| Mar 05/01 19:00 | 📱 Story | test majors sergio respuesta | ⏳ Programado  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |
+| Mié 06/01 09:00 | 📱 Story | test bola colgando hoyo pregunta | ⏳ Programado  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |
+| Mié 06/01 19:00 | 📱 Story | test bola colgando hoyo respuesta | ⏳ Programado  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |
+| Jue 07/01 09:00 | 📱 Story | test tiger us open 2000 pregunta | ⏳ Programado  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |
+| Jue 07/01 19:00 | 📱 Story | test tiger us open 2000 respuesta | ⏳ Programado  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |
+| Vie 08/01 09:00 | 📸 Carrusel | carousel test semana 4 | ⏳ Programado  |  | [posts/2027-01-08-test-semana-4](../posts/2027-01-08-test-semana-4) |

@@ -1,7 +1,7 @@
 # Test diario · semana 4 (sáb 2 – jue 7 ene 2027)
 
 Type: stories («Test del día», formato semanal aprobado por el dueño el 2026-12-09)
-Status: proposed (plan del lunes 2026-12-28) · sáb 2 – jue 7 ene (09:00 pregunta, 19:00 respuesta)
+Status: approved (dueño, 2026-12-29, «Ok») · sáb 2 – jue 7 ene (09:00 pregunta, 19:00 respuesta)
 
 ## Preguntas
 | Día | Tema | Pregunta | A | B | C | Correcta | Explicación |
