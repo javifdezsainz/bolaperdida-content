@@ -1,6 +1,6 @@
 # Post: Modo un jugador
 
-- Status: vídeo, texto, primer comentario y fecha aprobados (owner, 2026-12-29: «Si» / «Todo ok»)
+- Status: approved · scheduled 2027-01-05 11:00 (vídeo, texto, primer comentario y fecha aprobados por el owner, 2026-12-29)
 - Video: `output/modo-un-jugador-final.mov` (con música)
 - Planned date: mar 5 ene 2027, 11:00
 - Posted:
