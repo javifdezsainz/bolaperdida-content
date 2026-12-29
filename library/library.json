@@ -1511,7 +1511,7 @@
   "type": "story",
   "title": "Test del día · Respuesta: «¿Quién fue el capitán de Europa en la Ryder Cup de Valderrama 1997?»",
   "use": "quiz",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-26-test-diario",
   "files": [
    "posts/2026-12-26-test-diario/output/08.png"
@@ -1521,7 +1521,12 @@
   "queue": [
    "2026-12-29-test-ryder-valderrama-1997-respuesta"
   ],
-  "next": "2026-12-29 19:00"
+  "published": [
+   {
+    "date": "2026-12-29T18:03:02+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4063000105389472711"
+   }
+  ]
  },
  {
   "id": "story-test-arena-bunker-pregunta",

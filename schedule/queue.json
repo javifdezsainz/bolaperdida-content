@@ -1066,7 +1066,11 @@
   "files": [
    "posts/2026-12-26-test-diario/output/08.png"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "18135327895871884",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4063000105389472711",
+  "published_at": "2026-12-29T18:03:02+0000",
+  "error": null
  },
  {
   "id": "2026-12-30-test-arena-bunker-pregunta",
