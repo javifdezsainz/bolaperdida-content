@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~30 s
-- Status: historia y estilo elegidos por el owner (2026-12-29); guion v3 propuesto, sin aprobar
+- Status: historia y estilo elegidos por el owner (2026-12-29); guion v3 aprobado (owner, 2026-12-29: «ok»), con voz solo en la app y la tarjeta final; faltan imágenes
 - Backlog: R34
 - Fecha: sin decidir. Hueco libre conocido: mar 5 ene 2027, 11:00.
 
@@ -17,7 +17,7 @@ Menú de videojuego clásico, reconocible desde el primer fotograma: «1 JUGADOR
 ## Script (v3)
 v3 (owner, 2026-12-29): «jefe final» no se entiende sin jugar a videojuegos → «ÚLTIMO NIVEL» / «¡NIVEL SUPERADO!». Le gusta «¿CONTINUAR?» parpadeando a la espera y que ahí se elija el multijugador, que da paso a la app.
 
-Cambios del owner (2026-12-29) sobre la v1: el búnker como jefe final no le convence y duda de que la voz en off pegue con el formato. **Propuesta: se juega y se lee, sin voz, hasta la app** (como «La funda del driver»). La voz solo en la app y la tarjeta final sigue pendiente de su OK.
+Cambios del owner (2026-12-29) sobre la v1: el búnker como jefe final no le convence y duda de que la voz en off pegue con el formato. **Se juega y se lee, sin voz, hasta la app** (como «La funda del driver»); voz solo en la app y la tarjeta final (aprobado).
 
 | Time | Visual | Texto en pantalla | Sonido |
 |---|---|---|---|
@@ -101,8 +101,8 @@ Imagen 5 (vertical 9:16): el mismo green de la imagen 3, ahora con luz alegre de
 
 ## Assets needed
 - [ ] Imágenes ChatGPT (owner): 1, 2, 3, 4, 5
-- [ ] VO (tras aprobar el guion)
-- [ ] Tipografía de píxel OFL con acentos, ¿ y ¡
+- [x] VO en `assets/vo-takes/`: usar 01-narrador-c (el acento cae en «di», medido; falta el oído de Javi) y 02-narrador-c (toma aprobada en «La gran evasión»)
+- [x] Tipografía de píxel: Press Start 2P (OFL, `brand/fonts/pixel/`), con acentos, ¿, ¡ y ×
 - [ ] App: `reels/2026-12-23-propositos-2027/assets/app/partidas-abiertas-enero.png` (demo, sábado 9 ene). Rehacer la fecha si se publica después del 8 ene.
 - [ ] End card: `brand/end-card/end-card.png`
 
