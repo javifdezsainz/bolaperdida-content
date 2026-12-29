@@ -3,8 +3,8 @@
 - Date: 2026-12-29
 - Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
-- Target length: ~30 s
-- Status: historia y estilo elegidos por el owner (2026-12-29); guion v3 aprobado (owner, 2026-12-29: «ok»), con voz solo en la app y la tarjeta final; faltan imágenes
+- Target length: ~34 s
+- Status: historia y estilo elegidos por el owner (2026-12-29); guion v3 aprobado (owner, 2026-12-29: «ok»), con voz solo en la app y la tarjeta final; vídeo v1 montado, sin aprobar
 - Backlog: R34
 - Fecha: sin decidir. Hueco libre conocido: mar 5 ene 2027, 11:00.
 
@@ -100,11 +100,11 @@ Imagen 5 (vertical 9:16): el mismo green de la imagen 3, ahora con luz alegre de
 ```
 
 ## Assets needed
-- [ ] Imágenes ChatGPT (owner): 1, 2, 3 y 4 recibidas; falta la 5
+- [x] Imágenes ChatGPT (owner): 1 a 5
 - [x] VO en `assets/vo-takes/`: usar 01-narrador-c (el acento cae en «di», medido; falta el oído de Javi) y 02-narrador-c (toma aprobada en «La gran evasión»)
 - [x] Tipografía de píxel: Press Start 2P (OFL, `brand/fonts/pixel/`), con acentos, ¿, ¡ y ×
-- [ ] App: `reels/2026-12-23-propositos-2027/assets/app/partidas-abiertas-enero.png` (demo, sábado 9 ene). Rehacer la fecha si se publica después del 8 ene.
-- [ ] End card: `brand/end-card/end-card.png`
+- [x] App: `reels/2026-12-23-propositos-2027/assets/app/partidas-abiertas-enero.png` (demo, sábado 9 ene). Rehacer la fecha si se publica después del 8 ene.
+- [x] End card: `brand/end-card/end-card.png`
 
 ## Caption, hashtags, CTA
 Se escriben con el primer montaje, en `post.md`, para aprobarlos juntos.
@@ -118,3 +118,5 @@ Se escriben con el primer montaje, en `post.md`, para aprobarlos juntos.
 - 2026-12-29 · `02-lago.png` recibida y válida, sin retoques: guante en la izquierda, palo apoyado, pato mirando los círculos. Los círculos (centro ≈ 600,1250 de la imagen) se animan en cada «plof»; marcador BOLAS en el cielo.
 - 2026-12-29 · `03-ultimo-nivel.png` recibida y válida, sin retoques: sin guante, putter apoyado, green vacío. Bola y hoyo se dibujan a la derecha del putter (y ≈ 1290 de la imagen); textos en el cielo.
 - 2026-12-29 · `04-game-over.png` recibida y válida, sin retoques: Nico solo, sin guante, cielo despejado para GAME OVER, la cuenta atrás y el menú.
+- 2026-12-29 · `05-cuatro.png` recibida y válida, sin retoques.
+- 2026-12-29 · **v1 montada** con `assets/make_game.py v1` (dibuja menús, bola, hoyo y marcadores, sintetiza los efectos y llama a `build_reel.py`). Tiempos y textos, en las constantes del principio del script. `--still 3.2,11` saca fotogramas de prueba.
