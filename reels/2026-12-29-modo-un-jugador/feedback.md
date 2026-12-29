@@ -9,3 +9,10 @@
 - Todas las escenas pasan por una sola rejilla de 108x192 celdas (`assets/pixelate.py`). En la imagen 5, además, ropa plana y ojos y gafas redibujados.
 - Brazos y palo se dibujan en `make_game.py` (`pose`, `SWING`): no hicieron falta imágenes nuevas.
 - Vídeo y texto: sin aprobar todavía.
+- Owner sobre la v2: «Has empeorado la primera imagen y está menos nítida que en la versión 1, compáralos. Último nivel, la tilde hace que quede la u demasiado pequeña».
+
+## v3 (2026-12-29)
+- La rejilla común de la v2 quitaba detalle a todas las escenas: menú, lago, green y «game over» vuelven a la imagen original. Solo la escena final sigue simplificada (feedback de la v1).
+- Swing y putt se dibujan ahora con celdas de 6 px, como las de las imágenes originales.
+- «ÚLTIMO»: Ú del mismo tamaño que las demás letras, con la tilde encima. Es la única mayúscula con tilde en los textos de píxel.
+- Audio idéntico al de la v2. Vídeo y texto: sin aprobar todavía.

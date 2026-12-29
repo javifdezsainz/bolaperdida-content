@@ -1,4 +1,4 @@
-"""Pasa las imágenes a una sola rejilla de 108x192 celdas (10 px) y una paleta fija: mismo juego en todas las escenas."""
+"""Simplifica la imagen 5 (rejilla de 108x192 celdas, paleta fija, caras y ropa planas). Las demás se usan en su nitidez original."""
 import sys
 import numpy as np
 from PIL import Image
@@ -54,6 +54,6 @@ def simplify(a):
 
 
 if __name__ == "__main__":
-    for n in ("01b-menu-retocada", "02-lago", "03-ultimo-nivel", "04-game-over", "05-cuatro"):
+    for n in ("05-cuatro",):
         im = pixelate(n + ".png"); im = simplify(im) if n[:2] == "05" else im
         im.save(I + "px/" + n[:2] + ".png")

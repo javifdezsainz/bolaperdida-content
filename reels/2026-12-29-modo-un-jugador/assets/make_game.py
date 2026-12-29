@@ -21,61 +21,91 @@ G5, G7, G12 = 170, 235, 400                    # px de 0,5 / 0,7 / 1,2 m
 BY = 1515; BX = 380                            # bola junto al putter
 
 
-# --- imágenes en rejilla de 108x192 celdas (assets/pixelate.py) ---
+# --- imágenes originales; solo la 5 va simplificada (assets/pixelate.py) ---
 def cells(n): return np.array(Image.open(f"{I}px/{n}.png").convert("RGB"))
 def up(a): return Image.fromarray(a.astype("uint8")).resize((W, H), Image.NEAREST)
 OR, SK, SK2, NAVY, GR1, GR2, STEEL = (255, 122, 0), (255, 186, 130), (232, 140, 92), (28, 52, 122), (56, 62, 70), (98, 98, 106), (196, 206, 226)
 K = (10, 14, 16)
 
 
+def cover(p):
+    im = Image.open(p).convert("RGB"); s = max(W / im.width, H / im.height)
+    im = im.resize((math.ceil(im.width * s), math.ceil(im.height * s)), Image.LANCZOS)
+    return im.crop((0, 0, W, H))
+
+
+def calm_lake(im):
+    """Quita los círculos dibujados en el agua (los animamos nosotros)."""
+    a = np.array(im); x0, x1, y0, y1 = 470, 915, 1335, 1525
+    r = a[y0:y1, x0:x1].astype(int); m = (r[..., 0] > 45) & (r[..., 2] > 190)
+    m = np.array(Image.fromarray((m * 255).astype("uint8")).filter(ImageFilter.MaxFilter(9))) > 0
+    for k in range(r.shape[0]):
+        ok = r[k][~m[k]]
+        if len(ok): r[k][m[k]] = np.median(ok, axis=0)
+    a[y0:y1, x0:x1] = r; return Image.fromarray(a.astype("uint8"))
+
+
+def strip(a, y0, y1, x0, x1, src, w=10):
+    """Tapa [x0,x1)x[y0,y1) (px) con la franja de fondo de ancho w que empieza en src."""
+    for x in range(x0, x1, w): a[y0:y1, x:min(x + w, x1)] = a[y0:y1, src:src + min(w, x1 - x)].copy()
+
+
 def lake_base():
-    """El lago sin los círculos dibujados y Nico sin brazos ni palo: los brazos se dibujan en cada fotograma."""
-    a = cells("02"); r = a[131:153, 47:92]; m = r[..., 0].astype(int) > 90; base = np.array([0, 128, 212]) if False else np.median(r[~m], axis=0)
-    r[m] = base
-    row = lambda y, x0, x1, src: a.__setitem__((y, slice(x0, x1 + 1)), a[y, src].copy())
-    for y in range(109, 126): row(y, 5, 9, 3 if y < 112 else 4)
-    for y in range(126, 128): row(y, 5, 7, 4)
-    for y in range(109, 129): row(y, 20, 34, 36)
-    for y in range(129, 144): row(y, 23, 34, 22)
-    a[109:118, 10:19] = OR; a[109:118, 9] = K; a[109:118, 19] = K; a[117, 9:20] = K
-    a[118:126, 10:13] = NAVY; a[118:122, 10] = K; a[122:126, 9:13] = NAVY; a[122:126, 9] = K; a[118:128, 19] = a[122, 20]; a[118:127, 18] = K
+    """Imagen original (nítida) sin los círculos del agua y Nico sin brazos ni palo, que se dibujan en cada fotograma."""
+    a = np.array(calm_lake(cover(I + "02-lago.png"))); o = tuple(a[1130, 150]); n = tuple(a[1262, 165])
+    strip(a, 1062, 1085, 48, 78, 0, 48); strip(a, 1085, 1270, 48, 100, 0, 48); strip(a, 1255, 1285, 48, 82, 0, 40)
+    strip(a, 1085, 1280, 196, 352, 520, 156); grass = a[1300:1440, 226:232].copy()
+    for x in range(196, 352, 6):   # orilla de hierba, bajando hacia la derecha
+        yb = 1276 + (x - 196) // 24 * 6; a[1276:yb, x:x + 6] = a[1276:yb, 520 + x - 196:526 + x - 196]
+        if x >= 222: a[yb:1300, x:x + 6] = grass[:1]; a[1300:1440, x:x + 6] = grass
+        if x >= 196: a[yb:yb + 6, x:x + 6] = (38, 132, 52)
+    a[1085:1180, 96:194] = o; a[1085:1180, 92:98] = K; a[1085:1180, 192:198] = K; a[1172:1180, 92:198] = K
+    a[1180:1270, 98:128] = n; a[1180:1225, 98:104] = K; a[1225:1270, 92:98] = K; a[1225:1270, 98:104] = n
     return a
 
 
 def green_base():
-    a = cells("03")
-    for y in range(110, 123): a[y, 20:31] = a[y, 33]
-    for y in range(120, 151): a[y, 21:34] = a[y, 36]
-    a[110:121, 9:19] = OR; a[110:121, 8] = OR; a[110:122, 7] = K; a[108:122, 19] = K; a[121, 7:20] = K; a[117:121, 8:11] = (206, 84, 0)
+    a = np.array(cover(I + "03-ultimo-nivel.png")); o = tuple(a[1120, 120])
+    strip(a, 1095, 1235, 198, 312, 330, 114); strip(a, 1200, 1400, 212, 372, 380, 160); strip(a, 1385, 1526, 231, 372, 380, 141)
+    a[1100:1215, 82:192] = o; a[1095:1222, 74:80] = K; a[1095:1222, 190:196] = K; a[1214:1222, 74:196] = K; a[1165:1214, 80:104] = (206, 84, 0)
     return a
 
 
+FINE = 6   # px de celda de brazos y palo, como la de las imágenes originales
+YY, XX = np.mgrid[0:H // FINE, 0:W // FINE]; XX = (XX + .5) * FINE / 10 - .5; YY = (YY + .5) * FINE / 10 - .5
 def limb(a, pts, r, col):
-    """Trazo grueso entre puntos (en celdas)."""
-    yy, xx = np.mgrid[0:a.shape[0], 0:a.shape[1]]; best = np.full(xx.shape, 1e9)
+    """Trazo grueso entre puntos (en celdas de 10 px) sobre una capa RGBA fina."""
+    best = np.full(XX.shape, 1e9)
     for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
-        dx, dy = x1 - x0, y1 - y0; k = np.clip(((xx - x0) * dx + (yy - y0) * dy) / max(dx * dx + dy * dy, 1e-6), 0, 1)
-        best = np.minimum(best, np.hypot(xx - x0 - k * dx, yy - y0 - k * dy))
-    a[best <= r] = col
+        dx, dy = x1 - x0, y1 - y0; k = np.clip(((XX - x0) * dx + (YY - y0) * dy) / max(dx * dx + dy * dy, 1e-6), 0, 1)
+        best = np.minimum(best, np.hypot(XX - x0 - k * dx, YY - y0 - k * dy))
+    a[best <= r] = (*col, 255)
+
+
+def layer(): return np.zeros((H // FINE, W // FINE, 4), "uint8")
+def merge(base, a):
+    f = Image.fromarray(base); o = Image.fromarray(a).resize((W, H), Image.NEAREST); f.paste(o, (0, 0), o); return f
 
 
 def pose(a, A_, B_, h, c, glove):
     """Brazos y palo: hombros A_/B_, manos h, cabeza del palo c."""
-    L = math.hypot(c[0] - h[0], c[1] - h[1]); u = ((c[0] - h[0]) / L, (c[1] - h[1]) / L); v = (u[1], -u[0])
+    L = math.hypot(c[0] - h[0], c[1] - h[1]); u = ((c[0] - h[0]) / L, (c[1] - h[1]) / L); v = (u[1], -u[0]); O = .62
     grip = (h[0] + u[0] * 7, h[1] + u[1] * 7); toe = (c[0] + v[0] * 4, c[1] + v[1] * 4)
-    limb(a, [h, c], 1.35, K); limb(a, [c, toe], 1.9, K); limb(a, [h, c], .5, STEEL); limb(a, [h, grip], .5, GR2); limb(a, [c, toe], .9, STEEL)
-    mid = lambda s: (s[0] + (h[0] - s[0]) * .42, s[1] + (h[1] - s[1]) * .42)
+    limb(a, [h, c], .5 + O, K); limb(a, [c, toe], 1.0 + O, K); limb(a, [h, c], .5, STEEL); limb(a, [h, grip], .6, GR1); limb(a, [c, toe], 1.0, STEEL)
+    mid = lambda s: (s[0] + (h[0] - s[0]) * .45, s[1] + (h[1] - s[1]) * .45)
     for s in (A_, B_):
-        limb(a, [s, h], 2.6, K); limb(a, [s, h], 1.6, SK); limb(a, [s, mid(s)], 2.9, K); limb(a, [s, mid(s)], 2.0, OR)
-    limb(a, [h, h], 3.4, K); limb(a, [h, h], 2.4, WHITE if glove else SK)
-    q = (h[0] + u[0] * 2.4, h[1] + u[1] * 2.4); limb(a, [q, q], 1.5, SK2 if not glove else SK)
+        n = (.7, .7)
+        limb(a, [s, h], 1.8 + O, K); limb(a, [s, h], 1.8, SK2); limb(a, [(s[0] - .4, s[1] - .4), (h[0] - .4, h[1] - .4)], 1.3, SK)
+        limb(a, [s, mid(s)], 2.4 + O, K); limb(a, [s, mid(s)], 2.4, (222, 98, 0)); limb(a, [(s[0] - .5, s[1] - .5), (mid(s)[0] - .5, mid(s)[1] - .5)], 1.8, OR)
+    limb(a, [h, h], 2.6 + O, K); limb(a, [h, h], 2.6, STEEL if glove else SK2); limb(a, [(h[0] - .4, h[1] - .4)] * 2, 2.1, WHITE if glove else SK)
+    q = (h[0] + u[0] * 2.4, h[1] + u[1] * 2.4); limb(a, [q, q], 1.5, SK)
 
 
 SWING = [(0, (18, 120), (27, 141)), (.12, (9, 119), (-11, 130)), (.24, (4, 101), (8, 79)), (.50, (10, 118), (-9, 132)), (.56, (19, 120), (28, 141)),
          (.64, (28, 112), (50, 107)), (.74, (30, 104), (43, 85)), (1.45, (18, 120), (27, 141))]
 GOLPE = .56
 def nico_lake(t):
-    a = BASE["lago"].copy(); h, c = SWING[0][1:]
+    a = layer(); h, c = SWING[0][1:]
     for t0 in HITS:
         q = t - (t0 - GOLPE)
         if 0 <= q < 1.6:
@@ -83,24 +113,23 @@ def nico_lake(t):
             if .50 <= q < .74:   # estela del palo
                 lo, hi = (100, 165) if q < .64 else (0, 88)
                 for g in range(lo, hi, 2):
-                    x, y = round(18 + 27 * math.cos(math.radians(g))), round(116 + 25 * math.sin(math.radians(g)))
-                    if 0 <= x < 108: a[y:y + 2, x] = WHITE
-    pose(a, (10, 107), (18, 108), h, c, True); return up(a)
+                    e = (18 + 27 * math.cos(math.radians(g)), 116 + 25 * math.sin(math.radians(g))); limb(a, [e, e], .7, WHITE)
+    pose(a, (10, 107), (18, 108), h, c, True); return merge(BASE["lago"], a)
 
 
 def nico_green(t, t0):
     """Golpe de putt: péndulo desde los hombros. t0 = momento del contacto."""
-    a = BASE["green"].copy(); q = t - t0; ang = 0
+    a = layer(); q = t - t0; ang = 0
     for k, g in ((-.42, 6), (-.32, 13), (-.2, 17), (-.08, 9), (0, -2), (.08, -8), (.16, -12), (.7, 0)):
         if q >= k: ang = g
     g = math.radians(ang); O = (15, 108)
     rot = lambda p_: (O[0] + (p_[0] - O[0]) * math.cos(g) - (p_[1] - O[1]) * math.sin(g), O[1] + (p_[0] - O[0]) * math.sin(g) + (p_[1] - O[1]) * math.cos(g))
-    pose(a, (11, 110), (18, 111), rot((18, 126)), rot((29, 149)), False); return up(a)
+    pose(a, (11, 110), (18, 111), rot((18, 126)), rot((29, 149)), False); return merge(BASE["green"], a)
 
 
 BG, BASE = {}, {"lago": lake_base(), "green": green_base()}
 def bg(k):
-    if k not in BG: BG[k] = up(cells({"menu": "01", "green": "03", "over": "04", "fin": "05"}[k]))
+    if k not in BG: BG[k] = up(cells("05")) if k == "fin" else cover(I + {"menu": "01b-menu-retocada", "green": "03-ultimo-nivel", "over": "04-game-over"}[k] + ".png")
     return BG[k].copy()
 
 
@@ -108,9 +137,14 @@ def text(f, s, x, y, size=64, col=WHITE, anchor="m", out=INK):
     """Texto de píxel sin suavizar, con contorno y sombra. y = arriba; anchor m/l."""
     d = ImageDraw.Draw(f); d.fontmode = "1"; ft = ImageFont.truetype(FT, size); w = d.textlength(s, font=ft); p = max(size // 8, 6)
     if anchor == "m": x = x - w / 2 + p / 2
+    # la fuente encoge las mayúsculas con tilde: se escribe la letra entera y la tilde se dibuja encima
+    q = size / 8; tildes = [(x + d.textlength(s[:k], font=ft), y) for k, c in enumerate(s) if c in "ÁÉÍÓÚ"]; s = s.translate(str.maketrans("ÁÉÍÓÚ", "AEIOU"))
+    marks = [(tx + a * q, ty + b * q) for tx, ty in tildes for a, b in ((4, -3), (5, -3), (3, -2), (4, -2))]
+    def put(dx, dy, c):
+        d.text((x + dx, y + dy), s, font=ft, fill=c); [d.rectangle((mx + dx, my + dy, mx + dx + q - 1, my + dy + q - 1), fill=c) for mx, my in marks]
     for dx in (-p, 0, p):
-        for dy in (-p, 0, p, 2 * p): d.text((x + dx, y + dy), s, font=ft, fill=out)
-    d.text((x, y), s, font=ft, fill=col)
+        for dy in (-p, 0, p, 2 * p): put(dx, dy, out)
+    put(0, 0, col)
 
 
 def box(f, x0, y0, x1, y1, fill=DG, edge=WHITE):
@@ -191,7 +225,7 @@ def frame(t):
                     x = cx + v * a * 2; y = cy - (620 - abs(v) * 1.5) * a + 1900 * a * a; x, y = round(x / P) * P, round(y / P) * P
                     d.rectangle((x, y, x + 2 * P - 1, y + 2 * P - 1), fill=(215, 240, 255))
             q = (t - p + VUELO) / VUELO; x0, y0 = 335, 1405
-            if 0 <= q < 1: wball(f, x0 + (cx - x0) * q, y0 + (cy - y0) * q - 620 * 4 * q * (1 - q))
+            if 0 <= q < 1: wball(f, x0 + (cx - x0) * q, y0 + (cy - y0) * q - 760 * 4 * q * (1 - q))
             if (LAGO if p == PLOF[0] else PLOF[0] + .45) <= t < p - VUELO: wball(f, x0, y0)
         text(f, "NIVEL 1", W / 2, 290, 56, LIME); text(f, "EL LAGO", W / 2, 380, 104)
         text(f, "BOLAS", 330, 580, 56, WHITE)
@@ -207,7 +241,7 @@ def frame(t):
                 if a < .1 or .25 < a < .33: f = Image.blend(f, Image.new("RGB", (W, H), WHITE), .75)
                 if a < .9:
                     dx, dy = [(16, -8), (-16, 8), (8, 16), (-8, -16)][int(a * 20) % 4]; g = Image.new("RGB", (W, H), (20, 10, 40)); g.paste(f, (dx, dy)); f = g
-                if a > .3 and int(a * 6) % 4 != 3: text(f, "ÚLTIMO", W / 2, 330, 136, RED); text(f, "NIVEL", W / 2, 510, 136, RED)
+                if a > .3 and int(a * 6) % 4 != 3: text(f, "ÚLTIMO", W / 2, 350, 136, RED); text(f, "NIVEL", W / 2, 520, 136, RED)
                 return f
             hole(f, BX + G5, BY); wball(f, BX, BY - 8)
             g = shade(f, .72); m = Image.new("L", (W, H), 0); d = ImageDraw.Draw(m); cx = BX + G5 / 2 + 5
