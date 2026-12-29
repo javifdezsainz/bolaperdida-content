@@ -1,7 +1,7 @@
 # Post: Modo un jugador
 
-- Status: borrador, vídeo v3 y texto pendientes del OK del owner
-- Video: `output/modo-un-jugador-v3.mp4` (sin música)
+- Status: borrador, vídeo v4 y texto pendientes del OK del owner
+- Video: `output/modo-un-jugador-v4.mp4` (sin música)
 - Planned date: sin decidir (hueco libre conocido: mar 5 ene 2027, 11:00)
 - Posted:
 

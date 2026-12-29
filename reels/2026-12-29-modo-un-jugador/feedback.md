@@ -16,3 +16,8 @@
 - Swing y putt se dibujan ahora con celdas de 6 px, como las de las imágenes originales.
 - «ÚLTIMO»: Ú del mismo tamaño que las demás letras, con la tilde encima. Es la única mayúscula con tilde en los textos de píxel.
 - Audio idéntico al de la v2. Vídeo y texto: sin aprobar todavía.
+- Owner sobre la v3: pide rehacer la última imagen en ChatGPT, más pixelada, «porque la tuya no queda muy bien».
+
+## v4 (2026-12-29)
+- Escena final con la imagen nueva del owner (`05b-cuatro-pixelada.png`), tal cual. El resto del vídeo y el audio, iguales que en la v3.
+- Vídeo y texto: sin aprobar todavía.

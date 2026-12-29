@@ -21,9 +21,7 @@ G5, G7, G12 = 170, 235, 400                    # px de 0,5 / 0,7 / 1,2 m
 BY = 1515; BX = 380                            # bola junto al putter
 
 
-# --- imágenes originales; solo la 5 va simplificada (assets/pixelate.py) ---
-def cells(n): return np.array(Image.open(f"{I}px/{n}.png").convert("RGB"))
-def up(a): return Image.fromarray(a.astype("uint8")).resize((W, H), Image.NEAREST)
+# --- imágenes originales, sin simplificar (la 5, en su versión 05b) ---
 OR, SK, SK2, NAVY, GR1, GR2, STEEL = (255, 122, 0), (255, 186, 130), (232, 140, 92), (28, 52, 122), (56, 62, 70), (98, 98, 106), (196, 206, 226)
 K = (10, 14, 16)
 
@@ -129,7 +127,7 @@ def nico_green(t, t0):
 
 BG, BASE = {}, {"lago": lake_base(), "green": green_base()}
 def bg(k):
-    if k not in BG: BG[k] = up(cells("05")) if k == "fin" else cover(I + {"menu": "01b-menu-retocada", "green": "03-ultimo-nivel", "over": "04-game-over"}[k] + ".png")
+    if k not in BG: BG[k] = cover(I + {"fin": "05b-cuatro-pixelada", "menu": "01b-menu-retocada", "green": "03-ultimo-nivel", "over": "04-game-over"}[k] + ".png")
     return BG[k].copy()
 
 
