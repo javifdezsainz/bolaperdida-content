@@ -100,7 +100,7 @@ Imagen 5 (vertical 9:16): el mismo green de la imagen 3, ahora con luz alegre de
 ```
 
 ## Assets needed
-- [ ] Imágenes ChatGPT (owner): 1, 2, 3, 4, 5
+- [ ] Imágenes ChatGPT (owner): 1 recibida; faltan 2, 3, 4, 5
 - [x] VO en `assets/vo-takes/`: usar 01-narrador-c (el acento cae en «di», medido; falta el oído de Javi) y 02-narrador-c (toma aprobada en «La gran evasión»)
 - [x] Tipografía de píxel: Press Start 2P (OFL, `brand/fonts/pixel/`), con acentos, ¿, ¡ y ×
 - [ ] App: `reels/2026-12-23-propositos-2027/assets/app/partidas-abiertas-enero.png` (demo, sábado 9 ene). Rehacer la fecha si se publica después del 8 ene.
@@ -112,3 +112,6 @@ Se escriben con el primer montaje, en `post.md`, para aprobarlos juntos.
 ## Risks / rights
 - Interfaz, personajes y sonidos originales: descartar cualquier parecido con un juego conocido.
 - Revisar logos en ropa, visera y bolsa.
+
+## Production notes
+- 2026-12-29 · `01-menu.png` recibida y válida: **referencia de estilo y de Nico**. Para montar se usa `01b-menu-retocada.png` (sin la arena bajo la bandera y sin los brillos de las gafas de la tercera silueta). Menú y textos en el cielo, entre y 250 y 780 px del vídeo; Nico y los pedestales quedan entre y 820 y 1400.
