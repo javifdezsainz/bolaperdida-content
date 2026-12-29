@@ -1,0 +1,57 @@
+{
+ "out": "/tmp/modo/video.mp4",
+ "voiceover": "/tmp/modo/mix.wav",
+ "words": "reels/2026-12-29-modo-un-jugador/assets/voiceover.words.json",
+ "duration": 34.8,
+ "no_captions": [
+  [
+   26.65,
+   34.8
+  ]
+ ],
+ "shots": [
+  {
+   "frames": "/tmp/modo/a/%04d.png",
+   "start": 0,
+   "end": 23.1
+  },
+  {
+   "src": "reels/2026-12-23-propositos-2027/assets/app/partidas-abiertas-enero.png",
+   "start": 23.1,
+   "end": 26.65,
+   "screen": {
+    "crop_y": [
+     40,
+     40
+    ]
+   },
+   "band": true,
+   "cap_y": 1450,
+   "spot": {
+    "rect": [
+     32,
+     749,
+     748,
+     963
+    ],
+    "from": 24.0,
+    "ramp": 0.25,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "brand/end-card/end-card.png",
+   "start": 26.65,
+   "end": 30.0,
+   "z": [
+    1,
+    1
+   ]
+  },
+  {
+   "frames": "/tmp/modo/b/%04d.png",
+   "start": 30.0,
+   "end": 34.8
+  }
+ ]
+}

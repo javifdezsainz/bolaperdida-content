@@ -1,0 +1,52 @@
+[
+ {
+  "word": "En",
+  "start": 0.15,
+  "end": 0.16
+ },
+ {
+  "word": "Bola",
+  "start": 0.24,
+  "end": 0.4
+ },
+ {
+  "word": "Perdida",
+  "start": 0.48,
+  "end": 0.96
+ },
+ {
+  "word": "encuentras",
+  "start": 1.08,
+  "end": 1.52
+ },
+ {
+  "word": "gente",
+  "start": 1.56,
+  "end": 1.84
+ },
+ {
+  "word": "de",
+  "start": 1.88,
+  "end": 1.92
+ },
+ {
+  "word": "tu",
+  "start": 2.0,
+  "end": 2.08
+ },
+ {
+  "word": "nivel",
+  "start": 2.24,
+  "end": 2.4
+ },
+ {
+  "word": "para",
+  "start": 2.48,
+  "end": 2.64
+ },
+ {
+  "word": "jugar.",
+  "start": 2.72,
+  "end": 3.28
+ }
+]
