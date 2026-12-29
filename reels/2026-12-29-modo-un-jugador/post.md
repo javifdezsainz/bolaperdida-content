@@ -1,7 +1,7 @@
 # Post: Modo un jugador
 
-- Status: borrador, vídeo v1 y texto pendientes del OK del owner
-- Video: `output/modo-un-jugador-v1.mp4` (sin música)
+- Status: borrador, vídeo v2 y texto pendientes del OK del owner
+- Video: `output/modo-un-jugador-v2.mp4` (sin música)
 - Planned date: sin decidir (hueco libre conocido: mar 5 ene 2027, 11:00)
 - Posted:
 
@@ -37,7 +37,7 @@ El pato pide que dejéis de tirarle bolas.
 ```
 
 ### Cover
-- Frame / time: 11.0 s (el putt de medio metro)
+- Frame / time: 11.5 s (el putt de medio metro)
 
 ### Link
 - Bio / stories: `bolaperdida.es/?utm_source=instagram&utm_medium=reel&utm_campaign=modo-un-jugador`

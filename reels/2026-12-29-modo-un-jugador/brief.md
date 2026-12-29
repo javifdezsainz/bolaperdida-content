@@ -3,8 +3,8 @@
 - Date: 2026-12-29
 - Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
-- Target length: ~34 s
-- Status: historia y estilo elegidos por el owner (2026-12-29); guion v3 aprobado (owner, 2026-12-29: «ok»), con voz solo en la app y la tarjeta final; vídeo v1 montado, sin aprobar
+- Target length: ~35 s
+- Status: historia y estilo elegidos por el owner (2026-12-29); guion v3 aprobado (owner, 2026-12-29: «ok»), con voz solo en la app y la tarjeta final; vídeo v2 montado, sin aprobar
 - Backlog: R34
 - Fecha: sin decidir. Hueco libre conocido: mar 5 ene 2027, 11:00.
 
