@@ -100,7 +100,7 @@ Imagen 5 (vertical 9:16): el mismo green de la imagen 3, ahora con luz alegre de
 ```
 
 ## Assets needed
-- [ ] Imágenes ChatGPT (owner): 1 y 2 recibidas; faltan 3, 4, 5
+- [ ] Imágenes ChatGPT (owner): 1, 2 y 3 recibidas; faltan 4, 5
 - [x] VO en `assets/vo-takes/`: usar 01-narrador-c (el acento cae en «di», medido; falta el oído de Javi) y 02-narrador-c (toma aprobada en «La gran evasión»)
 - [x] Tipografía de píxel: Press Start 2P (OFL, `brand/fonts/pixel/`), con acentos, ¿, ¡ y ×
 - [ ] App: `reels/2026-12-23-propositos-2027/assets/app/partidas-abiertas-enero.png` (demo, sábado 9 ene). Rehacer la fecha si se publica después del 8 ene.
@@ -116,3 +116,4 @@ Se escriben con el primer montaje, en `post.md`, para aprobarlos juntos.
 ## Production notes
 - 2026-12-29 · `01-menu.png` recibida y válida: **referencia de estilo y de Nico**. Para montar se usa `01b-menu-retocada.png` (sin la arena bajo la bandera y sin los brillos de las gafas de la tercera silueta). Menú y textos en el cielo, entre y 250 y 780 px del vídeo; Nico y los pedestales quedan entre y 820 y 1400.
 - 2026-12-29 · `02-lago.png` recibida y válida, sin retoques: guante en la izquierda, palo apoyado, pato mirando los círculos. Los círculos (centro ≈ 600,1250 de la imagen) se animan en cada «plof»; marcador BOLAS en el cielo.
+- 2026-12-29 · `03-ultimo-nivel.png` recibida y válida, sin retoques: sin guante, putter apoyado, green vacío. Bola y hoyo se dibujan a la derecha del putter (y ≈ 1290 de la imagen); textos en el cielo.
