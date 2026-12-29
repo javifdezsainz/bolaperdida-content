@@ -9,6 +9,7 @@ Todo lo **producido**: lo que está listo para el plan del lunes, lo programado 
 | Tipo | Pieza | Uso / pilar | Estado | Fecha | Enlace | Carpeta | Notas |
 |---|---|---|---|---|---|---|---|
 | 🎬 Reel | La funda del driver (cómic)  | community | 🟢 Lista |  |  | [reels/2026-12-23-la-funda-del-driver](../reels/2026-12-23-la-funda-del-driver) | Proponer en el plan del lunes 4 ene para el jueves 7 a las 11:00 (no antes: comparte tema con «Birdie sin testigos», del 24 dic). La app enseña partidas del sáb 9 ene: si sale más tarde, cambiar esa pantalla |
+| 🎬 Reel | Modo un jugador (videojuego pixel art)  | humour | ⏳ Programada | 2027-01-05 11:00 |  | [reels/2026-12-29-modo-un-jugador](../reels/2026-12-29-modo-un-jugador) | La app enseña partidas del sáb 9 ene: rehacer la captura si se publica después del 8 ene |
 | 🎬 Reel | Propósitos 2027 (marionetas)  | community | ⏳ Programada | 2026-12-31 13:30 |  | [reels/2026-12-23-propositos-2027](../reels/2026-12-23-propositos-2027) | De temporada: publicar entre el 29 dic y el 6 ene. Proponer en el plan del lunes 28 para el jueves 31 a las 13:30 |
 | 🎬 Reel | Los 7 golfistas que todos conocemos ♻️ | humour | ✅ Publicada | 2026-12-15T10:03 | [ver](https://www.instagram.com/reel/Dg9xPbMPxcT/) | [reels/2026-12-11-7-golfistas](../reels/2026-12-11-7-golfistas) |  |
 | 🎬 Reel | Birdie sin testigos ♻️ | community | ✅ Publicada | 2026-12-24T10:03 | [ver](https://www.instagram.com/reel/DhU8VbEKco2/) | [reels/2026-12-20-birdie-sin-testigos](../reels/2026-12-20-birdie-sin-testigos) |  |

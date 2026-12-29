@@ -2081,5 +2081,24 @@
     "link": "https://www.instagram.com/reel/Dhh0Gk9PBr6/"
    }
   ]
+ },
+ {
+  "id": "reel-modo-un-jugador",
+  "type": "reel",
+  "title": "Modo un jugador (videojuego pixel art)",
+  "pillar": "humour",
+  "folder": "reels/2026-12-29-modo-un-jugador",
+  "files": [
+   "reels/2026-12-29-modo-un-jugador/output/modo-un-jugador-final.mov"
+  ],
+  "post": "reels/2026-12-29-modo-un-jugador/post.md",
+  "evergreen": false,
+  "status": "scheduled",
+  "notes": "La app enseña partidas del sáb 9 ene: rehacer la captura si se publica después del 8 ene",
+  "added": "2026-12-29",
+  "queue": [
+   "2027-01-05-reel-modo-un-jugador"
+  ],
+  "next": "2027-01-05 11:00"
  }
 ]

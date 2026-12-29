@@ -991,6 +991,17 @@
    "link": ""
   },
   {
+   "id": "2027-01-05-reel-modo-un-jugador",
+   "when": "2027-01-05 11:00",
+   "day": "Mar 05/01",
+   "time": "11:00",
+   "type": "Reel",
+   "piece": "reel modo un jugador",
+   "iso": "2027-01-05T11:00",
+   "status": "Programado",
+   "link": ""
+  },
+  {
    "id": "2027-01-05-test-majors-sergio-respuesta",
    "when": "2027-01-05 19:00",
    "day": "Mar 05/01",

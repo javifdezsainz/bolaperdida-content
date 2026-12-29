@@ -96,6 +96,7 @@ Se actualiza solo cada vez que se aprueba o publica algo (`tools/publish.py`). H
 | Lun 04/01 09:00 | 📱 Story | test diametro hoyo pregunta | ⏳ Programado  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |
 | Lun 04/01 19:00 | 📱 Story | test diametro hoyo respuesta | ⏳ Programado  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |
 | Mar 05/01 09:00 | 📱 Story | test majors sergio pregunta | ⏳ Programado  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |
+| Mar 05/01 11:00 | 🎬 Reel | reel modo un jugador | ⏳ Programado  |  | [reels/2026-12-29-modo-un-jugador](../reels/2026-12-29-modo-un-jugador) |
 | Mar 05/01 19:00 | 📱 Story | test majors sergio respuesta | ⏳ Programado  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |
 | Mié 06/01 09:00 | 📱 Story | test bola colgando hoyo pregunta | ⏳ Programado  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |
 | Mié 06/01 19:00 | 📱 Story | test bola colgando hoyo respuesta | ⏳ Programado  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |
