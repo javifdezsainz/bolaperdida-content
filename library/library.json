@@ -1988,12 +1988,17 @@
   ],
   "post": "reels/2026-12-28-la-gran-evasion/post.md",
   "evergreen": false,
-  "status": "scheduled",
+  "status": "published",
   "notes": "La app enseña partidas del sáb 9 ene",
   "added": "2026-12-28",
   "queue": [
    "2026-12-29-reel-tunel-sand-wedge"
   ],
-  "next": "2026-12-29 11:00"
+  "published": [
+   {
+    "date": "2026-12-29T10:01:28+0000",
+    "link": "https://www.instagram.com/reel/Dhh0Gk9PBr6/"
+   }
+  ]
  }
 ]
