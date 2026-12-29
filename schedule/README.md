@@ -75,7 +75,7 @@ Se actualiza solo cada vez que se aprueba o publica algo (`tools/publish.py`). H
 | Dom 27/12 20:30 | 📱 Story | story por si te lo perdiste | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4061595694008189166) | [posts/2026-12-21-plan-semana](../posts/2026-12-21-plan-semana) |
 | Lun 28/12 09:00 | 📱 Story | test hoyuelos bola pregunta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4061973249692370420) | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |
 | Lun 28/12 19:00 | 📱 Story | test hoyuelos bola respuesta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4062275204659720282) | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |
-| Mar 29/12 09:00 | 📱 Story | test ryder valderrama 1997 pregunta | ⏳ Programado  |  | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |
+| Mar 29/12 09:00 | 📱 Story | test ryder valderrama 1997 pregunta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4062698121582325716) | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |
 | Mar 29/12 11:00 | 🎬 Reel | reel tunel sand wedge | ⏳ Programado  |  | [reels/2026-12-28-la-gran-evasion](../reels/2026-12-28-la-gran-evasion) |
 | Mar 29/12 19:00 | 📱 Story | test ryder valderrama 1997 respuesta | ⏳ Programado  |  | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |
 | Mié 30/12 09:00 | 📱 Story | test arena bunker pregunta | ⏳ Programado  |  | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |

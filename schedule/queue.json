@@ -1052,7 +1052,11 @@
   "files": [
    "posts/2026-12-26-test-diario/output/07.png"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "18094385663288023",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4062698121582325716",
+  "published_at": "2026-12-29T08:03:03+0000",
+  "error": null
  },
  {
   "id": "2026-12-29-test-ryder-valderrama-1997-respuesta",
