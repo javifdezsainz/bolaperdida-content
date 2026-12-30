@@ -3,29 +3,31 @@
 - Date: 2026-12-30
 - Pillar: core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
-- Target length: ~42 s
-- Status: historia elegida por el owner (2026-12-30); guion v2 pendiente de su aprobación; sin fecha
+- Target length: ~45 s
+- Status: historia elegida por el owner (2026-12-30); guion v3 pendiente de su aprobación; sin fecha
 - Backlog: R36
 
 ## Concept
 Dos desconocidos empiezan una partida de jóvenes, en primavera, y la terminan de viejos, en invierno: una partida que dura toda una amistad. Sin chistes: el owner pidió «una historia bonita» (excepción a «el humor primero» solo para este reel).
 
-Cambios del owner sobre la v1: los dos son hombres, envejecen en cada estación, fuera el gag del pétalo (no se entiende) y se queda «¿El sábado que viene?» «El sábado que viene.»
+Cambios del owner:
+- v1 → v2: los dos son hombres y envejecen en cada estación; fuera el gag del pétalo (no se entiende); se queda «¿El sábado que viene?» «El sábado que viene.»
+- v2 → v3: sin narrador en el hoyo 1; nada de abrazo en la segunda escena (demasiado cercano tan pronto); toda la parte de Bola Perdida sigue en acuarela y con tono de cuento, con la misma música de principio a fin.
 
 ## Hook (first 1–2 s)
-Campo inmenso en primavera y dos chicos que no se conocen junto a un almendro joven. Narrador, muy tranquilo: «En el hoyo uno no se conocían de nada.»
+Campo inmenso en primavera y dos chicos que no se conocen junto a un almendro joven. Sin narrador: el diálogo arranca en el primer segundo con «¿Vienes solo?».
 
 ## Script / voiceover
 | Time | Visual | Voiceover | On-screen text |
 |---|---|---|---|
-| 0–4 s | Img 1, primavera, 25 años: tee del 1, almendro joven en flor, los dos separados | Narrador: «En el hoyo uno no se conocían de nada.» | HOYO 1 |
-| 4–11 s | Img 2, primavera: frente a frente | Tomás: «¿Vienes solo?» · Julián: «Sí. ¿Y tú?» · Tomás: «También.» · Julián: «Pues ya somos dos.» | — |
-| 11–16 s | Img 3, verano, 40 años: a la sombra de una encina, campo dorado | Julián: «Voy a ser padre.» (Tomás lo abraza, sin palabras) | HOYO 7 |
-| 16–23 s | Img 4, otoño, 58 años: caminan entre chopos dorados, Tomás cabizbajo | Tomás: «Hoy no tengo ganas de hablar.» · Julián: «Pues jugamos callados.» | HOYO 13 |
-| 23–30 s | Img 5, invierno, 75 años: green del 18, escarcha, se dan la mano | Tomás: «¿El sábado que viene?» · (pausa) · Julián: «El sábado que viene.» | HOYO 18 |
-| 30–35 s | App, partidas abiertas | Narrador: «Hay partidas que duran toda la vida. Y empiezan con alguien que no conocías. Busca la tuya en Bola Perdida.» | — |
-| 35–38 s | End card | Narrador: «Crea tu cuenta gratis en bolaperdida punto es.» | — |
-| 38–43 s | Img 6, primavera otra vez: el mismo tee, el almendro ya enorme; los dos viejos y una chica joven con su bolsa | Tomás: «¿Vienes sola?» · Chica: «Sí.» · Julián: «Pues ya somos tres.» | — |
+| 0–8 s | Img 1 y 2, primavera, 25 años: tee del 1, almendro joven en flor; primero el paisaje, luego más cerca | Tomás: «¿Vienes solo?» · Julián: «Sí. ¿Y tú?» · Tomás: «También.» · Julián: «Pues ya somos dos.» | HOYO 1 |
+| 8–14 s | Img 3, verano, 40 años: sentados a la sombra de una encina, mirando el campo dorado, sin tocarse | Julián: «Voy a ser padre. Eres el primero que lo sabe.» (Tomás sonríe, callado) | HOYO 7 |
+| 14–20 s | Img 4, otoño, 58 años: caminan entre chopos dorados, Tomás cabizbajo | Tomás: «Hoy no tengo ganas de hablar.» · Julián: «Pues jugamos callados.» | HOYO 13 |
+| 20–26 s | Img 5, invierno, 75 años: green del 18, escarcha, se dan la mano | Tomás: «¿El sábado que viene?» · (pausa) · Julián: «El sábado que viene.» | HOYO 18 |
+| 26–31 s | Img 6: una chica joven, sola en su habitación, con la bolsa de golf en un rincón y el móvil en la mano | Narrador: «Hay partidas que duran toda la vida. Y todas empiezan con alguien que aún no conoces.» | — |
+| 31–34 s | Img 7: el móvil en acuarela, con la app repintada en el mismo estilo: partida de Julián y Tomás, falta uno | Sin voz | — |
+| 34–40 s | Img 8, primavera otra vez: el mismo tee, el almendro ya enorme; los dos viejos y la chica | Tomás: «¿Vienes sola?» · Chica: «Sí.» · Julián: «Pues ya somos tres.» | — |
+| 40–45 s | Cierre en acuarela: el cielo y el almendro de la img 8, con el logo sin modificar | Narrador: «Tu cuento empieza en bolaperdida punto es.» | Logo · CREA TU CUENTA GRATIS · bolaperdida.es |
 
 ## Personajes (propuesta)
 - **Julián** (siempre algo verde) y **Tomás** (siempre algo rojo): el color ayuda a reconocerlos aunque cambien de edad.
@@ -42,7 +44,34 @@ Campo inmenso en primavera y dos chicos que no se conocen junto a un almendro jo
 Animación japonesa pintada a mano: fondos de acuarela, luz suave, naturaleza enorme y figuras pequeñas, mucha calma. Personajes originales. No nombrar estudios, películas, artistas ni personajes.
 
 ## ChatGPT image prompts
-Pendientes de que el owner apruebe el guion.
+Conversación nueva: bloque 0 y después la imagen 1 como prueba de estilo. El resto, cuando el estilo y el guion estén aprobados.
+
+### 0 · Personajes y estilo
+```
+Vamos a crear una serie de imágenes verticales (formato 9:16) para un cuento corto y emotivo sobre dos amigos que juegan al golf toda la vida. Es la misma historia en cuatro estaciones: ellos envejecen y el paisaje cambia con ellos.
+
+ESTILO: fotograma de animación japonesa tradicional pintada a mano. Fondos de acuarela y gouache muy ricos, con pincelada visible y textura de papel. Naturaleza enorme y protagonista, cielos grandes con nubes voluminosas, luz suave, hierba movida por la brisa. Personajes dibujados con línea fina y colores planos y suaves, con caras sencillas y expresivas. Ambiente tranquilo, nostálgico y luminoso, de cuento. Que no parezca una fotografía ni un render 3D.
+
+DISEÑO ORIGINAL: personajes y escenarios inventados, que no se parezcan a ninguna persona real ni a ningún personaje o película existente.
+
+PERSONAJES (españoles, los dos diestros):
+- JULIÁN: delgado y alto, pelo castaño ondulado, cejas gruesas, lunar en la mejilla izquierda. Siempre lleva una prenda verde.
+- TOMÁS: más bajo y ancho de hombros, pelo negro liso con flequillo, cara redonda, orejas algo grandes. Siempre lleva una prenda roja.
+Los rasgos se mantienen a los 25, 40, 58 y 75 años. Cambian las canas, las arrugas, la postura y la ropa de cada época.
+
+ESCENARIO QUE SE REPITE: el tee del hoyo 1, una plataforma baja de hierba muy corta en lo alto de una colina suave, con un almendro al lado y vistas a un valle español con encinas y montañas al fondo. El almendro crece con los años.
+
+GOLF: guante blanco solo en la mano izquierda, y sin guante en el green. Nadie aparece nunca a mitad de un golpe. Palos de longitud realista.
+
+Deja cielo libre en la parte de arriba y no pongas caras en el tercio inferior, porque ahí van los subtítulos. Sin texto, sin logotipos, sin marcas, sin marcas de agua.
+
+Confírmame que lo has entendido y espera a que te pida la primera imagen.
+```
+
+### 1 · El tee del 1 (prueba de estilo)
+```
+Imagen 1 (vertical 9:16): primavera, primera hora de la mañana, hace unos cincuenta años. Tee del hoyo 1, con el valle inmenso, verde y lleno de flores silvestres. A un lado, un almendro muy joven, un arbolito fino de poco más de dos metros, en flor, con algunos pétalos en el aire. JULIÁN y TOMÁS, de 25 años, están de pie en la hierba, de cuerpo entero y pequeños frente al paisaje, separados por unos cuatro metros. No se conocen: se miran de reojo, tímidos, con una sonrisa apenas insinuada. JULIÁN lleva jersey verde de punto y pantalón beige; TOMÁS, polo rojo de cuello ancho y pantalón gris. Cada uno lleva al hombro una bolsa de golf sencilla de lona y cuero, con pocos palos, algunos con la cabeza de madera. Los dos llevan guante blanco solo en la mano izquierda. Los pies de ambos están sobre el mismo suelo. No hay nadie más.
+```
 
 ## Music / sound
-Se entrega sin música; el owner la añade en CapCut. Dejar aire entre frases y el tramo de otoño solo con música.
+Una sola pieza de principio a fin, con tono de cuento; la añade el owner en CapCut. No cambia al llegar a la app.
