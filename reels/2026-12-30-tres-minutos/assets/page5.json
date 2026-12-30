@@ -1,0 +1,36 @@
+{
+ "paper": [
+  255,
+  255,
+  255
+ ],
+ "panels": [
+  {
+   "src": "reels/2026-12-30-tres-minutos/assets/hook/p5-bola-escondida-limpia.png",
+   "box": [
+    50,
+    500,
+    980,
+    762
+   ],
+   "focus": [
+    0.5,
+    1
+   ],
+   "balloons": [
+    {
+     "text": "¿YA SE HAN IDO?",
+     "at": [
+      560,
+      622
+     ],
+     "tail": [
+      803,
+      960
+     ],
+     "size": 72
+    }
+   ]
+  }
+ ]
+}

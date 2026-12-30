@@ -17,3 +17,6 @@
 - Pendiente del owner: primer plano de bolas idénticas en lugar de la viñeta vacía (P1, abajo) y si se cambia el orden de las páginas 1 y 2.
 - Owner: la viñeta «Por ahí» debe partir de la posición de la viñeta anterior, para dar continuidad; el alto no puede señalar igual que el bajo. Imagen final: `p1b-senalan.png` (retoque en `retoque_senalan.py`).
 - El vuelo pasa a ser la página 1 y las bolas la 2 (propuesta de Claude, el owner aún no ha contestado). La pregunta de la P1 queda en «¿Dónde ha caído?» y la hace Él, que acaba de pegar.
+
+## v1 (2026-12-30)
+- Primer montaje completo, 33,8 s, sin música. A la espera de comentarios. Añadidos de Claude: golpe, paso de hoja y grillos muy bajos, y la bola parpadea en la última viñeta.
