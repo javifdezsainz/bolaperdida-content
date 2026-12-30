@@ -2124,5 +2124,24 @@
    "2027-01-12-reel-tres-minutos"
   ],
   "next": "2027-01-12 11:00"
+ },
+ {
+  "id": "reel-luz-hasta-el-15",
+  "type": "reel",
+  "title": "Luz hasta el 15 (tráiler falso de los 80)",
+  "pillar": "humour",
+  "folder": "reels/2026-12-30-luz-hasta-el-15",
+  "files": [
+   "reels/2026-12-30-luz-hasta-el-15/output/luz-hasta-el-15-final.mp4"
+  ],
+  "post": "reels/2026-12-30-luz-hasta-el-15/post.md",
+  "evergreen": false,
+  "status": "scheduled",
+  "notes": "La app enseña partidas del sáb 23 ene: rehacer la captura si se publica después del 22 ene",
+  "added": "2026-12-30",
+  "queue": [
+   "2027-01-19-reel-luz-hasta-el-15"
+  ],
+  "next": "2027-01-19 11:00"
  }
 ]

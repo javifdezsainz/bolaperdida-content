@@ -4,9 +4,9 @@
 - Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~35 s
-- Status: historia elegida por el owner (2026-12-30: «primero luz del 15»); guion v1 y estilo aprobados (owner, 2026-12-30: «ok»); v2 del vídeo enviada (cambios de Javi en `feedback.md`)
+- Status: programado para el mar 19 ene 2027, 11:00; guion, estilo, vídeo final y texto aprobados (owner, 2026-12-30)
 - Backlog: R37
-- Publicación: sin fecha. Es un chiste de invierno: conviene publicarlo en enero o a principios de febrero.
+- Publicación: mar 19 ene 2027, 11:00 (aprobada). La captura de la app enseña el sábado 23 de enero: no pasar del 22.
 
 ## Concept
 Tráiler falso de un taquillazo de los ochenta: cuatro amigos salen a las 14:30 en pleno enero e intentan acabar los 18 hoyos antes de que se vaya el sol.
@@ -117,5 +117,5 @@ Se entrega sin música; el owner añade sintetizadores en CapCut.
 - 2026-12-30 · `05-carrera.png` recibida y válida: guante de Nico en la izquierda, palos y bolas por el suelo, sin logos. Montaje: cerrado en Nico para «Seguid sin mí…», corte a Bea para «¡Que el coche es tuyo!» y plano entero después.
 - 2026-12-30 · `06-putt.png` recibida y válida: agarre, bola y hoyo correctos para una diestra, sin guantes ni logos. Montaje: subtítulos sobre las piernas (`cap_y` ≈ 1130) para no tapar la bola; los móviles parpadean y se apagan antes de «¿Ha entrado?».
 - 2026-12-30 · Imagen 7 v1 y v2 **no válidas** (`provisionales/`). v1: a Javi le parece que la bola flota en el hoyo. v2: hoyo y bola bien, pero cambian las personas y la ropa y aparece un borde de papel. Se espera una nueva como `07-final.png`.
-- 2026-12-30 · Montaje listo a falta de la 7: `stitch_vo.py` (voces) y `montar.py` (vídeo; usa `efectos.py` para la hierba, el apagón y el título). Dura 41 s. Captura de la app con sábado 23 de enero: rehacerla si se publica después del 22. Propuesta de rótulo final: «¿HASTA QUÉ HOYO LLEGAS TÚ?» (falta el OK de Javi).
+- 2026-12-30 · Montaje listo a falta de la 7: `stitch_vo.py` (voces) y `montar.py` (vídeo; usa `efectos.py` para la hierba, el apagón y el título). Dura 41 s. Captura de la app con sábado 23 de enero: rehacerla si se publica después del 22. Propuesta de rótulo final: «¿HASTA QUÉ HOYO LLEGAS TÚ?» (aprobado).
 - 2026-12-30 · `07-final.png` (v3) recibida y válida. v1 del vídeo montada: 41 s, sin música ni efectos. El cierre abre con la bola en el fondo del hoyo (responde a «¿Ha entrado?») y corta a los cuatro.

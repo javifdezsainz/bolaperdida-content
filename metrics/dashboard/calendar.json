@@ -1077,6 +1077,17 @@
    "iso": "2027-01-12T11:00",
    "status": "Programado",
    "link": ""
+  },
+  {
+   "id": "2027-01-19-reel-luz-hasta-el-15",
+   "when": "2027-01-19 11:00",
+   "day": "Mar 19/01",
+   "time": "11:00",
+   "type": "Reel",
+   "piece": "reel luz hasta el 15",
+   "iso": "2027-01-19T11:00",
+   "status": "Programado",
+   "link": ""
   }
  ],
  "meta": [

@@ -1,8 +1,8 @@
 # Post: Luz hasta el 15
 
-- Status: draft (texto y primer comentario enviados al owner el 2026-12-30, sin aprobar)
-- Video: `output/luz-hasta-el-15-v2.mp4` (sin música)
-- Planned date: sin decidir. La captura de la app enseña partidas del sábado 23 de enero: rehacerla si se publica después del 22.
+- Status: approved · scheduled 2027-01-19 11:00 (vídeo, texto, primer comentario y fecha aprobados por el owner, 2026-12-30)
+- Video: `output/luz-hasta-el-15-final.mp4`: audio del owner (música en CapCut) sin tocar, con la imagen de la v2 a 1080×1920, porque su exportación venía a 720×1280. `output/luz-hasta-el-15-capcut-original.mp4`: su exportación. `output/luz-hasta-el-15-v2.mp4`: máster sin música
+- Planned date: mar 19 ene 2027, 11:00. La captura de la app enseña partidas del sábado 23 de enero: rehacerla si se publica después del 22.
 - Posted: —
 
 ## Instagram Reels
