@@ -1,0 +1,8 @@
+# Feedback: Cuatro estaciones
+
+## v1 (owner, 2026-12-30, 21:53)
+1. «También» suena raro: debe sonar natural → «Yo también.» (Antonio, toma nueva).
+2. Hoyo 7: solo «Voy a ser padre»; fuera «Eres el primero que lo sabe». Tomás debería mirarlo y ponerle el brazo en el hombro → imagen nueva `03b-mano.png`, pedida al owner; `montar.py` la usa en cuanto exista.
+3. «¿El sábado que viene?» suena muy juvenil → voz de «Pues jugamos callados» (Rodrigo). Es la de Julián, así que ahora pregunta Julián y contesta Tomás (Luis); Tomás conserva a Luis en «¿Vienes sola?».
+4. La voz de Alba, más juvenil → tres opciones enviadas (`assets/casting/casting-alba.mp4`): Lía `anxpogu2yu4T91ajAsSp` (puesta por ahora), Alba `5gLTD5SjO7q6dFtEZlUY`, Raquel `1eHrpOW5l98cxiSRjbzJ`.
+5. «Tu cuento empieza…» no gusta (cursi) → cuatro opciones en una tarjeta; en el audio va «El sábado que viene, no juegues solo». Las tomas de las otras son `c2`, `c3` y `c4`.

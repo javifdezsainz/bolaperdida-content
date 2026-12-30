@@ -7,7 +7,7 @@ A=os.path.dirname(os.path.abspath(__file__));R=os.path.abspath(A+"/../../..");W,
 GR,LI,CR=(11,61,46),(200,242,90),(255,247,228)
 V=json.load(open(A+"/voiceover.json"));F={r["k"]:r for r in V["frases"]};DUR=V["dur"]
 def mid(a,b,q=.55):return F[a]["b"]+(F[b]["a"]-F[a]["b"])*q
-T=dict(dos=F["j2"]["a"]-.12,ver=mid("j2","j3"),oto=mid("j3","t3"),inv=mid("j4","t4"),alba=mid("j5","n1"),movil=F["n1"]["sub"][2][0]-.12,tres=F["t5"]["a"]-.75,jov=F["a1"]["b"]+.75,cierre=F["j6"]["b"]+.85)
+T=dict(mano=F["j3"]["b"]+.3,dos=F["j2"]["a"]-.12,ver=mid("j2","j3"),oto=mid("j3","t3"),inv=mid("j4","j5"),alba=mid("t4","n1"),movil=F["n1"]["sub"][2][0]-.12,tres=F["t5"]["a"]-.75,jov=F["a1"]["b"]+.75,cierre=F["j6"]["b"]+.85)
 h=A+"/hook/"
 # inicio, imagen, zoom ini/fin, centro ini/fin (0-1), entrada (s de fundido en acuarela), partículas, hoyo
 S=[(0,h+"01-tee.png",1.0,1.07,(.5,.5),(.5,.42),0,"petalo","HOYO 1"),
@@ -119,6 +119,8 @@ G0,G1=T["jov"]-.55,T["jov"]+.55
 def cuadro(t):
     i=max(j for j,s in enumerate(S) if s[0]<=t);a,p,*_,fd,tp,hoyo=S[i]
     def base(j,t):
+        if j==2 and os.path.exists(h+"03b-mano.png") and t>T["mano"]:
+            q=ease((t-T["mano"])/.4);n=plano(2,t,h+"03b-mano.png");return n if q>=1 else Image.blend(plano(2,t),n,q)
         if j!=7:return plano(j,t)
         q=ease((t-T["jov"]+.16)/.32)
         if q<=0:return plano(7,t)
@@ -132,7 +134,7 @@ def cuadro(t):
     if i==len(S)-1:cierre(f,t-a)
     for r in V["frases"]:
         for x,y,s in r["sub"]:
-            if x-.05<=t<=y:subtitulo(f,s,min(1,(t-x+.05)/.12,(y-t)/.12),1495 if i==6 else 1420)
+            if s and x-.05<=t<=y:subtitulo(f,s,min(1,(t-x+.05)/.12,(y-t)/.12),1495 if i==6 else 1420)
     return f
 def tramo(a):
     k,n0,n1=a;o=f"/tmp/ce{k}.mp4";p=subprocess.Popen(["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","rgb24","-s",f"{W}x{H}","-r",str(FPS),"-i","-","-c:v","libx264","-threads","1","-preset","veryfast","-crf","17","-pix_fmt","yuv420p",o],stdin=subprocess.PIPE)

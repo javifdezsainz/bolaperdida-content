@@ -1,0 +1,42 @@
+[
+ {
+  "word": "Aquí",
+  "start": 0.22,
+  "end": 0.4
+ },
+ {
+  "word": "siempre",
+  "start": 0.48,
+  "end": 0.88
+ },
+ {
+  "word": "falta",
+  "start": 0.96,
+  "end": 1.28
+ },
+ {
+  "word": "alguien.",
+  "start": 1.36,
+  "end": 2.04
+ },
+ {
+  "word": "Bola",
+  "start": 2.46,
+  "end": 2.72
+ },
+ {
+  "word": "perdída",
+  "start": 2.8,
+  "end": 3.2
+ },
+ {
+  "word": "punto",
+  "start": 3.28,
+  "end": 3.6
+ },
+ {
+  "word": "es.",
+  "start": 3.68,
+  "end": 4.24
+ }
+]

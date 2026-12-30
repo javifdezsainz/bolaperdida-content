@@ -1,0 +1,42 @@
+[
+ {
+  "word": "Busca",
+  "start": 0.16,
+  "end": 0.4
+ },
+ {
+  "word": "la",
+  "start": 0.48,
+  "end": 0.56
+ },
+ {
+  "word": "tuya",
+  "start": 0.6,
+  "end": 1.04
+ },
+ {
+  "word": "en",
+  "start": 1.12,
+  "end": 1.28
+ },
+ {
+  "word": "bola",
+  "start": 1.32,
+  "end": 1.6
+ },
+ {
+  "word": "perdída",
+  "start": 1.68,
+  "end": 2.08
+ },
+ {
+  "word": "punto",
+  "start": 2.16,
+  "end": 2.4
+ },
+ {
+  "word": "es.",
+  "start": 2.56,
+  "end": 3.12
+ }
+]
