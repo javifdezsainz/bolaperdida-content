@@ -55,7 +55,7 @@ ESTILO: fotograma de animación japonesa tradicional pintada a mano. Fondos de a
 DISEÑO ORIGINAL: personajes y escenarios inventados, que no se parezcan a ninguna persona real ni a ningún personaje o película existente.
 
 PERSONAJES (españoles, los dos diestros):
-- JULIÁN: delgado y alto, pelo castaño ondulado, cejas gruesas, lunar en la mejilla izquierda. Siempre lleva una prenda verde.
+- JULIÁN: delgado y alto, pelo castaño ondulado, cejas gruesas, lunar en la mejilla derecha. Siempre lleva una prenda verde.
 - TOMÁS: más bajo y ancho de hombros, pelo negro liso con flequillo, cara redonda, orejas algo grandes. Siempre lleva una prenda roja.
 Los rasgos se mantienen a los 25, 40, 58 y 75 años. Cambian las canas, las arrugas, la postura y la ropa de cada época.
 
@@ -73,5 +73,30 @@ Confírmame que lo has entendido y espera a que te pida la primera imagen.
 Imagen 1 (vertical 9:16): primavera, primera hora de la mañana, hace unos cincuenta años. Tee del hoyo 1, con el valle inmenso, verde y lleno de flores silvestres. A un lado, un almendro muy joven, un arbolito fino de poco más de dos metros, en flor, con algunos pétalos en el aire. JULIÁN y TOMÁS, de 25 años, están de pie en la hierba, de cuerpo entero y pequeños frente al paisaje, separados por unos cuatro metros. No se conocen: se miran de reojo, tímidos, con una sonrisa apenas insinuada. JULIÁN lleva jersey verde de punto y pantalón beige; TOMÁS, polo rojo de cuello ancho y pantalón gris. Cada uno lleva al hombro una bolsa de golf sencilla de lona y cuero, con pocos palos, algunos con la cabeza de madera. Los dos llevan guante blanco solo en la mano izquierda. Los pies de ambos están sobre el mismo suelo. No hay nadie más.
 ```
 
+### 2 · Pues ya somos dos
+```
+Imagen 2 (vertical 9:16): el mismo tee, la misma mañana de primavera, unos segundos después. Mismos personajes, ropa, bolsas y colores que en la imagen 1. Ahora JULIÁN y TOMÁS están más cerca, a poco más de un metro, vistos de rodillas para arriba, girados el uno hacia el otro, con las dos caras bien visibles. JULIÁN habla con una sonrisa tímida y la boca entreabierta; TOMÁS sonríe con la boca cerrada, aliviado. No se tocan. Cada uno sujeta con la mano izquierda, la del guante, la correa de su bolsa al hombro. Detrás, unas ramas del almendro joven en flor, el valle y las montañas. Pétalos en el aire.
+```
+
+### 3 · Hoyo 7, verano (40 años)
+```
+Imagen 3 (vertical 9:16): pleno verano, quince años después, en el mismo campo. JULIÁN y TOMÁS, ahora de 40 años, descansan sentados en la hierba, a la sombra de una encina enorme, con un palmo de distancia entre ellos y sin tocarse. Se les ve de frente, de cuerpo entero, con las dos caras visibles en la mitad de la imagen. Son claramente los mismos de la imagen 1: mismos rasgos, el lunar de JULIÁN en la misma mejilla, pero con cara de adultos, primeras arrugas en los ojos y TOMÁS con el pelo algo más corto. JULIÁN, con polo verde claro y pantalón corto beige, mira una bola blanca que tiene entre las manos, emocionado, con una sonrisa pequeña. TOMÁS, con polo rojo y pantalón corto gris, mira al horizonte y sonríe, callado. Los dos se han quitado el guante. Sus bolsas de golf, ya más modernas y sin marcas, están tumbadas en la hierba a los lados. Detrás, los campos de trigo dorados, calima, un cielo inmenso con una gran nube blanca y luz de mediodía que se cuela entre las hojas.
+```
+
+### 4 · Hoyo 13, otoño (58 años)
+```
+Imagen 4 (vertical 9:16): otoño, casi veinte años después, en el mismo campo. JULIÁN y TOMÁS, de 58 años, caminan hacia nosotros por una calle de hierba entre dos hileras de chopos altísimos y dorados. Se les ve de cuerpo entero, uno al lado del otro, con las caras visibles. Son los mismos de las imágenes anteriores, con el pelo entrecano, más arrugas y JULIÁN con el lunar en la misma mejilla. TOMÁS, con jersey rojo oscuro y pantalón gris, camina cabizbajo, triste, con los ojos en el suelo. JULIÁN, con chaqueta verde y pantalón marrón, va a su lado, a su mismo paso, y lo mira de reojo con cariño y preocupación, sin tocarlo. Cada uno tira de su carro de golf de dos ruedas, con la bolsa encima, con la mano derecha. Los dos llevan guante blanco solo en la mano izquierda. Hojas amarillas en el suelo y cayendo despacio. Cielo grande y nublado, con un claro de luz cálida al fondo.
+```
+
+### 5 · Hoyo 18, invierno (75 años)
+```
+Imagen 5 (vertical 9:16): invierno, muchos años después, en el green del hoyo 18 del mismo campo. JULIÁN y TOMÁS, de 75 años, se dan la mano derecha al terminar la partida, de pie, uno frente al otro, con las dos caras visibles de perfil o tres cuartos. Se les ve de cuerpo entero. Son los mismos de siempre, ya mayores: pelo blanco, JULIÁN ondulado y algo encorvado, con sus cejas gruesas, ahora blancas, y el lunar en la misma mejilla; TOMÁS con la cara redonda y las orejas grandes. JULIÁN lleva abrigo corto verde y bufanda; TOMÁS, jersey grueso rojo y chaleco gris. Se miran con una sonrisa tranquila, de amigos de toda la vida. Se han quitado la gorra y la sujetan con la mano izquierda. Nadie lleva guante. Los dos putters descansan en la hierba, a su lado. A un par de metros, el hoyo con la bandera puesta, lisa y sin número. El green está limpio y verde; alrededor, escarcha blanca en la hierba alta, árboles desnudos y las montañas nevadas. Vaho suave al respirar. Sol bajo de invierno, luz dorada muy tenue y sombras largas.
+```
+
 ## Music / sound
 Una sola pieza de principio a fin, con tono de cuento; la añade el owner en CapCut. No cambia al llegar a la app.
+
+## Production notes
+- 2026-12-30 · `01-tee.png` (941×1672) recibida y válida: **referencia de estilo y de personajes**. Guantes en la izquierda, sin logos, verde y rojo claros. El lunar de Julián ha salido en la mejilla derecha (el prompt pedía la izquierda): se queda en la derecha en todas.
+- El nuevo final (imágenes 6 a 8 y cierre) sigue pendiente del OK del owner; sus prompts se escriben después.
+- Imagen 5: escarcha solo alrededor, nunca sobre el green (con el green helado no se juega).
