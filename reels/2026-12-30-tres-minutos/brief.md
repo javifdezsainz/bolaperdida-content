@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~30 s
-- Status: v2 montada (2026-12-30), a la espera del OK del owner al vídeo y al texto · `output/tres-minutos-v2.mp4`
+- Status: vídeo final del owner recibido (2026-12-30); faltan su OK al texto y la fecha · `output/tres-minutos-final.mov`
 - Backlog: R35
 - Fecha: sin decidir, sin caducidad.
 

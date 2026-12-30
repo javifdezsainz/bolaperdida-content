@@ -24,3 +24,4 @@
 
 ## v2 (2026-12-30)
 - Fuera el golpe: el reel empieza en silencio hasta el primer paso de página (4,6 s). El resto, igual.
+- Owner: envía su montaje de CapCut con música, sin comentarios. Revisado: sale de la v2 (sin el golpe), voz 16,8 dB sobre la música, sin fotogramas negros.
