@@ -23,7 +23,7 @@ y=np.zeros(int(total*SR));i=int(NARR*SR);y[i:i+len(x)]+=x
 def add(name,t,lufs):
     g=f"{A}/sfx/{name}.mp3";h=pcm(g,f"volume={gain(g,lufs)}dB,alimiter=limit=0.6:level=false");i=max(0,int(t*SR));n=min(len(h),len(y)-i);y[i:i+n]+=h[:n]
 for p in P[1:]: add("hoja",p[1]-.05,-30)
-add("hoja",APP-.05,-30);add("golpe",0,-27);add("grillos",13.2,-32)
+add("hoja",APP-.05,-30);add("grillos",13.2,-32)
 vo=f"{A}/voiceover.mp3";subprocess.run(["ffmpeg","-v","error","-y","-f","s16le","-ar",str(SR),"-ac","1","-i","-","-b:a","192k",vo],input=np.clip(y,-32767,32767).astype(np.int16).tobytes(),check=True)
 json.dump(W,open(f"{A}/voiceover.words.json","w"),ensure_ascii=False,indent=1)
 crea=next(q["start"] for q in W if "Crea" in q["word"])

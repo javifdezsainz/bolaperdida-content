@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~30 s
-- Status: v1 montada (2026-12-30), a la espera del OK del owner al vídeo y al texto · `output/tres-minutos-v1.mp4`
+- Status: v2 montada (2026-12-30), a la espera del OK del owner al vídeo y al texto · `output/tres-minutos-v2.mp4`
 - Backlog: R35
 - Fecha: sin decidir, sin caducidad.
 
@@ -39,7 +39,7 @@ Páginas con `tools/comic_page.py`, bocadillos en Patrick Hand.
 - [x] P3: 2 imágenes, `assets/page3.json`
 - [x] P4: 2 imágenes, `assets/page4.json`
 - [x] Última viñeta (`assets/page5.json`)
-- [x] VO (toma b), captura de la app (sábado 16 de enero), efectos: golpe, paso de hoja y grillos. Montaje: `assets/build.py`
+- [x] VO (toma b), captura de la app (sábado 16 de enero), efectos: paso de hoja y grillos. Montaje: `assets/build.py`
 
 ## Music / sound
 Sin música en la entrega (CapCut).

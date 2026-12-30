@@ -20,3 +20,7 @@
 
 ## v1 (2026-12-30)
 - Primer montaje completo, 33,8 s, sin música. A la espera de comentarios. Añadidos de Claude: golpe, paso de hoja y grillos muy bajos, y la bola parpadea en la última viñeta.
+- Owner: «tiene un ruido muy raro justo al comienzo». Era el golpe de golf (efecto generado, saturado).
+
+## v2 (2026-12-30)
+- Fuera el golpe: el reel empieza en silencio hasta el primer paso de página (4,6 s). El resto, igual.

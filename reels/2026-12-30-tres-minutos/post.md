@@ -1,7 +1,7 @@
 # Post: Tres minutos
 
-- Status: borrador · vídeo v1 y texto a la espera del OK del owner
-- **Vídeo:** `output/tres-minutos-v1.mp4` (sin música; el owner la añade en CapCut)
+- Status: borrador · vídeo v2 y texto a la espera del OK del owner
+- **Vídeo:** `output/tres-minutos-v2.mp4` (sin música; el owner la añade en CapCut)
 - Fecha: sin decidir. La captura de la app enseña partidas del sábado 16 de enero: vale del 9 al 15 de enero; si cambia, rehacerla.
 - Posted: —
 
