@@ -128,3 +128,4 @@ Una sola pieza de principio a fin, con tono de cuento; la añade el owner en Cap
 - 2026-12-30 · `06-alba.png` y `07-movil.png` recibidas y válidas, sin logos.
 - 2026-12-30 · Pantalla de la app en acuarela: `assets/app/pantalla.py` → `movil-app.png`. Es una versión simplificada de la app real (partida abierta, Julián y Tomás, falta uno), con el logo sin deformar. Las caras salen de la imagen 5: **volver a lanzarlo cuando llegue `05-invierno.png`** y revisar los recortes (`CARAS`).
 - 2026-12-30 · Imagen 5 v2 aceptada y retocada (`retoque_invierno.py` → `05-invierno.png`): mano sin guante, pelo y cejas blancos. App regenerada con esas caras. Si la 8 llega con el pelo gris, aplicar el mismo retoque.
+- 2026-12-30 · Imagen 8 v1 **no válida** (owner: «ha perdido la referencia de los personajes»; `provisionales/`). Se repite en una conversación limpia, con la 1, la 5 retocada y la 6 como referencias.
