@@ -121,3 +121,6 @@ Una sola pieza de principio a fin, con tono de cuento; la añade el owner en Cap
 - El owner dio el OK al nuevo final. La chica se llama Alba y va siempre de amarillo. La pantalla de la imagen 7 se pide lisa: la app repintada en acuarela se añade en el montaje.
 - Imagen 5: escarcha solo alrededor, nunca sobre el green (con el green helado no se juega).
 - 2026-12-30 · `02-dos.png` recibida y válida: habla Julián, guantes en la izquierda, mismo lunar, ropa y bolsas que en la 1, sin logos.
+- 2026-12-30 · `03-verano.png` recibida y válida: sin guantes, sin logos, mismos rasgos y mismo lunar; Julián con la boca cerrada, así que su frase va sobre un acercamiento lento.
+- 2026-12-30 · `04-otono.png` recibida y válida; borrado el dibujito de los dos guantes. Tomás tira del carro con la mano del guante: se acepta. Tomás tiene la boca cerrada: su frase va sobre plano entero o sobre Julián mirándolo.
+- 2026-12-30 · Casting de voces enviado al owner (`assets/casting/`).
