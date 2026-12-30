@@ -1,16 +1,16 @@
 {
- "out": "reels/2026-12-30-luz-hasta-el-15/output/luz-hasta-el-15-v1.mp4",
+ "out": "reels/2026-12-30-luz-hasta-el-15/output/luz-hasta-el-15-v2.mp4",
  "voiceover": "reels/2026-12-30-luz-hasta-el-15/assets/voiceover.mp3",
  "words": "reels/2026-12-30-luz-hasta-el-15/assets/voiceover.words.json",
- "duration": 41.432,
+ "duration": 44.45,
  "no_captions": [
   [
-   24.845,
-   27.736
+   25.508,
+   30.754
   ],
   [
-   32.599000000000004,
-   35.849999999999994
+   35.618,
+   38.867999999999995
   ]
  ],
  "shots": [
@@ -30,7 +30,7 @@
   {
    "src": "reels/2026-12-30-luz-hasta-el-15/assets/hook/02-amenaza-montaje.png",
    "start": 3.5679999999999996,
-   "end": 6.298,
+   "end": 6.4079999999999995,
    "z": [
     1.0,
     1.7
@@ -42,7 +42,7 @@
   },
   {
    "src": "reels/2026-12-30-luz-hasta-el-15/assets/hook/04-espera.png",
-   "start": 6.298,
+   "start": 6.4079999999999995,
    "end": 8.56,
    "z": [
     1.22,
@@ -62,7 +62,7 @@
   {
    "src": "reels/2026-12-30-luz-hasta-el-15/assets/hook/04-espera.png",
    "start": 8.56,
-   "end": 9.762,
+   "end": 9.712,
    "z": [
     1.0,
     1.0
@@ -70,13 +70,13 @@
   },
   {
    "frames": "/tmp/luz15/hierba/%04d.png",
-   "start": 9.762,
-   "end": 12.922
+   "start": 9.712,
+   "end": 13.09
   },
   {
    "src": "reels/2026-12-30-luz-hasta-el-15/assets/hook/05-carrera.png",
-   "start": 12.922,
-   "end": 15.415,
+   "start": 13.09,
+   "end": 15.583,
    "z": [
     1.3,
     1.36
@@ -94,8 +94,8 @@
   },
   {
    "src": "reels/2026-12-30-luz-hasta-el-15/assets/hook/05-carrera.png",
-   "start": 15.415,
-   "end": 17.035,
+   "start": 15.583,
+   "end": 17.583,
    "z": [
     1.75,
     1.85
@@ -114,8 +114,8 @@
   },
   {
    "src": "reels/2026-12-30-luz-hasta-el-15/assets/hook/05-carrera.png",
-   "start": 17.035,
-   "end": 17.366999999999997,
+   "start": 17.583,
+   "end": 17.924999999999997,
    "z": [
     1.0,
     1.0
@@ -123,14 +123,14 @@
   },
   {
    "frames": "/tmp/luz15/apagon/%04d.png",
-   "start": 17.366999999999997,
-   "end": 24.845,
+   "start": 17.924999999999997,
+   "end": 25.508,
    "cap_y": 1130
   },
   {
    "frames": "/tmp/luz15/titulo/%04d.png",
-   "start": 24.845,
-   "end": 27.736
+   "start": 25.508,
+   "end": 30.754
   },
   {
    "src": "reels/2026-12-30-luz-hasta-el-15/assets/app/partidas-abiertas-23-ene.png",
@@ -142,8 +142,8 @@
    },
    "band": true,
    "cap_y": 1450,
-   "start": 27.736,
-   "end": 30.252,
+   "start": 30.754,
+   "end": 33.269999999999996,
    "spot": {
     "rect": [
      306,
@@ -151,7 +151,7 @@
      636,
      341
     ],
-    "from": 28.236,
+    "from": 31.254,
     "ramp": 0.25,
     "zoom": 1.0
    }
@@ -166,8 +166,8 @@
    },
    "band": true,
    "cap_y": 1450,
-   "start": 30.252,
-   "end": 32.599000000000004,
+   "start": 33.269999999999996,
+   "end": 35.618,
    "spot": {
     "rect": [
      32,
@@ -175,15 +175,15 @@
      748,
      963
     ],
-    "from": 30.252,
+    "from": 33.269999999999996,
     "ramp": 0.25,
     "zoom": 1.0
    }
   },
   {
    "src": "brand/end-card/end-card.png",
-   "start": 32.599000000000004,
-   "end": 35.849999999999994,
+   "start": 35.618,
+   "end": 38.867999999999995,
    "z": [
     1.0,
     1.0
@@ -191,28 +191,8 @@
   },
   {
    "src": "reels/2026-12-30-luz-hasta-el-15/assets/hook/07-final.png",
-   "start": 35.849999999999994,
-   "end": 38.098,
-   "z": [
-    1.9,
-    2.05
-   ],
-   "pan": [
-    [
-     0.49,
-     0.8
-    ],
-    [
-     0.49,
-     0.8
-    ]
-   ],
-   "cap_y": 960
-  },
-  {
-   "src": "reels/2026-12-30-luz-hasta-el-15/assets/hook/07-final.png",
-   "start": 38.098,
-   "end": 41.432,
+   "start": 38.867999999999995,
+   "end": 44.45,
    "z": [
     1.0,
     1.0
@@ -224,8 +204,8 @@
     ],
     "y": 270,
     "size": 118,
-    "from": 39.357,
-    "until": 41.432
+    "from": 42.376,
+    "until": 44.45
    }
   }
  ]

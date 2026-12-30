@@ -2,8 +2,8 @@
 import json,subprocess,re,os,array
 A=os.path.dirname(os.path.abspath(__file__));SR=44100
 # (toma, pausa después, silencio interno máximo)
-TAKES=[("01-narrador-c",.35,.3),("02-narrador-c",.35,.15),("03-sara-a",.15,.1),("04-marcos-a",.15,.1),("05-sara-a",1.1,.15),("06-nico-b",.25,.2),("07-bea-a",.6,.1),("08-narrador-c",.9,.3),("09-marcos-b",.45,.1),("10-sara-a",.6,.1),("11-narrador-a",.5,.2),("12-narrador-d",.3,.2),("13-narrador-e",.4,.12),("14-narrador-c",.9,.3)]
-SUSURROS=("03","04","05","09")  # 2 dB por debajo
+TAKES=[("01-narrador-c",.35,.3),("02-narrador-c",.35,.15),("03-sara-d",.15,.1),("04-marcos-c",.15,.1),("05-sara-c",1.1,.15),("06-nico-b",.25,.2),("07-bea-c",.6,.1),("08-narrador-c",.9,.3),("09-marcos-c",.45,.1),("10-sara-a",.6,.1),("11-narrador-c",.6,.45),("12-narrador-d",.3,.2),("13-narrador-e",.4,.12),("14-narrador-c",.9,.3)]
+SUSURROS=()  # nadie susurra (owner, v1)
 def cortes(x,mx):
     """Tramos (ini,fin) que se quitan del centro de cada silencio más largo que mx."""
     w=SR//100;q=[max(map(abs,x[i:i+w]),default=0)<250 for i in range(0,len(x),w)]+[False];r=[];i=None

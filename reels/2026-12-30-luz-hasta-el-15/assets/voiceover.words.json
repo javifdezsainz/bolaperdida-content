@@ -76,382 +76,407 @@
  },
  {
   "word": "Lleva",
-  "start": 6.448,
-  "end": 6.67
+  "start": 6.558,
+  "end": 6.928
  },
  {
-  "word": "cuatro",
-  "start": 6.893,
-  "end": 7.189
+  "word": "CUATRO",
+  "start": 7.003,
+  "end": 7.299
  },
  {
   "word": "swings",
-  "start": 7.337,
-  "end": 7.633
+  "start": 7.447,
+  "end": 7.669
  },
  {
   "word": "de",
-  "start": 7.67,
-  "end": 7.707
+  "start": 7.743,
+  "end": 7.817
  },
  {
   "word": "práctica.",
-  "start": 7.781,
+  "start": 7.854,
   "end": 8.51
  },
  {
   "word": "¿Y",
   "start": 8.66,
-  "end": 8.82
+  "end": 8.81
  },
  {
   "word": "ahora?",
-  "start": 8.9,
-  "end": 9.54
+  "start": 8.89,
+  "end": 9.47
  },
  {
   "word": "Ahora…",
-  "start": 9.862,
-  "end": 10.603
+  "start": 9.812,
+  "end": 10.627
  },
  {
   "word": "mira",
-  "start": 10.899,
-  "end": 11.121
+  "start": 10.923,
+  "end": 11.146
  },
  {
   "word": "el",
-  "start": 11.158,
-  "end": 11.196
+  "start": 11.22,
+  "end": 11.294
  },
  {
   "word": "viento.",
-  "start": 11.27,
-  "end": 11.862
+  "start": 11.331,
+  "end": 12.03
  },
  {
   "word": "Seguid…",
-  "start": 13.172,
-  "end": 14.012
+  "start": 13.34,
+  "end": 14.18
  },
  {
   "word": "sin",
-  "start": 14.372,
-  "end": 14.612
+  "start": 14.54,
+  "end": 14.78
  },
  {
   "word": "mí…",
-  "start": 14.692,
-  "end": 15.222
+  "start": 14.86,
+  "end": 15.39
  },
  {
   "word": "¡Que",
-  "start": 15.495,
-  "end": 15.582
+  "start": 15.663,
+  "end": 15.75
  },
  {
-  "word": "el",
-  "start": 15.662,
-  "end": 15.742
+  "word": "hemos",
+  "start": 15.83,
+  "end": 16.07
  },
  {
-  "word": "coche",
-  "start": 15.822,
-  "end": 16.142
+  "word": "venido",
+  "start": 16.15,
+  "end": 16.47
  },
  {
-  "word": "es",
-  "start": 16.302,
-  "end": 16.402
+  "word": "en",
+  "start": 16.59,
+  "end": 16.7
  },
  {
-  "word": "TUYO!",
-  "start": 16.442,
-  "end": 17.042
+  "word": "TU",
+  "start": 16.75,
+  "end": 16.83
+ },
+ {
+  "word": "coche!",
+  "start": 16.99,
+  "end": 17.6
  },
  {
   "word": "Hoyo",
-  "start": 17.717,
-  "end": 17.939
+  "start": 18.275,
+  "end": 18.497
  },
  {
   "word": "dieciocho.",
-  "start": 18.013,
-  "end": 18.828
+  "start": 18.571,
+  "end": 19.386
  },
  {
   "word": "Último",
-  "start": 18.865,
-  "end": 19.198
+  "start": 19.423,
+  "end": 19.756
  },
  {
   "word": "putt.",
-  "start": 19.309,
-  "end": 19.791
+  "start": 19.868,
+  "end": 20.349
  },
  {
   "word": "Uno",
-  "start": 19.865,
-  "end": 19.939
+  "start": 20.423,
+  "end": 20.497
  },
  {
   "word": "por",
-  "start": 20.013,
-  "end": 20.161
+  "start": 20.571,
+  "end": 20.719
  },
  {
   "word": "ciento",
-  "start": 20.235,
-  "end": 20.458
+  "start": 20.793,
+  "end": 21.016
  },
  {
   "word": "de",
-  "start": 20.532,
-  "end": 20.569
+  "start": 21.09,
+  "end": 21.127
  },
  {
   "word": "batería.",
-  "start": 20.606,
-  "end": 21.152
+  "start": 21.164,
+  "end": 21.71
  },
  {
   "word": "¿Ha",
-  "start": 22.052,
-  "end": 22.212
+  "start": 22.64,
+  "end": 22.88
  },
  {
   "word": "entrado?",
-  "start": 22.372,
-  "end": 22.972
+  "start": 22.96,
+  "end": 23.71
  },
  {
   "word": "No",
-  "start": 23.618,
-  "end": 23.692
+  "start": 24.356,
+  "end": 24.43
  },
  {
   "word": "se",
-  "start": 23.766,
-  "end": 23.84
+  "start": 24.504,
+  "end": 24.578
  },
  {
   "word": "ve.",
-  "start": 23.914,
-  "end": 24.272
+  "start": 24.653,
+  "end": 25.01
  },
  {
   "word": "LUZ…",
-  "start": 25.095,
-  "end": 25.892
+  "start": 25.758,
+  "end": 26.277
  },
  {
   "word": "hasta",
-  "start": 25.986,
-  "end": 26.357
+  "start": 26.647,
+  "end": 26.943
  },
  {
   "word": "el",
-  "start": 26.468,
-  "end": 26.579
+  "start": 26.98,
+  "end": 27.017
  },
  {
   "word": "quince.",
-  "start": 26.616,
-  "end": 27.312
+  "start": 27.166,
+  "end": 27.869
+ },
+ {
+  "word": "Próximamente…",
+  "start": 28.247,
+  "end": 29.314
+ },
+ {
+  "word": "en",
+  "start": 29.425,
+  "end": 29.536
+ },
+ {
+  "word": "tu",
+  "start": 29.61,
+  "end": 29.647
+ },
+ {
+  "word": "móvil.",
+  "start": 29.684,
+  "end": 30.23
  },
  {
   "word": "Solo,",
-  "start": 27.886,
-  "end": 28.256
+  "start": 30.904,
+  "end": 31.274
  },
  {
   "word": "te",
-  "start": 28.33,
-  "end": 28.404
+  "start": 31.348,
+  "end": 31.423
  },
  {
   "word": "habrías",
-  "start": 28.442,
-  "end": 28.701
+  "start": 31.46,
+  "end": 31.719
  },
  {
   "word": "ido",
-  "start": 28.775,
-  "end": 28.849
+  "start": 31.793,
+  "end": 31.867
  },
  {
   "word": "a",
-  "start": 28.923,
-  "end": 28.96
+  "start": 31.941,
+  "end": 31.978
  },
  {
   "word": "casa.",
-  "start": 28.997,
-  "end": 29.5
+  "start": 32.015,
+  "end": 32.518
  },
  {
   "word": "En",
-  "start": 29.574,
-  "end": 29.648
+  "start": 32.592,
+  "end": 32.666
  },
  {
   "word": "Bola",
-  "start": 29.685,
-  "end": 29.87
+  "start": 32.703,
+  "end": 32.888
  },
  {
   "word": "Perdida",
-  "start": 29.944,
-  "end": 30.24
+  "start": 32.962,
+  "end": 33.258
  },
  {
   "word": "encuentras",
-  "start": 30.352,
-  "end": 30.759
+  "start": 33.37,
+  "end": 33.777
  },
  {
   "word": "con",
-  "start": 30.833,
-  "end": 30.907
+  "start": 33.851,
+  "end": 33.925
  },
  {
   "word": "quién",
-  "start": 31.055,
-  "end": 31.203
+  "start": 34.073,
+  "end": 34.221
  },
  {
   "word": "llegar",
-  "start": 31.277,
-  "end": 31.5
+  "start": 34.296,
+  "end": 34.518
  },
  {
   "word": "al",
-  "start": 31.574,
-  "end": 31.648
+  "start": 34.592,
+  "end": 34.666
  },
  {
   "word": "dieciocho.",
-  "start": 31.722,
-  "end": 32.352
+  "start": 34.74,
+  "end": 35.37
  },
  {
   "word": "¡Crea",
-  "start": 32.719,
-  "end": 32.874
+  "start": 35.738,
+  "end": 35.892
  },
  {
   "word": "tu",
-  "start": 32.948,
-  "end": 33.022
+  "start": 35.966,
+  "end": 36.04
  },
  {
   "word": "cuenta",
-  "start": 33.059,
-  "end": 33.319
+  "start": 36.077,
+  "end": 36.337
  },
  {
   "word": "gratis",
-  "start": 33.504,
-  "end": 33.689
+  "start": 36.522,
+  "end": 36.707
  },
  {
   "word": "en",
-  "start": 33.763,
-  "end": 33.911
+  "start": 36.781,
+  "end": 36.929
  },
  {
   "word": "bola",
-  "start": 33.948,
-  "end": 34.207
+  "start": 36.966,
+  "end": 37.226
  },
  {
   "word": "perdida",
-  "start": 34.282,
-  "end": 34.652
+  "start": 37.3,
+  "end": 37.67
  },
  {
   "word": "punto",
-  "start": 34.726,
-  "end": 35.022
+  "start": 37.744,
+  "end": 38.04
  },
  {
   "word": "es!",
-  "start": 35.17,
-  "end": 35.532
+  "start": 38.188,
+  "end": 38.55
  },
  {
   "word": "Muy",
-  "start": 36.05,
-  "end": 36.198
+  "start": 39.068,
+  "end": 39.216
  },
  {
   "word": "pronto,",
-  "start": 36.272,
-  "end": 36.865
+  "start": 39.29,
+  "end": 39.883
  },
  {
   "word": "en",
-  "start": 37.013,
-  "end": 37.161
+  "start": 40.031,
+  "end": 40.179
  },
  {
   "word": "tu",
-  "start": 37.235,
-  "end": 37.309
+  "start": 40.253,
+  "end": 40.327
  },
  {
   "word": "campo.",
-  "start": 37.383,
-  "end": 37.939
+  "start": 40.401,
+  "end": 40.957
  },
  {
   "word": "Pero",
-  "start": 38.198,
-  "end": 38.42
+  "start": 41.216,
+  "end": 41.438
  },
  {
   "word": "pronto",
-  "start": 38.457,
-  "end": 38.717
+  "start": 41.476,
+  "end": 41.735
  },
  {
   "word": "de",
-  "start": 38.754,
-  "end": 38.791
+  "start": 41.772,
+  "end": 41.809
  },
  {
   "word": "verdad:",
-  "start": 38.865,
-  "end": 39.309
+  "start": 41.883,
+  "end": 42.327
  },
  {
   "word": "a",
-  "start": 39.457,
-  "end": 39.494
+  "start": 42.476,
+  "end": 42.513
  },
  {
   "word": "las",
-  "start": 39.532,
-  "end": 39.68
+  "start": 42.55,
+  "end": 42.698
  },
  {
   "word": "seis",
-  "start": 39.717,
-  "end": 39.902
+  "start": 42.735,
+  "end": 42.92
  },
  {
   "word": "no",
-  "start": 39.976,
-  "end": 40.05
+  "start": 42.994,
+  "end": 43.068
  },
  {
   "word": "se",
-  "start": 40.124,
-  "end": 40.198
+  "start": 43.142,
+  "end": 43.216
  },
  {
   "word": "ve.",
-  "start": 40.272,
-  "end": 40.482
+  "start": 43.29,
+  "end": 43.5
  }
 ]

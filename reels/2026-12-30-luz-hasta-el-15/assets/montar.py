@@ -33,15 +33,14 @@ S=[dict(src=h+'01-tee.png',start=0,end=i2,z=[1.0,1.09],focus=[.5,.38]),
  dict(src=h+'04-espera.png',start=mar,end=i3,z=[1.0,1.0]),
  dict(frames=F+'hierba/%04d.png',start=i3,end=nico),
  dict(src=h+'05-carrera.png',start=nico,end=bea,z=[1.3,1.36],pan=[[.38,.45],[.38,.45]]),
- dict(src=h+'05-carrera.png',start=bea,end=bea+1.62,z=[1.75,1.85],pan=[[.75,.27],[.76,.265]],cap_y=1440),
- dict(src=h+'05-carrera.png',start=bea+1.62,end=i6,z=[1.0,1.0]),
+ dict(src=h+'05-carrera.png',start=bea,end=bea+2.0,z=[1.75,1.85],pan=[[.75,.27],[.76,.265]],cap_y=1440),
+ dict(src=h+'05-carrera.png',start=bea+2.0,end=i6,z=[1.0,1.0]),
  dict(frames=F+'apagon/%04d.png',start=i6,end=tit,cap_y=1130),
  dict(frames=F+'titulo/%04d.png',start=tit,end=app),
  dict(scr,start=app,end=enc-.1,spot={'rect':[306,253,636,341],'from':app+.5,'ramp':.25,'zoom':1.0}),
  dict(scr,start=enc-.1,end=card,spot={'rect':[32,749,748,963],'from':enc-.1,'ramp':.25,'zoom':1.0}),
  dict(src='brand/end-card/end-card.png',start=card,end=fin,z=[1.0,1.0]),
- dict(src=I7,start=fin,end=t('pero')['start']-.1,z=[1.9,2.05],pan=[[.49,.8],[.49,.8]],cap_y=960),
- dict(src=I7,start=t('pero')['start']-.1,end=end,z=[1.0,1.0],title={'lines':['¿HASTA QUÉ HOYO','LLEGAS *TÚ?*'],'y':270,'size':118,'from':t('a',1)['start']-.1,'until':end})]
+ dict(src=I7,start=fin,end=end,z=[1.0,1.0],title={'lines':['¿HASTA QUÉ HOYO','LLEGAS *TÚ?*'],'y':270,'size':118,'from':t('a',1)['start']-.1,'until':end})]
 tl=dict(out=sys.argv[1],voiceover=A+'/voiceover.mp3',words=A+'/voiceover.words.json',duration=end,no_captions=[[tit,app],[card,fin]],shots=S)
 json.dump(tl,open(P+'/timeline.json','w'),ensure_ascii=False,indent=1)
 print({k:round(v,2) for k,v in dict(i2=i2,i4=i4,i3=i3,nico=nico,bea=bea,i6=i6,off=off,tit=tit,app=app,card=card,fin=fin,end=end).items()})

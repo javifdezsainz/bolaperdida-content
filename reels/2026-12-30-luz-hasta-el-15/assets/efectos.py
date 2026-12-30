@@ -1,6 +1,6 @@
 """Fotogramas con efectos para el montaje (se guardan en /tmp/luz15): python3 efectos.py
 retoque de la silueta (2), briznas de hierba (3), apagón de los móviles (6) y título."""
-import math, os, random, shutil, sys
+import math, os, random, shutil, subprocess, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageChops
 H_=os.path.dirname(os.path.abspath(__file__))+'/hook/'; OUT='/tmp/luz15/'; W,H,FPS=1080,1920,30
@@ -23,9 +23,8 @@ def silueta():
 def hierba(n):
     f=carpeta('hierba'); im=cover('03-viento.png',2); r=random.Random(7); s=im.width/941
     bl=[]
-    for k in range(46):
-        t0=r.uniform(-.1,1.5) if k>9 else r.uniform(-.1,.25)
-        bl.append(dict(t=t0,x=r.gauss(268,26),y=r.uniform(272,300),v=r.uniform(330,520),l=r.uniform(32,58),w=r.uniform(5,8.5),a=r.uniform(0,math.pi),s=r.uniform(-4,4),d=r.uniform(5,16),f=r.uniform(2,4),c=r.choice([(150,196,60),(118,168,44),(182,206,82),(96,140,40)])))
+    for t0,x,v,l,w,a,g,c in ((.12,262,250,74,13,.5,1.5,(150,196,60)),(.30,292,285,60,11,2.2,-1.8,(176,204,78)),(.52,244,240,68,12,1.2,1.3,(128,178,48)),(.95,276,265,64,12,2.8,-1.4,(160,200,66))):
+        bl.append(dict(t=t0,x=x,y=286,v=v,l=l,w=w,a=a,s=g,d=9,f=2.4,c=c))
     for i in range(n):
         t=i/FPS; fr=im.copy(); d=ImageDraw.Draw(fr)
         for b in bl:
@@ -55,31 +54,18 @@ def apagon(n,ini,fin):
             fr=fr*l+noche*(1-l)
         Image.fromarray(fr.clip(0,255).astype(np.uint8)).save(f%i,compress_level=1)
 def titulo(n):
-    f=carpeta('titulo'); src=Image.open(H_+'02-amenaza-montaje.png').convert('RGB')
-    F='brand/fonts/barlow-condensed-800.ttf'
-    m=Image.new('L',(W,H),0); d=ImageDraw.Draw(m); ys=[]
-    for txt,size,y in (("LUZ HASTA",236,690),('EL 15',470,1015)):
-        ft=ImageFont.truetype(F,size); w=d.textlength(txt,font=ft); d.text(((W-w)/2,y),txt,font=ft,fill=255,anchor='ls' if 0 else 'lm')
-    bb=m.getbbox(); g=np.zeros((H,W,3),np.float32); st=[(0,(255,246,190)),(.42,(255,196,60)),(.52,(214,70,40)),(.56,(255,150,60)),(1,(236,52,128))]
-    # degradado por línea, como un horizonte cromado
-    for a,b in ((560,800),(800,1230)):
-        sub=np.asarray(m)[a:b]; rows=np.where(sub.max(1)>0)[0]; y0,y1=a+rows[0],a+rows[-1]
-        for y in range(y0,y1+1):
-            u=(y-y0)/(y1-y0)
-            for (p,c),(q,e) in zip(st,st[1:]):
-                if p<=u<=q: g[y]=np.array(c)+(np.array(e)-np.array(c))*(u-p)/(q-p); break
-    grad=Image.fromarray(g.astype(np.uint8)); borde=m.filter(ImageFilter.MaxFilter(17)).filter(ImageFilter.GaussianBlur(1.2)); glow=m.filter(ImageFilter.GaussianBlur(38))
-    base=src.crop((95,60,95+750,60+1333)).resize((W,H),Image.LANCZOS)
-    b=np.asarray(base).astype(np.float32); vy=np.linspace(0,1,H)[:,None,None]; b=b*(.62-.5*np.clip((vy-.42)/.3,0,1)); base=Image.fromarray(b.clip(0,255).astype(np.uint8))
+    """La vitrina de cartel.py: entra con un fundido rápido desde el negro, las bombillas corren y se acerca despacio."""
+    subprocess.run([sys.executable,os.path.dirname(os.path.abspath(__file__))+'/cartel.py'],check=True)
+    f=carpeta('titulo'); ab=[Image.open(OUT+f'cartel-{k}.png').convert('RGB') for k in 'ab']
     for i in range(n):
-        t=i/FPS; fr=base.resize((W,H),Image.BICUBIC,box=(8*t,14*t,W-8*t,H-14*t))
-        fr=ImageChops.add(fr,Image.composite(Image.new('RGB',(W,H),(200,60,50)),Image.new('RGB',(W,H)),glow.point(lambda v:int(v*.75))))
-        cap=Image.new('RGBA',(W,H)); cap.paste((24,6,34,255),mask=borde); cap.paste(grad,mask=m)
-        x=-500+2100*max(0,(t-.45)/.9); br=Image.new('L',(W,H),0); ImageDraw.Draw(br).polygon([(x,500),(x+130,500),(x-120,1300),(x-250,1300)],fill=210)
-        cap.paste((255,255,255,255),mask=ImageChops.multiply(br.filter(ImageFilter.GaussianBlur(14)),m))
-        e=1-(1-min(1,t/.28))**3; z=1+1.1*(1-e)+.02*t; c=cap.resize((int(W*z),int(H*z)),Image.BICUBIC); ox,oy=(c.width-W)//2,int((c.height-H)*.47); c=c.crop((ox,oy,ox+W,oy+H))
-        c.putalpha(c.getchannel('A').point(lambda v:int(v*min(1,t/.15)))); fr=fr.convert('RGBA'); fr.alpha_composite(c); fr=fr.convert('RGB')
-        if .24<t<.5: fr=Image.blend(fr,Image.new('RGB',(W,H),(255,236,200)),.55*(1-(t-.24)/.26))
+        t=i/FPS; z=1+.05*i/n; fr,_=zoom(ab[int(t/.2)%2],z,.5,.42)
+        k=1 if t>.42 else [.0,.55,.1,.8,.35,1][min(5,int(t/.07))]  # se enciende parpadeando
+        if k<1: fr=fr.point(lambda v:int(v*k))
         fr.save(f%i,compress_level=1)
 if __name__=='__main__':
-    silueta(); hierba(int(sys.argv[1])); apagon(int(sys.argv[2]),float(sys.argv[3]),float(sys.argv[4])); titulo(int(sys.argv[5]))
+    from multiprocessing import Process
+    os.makedirs(OUT,exist_ok=True); silueta()
+    ps=[Process(target=hierba,args=(int(sys.argv[1]),)),Process(target=apagon,args=(int(sys.argv[2]),float(sys.argv[3]),float(sys.argv[4]))),Process(target=titulo,args=(int(sys.argv[5]),))]
+    for q in ps: q.start()
+    for q in ps: q.join()
+    sys.exit(max(q.exitcode for q in ps))

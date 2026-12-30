@@ -1,7 +1,7 @@
 # Post: Luz hasta el 15
 
 - Status: draft (texto y primer comentario enviados al owner el 2026-12-30, sin aprobar)
-- Video: `output/luz-hasta-el-15-v1.mp4` (sin música)
+- Video: `output/luz-hasta-el-15-v2.mp4` (sin música)
 - Planned date: sin decidir. La captura de la app enseña partidas del sábado 23 de enero: rehacerla si se publica después del 22.
 - Posted: —
 
@@ -38,7 +38,7 @@ Cada partida, un torneo.
 ```
 
 ### Cover
-- Segundo 26,5: el título «LUZ HASTA EL 15»
+- Segundo 28: el cartel de cine
 
 ### Link
 - Bio / stories: `bolaperdida.es/?utm_source=instagram&utm_medium=reel&utm_campaign=luz-hasta-el-15`
