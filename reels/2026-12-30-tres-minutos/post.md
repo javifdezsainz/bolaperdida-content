@@ -1,8 +1,8 @@
 # Post: Tres minutos
 
-- Status: borrador · vídeo final del owner recibido (2026-12-30) · faltan su OK al texto y al primer comentario, y la fecha
-- **Vídeo:** `output/tres-minutos-final.mov` (montaje del owner en CapCut, con su música, 33,9 s; voz 16,8 dB sobre la música). `output/tres-minutos-v2.mp4`: máster sin música
-- Fecha: sin decidir; propuesta mar 12 ene 11:00 (hueco libre). La captura de la app enseña partidas del sábado 16 de enero: vale del 9 al 15 de enero; si cambia, rehacerla.
+- Status: approved · scheduled 2027-01-12 11:00 (vídeo, texto, primer comentario y fecha aprobados por el owner, 2026-12-30)
+- Video: `output/tres-minutos-final.mov` (música del owner en CapCut, +5 dB en las páginas de cómic). `output/tres-minutos-capcut-original.mov`: su exportación. `output/tres-minutos-v2.mp4`: máster sin música
+- Planned date: mar 12 ene 2027, 11:00. La captura de la app enseña partidas del sábado 16 de enero: rehacerla si se publica después del 15.
 - Posted: —
 
 ## Instagram Reels

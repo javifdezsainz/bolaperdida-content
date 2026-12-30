@@ -4,9 +4,9 @@
 - Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~30 s
-- Status: vídeo final del owner recibido (2026-12-30); faltan su OK al texto y la fecha · `output/tres-minutos-final.mov`
+- Status: approved · scheduled 2027-01-12 11:00 · `output/tres-minutos-final.mov`
 - Backlog: R35
-- Fecha: sin decidir, sin caducidad.
+- Fecha: mar 12 ene 2027, 11:00.
 
 ## Concept
 Cuatro amigos buscan una bola blanca entre muchas iguales. Cuatro situaciones de la búsqueda, dos viñetas por página, cada página con su remate. La bola no aparece; el grupo, sí.
