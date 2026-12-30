@@ -21,7 +21,7 @@ Campo inmenso y helado, dos figuras diminutas y separadas. Narrador, muy tranqui
 | 8–14 s | Img 3, primavera: almendros en flor, los dos agachados buscando la bola blanca entre pétalos blancos | Clara: «¿Es esta?» · Julián: «Eso es un pétalo.» (se ríen) | HOYO 5 |
 | 14–24 s | Img 4, verano: sentados a la sombra de una encina, campo dorado | Julián: «Hacía dos años que no venía. Me quedé sin nadie con quien jugar.» · Clara: «Yo acabo de mudarme. No conozco a nadie.» · Julián: «Bueno… ya conoces a uno.» | HOYO 10 |
 | 24–27 s | Img 5, otoño: caminan juntos entre chopos dorados, charlando | Sin voz, solo música | HOYO 17 |
-| 27–31 s | Img 6, invierno otra vez: green del 18, la misma mañana, ya sin escarcha; se dan la mano | Clara: «¿El sábado?» · Julián: «El sábado.» | HOYO 18 |
+| 27–31 s | Img 6, invierno otra vez: green del 18, la misma mañana, ya sin escarcha; se dan la mano | Clara: «¿El sábado que viene?» · Julián: «El sábado que viene.» (frase pedida por el owner) | HOYO 18 |
 | 31–35 s | App, partidas abiertas | Narrador: «Nunca sabes a quién vas a conocer en el hoyo uno. Busca tu partida en Bola Perdida.» | — |
 | 35–38 s | End card | Narrador: «Crea tu cuenta gratis en bolaperdida punto es.» | — |
 | 38–42 s | Img 7: tee del 1 al amanecer, los dos solos, con un café en la mano | Narrador: «El sábado siguiente, los dos llegaron media hora antes.» | — |
