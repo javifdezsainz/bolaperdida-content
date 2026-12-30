@@ -1537,7 +1537,7 @@
   "type": "story",
   "title": "Test del día · Pregunta: «En el búnker, ¿puedes tocar la arena con el palo antes de pegar?»",
   "use": "quiz",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-26-test-diario",
   "files": [
    "posts/2026-12-26-test-diario/output/09.png"
@@ -1547,7 +1547,12 @@
   "queue": [
    "2026-12-30-test-arena-bunker-pregunta"
   ],
-  "next": "2026-12-30 09:00"
+  "published": [
+   {
+    "date": "2026-12-30T08:03:39+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4063423127127712891"
+   }
+  ]
  },
  {
   "id": "story-test-arena-bunker-respuesta",
