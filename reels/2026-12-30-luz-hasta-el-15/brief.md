@@ -102,3 +102,7 @@ Se entrega sin música; el owner añade sintetizadores en CapCut.
 
 ## Risks / rights
 - Comprobar que ningún personaje ni composición recuerda a un cartel o actor real.
+
+## Production notes
+- 2026-12-30 · Imagen 1 v1 recibida, **provisional** (`assets/hook/provisionales/01-tee-v1.png`): el estilo funciona y sirve de referencia de personajes. Fallos: Sara y Marcos llevan el guante en la mano derecha y la visera de Marcos tiene una marca pequeña. Se ha pedido un retoque a Javi. Los personajes se quedan como están dibujados aquí (Marcos con la piel más clara que en el prompt).
+- Montaje: subtítulos a la altura normal (~75 %), sobre las piernas, sin tapar caras.
