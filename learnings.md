@@ -3,6 +3,7 @@
 Long-term memory: what works, what doesn't, owner preferences. Newest first. Each entry: date, lesson, source (owner feedback / metrics / reel).
 
 ## Style & preferences
+- 2026-12-30: **«Mirar el viento» = soltar briznas de hierba**, no el dedo humedecido en alto: el dedo no se entendió. Para un gesto que sostiene el chiste, usar el que hace cualquier golfista en el campo. (owner, Luz hasta el 15)
 - 2026-12-30: **Comic pages: each lower panel continues the one above** (same positions, order and background, only faces and poses change), never a crop of an image already used; show clubs, gloves and balls from the first panel so it reads as golf. Minimalist black-and-white ink with expressive faces works; stick figures were only a maybe. (owner, Tres minutos)
 - 2026-12-30: **Music in voice-free pages: raise it again.** Given two mixes, the owner picked +5 dB on the comic pages. Generated «golf hit» effects sound wrong (a low thump): leave them out. (owner, Tres minutos)
 - 2026-12-29: **In a reel with no voice, the owner wants the music clearly audible**, even if it nearly covers the game effects; the owner's own CapCut mix is the reference. Only correct the music where the voice speaks. (owner, Modo un jugador: «en la otra la música casi no se oye»)
