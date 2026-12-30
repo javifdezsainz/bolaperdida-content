@@ -20,3 +20,6 @@ Hoyo 7: tras «Voy a ser padre», corte a `03b-mano.png` en un plano algo más c
 
 ## v4 (owner, 22:10)
 - «Hay partidas que duran toda la vida…» no convencía → «A los amigos de toda la vida también hubo que conocerlos un día.» (elegida en tarjeta; toma `mxa`). Dura 42,7 s. El titular del texto cambia igual.
+
+## v5 (owner, 22:14)
+- Los de mediana edad y los mayores deben tener la misma voz; gustan las del apretón de manos → Julián, Rodrigo de los 40 en adelante (ya era así); Tomás, Luis también en «Hoy no tengo ganas de hablar.» (toma `lt1`, antes Alejandro). Nada más cambia; misma duración.

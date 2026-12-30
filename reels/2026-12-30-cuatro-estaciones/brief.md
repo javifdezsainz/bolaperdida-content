@@ -4,7 +4,7 @@
 - Pillar: core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~45 s
-- Status: historia elegida por el owner (2026-12-30); guion v3 aprobado por el owner (2026-12-30, 21:15); v4 del vídeo y texto enviados, pendientes de su OK; sin fecha
+- Status: historia elegida por el owner (2026-12-30); guion v3 aprobado por el owner (2026-12-30, 21:15); v5 del vídeo y texto enviados, pendientes de su OK; sin fecha
 - Backlog: R36
 
 ## Concept
@@ -35,7 +35,7 @@ Campo inmenso en primavera y dos chicos que no se conocen junto a un almendro jo
 - 25, 40, 58 y 75 años. La ropa y las bolsas cambian con la época.
 - El almendro del tee del 1 crece con ellos: arbolito al principio, enorme al final.
 
-**Voces (elegidas por el owner, 2026-12-30):** narrador Martin Osborne. Tomás: Antonio (joven), Alejandro (58), Julio (mayor). Julián: Dani (joven), Rodrigo (40 y 58), Luis (mayor). Alba: Lía `anxpogu2yu4T91ajAsSp`. Cambios de la v2 en `feedback.md`. IDs en `assets/casting/README.md`.
+**Voces (elegidas por el owner, 2026-12-30):** narrador Martin Osborne. Tomás: Antonio (joven), Luis (58 y mayor). Julián: Dani (joven), Rodrigo (de 40 a mayor). Alba: Lía `anxpogu2yu4T91ajAsSp`. Cambios de la v2 en `feedback.md`. IDs en `assets/casting/README.md`.
 
 ## Rigor golfístico
 - Nadie aparece a mitad de swing. Guante solo en la izquierda (diestros); en el green, sin guante.
