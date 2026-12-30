@@ -125,3 +125,5 @@ Una sola pieza de principio a fin, con tono de cuento; la añade el owner en Cap
 - 2026-12-30 · `04-otono.png` recibida y válida; borrado el dibujito de los dos guantes. Tomás tira del carro con la mano del guante: se acepta. Tomás tiene la boca cerrada: su frase va sobre plano entero o sobre Julián mirándolo.
 - 2026-12-30 · Casting de voces enviado al owner (`assets/casting/`).
 - 2026-12-30 · Imagen 5 v1 **no válida** (`provisionales/`): putters de pie solos, Tomás con guante en el green y aparentan menos de 75 años. Pedida la corrección; se espera como `05-invierno.png`.
+- 2026-12-30 · `06-alba.png` y `07-movil.png` recibidas y válidas, sin logos.
+- 2026-12-30 · Pantalla de la app en acuarela: `assets/app/pantalla.py` → `movil-app.png`. Es una versión simplificada de la app real (partida abierta, Julián y Tomás, falta uno), con el logo sin deformar. Las caras salen de la imagen 5: **volver a lanzarlo cuando llegue `05-invierno.png`** y revisar los recortes (`CARAS`).
