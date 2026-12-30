@@ -15,16 +15,16 @@
    ],
    "balloons": [
     {
-     "text": "¿Y POR DÓNDE HA CAÍDO?",
+     "text": "¿DÓNDE HA CAÍDO?",
      "at": [
-      728,
+      768,
       322
      ],
      "tail": [
-      715,
+      722,
       412
      ],
-     "size": 56
+     "size": 58
     }
    ],
    "pad_top": 0,
