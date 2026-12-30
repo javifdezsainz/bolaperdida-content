@@ -1,0 +1,75 @@
+{
+ "paper": [
+  255,
+  255,
+  255
+ ],
+ "panels": [
+  {
+   "src": "reels/2026-12-30-tres-minutos/assets/hook/p4a-reloj-limpia.png",
+   "box": [
+    50,
+    255,
+    980,
+    625
+   ],
+   "focus": [
+    0.5,
+    1
+   ],
+   "balloons": [
+    {
+     "text": "TRES MINUTOS.\nSE ACABÓ.",
+     "at": [
+      487,
+      345
+     ],
+     "tail": [
+      306,
+      408
+     ],
+     "size": 56
+    },
+    {
+     "text": "ERA NUEVA.",
+     "at": [
+      858,
+      400
+     ],
+     "tail": [
+      850,
+      490
+     ],
+     "size": 56
+    }
+   ]
+  },
+  {
+   "src": "reels/2026-12-30-tres-minutos/assets/hook/p4b-minuto-limpia.png",
+   "box": [
+    50,
+    902,
+    980,
+    618
+   ],
+   "focus": [
+    0.5,
+    1
+   ],
+   "balloons": [
+    {
+     "text": "UN MINUTO\nDE SILENCIO.",
+     "at": [
+      830,
+      995
+     ],
+     "tail": [
+      652,
+      1085
+     ],
+     "size": 56
+    }
+   ]
+  }
+ ]
+}
