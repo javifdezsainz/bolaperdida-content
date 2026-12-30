@@ -17,3 +17,6 @@ Hoyo 7: tras «Voy a ser padre», corte a `03b-mano.png` en un plano algo más c
 
 ## v3 (owner, 22:04)
 - La transición entre las dos imágenes del hoyo 7 quedaba rara: se queda solo `03b-mano.png`, entera. `03-verano.png` ya no se usa. El resto es idéntico a la v2.
+
+## v4 (owner, 22:10)
+- «Hay partidas que duran toda la vida…» no convencía → «A los amigos de toda la vida también hubo que conocerlos un día.» (elegida en tarjeta; toma `mxa`). Dura 42,7 s. El titular del texto cambia igual.

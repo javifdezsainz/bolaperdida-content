@@ -1,21 +1,19 @@
 # Post: Cuatro estaciones
 
 - Status: borrador · texto pendiente de aprobación del owner
-- Video: `output/cuatro-estaciones-v3.mp4` (voces, sin música)
+- Video: `output/cuatro-estaciones-v4.mp4` (voces, sin música)
 - Planned date: por decidir
 - Posted: —
 
 ## Instagram Reels
 ### Caption
 ```
-🌸 HAY PARTIDAS QUE DURAN TODA LA VIDA.
+🌸 A LOS AMIGOS DE TODA LA VIDA TAMBIÉN HUBO QUE CONOCERLOS UN DÍA.
 
 En el hoyo 1 no se conocían.
 En el 7, uno iba a ser padre.
 En el 13 jugaron callados, porque a veces basta con eso.
 En el 18 quedaron para el sábado siguiente. Como siempre.
-
-Y todas empiezan igual: con alguien que aún no conoces.
 
 En Bola Perdida encuentras gente con quien jugar al golf en toda España. GRATIS.
 

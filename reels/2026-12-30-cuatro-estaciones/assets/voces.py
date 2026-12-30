@@ -7,7 +7,7 @@ L=[("t1","y1a",.30,"¿Vienes solo?"),("j1","dj1b",.35,"Sí. ¿Y tú?"),("t2","yu
 ("j3","vpb",3.0,"Voy a ser padre."),
 ("t3","at3b",.7,"Hoy no tengo ganas de hablar."),("j4","m2b",1.7,"Pues jugamos callados."),
 ("j5","rob",.9,"¿El sábado que viene?"),("t4","lj5b",1.45,"El sábado que viene."),
-("n1","mn1a",1.4,["Hay partidas que duran toda la vida.","Y todas empiezan…","con alguien que aún no conoces."]),
+("n1","mxa",1.75,["A los amigos de toda la vida","también hubo que conocerlos un día."]),
 ("t5","lvb",.35,"¿Vienes sola?"),("a1","lsb",1.5,"Sí, vengo sola."),("j6","dj6b",1.3,"Pues ya somos tres."),("n2","c1b",1.05,["El sábado que viene, no juegues solo.",""])]
 if __name__=="__main__":
     out=array.array('h',[0]*int(INI*SR));R=[]

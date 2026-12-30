@@ -7,7 +7,7 @@ A=os.path.dirname(os.path.abspath(__file__));R=os.path.abspath(A+"/../../..");W,
 GR,LI,CR=(11,61,46),(200,242,90),(255,247,228)
 V=json.load(open(A+"/voiceover.json"));F={r["k"]:r for r in V["frases"]};DUR=V["dur"]
 def mid(a,b,q=.55):return F[a]["b"]+(F[b]["a"]-F[a]["b"])*q
-T=dict(dos=F["j2"]["a"]-.12,ver=mid("j2","j3"),oto=mid("j3","t3",.7),inv=mid("j4","j5"),alba=mid("t4","n1"),movil=F["n1"]["sub"][2][0]-.12,tres=F["t5"]["a"]-.75,jov=F["a1"]["b"]+.75,cierre=F["j6"]["b"]+.85)
+T=dict(dos=F["j2"]["a"]-.12,ver=mid("j2","j3"),oto=mid("j3","t3",.7),inv=mid("j4","j5"),alba=mid("t4","n1"),movil=F["n1"]["sub"][1][0]-.12,tres=F["t5"]["a"]-.75,jov=F["a1"]["b"]+.75,cierre=F["j6"]["b"]+.85)
 h=A+"/hook/"
 # inicio, imagen, zoom ini/fin, centro ini/fin (0-1), entrada (s de fundido en acuarela), partículas, hoyo
 S=[(0,h+"01-tee.png",1.0,1.07,(.5,.5),(.5,.42),0,"petalo","HOYO 1"),
@@ -144,7 +144,7 @@ if __name__=="__main__":
         X=[cuadro(float(t)).resize((360,640),Image.LANCZOS) for t in sys.argv[2:]];c=6;o=Image.new("RGB",(360*c,640*math.ceil(len(X)/c)))
         for j,x in enumerate(X):o.paste(x,(j%c*360,j//c*640))
         o.save("/tmp/hoja.png");sys.exit()
-    N=int(DUR*FPS);m=16;c=[round(N*j/m) for j in range(m+1)]
+    N=int(DUR*FPS);c=[round(83.9375*j) for j in range(N//84+1)]+[N];m=len(c)-1  # tramos fijos, para poder reutilizarlos
     with Pool(4) as P:
         # montar.py salida.mp4 7.2 13: rehace solo los tramos entre esos segundos y reutiliza el resto de /tmp
         r=[float(x)*FPS for x in sys.argv[2:4]] or [0,N];P.map(tramo,[(j,c[j],c[j+1]) for j in range(m) if c[j+1]>r[0] and c[j]<r[1]],1);L=[f"/tmp/ce{j}.mp4" for j in range(m)]

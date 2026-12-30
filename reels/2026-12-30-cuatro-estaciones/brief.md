@@ -4,7 +4,7 @@
 - Pillar: core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~45 s
-- Status: historia elegida por el owner (2026-12-30); guion v3 aprobado por el owner (2026-12-30, 21:15); v3 del vídeo y texto enviados, pendientes de su OK; sin fecha
+- Status: historia elegida por el owner (2026-12-30); guion v3 aprobado por el owner (2026-12-30, 21:15); v4 del vídeo y texto enviados, pendientes de su OK; sin fecha
 - Backlog: R36
 
 ## Concept
@@ -25,7 +25,7 @@ Campo inmenso en primavera y dos chicos que no se conocen junto a un almendro jo
 | 8–14 s | Img 3, verano, 40 años: sentados a la sombra de una encina, mirando el campo dorado, sin tocarse | Julián: Solo img 3b (Tomás lo mira, con la mano en su hombro): «Voy a ser padre.» y silencio | HOYO 7 |
 | 14–20 s | Img 4, otoño, 58 años: caminan entre chopos dorados, Tomás cabizbajo | Tomás: «Hoy no tengo ganas de hablar.» · Julián: «Pues jugamos callados.» | HOYO 13 |
 | 20–26 s | Img 5, invierno, 75 años: green del 18, escarcha, se dan la mano | Julián: «¿El sábado que viene?» · (pausa) · Tomás: «El sábado que viene.» | HOYO 18 |
-| 26–31 s | Img 6: una chica joven, sola en su habitación, con la bolsa de golf en un rincón y el móvil en la mano | Narrador: «Hay partidas que duran toda la vida. Y todas empiezan con alguien que aún no conoces.» | — |
+| 26–31 s | Img 6: una chica joven, sola en su habitación, con la bolsa de golf en un rincón y el móvil en la mano | Narrador: «A los amigos de toda la vida también hubo que conocerlos un día.» | — |
 | 31–33 s | Img 7: el móvil en acuarela, con la app repintada en el mismo estilo: partida de Julián y Tomás, falta uno | Sin voz; plano corto | — |
 | 34–41 s | Img 8a, primavera otra vez: el mismo tee, el almendro ya enorme; los dos mayores y Alba. Ráfaga de pétalos. Img 8b: mismo encuadre, ellos vuelven a tener 25 años | Tomás (voz mayor): «¿Vienes sola?» · Alba: «Sí, vengo sola.» · (pétalos) · Julián (voz joven): «Pues ya somos tres.» | — |
 | 41–45 s | Cierre en acuarela: img 9, el cielo entre ramas de almendro, con el logo sin modificar | Narrador: «El sábado que viene, no juegues solo. Bolaperdida punto es.» | Logo · CREA TU CUENTA GRATIS · bolaperdida.es |

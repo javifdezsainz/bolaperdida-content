@@ -1,0 +1,67 @@
+[
+ {
+  "word": "A",
+  "start": 0.08,
+  "end": 0.12
+ },
+ {
+  "word": "los",
+  "start": 0.16,
+  "end": 0.24
+ },
+ {
+  "word": "amigos",
+  "start": 0.32,
+  "end": 0.64
+ },
+ {
+  "word": "de",
+  "start": 0.76,
+  "end": 0.88
+ },
+ {
+  "word": "toda",
+  "start": 0.92,
+  "end": 1.12
+ },
+ {
+  "word": "la",
+  "start": 1.2,
+  "end": 1.28
+ },
+ {
+  "word": "vida",
+  "start": 1.52,
+  "end": 1.76
+ },
+ {
+  "word": "también",
+  "start": 1.84,
+  "end": 2.16
+ },
+ {
+  "word": "hubo",
+  "start": 2.24,
+  "end": 2.4
+ },
+ {
+  "word": "que",
+  "start": 2.48,
+  "end": 2.56
+ },
+ {
+  "word": "conocerlos",
+  "start": 2.64,
+  "end": 3.12
+ },
+ {
+  "word": "un",
+  "start": 3.2,
+  "end": 3.28
+ },
+ {
+  "word": "día.",
+  "start": 3.44,
+  "end": 3.92
+ }
+]
