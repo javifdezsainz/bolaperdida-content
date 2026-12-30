@@ -43,7 +43,7 @@ Páginas con `tools/comic_page.py`, bocadillos en Patrick Hand.
 Sin música en la entrega (CapCut).
 
 ## ChatGPT image prompts
-En la misma conversación de la imagen de prueba, en orden.
+**Sustituidos (2026-12-30)** por los que se pasaron al owner en el chat del proyecto: vestuario fijo, un guante por persona, palos y bolsa, los cuatro en todas las viñetas y la de abajo como continuación de la de arriba. Orden en P3 y P4, de izquierda a derecha: el de la barba, ella, el alto, Él. En P3 abajo, los tres miran a Él, que sigue sonriendo. Los de abajo quedan como referencia.
 
 **Imagen 1 · Señalan** (página 2, abajo) · DESCARTADO por el owner, ver feedback.md
 ```
