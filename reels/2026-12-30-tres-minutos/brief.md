@@ -32,7 +32,7 @@ Páginas con `tools/comic_page.py`, bocadillos en Patrick Hand.
 
 ## Rigor golfístico
 - Tres minutos de búsqueda: es el máximo de las reglas (18.2a).
-- Cuatro jugadores. Sin swings ni palos en el aire.
+- Cuatro jugadores. Guante en la mano izquierda. Palos apoyados o en el suelo, sin swings.
 
 ## Assets needed
 - [x] V1 los cuatro buscando (sirve también, recortada, para la viñeta de arriba de P2)

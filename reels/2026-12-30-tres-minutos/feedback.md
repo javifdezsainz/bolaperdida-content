@@ -9,3 +9,9 @@
 - Owner (imagen 1, señalan): «no funciona, no están señalando el vuelo de una bola». Señalar al cielo o a los pies no se lee como seguir una bola. → Nuevo prompt: todos miran a lo lejos, brazos estirados en horizontal, cada uno hacia un lado del campo (izquierda, fondo, lector, derecha). El prompt 1 del brief queda descartado.
 - Imagen 1 válida: `assets/hook/v2-senalan.png` (tercera versión, el alto mira hacia donde señala).
 - Owner: el bajito siempre ha tenido bigote. Forma parte del personaje: comprobarlo en todas las imágenes.
+
+## Páginas 1 y 2, borrador (2026-12-30)
+- Owner, página 1: en la primera viñeta deben verse varias bolas que no se puedan distinguir, y algún palo de golf y guantes, para que se sepa que son golfistas.
+- Owner, página 2: en la viñeta de arriba se nota que la imagen está reutilizada; deben mirar al horizonte intentando seguir la bola. → No recortar una imagen ya usada para otra viñeta.
+- Cambios: palos permitidos en la serie (en el suelo o apoyados, sin swings) y guante en la mano izquierda de los cuatro, también en la imagen 1 (señalan).
+- Pendiente del owner: primer plano de bolas idénticas en lugar de la viñeta vacía (P1, abajo) y si se cambia el orden de las páginas 1 y 2.
