@@ -7,7 +7,7 @@ A=os.path.dirname(os.path.abspath(__file__));R=os.path.abspath(A+"/../../..");W,
 GR,LI,CR=(11,61,46),(200,242,90),(255,247,228)
 V=json.load(open(A+"/voiceover.json"));F={r["k"]:r for r in V["frases"]};DUR=V["dur"]
 def mid(a,b,q=.55):return F[a]["b"]+(F[b]["a"]-F[a]["b"])*q
-T=dict(dos=F["j2"]["a"]-.12,ver=mid("j2","j3"),oto=mid("j3","t3",.7),inv=mid("j4","j5"),alba=mid("t4","n1"),movil=F["n1"]["sub"][1][0]-.12,tres=F["t5"]["a"]-.75,jov=F["a1"]["b"]+.75,cierre=F["j6"]["b"]+.85)
+T=dict(dos=F["j2"]["a"]-.12,ver=mid("j2","j3"),oto=mid("t6","t3"),inv=mid("j4","j5"),alba=mid("t4","n1"),movil=F["n1"]["sub"][1][0]-.12,tres=F["t5"]["a"]-.75,jov=F["a1"]["b"]+.75,cierre=F["j6"]["b"]+.85)
 h=A+"/hook/"
 # inicio, imagen, zoom ini/fin, centro ini/fin (0-1), entrada (s de fundido en acuarela), partículas, hoyo
 S=[(0,h+"01-tee.png",1.0,1.07,(.5,.5),(.5,.42),0,"petalo","HOYO 1"),

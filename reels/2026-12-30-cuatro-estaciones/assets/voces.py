@@ -4,7 +4,7 @@ A=os.path.dirname(os.path.abspath(__file__));SR=44100
 INI=.7
 # clave, toma, pausa después, subtítulo
 L=[("t1","y1a",.30,"¿Vienes solo?"),("j1","dj1b",.35,"Sí. ¿Y tú?"),("t2","yub",.35,"Yo también."),("j2","dj2b",1.6,"Pues ya somos dos."),
-("j3","vpb",3.0,"Voy a ser padre."),
+("j3","vpb",.75,"Voy a ser padre."),("t6","en2",1.9,"Enhorabuena, amigo."),
 ("t3","lt1",0.95,"Hoy no tengo ganas de hablar."),("j4","m2b",1.7,"Pues jugamos callados."),
 ("j5","rob",.9,"¿El sábado que viene?"),("t4","lj5b",1.45,"El sábado que viene."),
 ("n1","mxa",1.75,["A los amigos de toda la vida","también hubo que conocerlos un día."]),

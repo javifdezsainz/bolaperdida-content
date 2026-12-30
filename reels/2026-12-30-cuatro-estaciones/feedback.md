@@ -23,3 +23,6 @@ Hoyo 7: tras «Voy a ser padre», corte a `03b-mano.png` en un plano algo más c
 
 ## v5 (owner, 22:14)
 - Los de mediana edad y los mayores deben tener la misma voz; gustan las del apretón de manos → Julián, Rodrigo de los 40 en adelante (ya era así); Tomás, Luis también en «Hoy no tengo ganas de hablar.» (toma `lt1`, antes Alejandro). Nada más cambia; misma duración.
+
+## v6 (owner, 22:17)
+- Tras «Voy a ser padre» faltaba una enhorabuena → Tomás: «Enhorabuena, amigo.» (Luis, toma `en2`; «amigo» para no dejar una palabra suelta). Dura 44 s.
