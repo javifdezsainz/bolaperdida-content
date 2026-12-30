@@ -1,0 +1,54 @@
+{
+ "paper": [
+  255,
+  255,
+  255
+ ],
+ "panels": [
+  {
+   "src": "reels/2026-12-30-tres-minutos/assets/hook/v1-buscando-limpia.png",
+   "box": [
+    50,
+    255,
+    980,
+    717
+   ],
+   "pad_top": 100,
+   "balloons": [
+    {
+     "text": "¿DE QUÉ COLOR ERA?",
+     "at": [
+      455,
+      340
+     ],
+     "tail": [
+      512,
+      492
+     ],
+     "size": 64
+    },
+    {
+     "text": "BLANCA.",
+     "at": [
+      225,
+      478
+     ],
+     "tail": [
+      250,
+      585
+     ],
+     "size": 64
+    }
+   ]
+  },
+  {
+   "src": "reels/2026-12-30-tres-minutos/assets/hook/v0-vacia.png",
+   "box": [
+    50,
+    1000,
+    980,
+    520
+   ]
+  }
+ ]
+}

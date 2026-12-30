@@ -1,0 +1,74 @@
+{
+ "paper": [
+  255,
+  255,
+  255
+ ],
+ "panels": [
+  {
+   "src": "reels/2026-12-30-tres-minutos/assets/hook/v1-detalle.png",
+   "box": [
+    50,
+    255,
+    980,
+    523
+   ],
+   "balloons": [
+    {
+     "text": "¿Y POR DÓNDE\nHA CAÍDO?",
+     "at": [
+      375,
+      352
+     ],
+     "tail": [
+      690,
+      440
+     ],
+     "size": 62
+    }
+   ]
+  },
+  {
+   "src": "reels/2026-12-30-tres-minutos/assets/hook/v2-senalan-limpia.png",
+   "box": [
+    50,
+    803,
+    980,
+    717
+   ],
+   "pad_top": 100,
+   "balloons": [
+    {
+     "text": "¡POR AHÍ!",
+     "at": [
+      520,
+      888
+     ],
+     "tail": [
+      520,
+      950
+     ],
+     "tails": [
+      [
+       235,
+       1005
+      ],
+      [
+       425,
+       1005
+      ],
+      [
+       600,
+       1015
+      ],
+      [
+       815,
+       1040
+      ]
+     ],
+     "size": 72
+    }
+   ]
+  }
+ ]
+}

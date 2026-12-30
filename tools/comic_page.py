@@ -5,6 +5,7 @@
 
 page.json: {"panels": [{"src": "img.jpg" | null, "note": "text if src is null", "box": [x, y, w, h],
   "focus": [0.5, 0.5], "pad_top": 0 (extra sky, image px), "balloons": [{"text": "LINE 1\\nLINE 2", "at": [cx, cy], "tail": [x, y], "size": 60}]}]}
+"tails": [[x, y], ...] in a balloon (besides "tail") = several people say it at once; "paper": [r, g, b] in the page = paper colour.
 All coordinates are page pixels. Keep panels inside y 250-1520 (Instagram safe area) and text >= 56 px.
 """
 import json, sys, math, random
@@ -33,13 +34,17 @@ def balloon(d, b, seed):
     # superellipse: rounder than a box, tighter than an ellipse
     sg = lambda v: math.copysign(abs(v) ** .62, v)
     pts = wobble([(cx + rx * sg(math.cos(u)), cy + ry * sg(math.sin(u))) for u in (math.tau * i / 240 for i in range(240))], seed)
-    tx, ty = (v * S for v in b["tail"]); an = math.atan2(ty - cy, tx - cx); w = 20 * S
-    bx, by = cx + .75 * rx * math.cos(an), cy + .75 * ry * math.sin(an)
-    tail = [(bx - w * math.sin(an), by + w * math.cos(an)), (tx, ty), (bx + w * math.sin(an), by - w * math.cos(an))]
-    o = 5 * S
-    d.line(pts + pts[:2], fill=INK, width=2 * o, joint="curve"); d.line(tail, fill=INK, width=2 * o, joint="curve")
-    d.ellipse((tx - o, ty - o, tx + o, ty + o), fill=INK)
-    d.polygon(pts, fill="white"); d.polygon(tail, fill="white")
+    o, w, tails = 5 * S, 20 * S, []
+    for tx, ty in ((x * S, y * S) for x, y in b.get("tails", [b["tail"]])):
+        an = math.atan2(ty - cy, tx - cx)
+        bx, by = cx + .75 * rx * math.cos(an), cy + .75 * ry * math.sin(an)
+        tails.append([(bx - w * math.sin(an), by + w * math.cos(an)), (tx, ty), (bx + w * math.sin(an), by - w * math.cos(an))])
+    d.line(pts + pts[:2], fill=INK, width=2 * o, joint="curve")
+    for tail in tails:
+        tx, ty = tail[1]
+        d.line(tail, fill=INK, width=2 * o, joint="curve"); d.ellipse((tx - o, ty - o, tx + o, ty + o), fill=INK)
+    d.polygon(pts, fill="white")
+    for tail in tails: d.polygon(tail, fill="white")
     d.multiline_text((cx, cy), b["text"], fill=INK, stroke_fill=INK, anchor="mm", **kw)
 
 
@@ -53,7 +58,7 @@ def pad_top(im, n, band=50):
 
 
 def render(page):
-    im = Image.new("RGB", (1080 * S, 1920 * S), PAPER); d = ImageDraw.Draw(im)
+    im = Image.new("RGB", (1080 * S, 1920 * S), tuple(page.get("paper", PAPER))); d = ImageDraw.Draw(im)
     for i, p in enumerate(page["panels"]):
         x, y, w, h = (v * S for v in p["box"])
         if p.get("src"):
@@ -72,8 +77,8 @@ class Animator:
     panel_at = [t, ...]; balloon_at = [[t, ...], ...] (absolute seconds, one list per panel)."""
     def __init__(self, page, panel_at, balloon_at):
         blank = lambda p: {**p, "balloons": []}
-        self.paper = Image.new("RGB", (1080, 1920), PAPER); self.items = []; self.cache = {}
-        full = render({"panels": [blank(p) for p in page["panels"]]})
+        self.paper = Image.new("RGB", (1080, 1920), tuple(page.get("paper", PAPER))); self.items = []; self.cache = {}
+        full = render({**page, "panels": [blank(p) for p in page["panels"]]})
         for i, p in enumerate(page["panels"]):
             x, y, w, h = p["box"]; m = 9; box = (x - m, y - m, x + w + m, y + h + m)
             self.items.append((panel_at[i], .22, "panel", full.crop(box).convert("RGBA"), box[:2], None))
