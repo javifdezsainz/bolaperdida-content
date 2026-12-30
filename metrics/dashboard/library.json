@@ -1199,6 +1199,18 @@
    "reuse": "No",
    "remix": true,
    "notes": "La app enseña partidas del sáb 9 ene: rehacer la captura si se publica después del 8 ene"
+  },
+  {
+   "id": "reel-tres-minutos",
+   "type": "Reel",
+   "title": "Tres minutos (tira cómica en blanco y negro)",
+   "use": "humour",
+   "status": "Programada",
+   "when": "2027-01-12T11:00",
+   "link": "",
+   "reuse": "No",
+   "remix": true,
+   "notes": "La app enseña partidas del sáb 16 ene: rehacer la captura si se publica después del 15 ene"
   }
  ],
  "meta": [

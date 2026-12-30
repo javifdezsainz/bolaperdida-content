@@ -1066,6 +1066,17 @@
    "iso": "2027-01-08T09:00",
    "status": "Programado",
    "link": ""
+  },
+  {
+   "id": "2027-01-12-reel-tres-minutos",
+   "when": "2027-01-12 11:00",
+   "day": "Mar 12/01",
+   "time": "11:00",
+   "type": "Reel",
+   "piece": "reel tres minutos",
+   "iso": "2027-01-12T11:00",
+   "status": "Programado",
+   "link": ""
   }
  ],
  "meta": [

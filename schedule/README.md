@@ -103,3 +103,4 @@ Se actualiza solo cada vez que se aprueba o publica algo (`tools/publish.py`). H
 | Jue 07/01 09:00 | 📱 Story | test tiger us open 2000 pregunta | ⏳ Programado  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |
 | Jue 07/01 19:00 | 📱 Story | test tiger us open 2000 respuesta | ⏳ Programado  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |
 | Vie 08/01 09:00 | 📸 Carrusel | carousel test semana 4 | ⏳ Programado  |  | [posts/2027-01-08-test-semana-4](../posts/2027-01-08-test-semana-4) |
+| Mar 12/01 11:00 | 🎬 Reel | reel tres minutos | ⏳ Programado  |  | [reels/2026-12-30-tres-minutos](../reels/2026-12-30-tres-minutos) |

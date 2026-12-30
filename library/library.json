@@ -2105,5 +2105,24 @@
    "2027-01-05-reel-modo-un-jugador"
   ],
   "next": "2027-01-05 11:00"
+ },
+ {
+  "id": "reel-tres-minutos",
+  "type": "reel",
+  "title": "Tres minutos (tira cómica en blanco y negro)",
+  "pillar": "humour",
+  "folder": "reels/2026-12-30-tres-minutos",
+  "files": [
+   "reels/2026-12-30-tres-minutos/output/tres-minutos-final.mov"
+  ],
+  "post": "reels/2026-12-30-tres-minutos/post.md",
+  "evergreen": false,
+  "status": "scheduled",
+  "notes": "La app enseña partidas del sáb 16 ene: rehacer la captura si se publica después del 15 ene",
+  "added": "2026-12-30",
+  "queue": [
+   "2027-01-12-reel-tres-minutos"
+  ],
+  "next": "2027-01-12 11:00"
  }
 ]
