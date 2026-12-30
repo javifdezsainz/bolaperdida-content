@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~35 s
-- Status: historia elegida por el owner (2026-12-30: «primero luz del 15»); guion v1 enviado, sin aprobar
+- Status: historia elegida por el owner (2026-12-30: «primero luz del 15»); guion v1 y estilo aprobados (owner, 2026-12-30: «ok»); esperando imágenes
 - Backlog: R37
 - Publicación: sin fecha. Es un chiste de invierno: conviene publicarlo en enero o a principios de febrero.
 
@@ -35,8 +35,67 @@ Los cuatro a contraluz ante un sol gigantesco. Narrador de tráiler: «Tenían d
 - Nadie aparece a mitad de swing: el de delante está quieto al lado de su bola; Bea, colocada antes del putt.
 - En el green, sin guante. La bola no se ve rodar: se va la luz justo entonces, y ese es el chiste.
 
-## Estilo visual (propuesta)
+## Estilo visual (aprobado)
 Ilustración pintada a mano como los carteles de cine de los ochenta: aerógrafo y óleo, contraluces, humo, naranja y magenta contra azul noche. Personajes originales de 30–40 años. No nombrar películas, estudios, artistas ni personajes.
+
+## ChatGPT image prompts
+Conversación nueva: bloque 0, después la imagen 1 como prueba de estilo y, si gusta, el resto en orden. El título y el fundido a negro se hacen en el montaje.
+
+### 0 · Personajes y estilo
+```
+Vamos a crear una serie de imágenes verticales (formato 9:16) para un reel de humor: el tráiler falso de una película épica de los años ochenta sobre golf amateur. Mantén a los personajes idénticos en todas, con la misma cara, el mismo peinado y la misma ropa.
+
+ESTILO: ilustración pintada a mano, como un cartel de cine de los ochenta. Óleo y aerógrafo, pincelada visible, textura de papel, contraluces dramáticos, bruma y polvo en el aire. Naranja y magenta en el cielo contra azul noche en las sombras. Que no parezca una fotografía ni un render 3D. La gracia: gente normal que vive una partida de golf con la gravedad de una película de acción. Expresiones intensas pero creíbles, sin muecas.
+
+DISEÑO ORIGINAL: que nadie se parezca a ningún actor, deportista ni personaje existente, y que ninguna composición copie un cartel real. Cuerpos normales de aficionado, sin músculos exagerados.
+
+PERSONAJES (ropa de invierno, todos diestros):
+- NICO, 36 años: pelo castaño rizado, barba corta, jersey granate, pantalón beige.
+- BEA, 33 años: morena, coleta alta, cinta blanca en el pelo, jersey amarillo mostaza, pantalón azul marino.
+- SARA, 35 años: melena corta rubia, gafas redondas, chaleco acolchado turquesa sobre jersey blanco de cuello alto, pantalón gris.
+- MARCOS, 38 años: piel morena oscura, pelo muy corto, visera blanca lisa, jersey verde botella, pantalón negro.
+
+GOLF: cada uno lleva su bolsa de palos en un carro de empujar de tres ruedas. Guante blanco solo en la mano izquierda, salvo en las imágenes del green, donde nadie lleva guante. Nadie aparece nunca a mitad de un golpe.
+
+Deja cielo libre en la parte de arriba y no pongas caras en el tercio inferior, porque ahí van los subtítulos. Sin texto, sin logotipos, sin marcas, sin marcas de agua.
+
+Confírmame que lo has entendido y espera a que te pida la primera imagen.
+```
+
+### 1 · El tee del 1 (prueba de estilo)
+```
+Imagen 1 (vertical 9:16): tee del hoyo 1, una tarde de invierno. NICO, BEA, SARA y MARCOS, de pie, hombro con hombro, miran al frente muy serios, como héroes antes de su última misión. Vistos desde un poco abajo, de rodillas para arriba, a la misma distancia de la cámara. Detrás, un sol gigantesco, todavía por encima de los pinos, los recorta con un borde de luz naranja; las caras se ven bien, con luz cálida de relleno. BEA, en el centro, apoya las dos manos en el extremo de un driver, con la cabeza del palo en el suelo. A los lados, los carros con las bolsas de palos. Bruma baja sobre la hierba. Los cuatro llevan guante blanco solo en la mano izquierda.
+```
+
+### 2 · La amenaza
+```
+Imagen 2 (vertical 9:16): el mismo campo, un rato después, con el sol claramente más bajo, casi rozando los pinos, y el cielo más naranja. En primer término, de espaldas y de cintura para arriba, NICO, BEA, SARA y MARCOS, parados con sus carros, miran hacia delante. A lo lejos, en mitad de la calle, la silueta solitaria de un jugador de golf, completamente quieto junto a su bolsa, recortada contra el sol entre la bruma como si fuera el villano. Toda la calle está vacía entre ellos y él.
+```
+
+### 3 · El que mira el viento
+```
+Imagen 3 (vertical 9:16): primer plano, de cintura para arriba, del jugador que estaba a lo lejos en la imagen anterior. Hombre de unos 45 años, gorra plana de cuadros, bigote fino, jersey de rombos marrones y beige. Personaje original. Está de pie, quieto, con el dedo índice derecho levantado y humedecido para notar el viento, los ojos entrecerrados y una concentración absoluta. Con la mano izquierda, enguantada, sujeta un hierro con la cabeza apoyada en el suelo. No hay nada de viento: la hierba y los árboles están inmóviles. Detrás, el sol bajo y la bruma naranja. Muy al fondo, pequeños y desenfocados, los cuatro amigos esperan con sus carros.
+```
+
+### 4 · La espera
+```
+Imagen 4 (vertical 9:16): contraplano de la imagen anterior, con la misma luz naranja, que ahora les da de frente. SARA y MARCOS en primer término, de pecho para arriba y muy juntos, con las dos caras visibles y enfocadas. SARA mira al frente con los ojos entrecerrados y habla con la boca entreabierta, como quien vigila al enemigo. MARCOS la mira a ella, tenso, con la boca cerrada. Detrás, algo desenfocados, NICO mira la hora en su reloj de pulsera y BEA se apoya, desesperada, en el manillar de su carro. Se ven las bolsas de palos.
+```
+
+### 5 · La carrera
+```
+Imagen 5 (vertical 9:16): la calle de un hoyo, con el sol ya medio escondido detrás del horizonte y el cielo magenta. En primer término, NICO, de rodillas en la hierba, agotado, con una mano en el pecho y la otra, la del guante, extendida hacia sus amigos, habla con dramatismo. Su carro está volcado a su lado, con varios palos y unas cuantas bolas blancas por el suelo. Un poco más adelante, BEA, que iba corriendo con su carro, se ha girado hacia él y le grita, indignada, con la cara bien visible. Más al fondo, SARA y MARCOS corren hacia el sol empujando sus carros. Polvo y briznas de hierba en el aire.
+```
+
+### 6 · El último putt
+```
+Imagen 6 (vertical 9:16): green del hoyo 18, noche cerrada, cielo azul muy oscuro con estrellas. En el centro, BEA, de frente a la cámara y de cuerpo entero, colocada para patear: algo inclinada hacia delante, las dos manos juntas en la empuñadura de un putter, con la izquierda por encima de la derecha, y la cabeza del palo apoyada en el suelo justo detrás de una bola blanca. Está quieta, todavía no ha golpeado, y mira la bola con concentración total. El hoyo está a un metro de la bola, hacia la derecha de la imagen, bien visible y sin bandera. Alrededor, sin pisar la línea entre la bola y el hoyo, NICO, SARA y MARCOS, agachados, alumbran con la linterna de sus móviles: tres haces de luz blanca que atraviesan la bruma y se juntan en la bola. Caras tensas, iluminadas por el reflejo. Nadie lleva guante. La bandera está tumbada en la hierba, detrás de ellos. No hay carros sobre el green. Los pies de BEA y la bola están en el mismo plano de hierba.
+```
+
+### 7 · El final
+```
+Imagen 7 (vertical 9:16): el mismo green, la misma noche, unos segundos después, ahora con luz de luna. Cámara a ras de hierba. En el centro de la imagen, algo por debajo de la mitad, el hoyo con la bola blanca dentro, asomando un poco para que se vea bien. Justo detrás, NICO, BEA, SARA y MARCOS, arrodillados y abrazados, celebran como si hubieran salvado el mundo, con las cuatro caras visibles, enfocadas y felices. BEA levanta el putter con una mano. Nadie lleva guante. Al fondo, muy pequeñas, las luces cálidas de la casa club. Cielo estrellado en el tercio superior.
+```
 
 ## Music / sound
 Se entrega sin música; el owner añade sintetizadores en CapCut.
