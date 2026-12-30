@@ -1,7 +1,7 @@
 # Post: Cuatro estaciones
 
 - Status: borrador · texto pendiente de aprobación del owner
-- Video: `output/cuatro-estaciones-v2.mp4` (voces, sin música)
+- Video: `output/cuatro-estaciones-v3.mp4` (voces, sin música)
 - Planned date: por decidir
 - Posted: —
 

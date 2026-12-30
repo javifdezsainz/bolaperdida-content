@@ -14,3 +14,6 @@
 
 ## v2 (enviada 2026-12-30, 22:03): 44,8 s
 Hoyo 7: tras «Voy a ser padre», corte a `03b-mano.png` en un plano algo más cerrado (en la imagen nueva cambian el color de las bolsas y el fondo).
+
+## v3 (owner, 22:04)
+- La transición entre las dos imágenes del hoyo 7 quedaba rara: se queda solo `03b-mano.png`, entera. `03-verano.png` ya no se usa. El resto es idéntico a la v2.

@@ -7,12 +7,12 @@ A=os.path.dirname(os.path.abspath(__file__));R=os.path.abspath(A+"/../../..");W,
 GR,LI,CR=(11,61,46),(200,242,90),(255,247,228)
 V=json.load(open(A+"/voiceover.json"));F={r["k"]:r for r in V["frases"]};DUR=V["dur"]
 def mid(a,b,q=.55):return F[a]["b"]+(F[b]["a"]-F[a]["b"])*q
-T=dict(mano=F["j3"]["b"]+.3,dos=F["j2"]["a"]-.12,ver=mid("j2","j3"),oto=mid("j3","t3",.7),inv=mid("j4","j5"),alba=mid("t4","n1"),movil=F["n1"]["sub"][2][0]-.12,tres=F["t5"]["a"]-.75,jov=F["a1"]["b"]+.75,cierre=F["j6"]["b"]+.85)
+T=dict(dos=F["j2"]["a"]-.12,ver=mid("j2","j3"),oto=mid("j3","t3",.7),inv=mid("j4","j5"),alba=mid("t4","n1"),movil=F["n1"]["sub"][2][0]-.12,tres=F["t5"]["a"]-.75,jov=F["a1"]["b"]+.75,cierre=F["j6"]["b"]+.85)
 h=A+"/hook/"
 # inicio, imagen, zoom ini/fin, centro ini/fin (0-1), entrada (s de fundido en acuarela), partículas, hoyo
 S=[(0,h+"01-tee.png",1.0,1.07,(.5,.5),(.5,.42),0,"petalo","HOYO 1"),
 (T["dos"],h+"02-dos.png",1.0,1.04,(.5,.4),(.5,.36),0,"petalo",None),
-(T["ver"],h+"03-verano.png",1.0,1.07,(.5,.5),(.45,.45),.9,"mota","HOYO 7"),
+(T["ver"],h+"03b-mano.png",1.0,1.1,(.5,.5),(.47,.42),.9,"mota","HOYO 7"),
 (T["oto"],h+"04-otono.png",1.07,1.0,(.5,.42),(.5,.5),.9,"hoja","HOYO 13"),
 (T["inv"],h+"05-invierno.png",1.0,1.08,(.5,.5),(.46,.38),.9,"copo","HOYO 18"),
 (T["alba"],h+"06-alba.png",1.0,1.07,(.5,.5),(.52,.42),.9,None,None),
@@ -119,10 +119,6 @@ G0,G1=T["jov"]-.55,T["jov"]+.55
 def cuadro(t):
     i=max(j for j,s in enumerate(S) if s[0]<=t);a,p,*_,fd,tp,hoyo=S[i]
     def base(j,t):
-        if j==2 and os.path.exists(h+"03b-mano.png") and t>T["mano"]:
-            # corte a un plano algo más cerrado: así no se ve que las bolsas y el paisaje cambian respecto a la 3
-            q=(t-T["mano"])/(END[2]+.9-T["mano"]);im=img(h+"03b-mano.png");bw=730-26*q;bh=bw*H/W;x=112+13*q;y=345+14*q
-            return im.resize((W,H),Image.BICUBIC,box=(x,y,x+bw,y+bh))
         if j!=7:return plano(j,t)
         q=ease((t-T["jov"]+.16)/.32)
         if q<=0:return plano(7,t)
@@ -149,6 +145,8 @@ if __name__=="__main__":
         for j,x in enumerate(X):o.paste(x,(j%c*360,j//c*640))
         o.save("/tmp/hoja.png");sys.exit()
     N=int(DUR*FPS);m=16;c=[round(N*j/m) for j in range(m+1)]
-    with Pool(4) as P:L=P.map(tramo,[(j,c[j],c[j+1]) for j in range(m)],1)
+    with Pool(4) as P:
+        # montar.py salida.mp4 7.2 13: rehace solo los tramos entre esos segundos y reutiliza el resto de /tmp
+        r=[float(x)*FPS for x in sys.argv[2:4]] or [0,N];P.map(tramo,[(j,c[j],c[j+1]) for j in range(m) if c[j+1]>r[0] and c[j]<r[1]],1);L=[f"/tmp/ce{j}.mp4" for j in range(m)]
     open("/tmp/ce.txt","w").write("\n".join(f"file '{x}'" for x in L))
     subprocess.run(["ffmpeg","-v","error","-y","-f","concat","-safe","0","-i","/tmp/ce.txt","-i",A+"/voiceover.mp3","-map","0:v","-map","1:a","-c:v","copy","-c:a","aac","-b:a","192k","-shortest","-movflags","+faststart",sys.argv[1]],check=True)
