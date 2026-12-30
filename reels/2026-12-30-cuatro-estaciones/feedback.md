@@ -6,3 +6,7 @@
 3. «¿El sábado que viene?» suena muy juvenil → voz de «Pues jugamos callados» (Rodrigo). Es la de Julián, así que ahora pregunta Julián y contesta Tomás (Luis); Tomás conserva a Luis en «¿Vienes sola?».
 4. La voz de Alba, más juvenil → tres opciones enviadas (`assets/casting/casting-alba.mp4`): Lía `anxpogu2yu4T91ajAsSp` (puesta por ahora), Alba `5gLTD5SjO7q6dFtEZlUY`, Raquel `1eHrpOW5l98cxiSRjbzJ`.
 5. «Tu cuento empieza…» no gusta (cursi) → cuatro opciones en una tarjeta; en el audio va «El sábado que viene, no juegues solo». Las tomas de las otras son `c2`, `c3` y `c4`.
+
+## Voces de la v2 (owner, 21:56)
+- Alba = **Lía**, elegida. El «Sí» en susurro parecía un gemido: fuera etiquetas `[shy, soft]` y monosílabos sueltos; ahora «Sí, vengo sola.» (`lsb`, stability 0.6). Alternativa enviada: «Sí. ¿Puedo jugar con vosotros?» (`lpb`).
+- Cierre aprobado: «El sábado que viene, no juegues solo. Bolaperdida punto es.»

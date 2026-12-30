@@ -5,7 +5,7 @@ import glob,os
 R="/home/user/bolaperdida-content/";SR=44100
 F=[R+"brand/fonts/barlow-condensed-700.ttf"]
 
-S=[("ALBA 1","Lía",["../vo-takes/lvb","../vo-takes/s1b","../vo-takes/dj6b"]),("ALBA 2","Alba",["../vo-takes/lvb","../vo-takes/s2a","../vo-takes/dj6b"]),("ALBA 3","Raquel",["../vo-takes/lvb","../vo-takes/s4a","../vo-takes/dj6b"])]
+S=[("OPCIÓN 1","«Sí, vengo sola.»",["../vo-takes/lvb","../vo-takes/lsb","../vo-takes/dj6b"]),("OPCIÓN 2","«Sí. ¿Puedo jugar con vosotros?»",["../vo-takes/lvb","../vo-takes/lpb","../vo-takes/dj6b"])]
 def pcm(n):
     e=subprocess.run(["ffmpeg","-hide_banner","-i",n+".mp3","-af","apad=whole_dur=3,ebur128","-f","null","-"],capture_output=True,text=True).stderr
     g=-16-float(re.findall(r"I:\s+(-?[\d.]+) LUFS",e)[-1])
@@ -20,4 +20,4 @@ for i,(a,b,tk) in enumerate(S):
     subprocess.run(["ffmpeg","-v","error","-y","-loop","1","-framerate","30","-i",f"/tmp/cast/{i}.png","-f","s16le","-ar",str(SR),"-ac","1","-i",f"/tmp/cast/{i}.raw","-shortest","-c:v","libx264","-pix_fmt","yuv420p","-c:a","aac","-b:a","192k",f"/tmp/cast/{i}.mp4"],check=True)
     L.append(f"file '/tmp/cast/{i}.mp4'");print(a,round(t,1));t+=len(au)/2/SR
 open("/tmp/cast/l.txt","w").write("\n".join(L))
-subprocess.run(["ffmpeg","-v","error","-y","-f","concat","-safe","0","-i","/tmp/cast/l.txt","-c:v","copy","-c:a","aac","-b:a","192k","casting-alba.mp4"],check=True)
+subprocess.run(["ffmpeg","-v","error","-y","-f","concat","-safe","0","-i","/tmp/cast/l.txt","-c:v","copy","-c:a","aac","-b:a","192k","alba-si.mp4"],check=True)
