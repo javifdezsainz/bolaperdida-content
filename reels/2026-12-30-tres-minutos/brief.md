@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~30 s
-- Status: en producción. El owner eligió la P3 (2026-12-30); el resto del guion se da por bueno sin OK explícito. Faltan 5 imágenes
+- Status: en producción. El owner eligió la P3 (2026-12-30); el resto del guion se da por bueno sin OK explícito. Faltan 3 imágenes
 - Backlog: R35
 - Fecha: sin decidir, sin caducidad.
 
@@ -36,7 +36,8 @@ Páginas con `tools/comic_page.py`, bocadillos en Patrick Hand.
 
 ## Assets needed
 - [x] P1 y P2: 4 imágenes en `assets/hook/`, páginas en `assets/page1.json` y `page2.json`
-- [ ] P3, P4 y última viñeta: 5 imágenes (prompts 2 a 6 abajo; añadir guante en la mano izquierda)
+- [x] P3: 2 imágenes, `assets/page3.json`
+- [ ] P4 y última viñeta: 3 imágenes
 - [ ] VO, captura de la app, efectos
 
 ## Music / sound
