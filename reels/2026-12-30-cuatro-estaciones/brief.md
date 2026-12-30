@@ -13,6 +13,7 @@ Dos desconocidos empiezan una partida de jóvenes, en primavera, y la terminan d
 Cambios del owner:
 - v1 → v2: los dos son hombres y envejecen en cada estación; fuera el gag del pétalo (no se entiende); se queda «¿El sábado que viene?» «El sábado que viene.»
 - v2 → v3: sin narrador en el hoyo 1; nada de abrazo en la segunda escena (demasiado cercano tan pronto); toda la parte de Bola Perdida sigue en acuarela y con tono de cuento, con la misma música de principio a fin.
+- v3 → v4: al llegar Alba, Julián y Tomás vuelven a ser jóvenes, como en una fábula japonesa (idea del owner).
 
 ## Hook (first 1–2 s)
 Campo inmenso en primavera y dos chicos que no se conocen junto a un almendro joven. Sin narrador: el diálogo arranca en el primer segundo con «¿Vienes solo?».
@@ -25,9 +26,9 @@ Campo inmenso en primavera y dos chicos que no se conocen junto a un almendro jo
 | 14–20 s | Img 4, otoño, 58 años: caminan entre chopos dorados, Tomás cabizbajo | Tomás: «Hoy no tengo ganas de hablar.» · Julián: «Pues jugamos callados.» | HOYO 13 |
 | 20–26 s | Img 5, invierno, 75 años: green del 18, escarcha, se dan la mano | Tomás: «¿El sábado que viene?» · (pausa) · Julián: «El sábado que viene.» | HOYO 18 |
 | 26–31 s | Img 6: una chica joven, sola en su habitación, con la bolsa de golf en un rincón y el móvil en la mano | Narrador: «Hay partidas que duran toda la vida. Y todas empiezan con alguien que aún no conoces.» | — |
-| 31–34 s | Img 7: el móvil en acuarela, con la app repintada en el mismo estilo: partida de Julián y Tomás, falta uno | Sin voz | — |
-| 34–40 s | Img 8, primavera otra vez: el mismo tee, el almendro ya enorme; los dos viejos y la chica | Tomás: «¿Vienes sola?» · Chica: «Sí.» · Julián: «Pues ya somos tres.» | — |
-| 40–45 s | Cierre en acuarela: img 9, el cielo entre ramas de almendro, con el logo sin modificar | Narrador: «Tu cuento empieza en bolaperdida punto es.» | Logo · CREA TU CUENTA GRATIS · bolaperdida.es |
+| 31–33 s | Img 7: el móvil en acuarela, con la app repintada en el mismo estilo: partida de Julián y Tomás, falta uno | Sin voz; plano corto | — |
+| 34–41 s | Img 8a, primavera otra vez: el mismo tee, el almendro ya enorme; los dos mayores y Alba. Ráfaga de pétalos. Img 8b: mismo encuadre, ellos vuelven a tener 25 años | Tomás (voz mayor): «¿Vienes sola?» · Alba: «Sí.» · (pétalos) · Julián (voz joven): «Pues ya somos tres.» | — |
+| 41–45 s | Cierre en acuarela: img 9, el cielo entre ramas de almendro, con el logo sin modificar | Narrador: «Tu cuento empieza en bolaperdida punto es.» | Logo · CREA TU CUENTA GRATIS · bolaperdida.es |
 
 ## Personajes
 - **Julián** (siempre algo verde) y **Tomás** (siempre algo rojo): el color ayuda a reconocerlos aunque cambien de edad.
@@ -129,3 +130,4 @@ Una sola pieza de principio a fin, con tono de cuento; la añade el owner en Cap
 - 2026-12-30 · Pantalla de la app en acuarela: `assets/app/pantalla.py` → `movil-app.png`. Es una versión simplificada de la app real (partida abierta, Julián y Tomás, falta uno), con el logo sin deformar. Las caras salen de la imagen 5: **volver a lanzarlo cuando llegue `05-invierno.png`** y revisar los recortes (`CARAS`).
 - 2026-12-30 · Imagen 5 v2 aceptada y retocada (`retoque_invierno.py` → `05-invierno.png`): mano sin guante, pelo y cejas blancos. App regenerada con esas caras. Si la 8 llega con el pelo gris, aplicar el mismo retoque.
 - 2026-12-30 · Imagen 8 v1 **no válida** (owner: «ha perdido la referencia de los personajes»; `provisionales/`). Se repite en una conversación limpia, con la 1, la 5 retocada y la 6 como referencias.
+- 2026-12-30 · `08a-mayores.png` (cejas aclaradas con `retoque_mayores.py`) y `08b-jovenes.png` recibidas y válidas: encuadre casi idéntico, Alba no cambia. Montaje: fundido entre las dos tapado por la ráfaga de pétalos.
