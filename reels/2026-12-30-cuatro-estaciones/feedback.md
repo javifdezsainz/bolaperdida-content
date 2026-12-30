@@ -10,3 +10,4 @@
 ## Voces de la v2 (owner, 21:56)
 - Alba = **Lía**, elegida. El «Sí» en susurro parecía un gemido: fuera etiquetas `[shy, soft]` y monosílabos sueltos; ahora «Sí, vengo sola.» (`lsb`, stability 0.6). Alternativa enviada: «Sí. ¿Puedo jugar con vosotros?» (`lpb`).
 - Cierre aprobado: «El sábado que viene, no juegues solo. Bolaperdida punto es.»
+- Alba dice «Sí, vengo sola.» (opción 1, elegida por el owner, 21:57).
