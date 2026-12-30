@@ -6,68 +6,77 @@
  ],
  "panels": [
   {
-   "src": "reels/2026-12-30-tres-minutos/assets/hook/v1-detalle.png",
+   "src": "reels/2026-12-30-tres-minutos/assets/hook/p2a-siguen-la-bola-limpia.png",
    "box": [
     50,
     255,
     980,
-    523
+    580
    ],
    "balloons": [
     {
-     "text": "¿Y POR DÓNDE\nHA CAÍDO?",
+     "text": "¿Y POR DÓNDE HA CAÍDO?",
      "at": [
-      375,
-      352
+      728,
+      322
      ],
      "tail": [
-      690,
-      440
+      715,
+      412
      ],
-     "size": 62
+     "size": 56
     }
+   ],
+   "pad_top": 0,
+   "focus": [
+    0.5,
+    1
    ]
   },
   {
    "src": "reels/2026-12-30-tres-minutos/assets/hook/v2-senalan-limpia.png",
    "box": [
     50,
-    803,
+    858,
     980,
-    717
+    662
    ],
-   "pad_top": 100,
+   "pad_top": 20,
    "balloons": [
     {
      "text": "¡POR AHÍ!",
      "at": [
-      520,
-      888
+      515,
+      930
      ],
      "tail": [
-      520,
-      950
+      515,
+      985
      ],
      "tails": [
       [
-       235,
-       1005
+       255,
+       1022
       ],
       [
        425,
-       1005
+       1012
       ],
       [
        600,
-       1015
+       1026
       ],
       [
-       815,
-       1040
+       805,
+       1068
       ]
      ],
-     "size": 72
+     "size": 62
     }
+   ],
+   "focus": [
+    0.5,
+    1
    ]
   }
  ]
