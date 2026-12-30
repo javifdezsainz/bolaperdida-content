@@ -124,3 +124,4 @@ Una sola pieza de principio a fin, con tono de cuento; la añade el owner en Cap
 - 2026-12-30 · `03-verano.png` recibida y válida: sin guantes, sin logos, mismos rasgos y mismo lunar; Julián con la boca cerrada, así que su frase va sobre un acercamiento lento.
 - 2026-12-30 · `04-otono.png` recibida y válida; borrado el dibujito de los dos guantes. Tomás tira del carro con la mano del guante: se acepta. Tomás tiene la boca cerrada: su frase va sobre plano entero o sobre Julián mirándolo.
 - 2026-12-30 · Casting de voces enviado al owner (`assets/casting/`).
+- 2026-12-30 · Imagen 5 v1 **no válida** (`provisionales/`): putters de pie solos, Tomás con guante en el green y aparentan menos de 75 años. Pedida la corrección; se espera como `05-invierno.png`.
