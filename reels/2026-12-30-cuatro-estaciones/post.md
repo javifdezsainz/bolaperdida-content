@@ -1,7 +1,7 @@
 # Post: Cuatro estaciones
 
 - Status: borrador · texto pendiente de aprobación del owner
-- Video: `output/cuatro-estaciones-v1.mp4` (voces, sin música)
+- Video: `output/cuatro-estaciones-v2.mp4` (voces, sin música)
 - Planned date: por decidir
 - Posted: —
 
@@ -11,7 +11,7 @@
 🌸 HAY PARTIDAS QUE DURAN TODA LA VIDA.
 
 En el hoyo 1 no se conocían.
-En el 7, uno le contó al otro lo que aún no sabía nadie.
+En el 7, uno iba a ser padre.
 En el 13 jugaron callados, porque a veces basta con eso.
 En el 18 quedaron para el sábado siguiente. Como siempre.
 

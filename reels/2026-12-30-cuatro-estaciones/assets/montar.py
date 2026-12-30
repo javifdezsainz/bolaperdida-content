@@ -7,7 +7,7 @@ A=os.path.dirname(os.path.abspath(__file__));R=os.path.abspath(A+"/../../..");W,
 GR,LI,CR=(11,61,46),(200,242,90),(255,247,228)
 V=json.load(open(A+"/voiceover.json"));F={r["k"]:r for r in V["frases"]};DUR=V["dur"]
 def mid(a,b,q=.55):return F[a]["b"]+(F[b]["a"]-F[a]["b"])*q
-T=dict(mano=F["j3"]["b"]+.3,dos=F["j2"]["a"]-.12,ver=mid("j2","j3"),oto=mid("j3","t3"),inv=mid("j4","j5"),alba=mid("t4","n1"),movil=F["n1"]["sub"][2][0]-.12,tres=F["t5"]["a"]-.75,jov=F["a1"]["b"]+.75,cierre=F["j6"]["b"]+.85)
+T=dict(mano=F["j3"]["b"]+.3,dos=F["j2"]["a"]-.12,ver=mid("j2","j3"),oto=mid("j3","t3",.7),inv=mid("j4","j5"),alba=mid("t4","n1"),movil=F["n1"]["sub"][2][0]-.12,tres=F["t5"]["a"]-.75,jov=F["a1"]["b"]+.75,cierre=F["j6"]["b"]+.85)
 h=A+"/hook/"
 # inicio, imagen, zoom ini/fin, centro ini/fin (0-1), entrada (s de fundido en acuarela), partículas, hoyo
 S=[(0,h+"01-tee.png",1.0,1.07,(.5,.5),(.5,.42),0,"petalo","HOYO 1"),
@@ -120,7 +120,9 @@ def cuadro(t):
     i=max(j for j,s in enumerate(S) if s[0]<=t);a,p,*_,fd,tp,hoyo=S[i]
     def base(j,t):
         if j==2 and os.path.exists(h+"03b-mano.png") and t>T["mano"]:
-            q=ease((t-T["mano"])/.4);n=plano(2,t,h+"03b-mano.png");return n if q>=1 else Image.blend(plano(2,t),n,q)
+            # corte a un plano algo más cerrado: así no se ve que las bolsas y el paisaje cambian respecto a la 3
+            q=(t-T["mano"])/(END[2]+.9-T["mano"]);im=img(h+"03b-mano.png");bw=730-26*q;bh=bw*H/W;x=112+13*q;y=345+14*q
+            return im.resize((W,H),Image.BICUBIC,box=(x,y,x+bw,y+bh))
         if j!=7:return plano(j,t)
         q=ease((t-T["jov"]+.16)/.32)
         if q<=0:return plano(7,t)

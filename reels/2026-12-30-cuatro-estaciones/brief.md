@@ -4,7 +4,7 @@
 - Pillar: core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~45 s
-- Status: historia elegida por el owner (2026-12-30); guion v3 aprobado por el owner (2026-12-30, 21:15); v1 del vídeo y texto enviados, pendientes de su OK; sin fecha
+- Status: historia elegida por el owner (2026-12-30); guion v3 aprobado por el owner (2026-12-30, 21:15); v2 del vídeo y texto enviados, pendientes de su OK; sin fecha
 - Backlog: R36
 
 ## Concept
@@ -21,14 +21,14 @@ Campo inmenso en primavera y dos chicos que no se conocen junto a un almendro jo
 ## Script / voiceover
 | Time | Visual | Voiceover | On-screen text |
 |---|---|---|---|
-| 0–8 s | Img 1 y 2, primavera, 25 años: tee del 1, almendro joven en flor; primero el paisaje, luego más cerca | Tomás: «¿Vienes solo?» · Julián: «Sí. ¿Y tú?» · Tomás: «También.» · Julián: «Pues ya somos dos.» | HOYO 1 |
-| 8–14 s | Img 3, verano, 40 años: sentados a la sombra de una encina, mirando el campo dorado, sin tocarse | Julián: «Voy a ser padre. Eres el primero que lo sabe.» (Tomás sonríe, callado) | HOYO 7 |
+| 0–8 s | Img 1 y 2, primavera, 25 años: tee del 1, almendro joven en flor; primero el paisaje, luego más cerca | Tomás: «¿Vienes solo?» · Julián: «Sí. ¿Y tú?» · Tomás: «Yo también.» · Julián: «Pues ya somos dos.» | HOYO 1 |
+| 8–14 s | Img 3, verano, 40 años: sentados a la sombra de una encina, mirando el campo dorado, sin tocarse | Julián: «Voy a ser padre.» → img 3b: Tomás lo mira y le pone la mano en el hombro, en silencio | HOYO 7 |
 | 14–20 s | Img 4, otoño, 58 años: caminan entre chopos dorados, Tomás cabizbajo | Tomás: «Hoy no tengo ganas de hablar.» · Julián: «Pues jugamos callados.» | HOYO 13 |
-| 20–26 s | Img 5, invierno, 75 años: green del 18, escarcha, se dan la mano | Tomás: «¿El sábado que viene?» · (pausa) · Julián: «El sábado que viene.» | HOYO 18 |
+| 20–26 s | Img 5, invierno, 75 años: green del 18, escarcha, se dan la mano | Julián: «¿El sábado que viene?» · (pausa) · Tomás: «El sábado que viene.» | HOYO 18 |
 | 26–31 s | Img 6: una chica joven, sola en su habitación, con la bolsa de golf en un rincón y el móvil en la mano | Narrador: «Hay partidas que duran toda la vida. Y todas empiezan con alguien que aún no conoces.» | — |
 | 31–33 s | Img 7: el móvil en acuarela, con la app repintada en el mismo estilo: partida de Julián y Tomás, falta uno | Sin voz; plano corto | — |
-| 34–41 s | Img 8a, primavera otra vez: el mismo tee, el almendro ya enorme; los dos mayores y Alba. Ráfaga de pétalos. Img 8b: mismo encuadre, ellos vuelven a tener 25 años | Tomás (voz mayor): «¿Vienes sola?» · Alba: «Sí.» · (pétalos) · Julián (voz joven): «Pues ya somos tres.» | — |
-| 41–45 s | Cierre en acuarela: img 9, el cielo entre ramas de almendro, con el logo sin modificar | Narrador: «Tu cuento empieza en bolaperdida punto es.» | Logo · CREA TU CUENTA GRATIS · bolaperdida.es |
+| 34–41 s | Img 8a, primavera otra vez: el mismo tee, el almendro ya enorme; los dos mayores y Alba. Ráfaga de pétalos. Img 8b: mismo encuadre, ellos vuelven a tener 25 años | Tomás (voz mayor): «¿Vienes sola?» · Alba: «Sí, vengo sola.» · (pétalos) · Julián (voz joven): «Pues ya somos tres.» | — |
+| 41–45 s | Cierre en acuarela: img 9, el cielo entre ramas de almendro, con el logo sin modificar | Narrador: «El sábado que viene, no juegues solo. Bolaperdida punto es.» | Logo · CREA TU CUENTA GRATIS · bolaperdida.es |
 
 ## Personajes
 - **Julián** (siempre algo verde) y **Tomás** (siempre algo rojo): el color ayuda a reconocerlos aunque cambien de edad.

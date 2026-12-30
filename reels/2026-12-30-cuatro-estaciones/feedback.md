@@ -11,3 +11,6 @@
 - Alba = **Lía**, elegida. El «Sí» en susurro parecía un gemido: fuera etiquetas `[shy, soft]` y monosílabos sueltos; ahora «Sí, vengo sola.» (`lsb`, stability 0.6). Alternativa enviada: «Sí. ¿Puedo jugar con vosotros?» (`lpb`).
 - Cierre aprobado: «El sábado que viene, no juegues solo. Bolaperdida punto es.»
 - Alba dice «Sí, vengo sola.» (opción 1, elegida por el owner, 21:57).
+
+## v2 (enviada 2026-12-30, 22:03): 44,8 s
+Hoyo 7: tras «Voy a ser padre», corte a `03b-mano.png` en un plano algo más cerrado (en la imagen nueva cambian el color de las bolsas y el fondo).
