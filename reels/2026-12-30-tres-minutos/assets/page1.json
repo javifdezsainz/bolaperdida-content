@@ -6,7 +6,7 @@
  ],
  "panels": [
   {
-   "src": "reels/2026-12-30-tres-minutos/assets/hook/v1-buscando-limpia.png",
+   "src": "reels/2026-12-30-tres-minutos/assets/hook/p1a-siete-bolas-limpia.png",
    "box": [
     50,
     255,
@@ -19,30 +19,30 @@
      "text": "¿DE QUÉ COLOR ERA?",
      "at": [
       455,
-      340
+      335
      ],
      "tail": [
-      512,
-      492
+      470,
+      478
      ],
      "size": 64
     },
     {
      "text": "BLANCA.",
      "at": [
-      225,
-      478
+      215,
+      470
      ],
      "tail": [
-      250,
-      585
+      215,
+      548
      ],
      "size": 64
     }
    ]
   },
   {
-   "src": "reels/2026-12-30-tres-minutos/assets/hook/v0-vacia.png",
+   "src": "reels/2026-12-30-tres-minutos/assets/hook/p1b-doce-bolas-limpia.png",
    "box": [
     50,
     1000,
