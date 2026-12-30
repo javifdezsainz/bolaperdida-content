@@ -46,7 +46,7 @@ Sin música en la entrega (CapCut).
 ## ChatGPT image prompts
 En la misma conversación de la imagen de prueba, en orden.
 
-**Imagen 1 · Señalan** (página 2, abajo)
+**Imagen 1 · Señalan** (página 2, abajo) · DESCARTADO por el owner, ver feedback.md
 ```
 Usa la imagen de los cuatro amigos como referencia de estilo y personajes para toda la serie: los mismos cuatro, idénticos en cara, pelo, ropa y proporciones, y la misma línea de plumilla negra, fina y suelta. Solo blanco y negro, sin grises, sobre papel blanco liso. Fondo casi vacío: el suelo es una sola línea con alguna brizna de hierba. Personajes en los dos tercios inferiores y tercio superior en blanco. Formato horizontal 3:2. Sin texto, sin bocadillos, sin marco, sin logotipos, sin firma. Sin palos de golf.
 
