@@ -4,7 +4,7 @@
 - Pillar: core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~45 s
-- Status: historia elegida por el owner (2026-12-30); guion v3 pendiente de su aprobación; sin fecha
+- Status: historia elegida por el owner (2026-12-30); guion v3 aprobado por el owner (2026-12-30, 21:15); en producción, a la espera de las imágenes; sin fecha
 - Backlog: R36
 
 ## Concept
@@ -27,9 +27,9 @@ Campo inmenso en primavera y dos chicos que no se conocen junto a un almendro jo
 | 26–31 s | Img 6: una chica joven, sola en su habitación, con la bolsa de golf en un rincón y el móvil en la mano | Narrador: «Hay partidas que duran toda la vida. Y todas empiezan con alguien que aún no conoces.» | — |
 | 31–34 s | Img 7: el móvil en acuarela, con la app repintada en el mismo estilo: partida de Julián y Tomás, falta uno | Sin voz | — |
 | 34–40 s | Img 8, primavera otra vez: el mismo tee, el almendro ya enorme; los dos viejos y la chica | Tomás: «¿Vienes sola?» · Chica: «Sí.» · Julián: «Pues ya somos tres.» | — |
-| 40–45 s | Cierre en acuarela: el cielo y el almendro de la img 8, con el logo sin modificar | Narrador: «Tu cuento empieza en bolaperdida punto es.» | Logo · CREA TU CUENTA GRATIS · bolaperdida.es |
+| 40–45 s | Cierre en acuarela: img 9, el cielo entre ramas de almendro, con el logo sin modificar | Narrador: «Tu cuento empieza en bolaperdida punto es.» | Logo · CREA TU CUENTA GRATIS · bolaperdida.es |
 
-## Personajes (propuesta)
+## Personajes
 - **Julián** (siempre algo verde) y **Tomás** (siempre algo rojo): el color ayuda a reconocerlos aunque cambien de edad.
 - 25, 40, 58 y 75 años. La ropa y las bolsas cambian con la época.
 - El almendro del tee del 1 crece con ellos: arbolito al principio, enorme al final.
@@ -44,7 +44,7 @@ Campo inmenso en primavera y dos chicos que no se conocen junto a un almendro jo
 Animación japonesa pintada a mano: fondos de acuarela, luz suave, naturaleza enorme y figuras pequeñas, mucha calma. Personajes originales. No nombrar estudios, películas, artistas ni personajes.
 
 ## ChatGPT image prompts
-Conversación nueva: bloque 0 y después la imagen 1 como prueba de estilo. El resto, cuando el estilo y el guion estén aprobados.
+Conversación nueva: bloque 0 y después la imagen 1 como prueba de estilo. Después, el resto en orden.
 
 ### 0 · Personajes y estilo
 ```
@@ -93,10 +93,30 @@ Imagen 4 (vertical 9:16): otoño, casi veinte años después, en el mismo campo.
 Imagen 5 (vertical 9:16): invierno, muchos años después, en el green del hoyo 18 del mismo campo. JULIÁN y TOMÁS, de 75 años, se dan la mano derecha al terminar la partida, de pie, uno frente al otro, con las dos caras visibles de perfil o tres cuartos. Se les ve de cuerpo entero. Son los mismos de siempre, ya mayores: pelo blanco, JULIÁN ondulado y algo encorvado, con sus cejas gruesas, ahora blancas, y el lunar en la misma mejilla; TOMÁS con la cara redonda y las orejas grandes. JULIÁN lleva abrigo corto verde y bufanda; TOMÁS, jersey grueso rojo y chaleco gris. Se miran con una sonrisa tranquila, de amigos de toda la vida. Se han quitado la gorra y la sujetan con la mano izquierda. Nadie lleva guante. Los dos putters descansan en la hierba, a su lado. A un par de metros, el hoyo con la bandera puesta, lisa y sin número. El green está limpio y verde; alrededor, escarcha blanca en la hierba alta, árboles desnudos y las montañas nevadas. Vaho suave al respirar. Sol bajo de invierno, luz dorada muy tenue y sombras largas.
 ```
 
+### 6 · La chica
+```
+Imagen 6 (vertical 9:16): mismo estilo de acuarela, en la actualidad, al atardecer. Aparece un personaje nuevo, ALBA, de 24 años: pelo castaño oscuro y corto a la altura de la barbilla, pecas, ojos grandes y tranquilos, sudadera amarillo mostaza y vaqueros. Está sola en su habitación, sentada en el alféizar interior de una ventana grande y cerrada, vista de cuerpo entero. Mira la pantalla de su móvil, que sujeta con las dos manos y le ilumina un poco la cara, con una media sonrisa de curiosidad. El móvil se ve de canto o por detrás, sin que se distinga la pantalla. En un rincón, apoyada en la pared, una bolsa de golf sencilla con sus palos. Alguna caja de mudanza sin abrir. Por la ventana, los tejados de una ciudad española y un cielo enorme, rosa y dorado, con nubes grandes. La cara de ALBA queda en la mitad de la imagen.
+```
+
+### 7 · El móvil
+```
+Imagen 7 (vertical 9:16): mismo estilo de acuarela, misma habitación y misma luz de atardecer que en la imagen 6. Primer plano de las manos de ALBA, con las mangas amarillo mostaza, sujetando un móvil en vertical. El móvil se ve totalmente de frente, recto, sin inclinación ni perspectiva, centrado y muy grande: ocupa casi toda la altura de la imagen. Es un móvil moderno, alargado y sin marcas, con el borde fino y las esquinas redondeadas. La pantalla está completamente lisa, de color crema claro, sin texto, sin iconos y sin reflejos. Los dedos sujetan el móvil por los lados y por abajo, sin tapar la pantalla. Detrás, desenfocados, la ventana y el cielo rosa.
+```
+
+### 8 · Pues ya somos tres
+```
+Imagen 8 (vertical 9:16): primavera, primera hora de la mañana, en la actualidad. Exactamente el mismo tee, el mismo punto de vista y el mismo valle con el pueblo y las montañas que en la imagen 1. El almendro está en el mismo sitio, a la izquierda, pero han pasado cincuenta años: ahora es un árbol enorme y viejo, de tronco grueso y retorcido, lleno de flores, y su copa cubre buena parte del cielo. Bajo sus ramas, a la izquierda, JULIÁN y TOMÁS, ya mayores, iguales que en la imagen 5 pero con ropa de primavera: JULIÁN con jersey verde y pantalón beige, TOMÁS con polo rojo y pantalón gris. A su lado, sus dos carros de golf con las bolsas. A la derecha, a unos tres metros, acaba de llegar ALBA, la chica de las imágenes 6 y 7, con jersey fino amarillo mostaza, pantalón azul marino y su bolsa de golf al hombro. Los mira tímida, con una sonrisa pequeña. JULIÁN y TOMÁS se han girado hacia ella y le sonríen con cariño. Los tres de cuerpo entero, con las caras visibles, sobre el mismo suelo. Los tres llevan guante blanco solo en la mano izquierda. Muchos pétalos en el aire.
+```
+
+### 9 · Fondo del cierre
+```
+Imagen 9 (vertical 9:16): el mismo almendro enorme y en flor de la imagen 8, visto desde abajo, con el cielo azul claro de primavera y nubes blancas y suaves. Las ramas floridas asoman solo por el borde superior y por los lados, como un marco. Todo el centro de la imagen es cielo claro, limpio y despejado, porque ahí irá un texto. Algunos pétalos cayendo. Sin personas, sin texto y sin logotipos.
+```
+
 ## Music / sound
 Una sola pieza de principio a fin, con tono de cuento; la añade el owner en CapCut. No cambia al llegar a la app.
 
 ## Production notes
 - 2026-12-30 · `01-tee.png` (941×1672) recibida y válida: **referencia de estilo y de personajes**. Guantes en la izquierda, sin logos, verde y rojo claros. El lunar de Julián ha salido en la mejilla derecha (el prompt pedía la izquierda): se queda en la derecha en todas.
-- El nuevo final (imágenes 6 a 8 y cierre) sigue pendiente del OK del owner; sus prompts se escriben después.
+- El owner dio el OK al nuevo final. La chica se llama Alba y va siempre de amarillo. La pantalla de la imagen 7 se pide lisa: la app repintada en acuarela se añade en el montaje.
 - Imagen 5: escarcha solo alrededor, nunca sobre el green (con el green helado no se juega).
