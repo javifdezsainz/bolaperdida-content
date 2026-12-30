@@ -1,0 +1,42 @@
+[
+ {
+  "word": "Solo",
+  "start": 0.16,
+  "end": 0.4
+ },
+ {
+  "word": "una",
+  "start": 0.48,
+  "end": 0.64
+ },
+ {
+  "word": "cosa",
+  "start": 0.72,
+  "end": 0.96
+ },
+ {
+  "word": "se",
+  "start": 1.04,
+  "end": 1.12
+ },
+ {
+  "word": "interponía",
+  "start": 1.28,
+  "end": 1.76
+ },
+ {
+  "word": "en",
+  "start": 1.84,
+  "end": 1.92
+ },
+ {
+  "word": "su",
+  "start": 2.0,
+  "end": 2.08
+ },
+ {
+  "word": "camino.",
+  "start": 2.16,
+  "end": 2.8
+ }
+]
