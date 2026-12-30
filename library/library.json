@@ -2153,5 +2153,24 @@
    "2027-01-19-reel-luz-hasta-el-15"
   ],
   "next": "2027-01-19 11:00"
+ },
+ {
+  "id": "reel-cuatro-estaciones",
+  "type": "reel",
+  "title": "Cuatro estaciones (animación japonesa en acuarela)",
+  "pillar": "community",
+  "status": "scheduled",
+  "folder": "reels/2026-12-30-cuatro-estaciones",
+  "files": [
+   "reels/2026-12-30-cuatro-estaciones/output/cuatro-estaciones-final.mp4"
+  ],
+  "post": "reels/2026-12-30-cuatro-estaciones/post.md",
+  "evergreen": false,
+  "notes": "La app enseña «Sábado 9:00» sin fecha: no caduca",
+  "added": "2026-12-30",
+  "queue": [
+   "2027-01-26-reel-cuatro-estaciones"
+  ],
+  "next": "2027-01-26 11:00"
  }
 ]

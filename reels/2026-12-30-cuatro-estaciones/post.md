@@ -1,7 +1,7 @@
 # Post: Cuatro estaciones
 
-- Status: borrador · texto, primer comentario y fecha aprobados por el owner (2026-12-30, 22:26); falta elegir la mezcla de música
-- Video: `output/cuatro-estaciones-musica-ajustada.mp4` (recomendada) o `output/cuatro-estaciones-musica-javi.mp4`
+- Status: approved · scheduled 2027-01-26 11:00 (texto, primer comentario, fecha y mezcla de música aprobados por el owner, 2026-12-30)
+- Video: `output/cuatro-estaciones-final.mp4`: imagen de la v6 a 1080×1920 y música del owner (CapCut), más baja mientras alguien habla. `output/cuatro-estaciones-musica-javi.mp4`: su mezcla sin tocar. `output/cuatro-estaciones-v6.mp4`: máster sin música
 - Planned date: martes 26 ene 2027, 11:00
 - Posted: —
 

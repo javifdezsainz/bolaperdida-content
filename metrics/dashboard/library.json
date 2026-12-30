@@ -1223,6 +1223,18 @@
    "reuse": "No",
    "remix": true,
    "notes": "La app enseña partidas del sáb 23 ene: rehacer la captura si se publica después del 22 ene"
+  },
+  {
+   "id": "reel-cuatro-estaciones",
+   "type": "Reel",
+   "title": "Cuatro estaciones (animación japonesa en acuarela)",
+   "use": "community",
+   "status": "Programada",
+   "when": "2027-01-26T11:00",
+   "link": "",
+   "reuse": "No",
+   "remix": true,
+   "notes": "La app enseña «Sábado 9:00» sin fecha: no caduca"
   }
  ],
  "meta": [
