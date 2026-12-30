@@ -26,3 +26,7 @@ Hoyo 7: tras «Voy a ser padre», corte a `03b-mano.png` en un plano algo más c
 
 ## v6 (owner, 22:17)
 - Tras «Voy a ser padre» faltaba una enhorabuena → Tomás: «Enhorabuena, amigo.» (Luis, toma `en2`; «amigo» para no dejar una palabra suelta). Dura 44 s.
+
+## Exportación de CapCut con música (owner, 22:25)
+- Es la v6, a 720×1280. La voz queda 4,1 dB por encima de la música (mínimo de la marca: 10 dB), peor desde el hoyo 7.
+- `musica-javi`: su audio sin tocar + imagen v6 a 1080×1920. `musica-ajustada`: igual, pero la música baja solo mientras alguien habla (`duck_music.py swap … --hook-end 0`): 12,7 dB.

@@ -1,8 +1,8 @@
 # Post: Cuatro estaciones
 
-- Status: borrador · texto pendiente de aprobación del owner
-- Video: `output/cuatro-estaciones-v6.mp4` (voces, sin música)
-- Planned date: por decidir
+- Status: borrador · texto, primer comentario y fecha aprobados por el owner (2026-12-30, 22:26); falta elegir la mezcla de música
+- Video: `output/cuatro-estaciones-musica-ajustada.mp4` (recomendada) o `output/cuatro-estaciones-musica-javi.mp4`
+- Planned date: martes 26 ene 2027, 11:00
 - Posted: —
 
 ## Instagram Reels
