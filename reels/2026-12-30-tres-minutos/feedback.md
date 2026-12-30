@@ -25,3 +25,4 @@
 ## v2 (2026-12-30)
 - Fuera el golpe: el reel empieza en silencio hasta el primer paso de página (4,6 s). El resto, igual.
 - Owner: envía su montaje de CapCut con música, sin comentarios. Revisado: sale de la v2 (sin el golpe), voz 16,8 dB sobre la música, sin fotogramas negros.
+- La música en las páginas de cómic queda 3 dB por debajo de «Modo un jugador» y 6 dB por debajo de «La funda». Claude prepara `output/tres-minutos-final-musica-alta.mov` (+5 dB solo donde no hay voz) y se la ofrece al owner.
