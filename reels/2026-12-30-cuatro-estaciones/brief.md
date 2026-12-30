@@ -120,3 +120,4 @@ Una sola pieza de principio a fin, con tono de cuento; la añade el owner en Cap
 - 2026-12-30 · `01-tee.png` (941×1672) recibida y válida: **referencia de estilo y de personajes**. Guantes en la izquierda, sin logos, verde y rojo claros. El lunar de Julián ha salido en la mejilla derecha (el prompt pedía la izquierda): se queda en la derecha en todas.
 - El owner dio el OK al nuevo final. La chica se llama Alba y va siempre de amarillo. La pantalla de la imagen 7 se pide lisa: la app repintada en acuarela se añade en el montaje.
 - Imagen 5: escarcha solo alrededor, nunca sobre el green (con el green helado no se juega).
+- 2026-12-30 · `02-dos.png` recibida y válida: habla Julián, guantes en la izquierda, mismo lunar, ropa y bolsas que en la 1, sin logos.
