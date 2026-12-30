@@ -1772,7 +1772,7 @@
   "type": "story",
   "title": "«Con hándicap 36 puedes ganar a un 6» Por si te lo perdiste (carrusel)",
   "use": "recycle",
-  "status": "scheduled",
+  "status": "published",
   "evergreen": true,
   "folder": "posts/2026-12-28-plan-semana",
   "files": [
@@ -1782,7 +1782,12 @@
   "queue": [
    "2026-12-30-story-por-si-te-lo-perdiste-stableford"
   ],
-  "next": "2026-12-30 14:00"
+  "published": [
+   {
+    "date": "2026-12-30T13:02:57+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4063573853123687795"
+   }
+  ]
  },
  {
   "id": "story-nuevo-reel-propositos-2027",
