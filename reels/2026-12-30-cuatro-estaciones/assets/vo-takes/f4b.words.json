@@ -1,0 +1,42 @@
+[
+ {
+  "word": "Tu",
+  "start": 0.228,
+  "end": 0.234
+ },
+ {
+  "word": "cuento",
+  "start": 0.24,
+  "end": 0.56
+ },
+ {
+  "word": "empieza…",
+  "start": 0.68,
+  "end": 1.48
+ },
+ {
+  "word": "en",
+  "start": 1.76,
+  "end": 1.92
+ },
+ {
+  "word": "bola",
+  "start": 1.96,
+  "end": 2.24
+ },
+ {
+  "word": "perdída",
+  "start": 2.32,
+  "end": 2.72
+ },
+ {
+  "word": "punto",
+  "start": 2.8,
+  "end": 3.12
+ },
+ {
+  "word": "es.",
+  "start": 3.2,
+  "end": 3.76
+ }
+]

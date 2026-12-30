@@ -1,0 +1,32 @@
+[
+ {
+  "word": "Hoy",
+  "start": 0.16,
+  "end": 0.4
+ },
+ {
+  "word": "no",
+  "start": 0.44,
+  "end": 0.48
+ },
+ {
+  "word": "tengo",
+  "start": 0.64,
+  "end": 0.88
+ },
+ {
+  "word": "ganas",
+  "start": 0.92,
+  "end": 1.2
+ },
+ {
+  "word": "de",
+  "start": 1.28,
+  "end": 1.333
+ },
+ {
+  "word": "hablar.",
+  "start": 1.387,
+  "end": 1.92
+ }
+]

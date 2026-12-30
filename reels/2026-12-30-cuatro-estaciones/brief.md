@@ -4,7 +4,7 @@
 - Pillar: core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~45 s
-- Status: historia elegida por el owner (2026-12-30); guion v3 aprobado por el owner (2026-12-30, 21:15); en producción, a la espera de las imágenes; sin fecha
+- Status: historia elegida por el owner (2026-12-30); guion v3 aprobado por el owner (2026-12-30, 21:15); v1 del vídeo y texto enviados, pendientes de su OK; sin fecha
 - Backlog: R36
 
 ## Concept
@@ -35,7 +35,7 @@ Campo inmenso en primavera y dos chicos que no se conocen junto a un almendro jo
 - 25, 40, 58 y 75 años. La ropa y las bolsas cambian con la época.
 - El almendro del tee del 1 crece con ellos: arbolito al principio, enorme al final.
 
-**Voces:** narrador Martin Osborne, suave y cercano. Hacen falta voces jóvenes y mayores para los dos; por elegir.
+**Voces (elegidas por el owner, 2026-12-30):** narrador Martin Osborne. Tomás: Antonio (joven), Alejandro (58), Julio (mayor). Julián: Dani (joven), Rodrigo (40 y 58), Luis (mayor). Alba: Marta (propuesta de Claude, sin confirmar). IDs en `assets/casting/README.md`.
 
 ## Rigor golfístico
 - Nadie aparece a mitad de swing. Guante solo en la izquierda (diestros); en el green, sin guante.
@@ -131,3 +131,4 @@ Una sola pieza de principio a fin, con tono de cuento; la añade el owner en Cap
 - 2026-12-30 · Imagen 5 v2 aceptada y retocada (`retoque_invierno.py` → `05-invierno.png`): mano sin guante, pelo y cejas blancos. App regenerada con esas caras. Si la 8 llega con el pelo gris, aplicar el mismo retoque.
 - 2026-12-30 · Imagen 8 v1 **no válida** (owner: «ha perdido la referencia de los personajes»; `provisionales/`). Se repite en una conversación limpia, con la 1, la 5 retocada y la 6 como referencias.
 - 2026-12-30 · `08a-mayores.png` (cejas aclaradas con `retoque_mayores.py`) y `08b-jovenes.png` recibidas y válidas: encuadre casi idéntico, Alba no cambia. Montaje: fundido entre las dos tapado por la ráfaga de pétalos.
+- 2026-12-30 · `09-cierre.png` recibida y válida. v1 del vídeo: 44 s, sin música. Montaje: `voces.py` (une las tomas), `app/pantalla.py` y `montar.py` (paso de estación como mancha de acuarela, pétalos, hojas y copos). Subtítulos crema, sin la caja lima de siempre, para no romper el tono de cuento.
