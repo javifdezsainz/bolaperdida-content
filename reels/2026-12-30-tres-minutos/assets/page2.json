@@ -6,77 +6,48 @@
  ],
  "panels": [
   {
-   "src": "reels/2026-12-30-tres-minutos/assets/hook/p2a-siguen-la-bola-limpia.png",
+   "src": "reels/2026-12-30-tres-minutos/assets/hook/p2a-siete-bolas-limpia.png",
    "box": [
     50,
     255,
     980,
-    580
+    717
    ],
+   "pad_top": 100,
    "balloons": [
     {
-     "text": "¿DÓNDE HA CAÍDO?",
+     "text": "¿DE QUÉ COLOR ERA?",
      "at": [
-      768,
-      322
+      455,
+      335
      ],
      "tail": [
-      722,
-      412
+      470,
+      478
      ],
-     "size": 58
+     "size": 64
+    },
+    {
+     "text": "BLANCA.",
+     "at": [
+      215,
+      470
+     ],
+     "tail": [
+      215,
+      548
+     ],
+     "size": 64
     }
-   ],
-   "pad_top": 0,
-   "focus": [
-    0.5,
-    1
    ]
   },
   {
-   "src": "reels/2026-12-30-tres-minutos/assets/hook/v2-senalan-limpia.png",
+   "src": "reels/2026-12-30-tres-minutos/assets/hook/p2b-doce-bolas-limpia.png",
    "box": [
     50,
-    858,
+    1000,
     980,
-    662
-   ],
-   "pad_top": 20,
-   "balloons": [
-    {
-     "text": "¡POR AHÍ!",
-     "at": [
-      515,
-      930
-     ],
-     "tail": [
-      515,
-      985
-     ],
-     "tails": [
-      [
-       255,
-       1022
-      ],
-      [
-       425,
-       1012
-      ],
-      [
-       600,
-       1026
-      ],
-      [
-       805,
-       1068
-      ]
-     ],
-     "size": 62
-    }
-   ],
-   "focus": [
-    0.5,
-    1
+    520
    ]
   }
  ]

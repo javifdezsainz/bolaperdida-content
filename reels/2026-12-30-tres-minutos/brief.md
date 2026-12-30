@@ -4,23 +4,23 @@
 - Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~30 s
-- Status: en producción. El owner eligió la P3 (2026-12-30); el resto del guion se da por bueno sin OK explícito. Faltan 6 imágenes
+- Status: en producción. El owner eligió la P3 (2026-12-30); el resto del guion se da por bueno sin OK explícito. Faltan 5 imágenes
 - Backlog: R35
 - Fecha: sin decidir, sin caducidad.
 
 ## Concept
-Cuatro amigos buscan una bola blanca en un papel en blanco. Cuatro situaciones de la búsqueda, dos viñetas por página, cada página con su remate. La bola no aparece; el grupo, sí.
+Cuatro amigos buscan una bola blanca entre muchas iguales. Cuatro situaciones de la búsqueda, dos viñetas por página, cada página con su remate. La bola no aparece; el grupo, sí.
 
 ## Hook (first 1–2 s)
-Primera viñeta ya dibujada en el primer fotograma: «¿De qué color era?» «Blanca.» Debajo, una viñeta vacía.
+Primera viñeta ya dibujada en el primer fotograma: Él acaba de pegar, los cuatro siguen la bola. «¿Dónde ha caído?»
 
 ## Script
 Sin voz en las páginas de cómic (owner, 2026-12-30: «3-4 situaciones sin voz en off en tipo cómic con un par de viñetas por página»). El narrador solo habla en la app y la tarjeta final (lectura de Claude, por confirmar).
 
 | Time | Página | Viñeta de arriba | Viñeta de abajo (remate) |
 |---|---|---|---|
-| 0–5 s | **P1** | El alto: «¿De qué color era?» · Él: «Blanca.» | Vacía: suelo y una brizna de hierba |
-| 5–10 s | **P2** | El de la barba: «¿Y por dónde ha caído?» | Los cuatro señalan a la vez, cada uno a un lado: «¡Por ahí!» |
+| 0–5 s | **P1** El vuelo | Él, tras el golpe: «¿Dónde ha caído?» | Los cuatro señalan, cada uno a un lado: «¡Por ahí!» |
+| 5–10 s | **P2** La bola | El alto: «¿De qué color era?» · Él: «Blanca.» (siete bolas iguales en el suelo) | Primer plano de doce bolas idénticas, sin texto |
 | 10–16 s | **P3** | El alto: «¿Tiraste una provisional?» · Él: «¿Para qué? Ahí la encuentro seguro.» (frase del owner) | Los otros tres miran al lector en silencio, sin bocadillo |
 | 16–22 s | **P4** | El de la barba, mirando el reloj: «Tres minutos. Se acabó.» · Él: «Era nueva.» | Los cuatro cabizbajos, gorras en el pecho, ante la brizna: «Un minuto de silencio.» |
 | 22–29 s | App → end card | Narrador (Martin Osborne): «En Bola Perdida vas a perder bolas. Pero no las buscarás solo. ¡Crea tu cuenta gratis en bolaperdida punto es!» | |
@@ -35,9 +35,8 @@ Páginas con `tools/comic_page.py`, bocadillos en Patrick Hand.
 - Cuatro jugadores. Guante en la mano izquierda. Palos apoyados o en el suelo, sin swings.
 
 ## Assets needed
-- [x] V1 los cuatro buscando (sirve también, recortada, para la viñeta de arriba de P2)
-- [x] Viñeta vacía de P1 (la dibuja Claude)
-- [ ] 6 imágenes (prompts abajo)
+- [x] P1 y P2: 4 imágenes en `assets/hook/`, páginas en `assets/page1.json` y `page2.json`
+- [ ] P3, P4 y última viñeta: 5 imágenes (prompts 2 a 6 abajo; añadir guante en la mano izquierda)
 - [ ] VO, captura de la app, efectos
 
 ## Music / sound
