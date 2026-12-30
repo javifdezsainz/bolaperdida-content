@@ -106,3 +106,4 @@ Se entrega sin música; el owner añade sintetizadores en CapCut.
 ## Production notes
 - 2026-12-30 · Imagen 1 v1 recibida, **provisional** (`assets/hook/provisionales/01-tee-v1.png`): el estilo funciona y sirve de referencia de personajes. Fallos: Sara y Marcos llevan el guante en la mano derecha y la visera de Marcos tiene una marca pequeña. Se ha pedido un retoque a Javi. Los personajes se quedan como están dibujados aquí (Marcos con la piel más clara que en el prompt).
 - Montaje: subtítulos a la altura normal (~75 %), sobre las piernas, sin tapar caras.
+- 2026-12-30 · `02-amenaza.png` recibida y válida: guantes en la izquierda, sin logos. La silueta lleva un sombrero con ala y el prompt de la 3 pide gorra plana: si la 3 llega con gorra, borrar el ala de la silueta en el montaje (es muy pequeña). Montaje: acercamiento lento a la silueta; subtítulos sobre las espaldas.
