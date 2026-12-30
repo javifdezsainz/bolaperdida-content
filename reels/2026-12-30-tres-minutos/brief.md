@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~30 s
-- Status: guion propuesto, a la espera del OK del owner
+- Status: en producción. El owner eligió la P3 (2026-12-30); el resto del guion se da por bueno sin OK explícito. Faltan 6 imágenes
 - Backlog: R35
 - Fecha: sin decidir, sin caducidad.
 
@@ -21,7 +21,7 @@ Sin voz en las páginas de cómic (owner, 2026-12-30: «3-4 situaciones sin voz 
 |---|---|---|---|
 | 0–5 s | **P1** | El alto: «¿De qué color era?» · Él: «Blanca.» | Vacía: suelo y una brizna de hierba |
 | 5–10 s | **P2** | El de la barba: «¿Y por dónde ha caído?» | Los cuatro señalan a la vez, cada uno a un lado: «¡Por ahí!» |
-| 10–16 s | **P3** | El alto, entre la hierba: «¡Una bola!» · Él: «¿Es la mía?» · «No.» | Ella, con los brazos llenos de bolas: «Llevamos nueve. Ninguna es la tuya.» |
+| 10–16 s | **P3** | El alto: «¿Tiraste una provisional?» · Él: «¿Para qué? Ahí la encuentro seguro.» (frase del owner) | Los otros tres miran al lector en silencio, sin bocadillo |
 | 16–22 s | **P4** | El de la barba, mirando el reloj: «Tres minutos. Se acabó.» · Él: «Era nueva.» | Los cuatro cabizbajos, gorras en el pecho, ante la brizna: «Un minuto de silencio.» |
 | 22–29 s | App → end card | Narrador (Martin Osborne): «En Bola Perdida vas a perder bolas. Pero no las buscarás solo. ¡Crea tu cuenta gratis en bolaperdida punto es!» | |
 | 29–32 s | **P5** Remate, una viñeta | Los cuatro se alejan de espaldas; en primer término la bola asoma tras la brizna: «¿Ya se han ido?» | |
@@ -37,8 +37,53 @@ Páginas con `tools/comic_page.py`, bocadillos en Patrick Hand.
 ## Assets needed
 - [x] V1 los cuatro buscando (sirve también, recortada, para la viñeta de arriba de P2)
 - [x] Viñeta vacía de P1 (la dibuja Claude)
-- [ ] V2 señalando · V3 bola entre la hierba · V4 nueve bolas · V5 el reloj · V6 minuto de silencio · V7 se alejan
+- [ ] 6 imágenes (prompts abajo)
 - [ ] VO, captura de la app, efectos
 
 ## Music / sound
 Sin música en la entrega (CapCut).
+
+## ChatGPT image prompts
+En la misma conversación de la imagen de prueba, en orden.
+
+**Imagen 1 · Señalan** (página 2, abajo)
+```
+Usa la imagen de los cuatro amigos como referencia de estilo y personajes para toda la serie: los mismos cuatro, idénticos en cara, pelo, ropa y proporciones, y la misma línea de plumilla negra, fina y suelta. Solo blanco y negro, sin grises, sobre papel blanco liso. Fondo casi vacío: el suelo es una sola línea con alguna brizna de hierba. Personajes en los dos tercios inferiores y tercio superior en blanco. Formato horizontal 3:2. Sin texto, sin bocadillos, sin marco, sin logotipos, sin firma. Sin palos de golf.
+
+ESCENA: los cuatro de pie, de cuerpo entero, muy juntos, señalando a la vez con el brazo estirado, cada uno en una dirección distinta y totalmente convencido. El bajito de la visera señala a la izquierda. El alto de las gafas señala hacia arriba. La chica de los rizos señala a la derecha. El de la barba señala al suelo, delante de él. Nadie mira a los demás. Cada personaje tiene exactamente dos brazos y los brazos no se tapan entre sí.
+```
+
+**Imagen 2 · La provisional** (página 3, arriba)
+```
+Mismo estilo, mismos personajes y mismas normas. Horizontal 3:2, tercio superior en blanco.
+
+ESCENA: solo dos personajes, de cuerpo entero. A la izquierda, el alto de las gafas, inclinado hacia el bajito, con una ceja levantada y la palma de la mano hacia arriba, preguntándole algo. A la derecha, el bajito de la visera, con el pecho hinchado, los ojos cerrados, una gran sonrisa de confianza y una mano quitándole importancia. No hay ninguna bola.
+```
+
+**Imagen 3 · El silencio** (página 3, abajo)
+```
+Mismo estilo, mismos personajes y mismas normas, pero aquí SIN espacio en blanco arriba: los personajes llenan la viñeta. Horizontal 3:2.
+
+ESCENA: plano medio, de cintura para arriba, de tres personajes hombro con hombro, de frente: el alto de las gafas, la chica de los rizos y el de la barba. Los tres miran fijamente al lector, en silencio, completamente inexpresivos: ojos muy abiertos con pupilas pequeñas, párpados algo caídos, boca en una línea recta. Los brazos, caídos. El bajito de la visera no aparece. El humor está en que los tres tienen exactamente la misma cara.
+```
+
+**Imagen 4 · El reloj** (página 4, arriba)
+```
+Mismo estilo, mismos personajes y mismas normas. Horizontal 3:2, tercio superior en blanco.
+
+ESCENA: solo dos personajes, de cuerpo entero. A la izquierda, el de la barba, muy serio, con el antebrazo levantado, mirando su reloj de pulsera como un árbitro. A la derecha, el bajito de la visera, hundido, con los hombros caídos y las manos colgando, mirando al suelo con ojos de pena y el labio temblando.
+```
+
+**Imagen 5 · Minuto de silencio** (página 4, abajo)
+```
+Mismo estilo, mismos personajes y mismas normas. Horizontal 3:2, tercio superior en blanco.
+
+ESCENA: los cuatro de pie, de cuerpo entero, en semicírculo alrededor de una única brizna de hierba en el centro, como en una ceremonia muy solemne. Todos con la cabeza agachada y los ojos cerrados. El bajito sostiene su visera contra el pecho y le cae una lágrima. El de la barba sostiene su gorra contra el pecho; está calvo. El alto y la chica de los rizos tienen las manos juntas delante. No hay ninguna bola.
+```
+
+**Imagen 6 · Se van** (la última viñeta)
+```
+Mismo estilo, mismos personajes y mismas normas. Horizontal 3:2, tercio superior en blanco.
+
+ESCENA: al fondo, pequeños, a la izquierda, los cuatro amigos se alejan caminando de espaldas, juntos; el de la barba lleva el brazo por encima de los hombros del bajito. En primer término, grande, a la derecha, una mata de hierba, y detrás de ella asoma una bola de golf blanca con hoyuelos. La bola tiene solo dos ojos pequeños, sin boca, brazos ni piernas, y mira de reojo hacia los que se van, con cautela, como quien está escondido.
+```
