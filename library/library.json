@@ -1809,7 +1809,7 @@
   "type": "story",
   "title": "«Propósito nº 1: bajar hándicap» Nuevo reel en el perfil",
   "use": "support",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-28-plan-semana",
   "files": [
    "posts/2026-12-28-plan-semana/output/02.png"
@@ -1819,7 +1819,12 @@
   "queue": [
    "2026-12-31-story-nuevo-reel"
   ],
-  "next": "2026-12-31 14:00"
+  "published": [
+   {
+    "date": "2026-12-31T13:02:58+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4064298633301765325"
+   }
+  ]
  },
  {
   "id": "story-primera-partida-del-ano",
