@@ -1754,13 +1754,18 @@
   ],
   "post": "reels/2026-12-23-propositos-2027/post.md",
   "evergreen": false,
-  "status": "scheduled",
+  "status": "published",
   "notes": "De temporada: publicar entre el 29 dic y el 6 ene. Proponer en el plan del lunes 28 para el jueves 31 a las 13:30",
   "added": "2026-12-23",
   "queue": [
    "2026-12-31-reel-propositos-2027"
   ],
-  "next": "2026-12-31 13:30"
+  "published": [
+   {
+    "date": "2026-12-31T12:34:03+0000",
+    "link": "https://www.instagram.com/reel/DhnPJ4DuV2w/"
+   }
+  ]
  },
  {
   "id": "reel-la-funda-del-driver",
