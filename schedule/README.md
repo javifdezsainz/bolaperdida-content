@@ -81,7 +81,7 @@ Se actualiza solo cada vez que se aprueba o publica algo (`tools/publish.py`). H
 | Mié 30/12 09:00 | 📱 Story | test arena bunker pregunta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4063423127127712891) | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |
 | Mié 30/12 14:00 | 📱 Story | story por si te lo perdiste stableford | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4063573853123687795) | [posts/2026-12-28-plan-semana](../posts/2026-12-28-plan-semana) |
 | Mié 30/12 19:00 | 📱 Story | test arena bunker respuesta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4063724813138282418) | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |
-| Jue 31/12 09:00 | 📱 Story | test major mas antiguo pregunta | ⏳ Programado  |  | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |
+| Jue 31/12 09:00 | 📱 Story | test major mas antiguo pregunta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4064147642543590479) | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |
 | Jue 31/12 13:30 | 🎬 Reel | reel propositos 2027 | ⏳ Programado  |  | [reels/2026-12-23-propositos-2027](../reels/2026-12-23-propositos-2027) |
 | Jue 31/12 14:00 | 📱 Story | story nuevo reel | ⏳ Programado  |  | [posts/2026-12-28-plan-semana](../posts/2026-12-28-plan-semana) |
 | Jue 31/12 19:00 | 📱 Story | test major mas antiguo respuesta | ⏳ Programado  |  | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |

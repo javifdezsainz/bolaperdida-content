@@ -1581,7 +1581,7 @@
   "type": "story",
   "title": "Test del día · Pregunta: «¿Cuál es el major más antiguo?»",
   "use": "quiz",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-26-test-diario",
   "files": [
    "posts/2026-12-26-test-diario/output/11.png"
@@ -1591,7 +1591,12 @@
   "queue": [
    "2026-12-31-test-major-mas-antiguo-pregunta"
   ],
-  "next": "2026-12-31 09:00"
+  "published": [
+   {
+    "date": "2026-12-31T08:02:58+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4064147642543590479"
+   }
+  ]
  },
  {
   "id": "story-test-major-mas-antiguo-respuesta",
