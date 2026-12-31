@@ -1185,7 +1185,11 @@
   "files": [
    "posts/2026-12-26-test-diario/output/12.png"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "17924018049510362",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4064450417404618181",
+  "published_at": "2026-12-31T18:04:33+0000",
+  "error": null
  },
  {
   "id": "2027-01-01-carousel-test-semana-3",
