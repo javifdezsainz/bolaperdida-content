@@ -1,0 +1,92 @@
+[
+ {
+  "word": "Hay",
+  "start": 0.089,
+  "end": 0.249
+ },
+ {
+  "word": "varios",
+  "start": 0.329,
+  "end": 0.569
+ },
+ {
+  "word": "modos",
+  "start": 0.649,
+  "end": 0.889
+ },
+ {
+  "word": "de",
+  "start": 0.969,
+  "end": 1.049
+ },
+ {
+  "word": "juego.",
+  "start": 1.129,
+  "end": 1.649
+ },
+ {
+  "word": "A",
+  "start": 1.849,
+  "end": 1.889
+ },
+ {
+  "word": "su",
+  "start": 1.929,
+  "end": 2.009
+ },
+ {
+  "word": "izquierda,",
+  "start": 2.089,
+  "end": 2.689
+ },
+ {
+  "word": "Stableford.",
+  "start": 2.809,
+  "end": 3.729
+ },
+ {
+  "word": "A",
+  "start": 3.929,
+  "end": 3.969
+ },
+ {
+  "word": "su",
+  "start": 4.009,
+  "end": 4.089
+ },
+ {
+  "word": "derecha,",
+  "start": 4.169,
+  "end": 4.729
+ },
+ {
+  "word": "match",
+  "start": 4.889,
+  "end": 5.129
+ },
+ {
+  "word": "play.",
+  "start": 5.209,
+  "end": 5.649
+ },
+ {
+  "word": "Y",
+  "start": 5.849,
+  "end": 5.889
+ },
+ {
+  "word": "así,",
+  "start": 5.929,
+  "end": 6.369
+ },
+ {
+  "word": "hasta",
+  "start": 6.489,
+  "end": 6.729
+ },
+ {
+  "word": "siete.",
+  "start": 6.809,
+  "end": 7.529
+ }
+]

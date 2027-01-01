@@ -1,487 +1,817 @@
 [
  {
   "word": "Señores",
-  "start": 0.21,
-  "end": 0.574
+  "start": 0.09,
+  "end": 0.454
  },
  {
   "word": "golfistas,",
-  "start": 0.61,
-  "end": 1.483
+  "start": 0.49,
+  "end": 1.254
  },
  {
-  "word": "les",
-  "start": 1.665,
-  "end": 1.81
- },
- {
-  "word": "rogamos",
-  "start": 1.883,
-  "end": 2.246
- },
- {
-  "word": "un",
-  "start": 2.319,
-  "end": 2.465
- },
- {
-  "word": "minuto",
-  "start": 2.574,
-  "end": 2.828
- },
- {
-  "word": "de",
-  "start": 2.865,
-  "end": 2.901
- },
- {
-  "word": "atención.",
-  "start": 2.974,
-  "end": 3.62
- },
- {
-  "word": "Si",
-  "start": 4.17,
-  "end": 4.243
- },
- {
-  "word": "se",
-  "start": 4.315,
-  "end": 4.388
- },
- {
-  "word": "queda",
-  "start": 4.497,
-  "end": 4.606
- },
- {
-  "word": "solo,",
-  "start": 4.679,
-  "end": 5.079
- },
- {
-  "word": "publique",
-  "start": 5.188,
-  "end": 5.552
- },
- {
-  "word": "su",
-  "start": 5.625,
-  "end": 5.697
- },
- {
-  "word": "partida",
-  "start": 5.806,
-  "end": 6.134
- },
- {
-  "word": "para",
-  "start": 6.243,
-  "end": 6.352
- },
- {
-  "word": "permitir",
-  "start": 6.497,
-  "end": 6.715
+  "word": "bienvenidos",
+  "start": 1.399,
+  "end": 1.835
  },
  {
   "word": "a",
-  "start": 6.788,
-  "end": 6.825
+  "start": 1.908,
+  "end": 1.945
  },
  {
-  "word": "otros",
-  "start": 6.861,
-  "end": 7.152
- },
- {
-  "word": "jugadores",
-  "start": 7.225,
-  "end": 7.661
- },
- {
-  "word": "unirse.",
-  "start": 7.734,
-  "end": 8.29
- },
- {
-  "word": "Puede",
-  "start": 8.821,
-  "end": 9.039
- },
- {
-  "word": "consultar",
-  "start": 9.221,
-  "end": 9.548
- },
- {
-  "word": "el",
-  "start": 9.621,
-  "end": 9.694
- },
- {
-  "word": "hándicap",
-  "start": 9.766,
-  "end": 10.203
+  "word": "bordo",
+  "start": 1.981,
+  "end": 2.272
  },
  {
   "word": "de",
-  "start": 10.239,
-  "end": 10.275
- },
- {
-  "word": "sus",
-  "start": 10.348,
-  "end": 10.421
- },
- {
-  "word": "acompañantes.",
-  "start": 10.494,
-  "end": 11.42
- },
- {
-  "word": "Indique",
-  "start": 12.911,
-  "end": 13.347
- },
- {
-  "word": "cuándo",
-  "start": 13.42,
-  "end": 13.711
- },
- {
-  "word": "puede",
-  "start": 13.784,
-  "end": 13.929
- },
- {
-  "word": "jugar.",
-  "start": 14.002,
-  "end": 14.547
- },
- {
-  "word": "Si",
-  "start": 14.729,
-  "end": 14.802
- },
- {
-  "word": "algo",
-  "start": 14.875,
-  "end": 15.02
- },
- {
-  "word": "le",
-  "start": 15.093,
-  "end": 15.165
- },
- {
-  "word": "encaja,",
-  "start": 15.238,
-  "end": 15.711
- },
- {
-  "word": "recibirá",
-  "start": 15.82,
-  "end": 16.22
- },
- {
-  "word": "un",
-  "start": 16.256,
-  "end": 16.329
- },
- {
-  "word": "aviso.",
-  "start": 16.402,
-  "end": 16.9
- },
- {
-  "word": "Hay",
-  "start": 17.781,
-  "end": 17.854
- },
- {
-  "word": "varios",
-  "start": 17.926,
-  "end": 18.217
- },
- {
-  "word": "modos",
-  "start": 18.29,
-  "end": 18.508
- },
- {
-  "word": "de",
-  "start": 18.581,
-  "end": 18.654
- },
- {
-  "word": "juego.",
-  "start": 18.69,
-  "end": 19.126
- },
- {
-  "word": "A",
-  "start": 19.308,
-  "end": 19.381
- },
- {
-  "word": "su",
-  "start": 19.417,
-  "end": 19.454
- },
- {
-  "word": "izquierda,",
-  "start": 19.526,
-  "end": 20.072
- },
- {
-  "word": "Stableford.",
-  "start": 20.181,
-  "end": 21.054
- },
- {
-  "word": "A",
-  "start": 21.199,
-  "end": 21.272
- },
- {
-  "word": "su",
-  "start": 21.345,
-  "end": 21.417
- },
- {
-  "word": "derecha,",
-  "start": 21.526,
-  "end": 21.999
- },
- {
-  "word": "match",
-  "start": 22.145,
-  "end": 22.363
- },
- {
-  "word": "play.",
-  "start": 22.435,
-  "end": 22.8
- },
- {
-  "word": "En",
-  "start": 24.691,
-  "end": 24.698
- },
- {
-  "word": "caso",
-  "start": 24.807,
-  "end": 24.965
- },
- {
-  "word": "de",
-  "start": 25.014,
-  "end": 25.062
- },
- {
-  "word": "partida",
-  "start": 25.171,
-  "end": 25.353
- },
- {
-  "word": "espontánea,",
-  "start": 25.425,
-  "end": 26.116
- },
- {
-  "word": "localicen",
-  "start": 26.225,
-  "end": 26.662
- },
- {
-  "word": "el",
-  "start": 26.735,
-  "end": 26.88
- },
- {
-  "word": "QR",
-  "start": 26.953,
-  "end": 27.316
- },
- {
-  "word": "más",
-  "start": 27.389,
-  "end": 27.535
- },
- {
-  "word": "cercano.",
-  "start": 27.607,
-  "end": 28.19
- },
- {
-  "word": "Su",
-  "start": 29.388,
-  "end": 29.461
- },
- {
-  "word": "tarjeta",
-  "start": 29.534,
-  "end": 29.97
- },
- {
-  "word": "se",
-  "start": 30.043,
-  "end": 30.115
- },
- {
-  "word": "calcula",
-  "start": 30.261,
-  "end": 30.552
- },
- {
-  "word": "sola",
-  "start": 30.588,
-  "end": 30.843
- },
- {
-  "word": "en",
-  "start": 30.915,
-  "end": 31.061
- },
- {
-  "word": "función",
-  "start": 31.17,
-  "end": 31.425
- },
- {
-  "word": "de",
-  "start": 31.461,
-  "end": 31.497
- },
- {
-  "word": "su",
-  "start": 31.57,
-  "end": 31.643
- },
- {
-  "word": "hándicap.",
-  "start": 31.715,
-  "end": 32.29
+  "start": 2.308,
+  "end": 2.345
  },
  {
   "word": "Bola",
-  "start": 33.25,
-  "end": 33.49
+  "start": 2.49,
+  "end": 2.708
  },
  {
-  "word": "Perdida.",
-  "start": 33.57,
-  "end": 34.21
+  "word": "Perdida,",
+  "start": 2.781,
+  "end": 3.326
  },
  {
-  "word": "¡Crea",
-  "start": 34.32,
-  "end": 34.56
+  "word": "la",
+  "start": 3.508,
+  "end": 3.545
  },
  {
-  "word": "tu",
-  "start": 34.64,
-  "end": 34.72
+  "word": "aplicación",
+  "start": 3.581,
+  "end": 4.017
  },
  {
-  "word": "cuenta",
-  "start": 34.76,
-  "end": 35.04
+  "word": "gratuita",
+  "start": 4.054,
+  "end": 4.526
  },
  {
-  "word": "gratis",
-  "start": 35.24,
-  "end": 35.44
+  "word": "para",
+  "start": 4.599,
+  "end": 4.672
  },
  {
-  "word": "en",
-  "start": 35.56,
-  "end": 35.68
+  "word": "encontrar",
+  "start": 4.745,
+  "end": 5.181
  },
  {
-  "word": "bolaperdida",
-  "start": 35.76,
-  "end": 36.48
+  "word": "con",
+  "start": 5.254,
+  "end": 5.472
  },
  {
-  "word": "punto",
-  "start": 36.52,
-  "end": 36.8
+  "word": "quién",
+  "start": 5.508,
+  "end": 5.69
  },
  {
-  "word": "es!",
-  "start": 36.96,
-  "end": 37.32
+  "word": "jugar",
+  "start": 5.763,
+  "end": 5.981
  },
  {
-  "word": "Perdone,",
-  "start": 37.73,
-  "end": 38.29
+  "word": "al",
+  "start": 6.054,
+  "end": 6.126
  },
  {
-  "word": "¿pongo",
-  "start": 38.33,
-  "end": 38.65
- },
- {
-  "word": "el",
-  "start": 38.73,
-  "end": 38.81
- },
- {
-  "word": "móvil",
-  "start": 38.89,
-  "end": 39.13
- },
- {
-  "word": "en",
-  "start": 39.21,
-  "end": 39.29
- },
- {
-  "word": "modo",
-  "start": 39.37,
-  "end": 39.45
- },
- {
-  "word": "avión?",
-  "start": 39.53,
-  "end": 39.98
+  "word": "golf.",
+  "start": 6.163,
+  "end": 6.558
  },
  {
   "word": "Si",
-  "start": 40.698,
-  "end": 40.771
+  "start": 7.186,
+  "end": 7.259
  },
  {
-  "word": "quiere.",
-  "start": 40.844,
-  "end": 41.425
+  "word": "se",
+  "start": 7.332,
+  "end": 7.404
  },
  {
-  "word": "La",
-  "start": 41.644,
-  "end": 41.789
+  "word": "queda",
+  "start": 7.514,
+  "end": 7.623
+ },
+ {
+  "word": "solo,",
+  "start": 7.695,
+  "end": 8.023
+ },
+ {
+  "word": "publique",
+  "start": 8.132,
+  "end": 8.495
+ },
+ {
+  "word": "su",
+  "start": 8.568,
+  "end": 8.641
+ },
+ {
+  "word": "partida:",
+  "start": 8.75,
+  "end": 9.259
+ },
+ {
+  "word": "elija",
+  "start": 9.441,
+  "end": 9.804
+ },
+ {
+  "word": "campo,",
+  "start": 10.023,
+  "end": 10.314
+ },
+ {
+  "word": "día",
+  "start": 10.386,
+  "end": 10.677
+ },
+ {
+  "word": "y",
+  "start": 10.714,
+  "end": 10.75
+ },
+ {
+  "word": "hora,",
+  "start": 10.823,
+  "end": 11.186
+ },
+ {
+  "word": "y",
+  "start": 11.332,
+  "end": 11.404
+ },
+ {
+  "word": "otros",
+  "start": 11.477,
+  "end": 11.695
+ },
+ {
+  "word": "jugadores",
+  "start": 11.768,
+  "end": 12.204
+ },
+ {
+  "word": "podrán",
+  "start": 12.277,
+  "end": 12.495
+ },
+ {
+  "word": "unirse.",
+  "start": 12.568,
+  "end": 13.064
+ },
+ {
+  "word": "Si",
+  "start": 13.945,
+  "end": 14.017
+ },
+ {
+  "word": "prefiere",
+  "start": 14.09,
+  "end": 14.381
+ },
+ {
+  "word": "unirse",
+  "start": 14.454,
+  "end": 14.817
+ },
+ {
+  "word": "a",
+  "start": 14.854,
+  "end": 14.89
+ },
+ {
+  "word": "otra,",
+  "start": 14.999,
+  "end": 15.29
+ },
+ {
+  "word": "puede",
+  "start": 15.399,
+  "end": 15.617
+ },
+ {
+  "word": "consultar",
+  "start": 15.799,
+  "end": 16.054
+ },
+ {
+  "word": "el",
+  "start": 16.126,
+  "end": 16.199
+ },
+ {
+  "word": "hándicap",
+  "start": 16.236,
+  "end": 16.636
+ },
+ {
+  "word": "de",
+  "start": 16.672,
+  "end": 16.708
+ },
+ {
+  "word": "sus",
+  "start": 16.781,
+  "end": 16.854
+ },
+ {
+  "word": "acompañantes",
+  "start": 16.926,
+  "end": 17.654
+ },
+ {
+  "word": "para",
+  "start": 17.726,
+  "end": 17.872
+ },
+ {
+  "word": "saber",
+  "start": 17.908,
+  "end": 18.09
+ },
+ {
+  "word": "si",
+  "start": 18.163,
+  "end": 18.236
+ },
+ {
+  "word": "la",
+  "start": 18.308,
+  "end": 18.381
+ },
+ {
+  "word": "partida",
+  "start": 18.49,
+  "end": 18.745
+ },
+ {
+  "word": "le",
+  "start": 18.781,
+  "end": 18.817
+ },
+ {
+  "word": "encaja.",
+  "start": 18.89,
+  "end": 19.394
+ },
+ {
+  "word": "Indique",
+  "start": 20.325,
+  "end": 20.688
+ },
+ {
+  "word": "cuándo",
+  "start": 20.834,
+  "end": 21.125
+ },
+ {
+  "word": "suele",
+  "start": 21.197,
+  "end": 21.416
+ },
+ {
+  "word": "poder",
+  "start": 21.452,
+  "end": 21.634
+ },
+ {
+  "word": "jugar",
+  "start": 21.706,
+  "end": 22.07
+ },
+ {
+  "word": "y",
+  "start": 22.143,
+  "end": 22.216
+ },
+ {
+  "word": "en",
+  "start": 22.288,
+  "end": 22.361
+ },
+ {
+  "word": "qué",
+  "start": 22.434,
+  "end": 22.506
+ },
+ {
+  "word": "campos.",
+  "start": 22.616,
+  "end": 23.161
+ },
+ {
+  "word": "Si",
+  "start": 23.379,
+  "end": 23.452
+ },
+ {
+  "word": "alguna",
+  "start": 23.525,
+  "end": 23.743
+ },
+ {
+  "word": "partida",
+  "start": 23.816,
+  "end": 24.106
+ },
+ {
+  "word": "encaja",
+  "start": 24.179,
+  "end": 24.47
+ },
+ {
+  "word": "con",
+  "start": 24.543,
+  "end": 24.616
+ },
+ {
+  "word": "sus",
+  "start": 24.688,
+  "end": 24.761
+ },
+ {
+  "word": "preferencias,",
+  "start": 24.87,
+  "end": 25.525
+ },
+ {
+  "word": "recibirá",
+  "start": 25.634,
+  "end": 25.997
+ },
+ {
+  "word": "una",
+  "start": 26.07,
+  "end": 26.143
+ },
+ {
+  "word": "notificación.",
+  "start": 26.216,
+  "end": 26.994
+ },
+ {
+  "word": "Hay",
+  "start": 27.825,
+  "end": 27.97
+ },
+ {
+  "word": "varios",
+  "start": 28.043,
+  "end": 28.261
+ },
+ {
+  "word": "modos",
+  "start": 28.334,
+  "end": 28.552
+ },
+ {
+  "word": "de",
+  "start": 28.625,
+  "end": 28.697
+ },
+ {
+  "word": "juego.",
+  "start": 28.77,
+  "end": 29.243
+ },
+ {
+  "word": "A",
+  "start": 29.425,
+  "end": 29.461
+ },
+ {
+  "word": "su",
+  "start": 29.497,
+  "end": 29.57
+ },
+ {
+  "word": "izquierda,",
+  "start": 29.643,
+  "end": 30.188
+ },
+ {
+  "word": "Stableford.",
+  "start": 30.297,
+  "end": 31.134
+ },
+ {
+  "word": "A",
+  "start": 31.316,
+  "end": 31.352
+ },
+ {
+  "word": "su",
+  "start": 31.388,
+  "end": 31.461
+ },
+ {
+  "word": "derecha,",
+  "start": 31.534,
+  "end": 32.043
+ },
+ {
+  "word": "match",
+  "start": 32.188,
+  "end": 32.406
+ },
+ {
+  "word": "play.",
+  "start": 32.479,
+  "end": 32.879
+ },
+ {
+  "word": "Y",
+  "start": 33.061,
+  "end": 33.097
+ },
+ {
+  "word": "así,",
+  "start": 33.134,
+  "end": 33.534
+ },
+ {
+  "word": "hasta",
+  "start": 33.643,
+  "end": 33.861
+ },
+ {
+  "word": "siete.",
+  "start": 33.934,
+  "end": 34.404
+ },
+ {
+  "word": "En",
+  "start": 37.445,
+  "end": 37.59
+ },
+ {
+  "word": "caso",
+  "start": 37.699,
+  "end": 37.845
+ },
+ {
+  "word": "de",
+  "start": 37.881,
+  "end": 37.954
+ },
+ {
+  "word": "partida",
+  "start": 38.063,
+  "end": 38.317
+ },
+ {
+  "word": "espontánea,",
+  "start": 38.39,
+  "end": 39.045
+ },
+ {
+  "word": "localice",
+  "start": 39.19,
+  "end": 39.699
+ },
+ {
+  "word": "el",
+  "start": 39.772,
+  "end": 39.845
+ },
+ {
+  "word": "QR",
+  "start": 39.917,
+  "end": 40.281
+ },
+ {
+  "word": "más",
+  "start": 40.354,
+  "end": 40.499
+ },
+ {
+  "word": "cercano",
+  "start": 40.572,
+  "end": 41.008
+ },
+ {
+  "word": "para",
+  "start": 41.081,
+  "end": 41.154
+ },
+ {
+  "word": "que",
+  "start": 41.226,
+  "end": 41.263
+ },
+ {
+  "word": "sus",
+  "start": 41.299,
+  "end": 41.445
+ },
+ {
+  "word": "compañeros",
+  "start": 41.554,
+  "end": 42.026
+ },
+ {
+  "word": "puedan",
+  "start": 42.099,
+  "end": 42.39
+ },
+ {
+  "word": "unirse",
+  "start": 42.463,
+  "end": 42.754
+ },
+ {
+  "word": "a",
+  "start": 42.79,
+  "end": 42.826
+ },
+ {
+  "word": "la",
+  "start": 42.863,
+  "end": 42.899
+ },
+ {
+  "word": "partida.",
+  "start": 42.972,
+  "end": 43.474
+ },
+ {
+  "word": "Su",
+  "start": 44.472,
+  "end": 44.545
  },
  {
   "word": "tarjeta",
-  "start": 41.898,
-  "end": 42.225
+  "start": 44.617,
+  "end": 45.054
  },
  {
-  "word": "funciona",
-  "start": 42.335,
-  "end": 42.662
+  "word": "se",
+  "start": 45.126,
+  "end": 45.199
+ },
+ {
+  "word": "calcula",
+  "start": 45.345,
+  "end": 45.636
+ },
+ {
+  "word": "sola",
+  "start": 45.672,
+  "end": 45.926
+ },
+ {
+  "word": "en",
+  "start": 45.999,
+  "end": 46.145
+ },
+ {
+  "word": "función",
+  "start": 46.254,
+  "end": 46.508
+ },
+ {
+  "word": "de",
+  "start": 46.545,
+  "end": 46.581
+ },
+ {
+  "word": "su",
+  "start": 46.654,
+  "end": 46.726
+ },
+ {
+  "word": "hándicap.",
+  "start": 46.799,
+  "end": 47.374
+ },
+ {
+  "word": "Bola",
+  "start": 48.834,
+  "end": 49.074
+ },
+ {
+  "word": "Perdida.",
+  "start": 49.154,
+  "end": 49.794
+ },
+ {
+  "word": "¡Crea",
+  "start": 49.904,
+  "end": 50.144
+ },
+ {
+  "word": "tu",
+  "start": 50.224,
+  "end": 50.304
+ },
+ {
+  "word": "cuenta",
+  "start": 50.344,
+  "end": 50.624
+ },
+ {
+  "word": "gratis",
+  "start": 50.824,
+  "end": 51.024
+ },
+ {
+  "word": "en",
+  "start": 51.144,
+  "end": 51.264
+ },
+ {
+  "word": "bolaperdida",
+  "start": 51.344,
+  "end": 52.064
+ },
+ {
+  "word": "punto",
+  "start": 52.104,
+  "end": 52.384
+ },
+ {
+  "word": "es!",
+  "start": 52.544,
+  "end": 52.904
+ },
+ {
+  "word": "Perdone,",
+  "start": 53.683,
+  "end": 53.994
+ },
+ {
+  "word": "¿y",
+  "start": 54.034,
+  "end": 54.154
+ },
+ {
+  "word": "si",
+  "start": 54.234,
+  "end": 54.394
+ },
+ {
+  "word": "en",
+  "start": 54.434,
+  "end": 54.474
+ },
+ {
+  "word": "mitad",
+  "start": 54.594,
+  "end": 54.794
+ },
+ {
+  "word": "del",
+  "start": 54.874,
+  "end": 54.954
+ },
+ {
+  "word": "campo",
+  "start": 55.034,
+  "end": 55.354
+ },
+ {
+  "word": "me",
+  "start": 55.434,
+  "end": 55.514
+ },
+ {
+  "word": "quedo",
+  "start": 55.594,
+  "end": 55.754
  },
  {
   "word": "sin",
-  "start": 42.735,
-  "end": 42.807
+  "start": 55.834,
+  "end": 55.914
  },
  {
-  "word": "cobertura.",
-  "start": 42.88,
-  "end": 43.5
+  "word": "cobertura?",
+  "start": 55.994,
+  "end": 56.614
+ },
+ {
+  "word": "Como",
+  "start": 57.186,
+  "end": 57.332
+ },
+ {
+  "word": "en",
+  "start": 57.405,
+  "end": 57.55
+ },
+ {
+  "word": "modo",
+  "start": 57.659,
+  "end": 57.768
+ },
+ {
+  "word": "avión,",
+  "start": 57.841,
+  "end": 58.096
+ },
+ {
+  "word": "caballero.",
+  "start": 58.132,
+  "end": 58.823
+ },
+ {
+  "word": "Siga",
+  "start": 59.005,
+  "end": 59.15
+ },
+ {
+  "word": "apuntando:",
+  "start": 59.223,
+  "end": 59.877
+ },
+ {
+  "word": "los",
+  "start": 60.096,
+  "end": 60.241
+ },
+ {
+  "word": "golpes",
+  "start": 60.277,
+  "end": 60.605
+ },
+ {
+  "word": "se",
+  "start": 60.677,
+  "end": 60.75
+ },
+ {
+  "word": "guardan",
+  "start": 60.859,
+  "end": 61.041
+ },
+ {
+  "word": "en",
+  "start": 61.077,
+  "end": 61.114
+ },
+ {
+  "word": "el",
+  "start": 61.186,
+  "end": 61.259
+ },
+ {
+  "word": "móvil",
+  "start": 61.332,
+  "end": 61.623
+ },
+ {
+  "word": "y",
+  "start": 61.696,
+  "end": 61.768
+ },
+ {
+  "word": "se",
+  "start": 61.805,
+  "end": 61.841
+ },
+ {
+  "word": "envían",
+  "start": 61.95,
+  "end": 62.205
+ },
+ {
+  "word": "solos",
+  "start": 62.277,
+  "end": 62.568
+ },
+ {
+  "word": "al",
+  "start": 62.641,
+  "end": 62.714
+ },
+ {
+  "word": "volver",
+  "start": 62.786,
+  "end": 62.932
+ },
+ {
+  "word": "la",
+  "start": 63.005,
+  "end": 63.077
+ },
+ {
+  "word": "señal.",
+  "start": 63.15,
+  "end": 63.504
  }
 ]

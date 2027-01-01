@@ -1,7 +1,7 @@
 # Post: Instrucciones de seguridad
 
-- Status: texto y vídeo v1 enviados al owner, falta su OK
-- Video: `output/instrucciones-v1.mp4` (sin música)
+- Status: texto y vídeo v2 enviados al owner, falta su OK
+- Video: `output/instrucciones-v2.mp4` (sin música)
 - Planned date: por decidir. La captura de la app enseña una partida del domingo 21 de febrero de 2027: rehacerla si se publica después del 19 de febrero.
 - Posted: —
 

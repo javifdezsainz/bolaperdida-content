@@ -1,45 +1,100 @@
 {
- "out": "reels/2027-01-01-instrucciones-de-seguridad/output/instrucciones-v1.mp4",
+ "out": "reels/2027-01-01-instrucciones-de-seguridad/output/instrucciones-v2.mp4",
  "voiceover": "reels/2027-01-01-instrucciones-de-seguridad/assets/voiceover.mp3",
  "words": "reels/2027-01-01-instrucciones-de-seguridad/assets/voiceover.words.json",
- "duration": 45.25,
+ "duration": 65.554,
  "no_captions": [
   [
-   33.1,
-   37.43
+   48.684000000000005,
+   53.383
   ]
  ],
  "shots": [
   {
    "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/hook/montaje/01-atencion.png",
    "start": 0,
-   "end": 3.87,
+   "end": 3.331,
    "z": [
-    1.75,
+    1.3,
     1.0
    ],
    "focus": [
     0.37,
     0.5
-   ]
+   ],
+   "title": {
+    "lines": [
+     "ASÍ FUNCIONA",
+     "*BOLA* *PERDIDA*"
+    ],
+    "y": 265,
+    "size": 130
+   }
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/app/partidas.webp",
+   "screen": {
+    "crop_y": [
+     0,
+     0
+    ]
+   },
+   "band": true,
+   "cap_y": 1450,
+   "start": 3.331,
+   "end": 6.886
   },
   {
    "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/hook/montaje/02-publicar.png",
-   "start": 3.87,
-   "end": 6.143000000000001,
+   "start": 6.886,
+   "end": 9.361,
    "z": [
     1.0,
     1.0
    ],
+   "pan": [
+    [
+     0.54,
+     0.5
+    ],
+    [
+     0.54,
+     0.5
+    ]
+   ],
    "tag": {
     "num": 1,
-    "name": "PUBLICA",
+    "name": "PUBLICA TU PARTIDA",
     "plate": true
    },
    "tag_y": 400
   },
   {
-   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/app/propuesta.webp",
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/app/proponer.webp",
+   "screen": {
+    "crop_y": [
+     0,
+     0
+    ]
+   },
+   "band": true,
+   "cap_y": 1450,
+   "start": 9.361,
+   "end": 10.306,
+   "spot": {
+    "rect": [
+     28,
+     270,
+     752,
+     415
+    ],
+    "from": 9.511000000000001,
+    "ramp": 0.25,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/app/proponer.webp",
    "screen": {
     "crop_y": [
      301,
@@ -47,28 +102,52 @@
     ]
    },
    "band": true,
-   "cap_y": 1450,
-   "start": 6.143000000000001,
-   "end": 8.520999999999999,
+   "cap_y": 1500,
+   "start": 10.306,
+   "end": 11.327,
    "spot": {
     "rect": [
      28,
-     908,
+     990,
      752,
-     1250
+     1310
     ],
-    "from": 6.293000000000001,
+    "from": 10.456,
+    "ramp": 0.25,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/app/apuntados.webp",
+   "screen": {
+    "crop_y": [
+     0,
+     0
+    ]
+   },
+   "band": true,
+   "cap_y": 1450,
+   "start": 11.327,
+   "end": 13.645,
+   "spot": {
+    "rect": [
+     28,
+     455,
+     752,
+     988
+    ],
+    "from": 11.477,
     "ramp": 0.25,
     "zoom": 1.0
    }
   },
   {
    "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/hook/montaje/03-handicap.png",
-   "start": 8.520999999999999,
-   "end": 11.47,
+   "start": 13.645,
+   "end": 15.699,
    "z": [
     1.0,
-    1.06
+    1.05
    ],
    "focus": [
     0.6,
@@ -76,7 +155,7 @@
    ],
    "tag": {
     "num": 2,
-    "name": "APÚNTATE",
+    "name": "ÚNETE A OTRA",
     "plate": true
    },
    "tag_y": 400
@@ -91,8 +170,8 @@
    },
    "band": true,
    "cap_y": 1450,
-   "start": 11.47,
-   "end": 12.610999999999999,
+   "start": 15.699,
+   "end": 17.676,
    "spot": {
     "rect": [
      32,
@@ -100,22 +179,42 @@
      748,
      990
     ],
-    "from": 11.620000000000001,
+    "from": 15.849,
+    "ramp": 0.25,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/app/propuesta.webp",
+   "screen": {
+    "crop_y": [
+     301,
+     301
+    ]
+   },
+   "band": true,
+   "cap_y": 1450,
+   "start": 17.676,
+   "end": 20.025,
+   "spot": {
+    "rect": [
+     28,
+     908,
+     752,
+     1250
+    ],
+    "from": 17.825999999999997,
     "ramp": 0.25,
     "zoom": 1.0
    }
   },
   {
    "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/hook/montaje/04-disponibilidad.png",
-   "start": 12.610999999999999,
-   "end": 15.72,
+   "start": 20.025,
+   "end": 21.096999999999998,
    "z": [
     1.0,
-    1.08
-   ],
-   "focus": [
-    0.5,
-    0.3
+    1.0
    ],
    "tag": {
     "num": 3,
@@ -125,7 +224,31 @@
    "tag_y": 400
   },
   {
-   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/app/avisos.webp",
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/app/disponibilidad.webp",
+   "screen": {
+    "crop_y": [
+     0,
+     0
+    ]
+   },
+   "band": true,
+   "cap_y": 1450,
+   "start": 21.096999999999998,
+   "end": 22.266,
+   "spot": {
+    "rect": [
+     28,
+     418,
+     752,
+     910
+    ],
+    "from": 21.246999999999996,
+    "ramp": 0.25,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/app/disponibilidad.webp",
    "screen": {
     "crop_y": [
      301,
@@ -134,24 +257,61 @@
    },
    "band": true,
    "cap_y": 1450,
-   "start": 15.72,
-   "end": 17.480999999999998,
+   "start": 22.266,
+   "end": 23.259,
    "spot": {
     "rect": [
-     36,
-     1060,
+     28,
+     940,
      752,
-     1210
+     1138
     ],
-    "from": 15.870000000000001,
+    "from": 22.415999999999997,
+    "ramp": 0.25,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/hook/montaje/04-disponibilidad.png",
+   "start": 23.259,
+   "end": 25.534,
+   "z": [
+    1.25,
+    1.32
+   ],
+   "focus": [
+    0.5,
+    0.35
+   ]
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/app/notificacion.png",
+   "screen": {
+    "crop_y": [
+     0,
+     0
+    ]
+   },
+   "band": true,
+   "cap_y": 1450,
+   "start": 25.534,
+   "end": 27.525,
+   "spot": {
+    "rect": [
+     28,
+     640,
+     752,
+     905
+    ],
+    "from": 25.683999999999997,
     "ramp": 0.25,
     "zoom": 1.0
    }
   },
   {
    "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/hook/montaje/05-modos.png",
-   "start": 17.480999999999998,
-   "end": 20.181,
+   "start": 27.525,
+   "end": 30.297,
    "z": [
     1.0,
     1.0
@@ -165,8 +325,8 @@
   },
   {
    "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/hook/montaje/05b.png",
-   "start": 20.181,
-   "end": 22.145,
+   "start": 30.297,
+   "end": 32.188,
    "z": [
     1.0,
     1.0
@@ -180,8 +340,8 @@
   },
   {
    "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/hook/montaje/05c.png",
-   "start": 22.145,
-   "end": 23.1,
+   "start": 32.188,
+   "end": 33.011,
    "z": [
     1.0,
     1.0
@@ -203,8 +363,8 @@
    },
    "band": true,
    "cap_y": 1450,
-   "start": 23.1,
-   "end": 24.391,
+   "start": 33.011,
+   "end": 35.884,
    "spot": {
     "rect": [
      24,
@@ -212,26 +372,46 @@
      760,
      855
     ],
-    "from": 23.25,
+    "from": 33.161,
+    "ramp": 0.25,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/app/modalidad.webp",
+   "screen": {
+    "crop_y": [
+     0,
+     0
+    ]
+   },
+   "band": true,
+   "cap_y": 1450,
+   "start": 35.884,
+   "end": 37.145,
+   "spot": {
+    "rect": [
+     28,
+     570,
+     752,
+     968
+    ],
+    "from": 36.034,
     "ramp": 0.25,
     "zoom": 1.0
    }
   },
   {
    "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/hook/montaje/06-qr.png",
-   "start": 24.391,
-   "end": 26.903,
+   "start": 37.145,
+   "end": 39.14,
    "z": [
     1.0,
-    1.06
-   ],
-   "focus": [
-    0.5,
-    0.4
+    1.0
    ],
    "tag": {
     "num": 5,
-    "name": "EL QR",
+    "name": "PARTIDA ESPONTÁNEA",
     "plate": true
    },
    "tag_y": 400
@@ -246,8 +426,8 @@
    },
    "band": true,
    "cap_y": 1450,
-   "start": 26.903,
-   "end": 29.088,
+   "start": 39.14,
+   "end": 41.031000000000006,
    "spot": {
     "rect": [
      180,
@@ -255,15 +435,39 @@
      600,
      930
     ],
-    "from": 27.052999999999997,
+    "from": 39.29,
+    "ramp": 0.25,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/app/empezar.webp",
+   "screen": {
+    "crop_y": [
+     301,
+     301
+    ]
+   },
+   "band": true,
+   "cap_y": 1450,
+   "start": 41.031000000000006,
+   "end": 44.172000000000004,
+   "spot": {
+    "rect": [
+     28,
+     655,
+     752,
+     1190
+    ],
+    "from": 41.181000000000004,
     "ramp": 0.25,
     "zoom": 1.0
    }
   },
   {
    "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/hook/montaje/07-cuentas.png",
-   "start": 29.088,
-   "end": 31.07,
+   "start": 44.172000000000004,
+   "end": 46.153999999999996,
    "z": [
     1.0,
     1.05
@@ -289,8 +493,8 @@
    },
    "band": true,
    "cap_y": 1450,
-   "start": 31.07,
-   "end": 33.1,
+   "start": 46.153999999999996,
+   "end": 47.549,
    "spot": {
     "rect": [
      30,
@@ -298,15 +502,39 @@
      750,
      950
     ],
-    "from": 31.22,
+    "from": 46.303999999999995,
+    "ramp": 0.25,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/app/completa.webp",
+   "screen": {
+    "crop_y": [
+     301,
+     301
+    ]
+   },
+   "band": true,
+   "cap_y": 1450,
+   "start": 47.549,
+   "end": 48.684000000000005,
+   "spot": {
+    "rect": [
+     28,
+     686,
+     752,
+     1182
+    ],
+    "from": 47.699,
     "ramp": 0.25,
     "zoom": 1.0
    }
   },
   {
    "src": "brand/end-card/end-card.png",
-   "start": 33.1,
-   "end": 37.43,
+   "start": 48.684000000000005,
+   "end": 53.383,
    "z": [
     1.0,
     1.0
@@ -314,8 +542,8 @@
   },
   {
    "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/hook/montaje/08-pregunta.png",
-   "start": 37.43,
-   "end": 40.398,
+   "start": 53.383,
+   "end": 56.886,
    "z": [
     1.3,
     1.36
@@ -333,8 +561,8 @@
   },
   {
    "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/hook/montaje/08-pregunta.png",
-   "start": 40.398,
-   "end": 41.544,
+   "start": 56.886,
+   "end": 58.905,
    "z": [
     1.5,
     1.53
@@ -360,8 +588,8 @@
    },
    "band": true,
    "cap_y": 1450,
-   "start": 41.544,
-   "end": 43.75,
+   "start": 58.905,
+   "end": 61.650000000000006,
    "spot": {
     "rect": [
      30,
@@ -369,15 +597,39 @@
      750,
      448
     ],
-    "from": 41.693999999999996,
+    "from": 59.055,
+    "ramp": 0.25,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/app/tarjeta-todo-enviado.webp",
+   "screen": {
+    "crop_y": [
+     0,
+     0
+    ]
+   },
+   "band": true,
+   "cap_y": 1450,
+   "start": 61.650000000000006,
+   "end": 64.054,
+   "spot": {
+    "rect": [
+     30,
+     278,
+     750,
+     362
+    ],
+    "from": 61.800000000000004,
     "ramp": 0.25,
     "zoom": 1.0
    }
   },
   {
    "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/hook/montaje/08-pregunta.png",
-   "start": 43.75,
-   "end": 45.25,
+   "start": 64.054,
+   "end": 65.554,
    "z": [
     1.0,
     1.0

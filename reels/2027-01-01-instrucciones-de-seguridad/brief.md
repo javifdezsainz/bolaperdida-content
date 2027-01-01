@@ -4,7 +4,7 @@
 - Pillar: 2 · How the app works, con humor → core message «jugar acompañado»
 - Platform(s): Instagram Reels (primary)
 - Target length: ~40 s
-- Status: v1 enviada al owner (2027-01-01); guion y remate aprobados
+- Status: v2 enviada al owner (2027-01-01), falta su OK
 - Backlog: R42
 - Publicación: sin fecha
 
@@ -121,3 +121,15 @@ Imagen 8 (vertical 9:16): mismo estilo y mismo lugar que la imagen 1. En primer 
 - Voces: Clara = Marta, Hugo = Dani, narrador = Martin Osborne (toma 08-e, con «perdída»; comprobar el acento de oído).
 - Rótulo final: «¿ALGUNA PREGUNTA?» (propuesta). v1: 45,3 s, sin música.
 - Regenerar: `retocar.py`, `qr_app.py`, `stitch_vo.py`, `montar.py <salida>`.
+
+## v2 (feedback del owner, 2027-01-01 21:49): guion vigente
+- Bienvenida: «Señores golfistas, bienvenidos a bordo de Bola Perdida, la aplicación gratuita para encontrar con quién jugar al golf.»
+- 1: «Si se queda solo, publique su partida: elija campo, día y hora, y otros jugadores podrán unirse.»
+- 2: «Si prefiere unirse a otra, puede consultar el hándicap de sus acompañantes para saber si la partida le encaja.»
+- 3: «Indique cuándo suele poder jugar y en qué campos. Si alguna partida encaja con sus preferencias, recibirá una notificación.»
+- 4: «Hay varios modos de juego. A su izquierda, Stableford. A su derecha, match play. Y así, hasta siete.»
+- 5: «En caso de partida espontánea, localice el QR más cercano para que sus compañeros puedan unirse a la partida.»
+- 6: «Su tarjeta se calcula sola en función de su hándicap.»
+- Final: «Perdone, ¿y si en mitad del campo me quedo sin cobertura?» «Como en modo avión, caballero. Siga apuntando: los golpes se guardan en el móvil y se envían solos al volver la señal.»
+- 15 pantallas de la app. El aviso de partida que encaja llega por **correo**, no como push (PUSH_KINDS de golf-league no lo incluye): la notificación se dibuja como correo, con el asunto real (`assets/notificacion.py`). En «Mi disponibilidad» se quitó de la captura el párrafo desfasado.
+- 65 s: por encima del máximo de 45 s de la marca, para que quepan las explicaciones.

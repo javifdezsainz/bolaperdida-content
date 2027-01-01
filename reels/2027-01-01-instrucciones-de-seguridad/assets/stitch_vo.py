@@ -2,7 +2,7 @@
 import json,subprocess,re,os,array
 A=os.path.dirname(os.path.abspath(__file__));SR=44100
 # (toma, pausa después, silencio interno máximo)
-TAKES=[("01-clara-a",.45,.25),("02-clara-b",.5,.25),("03-clara-a",1.45,.2),("04-clara-a",.8,.3),("05-clara-a",1.75,.3),("06-clara-b",1.1,.2),("07-clara-a",.8,.2),("08-narrador-e",.4,.2),("09-hugo-a",.55,.2),("10-clara-b",1.3,.5)]
+TAKES=[("v2-01-clara-c",.5,.2),("v2-02-clara-a",.8,.25),("v2-03-clara-a",.9,.2),("v2-04-clara-a",.8,.3),("v2-05-clara-a",3.0,.3),("v2-06-clara-a",.9,.2),("07-clara-a",1.3,.2),("08-narrador-e",.4,.2),("v2-09-hugo-a",.5,.2),("v2-10-clara-a",1.6,.3)]
 SUSURROS=()
 def cortes(x,mx):
     """Tramos (ini,fin) que se quitan del centro de cada silencio más largo que mx."""
