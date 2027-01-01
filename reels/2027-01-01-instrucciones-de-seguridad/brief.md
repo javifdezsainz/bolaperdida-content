@@ -4,7 +4,7 @@
 - Pillar: 2 · How the app works, con humor → core message «jugar acompañado»
 - Platform(s): Instagram Reels (primary)
 - Target length: ~40 s
-- Status: v2 enviada al owner (2027-01-01), falta su OK
+- Status: final con la música del owner; falta su OK al texto y a la fecha
 - Backlog: R42
 - Publicación: sin fecha
 
