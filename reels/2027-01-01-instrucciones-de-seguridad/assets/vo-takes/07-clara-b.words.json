@@ -1,0 +1,52 @@
+[
+ {
+  "word": "Su",
+  "start": 0.242,
+  "end": 0.322
+ },
+ {
+  "word": "tarjeta",
+  "start": 0.402,
+  "end": 0.882
+ },
+ {
+  "word": "se",
+  "start": 0.962,
+  "end": 1.122
+ },
+ {
+  "word": "calcula",
+  "start": 1.282,
+  "end": 1.522
+ },
+ {
+  "word": "sola",
+  "start": 1.602,
+  "end": 1.922
+ },
+ {
+  "word": "en",
+  "start": 2.002,
+  "end": 2.082
+ },
+ {
+  "word": "función",
+  "start": 2.242,
+  "end": 2.482
+ },
+ {
+  "word": "de",
+  "start": 2.562,
+  "end": 2.602
+ },
+ {
+  "word": "su",
+  "start": 2.642,
+  "end": 2.802
+ },
+ {
+  "word": "hándicap.",
+  "start": 2.842,
+  "end": 3.682
+ }
+]

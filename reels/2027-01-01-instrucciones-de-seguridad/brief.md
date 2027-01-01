@@ -4,7 +4,7 @@
 - Pillar: 2 · How the app works, con humor → core message «jugar acompañado»
 - Platform(s): Instagram Reels (primary)
 - Target length: ~40 s
-- Status: historia elegida por el owner (2027-01-01); guion con sus frases (1, 2 y 6) y remate «sin cobertura» elegido (owner, 2027-01-01)
+- Status: v1 enviada al owner (2027-01-01); guion y remate aprobados
 - Backlog: R42
 - Publicación: sin fecha
 
@@ -112,3 +112,12 @@ Imagen 7 (vertical 9:16): mismo estilo. Junto a un green, TEO, de pie y de cintu
 ```
 Imagen 8 (vertical 9:16): mismo estilo y mismo lugar que la imagen 1. En primer término a la izquierda, HUGO, de pecho para arriba, tiene la mano izquierda, la del guante, levantada como un alumno que pide la palabra, y un móvil en la mano derecha, con la pantalla hacia él. Mira a CLARA y habla con la boca entreabierta. A la derecha, CLARA, a la misma distancia de la cámara, con el chaleco salvavidas naranja puesto y las manos juntas delante, le devuelve la mirada, impasible, con la boca cerrada. Detrás, IRIS, TEO y VERA, por fin atentos, miran a CLARA. Las cinco caras, visibles.
 ```
+
+## Production notes
+- 2027-01-01 · Las 8 imágenes, válidas. Retoques en `assets/retocar.py`: guante de Hugo blanco (1), Vera sin guante en la mano derecha (2), números 8·19·26 (3) y alargado a 9:16.
+- La 6 no muestra a nadie escaneando el móvil de Vera: todos apuntan a cámara, así que se corta al QR a pantalla completa.
+- Función 3: se enseña la pantalla Avisos («Partidas nuevas que encajan con tu disponibilidad»). La de Mi disponibilidad aún dice «más adelante, te avisaremos», aunque el código ya envía los avisos.
+- Capturas con fecha de demo 20 de febrero de 2027. En la del QR se cambió la dirección local por bolaperdida.es y el QR lleva a la web con UTM (`assets/qr_app.py`).
+- Voces: Clara = Marta, Hugo = Dani, narrador = Martin Osborne (toma 08-e, con «perdída»; comprobar el acento de oído).
+- Rótulo final: «¿ALGUNA PREGUNTA?» (propuesta). v1: 45,3 s, sin música.
+- Regenerar: `retocar.py`, `qr_app.py`, `stitch_vo.py`, `montar.py <salida>`.

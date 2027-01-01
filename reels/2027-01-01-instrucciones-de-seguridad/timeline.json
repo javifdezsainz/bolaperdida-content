@@ -1,0 +1,395 @@
+{
+ "out": "reels/2027-01-01-instrucciones-de-seguridad/output/instrucciones-v1.mp4",
+ "voiceover": "reels/2027-01-01-instrucciones-de-seguridad/assets/voiceover.mp3",
+ "words": "reels/2027-01-01-instrucciones-de-seguridad/assets/voiceover.words.json",
+ "duration": 45.25,
+ "no_captions": [
+  [
+   33.1,
+   37.43
+  ]
+ ],
+ "shots": [
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/hook/montaje/01-atencion.png",
+   "start": 0,
+   "end": 3.87,
+   "z": [
+    1.75,
+    1.0
+   ],
+   "focus": [
+    0.37,
+    0.5
+   ]
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/hook/montaje/02-publicar.png",
+   "start": 3.87,
+   "end": 6.143000000000001,
+   "z": [
+    1.0,
+    1.0
+   ],
+   "tag": {
+    "num": 1,
+    "name": "PUBLICA",
+    "plate": true
+   },
+   "tag_y": 400
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/app/propuesta.webp",
+   "screen": {
+    "crop_y": [
+     301,
+     301
+    ]
+   },
+   "band": true,
+   "cap_y": 1450,
+   "start": 6.143000000000001,
+   "end": 8.520999999999999,
+   "spot": {
+    "rect": [
+     28,
+     908,
+     752,
+     1250
+    ],
+    "from": 6.293000000000001,
+    "ramp": 0.25,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/hook/montaje/03-handicap.png",
+   "start": 8.520999999999999,
+   "end": 11.47,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.6,
+    0.5
+   ],
+   "tag": {
+    "num": 2,
+    "name": "APÚNTATE",
+    "plate": true
+   },
+   "tag_y": 400
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/app/marcadores.webp",
+   "screen": {
+    "crop_y": [
+     0,
+     0
+    ]
+   },
+   "band": true,
+   "cap_y": 1450,
+   "start": 11.47,
+   "end": 12.610999999999999,
+   "spot": {
+    "rect": [
+     32,
+     215,
+     748,
+     990
+    ],
+    "from": 11.620000000000001,
+    "ramp": 0.25,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/hook/montaje/04-disponibilidad.png",
+   "start": 12.610999999999999,
+   "end": 15.72,
+   "z": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.5,
+    0.3
+   ],
+   "tag": {
+    "num": 3,
+    "name": "TU DISPONIBILIDAD",
+    "plate": true
+   },
+   "tag_y": 400
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/app/avisos.webp",
+   "screen": {
+    "crop_y": [
+     301,
+     301
+    ]
+   },
+   "band": true,
+   "cap_y": 1450,
+   "start": 15.72,
+   "end": 17.480999999999998,
+   "spot": {
+    "rect": [
+     36,
+     1060,
+     752,
+     1210
+    ],
+    "from": 15.870000000000001,
+    "ramp": 0.25,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/hook/montaje/05-modos.png",
+   "start": 17.480999999999998,
+   "end": 20.181,
+   "z": [
+    1.0,
+    1.0
+   ],
+   "tag": {
+    "num": 4,
+    "name": "MODOS DE JUEGO",
+    "plate": true
+   },
+   "tag_y": 400
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/hook/montaje/05b.png",
+   "start": 20.181,
+   "end": 22.145,
+   "z": [
+    1.0,
+    1.0
+   ],
+   "tag": {
+    "num": 4,
+    "name": "MODOS DE JUEGO",
+    "plate": true
+   },
+   "tag_y": 400
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/hook/montaje/05c.png",
+   "start": 22.145,
+   "end": 23.1,
+   "z": [
+    1.0,
+    1.0
+   ],
+   "tag": {
+    "num": 4,
+    "name": "MODOS DE JUEGO",
+    "plate": true
+   },
+   "tag_y": 400
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/app/modalidades.webp",
+   "screen": {
+    "crop_y": [
+     0,
+     0
+    ]
+   },
+   "band": true,
+   "cap_y": 1450,
+   "start": 23.1,
+   "end": 24.391,
+   "spot": {
+    "rect": [
+     24,
+     625,
+     760,
+     855
+    ],
+    "from": 23.25,
+    "ramp": 0.25,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/hook/montaje/06-qr.png",
+   "start": 24.391,
+   "end": 26.903,
+   "z": [
+    1.0,
+    1.06
+   ],
+   "focus": [
+    0.5,
+    0.4
+   ],
+   "tag": {
+    "num": 5,
+    "name": "EL QR",
+    "plate": true
+   },
+   "tag_y": 400
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/app/qr-web.png",
+   "screen": {
+    "crop_y": [
+     0,
+     0
+    ]
+   },
+   "band": true,
+   "cap_y": 1450,
+   "start": 26.903,
+   "end": 29.088,
+   "spot": {
+    "rect": [
+     180,
+     508,
+     600,
+     930
+    ],
+    "from": 27.052999999999997,
+    "ramp": 0.25,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/hook/montaje/07-cuentas.png",
+   "start": 29.088,
+   "end": 31.07,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.55,
+    0.45
+   ],
+   "tag": {
+    "num": 6,
+    "name": "TU TARJETA",
+    "plate": true
+   },
+   "tag_y": 400
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/app/tarjeta.webp",
+   "screen": {
+    "crop_y": [
+     0,
+     0
+    ]
+   },
+   "band": true,
+   "cap_y": 1450,
+   "start": 31.07,
+   "end": 33.1,
+   "spot": {
+    "rect": [
+     30,
+     605,
+     750,
+     950
+    ],
+    "from": 31.22,
+    "ramp": 0.25,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "brand/end-card/end-card.png",
+   "start": 33.1,
+   "end": 37.43,
+   "z": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/hook/montaje/08-pregunta.png",
+   "start": 37.43,
+   "end": 40.398,
+   "z": [
+    1.3,
+    1.36
+   ],
+   "pan": [
+    [
+     0.33,
+     0.6
+    ],
+    [
+     0.33,
+     0.6
+    ]
+   ]
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/hook/montaje/08-pregunta.png",
+   "start": 40.398,
+   "end": 41.544,
+   "z": [
+    1.5,
+    1.53
+   ],
+   "pan": [
+    [
+     0.72,
+     0.57
+    ],
+    [
+     0.72,
+     0.57
+    ]
+   ]
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/app/tarjeta-sin-conexion.webp",
+   "screen": {
+    "crop_y": [
+     0,
+     0
+    ]
+   },
+   "band": true,
+   "cap_y": 1450,
+   "start": 41.544,
+   "end": 43.75,
+   "spot": {
+    "rect": [
+     30,
+     278,
+     750,
+     448
+    ],
+    "from": 41.693999999999996,
+    "ramp": 0.25,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "reels/2027-01-01-instrucciones-de-seguridad/assets/hook/montaje/08-pregunta.png",
+   "start": 43.75,
+   "end": 45.25,
+   "z": [
+    1.0,
+    1.0
+   ],
+   "title": {
+    "lines": [
+     "¿ALGUNA",
+     "*PREGUNTA?*"
+    ],
+    "y": 290,
+    "size": 150
+   }
+  }
+ ]
+}

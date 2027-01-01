@@ -1,0 +1,37 @@
+[
+ {
+  "word": "Si",
+  "start": 0.24,
+  "end": 0.32
+ },
+ {
+  "word": "quiere.",
+  "start": 0.4,
+  "end": 1.04
+ },
+ {
+  "word": "La",
+  "start": 1.28,
+  "end": 1.44
+ },
+ {
+  "word": "tarjeta",
+  "start": 1.56,
+  "end": 1.92
+ },
+ {
+  "word": "funciona",
+  "start": 2.04,
+  "end": 2.4
+ },
+ {
+  "word": "sin",
+  "start": 2.48,
+  "end": 2.56
+ },
+ {
+  "word": "cobertura.",
+  "start": 2.64,
+  "end": 3.36
+ }
+]

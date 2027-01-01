@@ -1,0 +1,72 @@
+[
+ {
+  "word": "Hay",
+  "start": 0.089,
+  "end": 0.169
+ },
+ {
+  "word": "varios",
+  "start": 0.249,
+  "end": 0.569
+ },
+ {
+  "word": "modos",
+  "start": 0.649,
+  "end": 0.889
+ },
+ {
+  "word": "de",
+  "start": 0.969,
+  "end": 1.049
+ },
+ {
+  "word": "juego.",
+  "start": 1.089,
+  "end": 1.569
+ },
+ {
+  "word": "A",
+  "start": 1.769,
+  "end": 1.849
+ },
+ {
+  "word": "su",
+  "start": 1.889,
+  "end": 1.929
+ },
+ {
+  "word": "izquierda,",
+  "start": 2.009,
+  "end": 2.609
+ },
+ {
+  "word": "Stableford.",
+  "start": 2.729,
+  "end": 3.689
+ },
+ {
+  "word": "A",
+  "start": 3.849,
+  "end": 3.929
+ },
+ {
+  "word": "su",
+  "start": 4.009,
+  "end": 4.089
+ },
+ {
+  "word": "derecha,",
+  "start": 4.209,
+  "end": 4.729
+ },
+ {
+  "word": "match",
+  "start": 4.889,
+  "end": 5.129
+ },
+ {
+  "word": "play.",
+  "start": 5.209,
+  "end": 5.769
+ }
+]

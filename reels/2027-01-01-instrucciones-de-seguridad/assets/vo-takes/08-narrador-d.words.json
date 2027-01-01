@@ -1,0 +1,52 @@
+[
+ {
+  "word": "Bola",
+  "start": 0.16,
+  "end": 0.4
+ },
+ {
+  "word": "Perdída.",
+  "start": 0.48,
+  "end": 1.04
+ },
+ {
+  "word": "¡Crea",
+  "start": 1.2,
+  "end": 1.44
+ },
+ {
+  "word": "tu",
+  "start": 1.52,
+  "end": 1.6
+ },
+ {
+  "word": "cuenta",
+  "start": 1.64,
+  "end": 1.92
+ },
+ {
+  "word": "gratis",
+  "start": 2.12,
+  "end": 2.32
+ },
+ {
+  "word": "en",
+  "start": 2.44,
+  "end": 2.56
+ },
+ {
+  "word": "bolaperdída",
+  "start": 2.64,
+  "end": 3.28
+ },
+ {
+  "word": "punto",
+  "start": 3.36,
+  "end": 3.6
+ },
+ {
+  "word": "es!",
+  "start": 3.76,
+  "end": 4.32
+ }
+]
