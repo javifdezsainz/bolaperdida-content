@@ -1841,7 +1841,7 @@
   "type": "story",
   "title": "«Primera partida del año 🥂 ¿Quién se apunta?» (app, enlace en la bio)",
   "use": "weekly",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2026-12-28-plan-semana",
   "files": [
    "posts/2026-12-28-plan-semana/output/03.png"
@@ -1850,7 +1850,12 @@
   "queue": [
    "2027-01-01-story-primera-partida"
   ],
-  "next": "2027-01-01 14:00"
+  "published": [
+   {
+    "date": "2027-01-01T13:02:57+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4065023402288464208"
+   }
+  ]
  },
  {
   "id": "story-por-si-te-lo-perdiste-birdie",
