@@ -1235,6 +1235,18 @@
    "reuse": "No",
    "remix": true,
    "notes": "La app enseña «Sábado 9:00» sin fecha: no caduca"
+  },
+  {
+   "id": "reel-instrucciones-de-seguridad",
+   "type": "Reel",
+   "title": "Instrucciones de seguridad (cómo funciona la app)",
+   "use": "app",
+   "status": "Programada",
+   "when": "2027-01-26T11:00",
+   "link": "",
+   "reuse": "No",
+   "remix": true,
+   "notes": "La app enseña una partida del dom 21 feb 2027: rehacer la captura si se publica después del 19 feb"
   }
  ],
  "meta": [
