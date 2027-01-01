@@ -68,7 +68,7 @@
    "status": "Publicada",
    "when": "2026-12-04T14:02",
    "link": "https://www.instagram.com/stories/bolaperdida.golf/4044729681009527050",
-   "reuse": "2027-01-01",
+   "reuse": "Ya",
    "remix": false,
    "notes": ""
   },
@@ -80,7 +80,7 @@
    "status": "Publicada",
    "when": "2026-12-04T14:03",
    "link": "https://www.instagram.com/stories/bolaperdida.golf/4044729759141541514",
-   "reuse": "2027-01-01",
+   "reuse": "Ya",
    "remix": false,
    "notes": ""
   },
@@ -881,9 +881,9 @@
    "type": "Carrusel",
    "title": "Test de la semana 3: ¿cuántas aciertas? (6 preguntas)",
    "use": "know-how",
-   "status": "Programada",
-   "when": "2027-01-01T09:00",
-   "link": "",
+   "status": "Publicada",
+   "when": "2027-01-01T09:03",
+   "link": "https://www.instagram.com/p/DhpVFeBHX2G/",
    "reuse": "No",
    "remix": true,
    "notes": ""
