@@ -1,8 +1,8 @@
 # Post: Instrucciones de seguridad
 
-- Status: vídeo con la música del owner recibido; falta su OK al texto, al primer comentario y a la fecha (propuesta: mar 2 feb 2027, 11:00)
+- Status: vídeo con la música del owner; fecha elegida por el owner; falta su OK al texto y al primer comentario
 - Video: `output/instrucciones-final.mp4` (audio del owner con la imagen de la v2 a 1080×1920)
-- Planned date: por decidir. La captura de la app enseña una partida del domingo 21 de febrero de 2027: rehacerla si se publica después del 19 de febrero.
+- Planned date: mar 26 ene 2027, 11:00 (owner, 2027-01-01; «Cuatro estaciones» pasa al 2 feb). La captura de la app enseña una partida del domingo 21 de febrero de 2027: rehacerla si se publica después del 19 de febrero.
 - Posted: —
 
 ## Instagram Reels

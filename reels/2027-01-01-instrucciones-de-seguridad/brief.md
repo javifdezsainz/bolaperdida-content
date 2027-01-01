@@ -6,7 +6,7 @@
 - Target length: ~40 s
 - Status: final con la música del owner; falta su OK al texto y a la fecha
 - Backlog: R42
-- Publicación: sin fecha
+- Publicación: mar 26 ene 2027, 11:00 (elegida por el owner)
 
 ## Concept
 Parodia de la demostración de seguridad de un avión, pero en el tee del 1: una azafata muy seria explica las seis funciones de la app que pidió el owner. Cada función tiene su chiste y después su pantalla real.
