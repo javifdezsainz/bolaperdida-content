@@ -105,4 +105,5 @@ Se actualiza solo cada vez que se aprueba o publica algo (`tools/publish.py`). H
 | Vie 08/01 09:00 | 📸 Carrusel | carousel test semana 4 | ⏳ Programado  |  | [posts/2027-01-08-test-semana-4](../posts/2027-01-08-test-semana-4) |
 | Mar 12/01 11:00 | 🎬 Reel | reel tres minutos | ⏳ Programado  |  | [reels/2026-12-30-tres-minutos](../reels/2026-12-30-tres-minutos) |
 | Mar 19/01 11:00 | 🎬 Reel | reel luz hasta el 15 | ⏳ Programado  |  | [reels/2026-12-30-luz-hasta-el-15](../reels/2026-12-30-luz-hasta-el-15) |
+| Mar 26/01 11:00 | 🎬 Reel | reel instrucciones de seguridad | ⏳ Programado  |  | [reels/2027-01-01-instrucciones-de-seguridad](../reels/2027-01-01-instrucciones-de-seguridad) |
 | Mar 02/02 11:00 | 🎬 Reel | reel cuatro estaciones | ⏳ Programado  |  | [reels/2026-12-30-cuatro-estaciones](../reels/2026-12-30-cuatro-estaciones) |

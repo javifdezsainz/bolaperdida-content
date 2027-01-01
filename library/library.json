@@ -2202,5 +2202,24 @@
    "2027-02-02-reel-cuatro-estaciones"
   ],
   "next": "2027-02-02 11:00"
+ },
+ {
+  "id": "reel-instrucciones-de-seguridad",
+  "type": "reel",
+  "title": "Instrucciones de seguridad (cómo funciona la app)",
+  "pillar": "app",
+  "status": "scheduled",
+  "folder": "reels/2027-01-01-instrucciones-de-seguridad",
+  "files": [
+   "reels/2027-01-01-instrucciones-de-seguridad/output/instrucciones-final.mp4"
+  ],
+  "post": "reels/2027-01-01-instrucciones-de-seguridad/post.md",
+  "evergreen": false,
+  "notes": "La app enseña una partida del dom 21 feb 2027: rehacer la captura si se publica después del 19 feb",
+  "added": "2027-01-01",
+  "queue": [
+   "2027-01-26-reel-instrucciones-de-seguridad"
+  ],
+  "next": "2027-01-26 11:00"
  }
 ]

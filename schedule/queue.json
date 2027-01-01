@@ -1440,5 +1440,17 @@
   "caption": "🌸 A LOS AMIGOS DE TODA LA VIDA TAMBIÉN HUBO QUE CONOCERLOS UN DÍA.\n\nEn el hoyo 1 no se conocían.\nEn el 7, uno iba a ser padre.\nEn el 13 jugaron callados, porque a veces basta con eso.\nEn el 18 quedaron para el sábado siguiente. Como siempre.\n\nEn Bola Perdida encuentras gente con quien jugar al golf en toda España. GRATIS.\n\n👉 Crea tu cuenta en bolaperdida.es (enlace en la bio)\n\nEtiqueta a la persona con la que siempre quedas para el sábado que viene 👇\n\n#BolaPerdida #GolfAmateur #GolfEspaña #Amistad",
   "status": "approved",
   "note": "Antes 2027-01-26-reel-cuatro-estaciones: Javi lo movió del 26 de enero al 2 de febrero (1 ene 2027). La tarea programada de las 11:00 aún cita la fecha y el id antiguos: es este mismo reel, aprobado para el 2 de febrero."
+ },
+ {
+  "id": "2027-01-26-reel-instrucciones-de-seguridad",
+  "when": "2027-01-26 11:00",
+  "type": "reel",
+  "library": "reel-instrucciones-de-seguridad",
+  "cover_ms": 2000,
+  "files": [
+   "reels/2027-01-01-instrucciones-de-seguridad/output/instrucciones-final.mp4"
+  ],
+  "caption": "✈️ SEÑORES GOLFISTAS, BIENVENIDOS A BORDO\n\nSalir solo al tee del 1 tiene solución:\n\n1. Publique su partida.\n2. Apúntese a la de otros.\n3. Diga cuándo puede jugar.\n4. Elija modo de juego.\n5. Escaneen el QR y a jugar.\n6. Guarde el lápiz: la tarjeta se calcula sola.\n\nEn Bola Perdida encuentras con quién jugar al golf en toda España. GRATIS.\n\n👉 Crea tu cuenta en bolaperdida.es (enlace en la bio)\n\nEtiqueta al que nunca escucha las instrucciones 👇\n\nCada partida, un torneo.\n\n#golf #golfespaña #golfamateur #golfistas #humorgolf",
+  "status": "approved"
  }
 ]
