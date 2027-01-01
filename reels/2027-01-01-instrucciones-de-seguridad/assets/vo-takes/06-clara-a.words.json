@@ -1,0 +1,52 @@
+[
+ {
+  "word": "En",
+  "start": 0.089,
+  "end": 0.249
+ },
+ {
+  "word": "caso",
+  "start": 0.329,
+  "end": 0.489
+ },
+ {
+  "word": "de",
+  "start": 0.569,
+  "end": 0.649
+ },
+ {
+  "word": "partida",
+  "start": 0.769,
+  "end": 0.969
+ },
+ {
+  "word": "espontánea,",
+  "start": 1.049,
+  "end": 1.809
+ },
+ {
+  "word": "localicen",
+  "start": 1.929,
+  "end": 2.489
+ },
+ {
+  "word": "el",
+  "start": 2.569,
+  "end": 2.649
+ },
+ {
+  "word": "QR",
+  "start": 2.729,
+  "end": 3.209
+ },
+ {
+  "word": "más",
+  "start": 3.249,
+  "end": 3.369
+ },
+ {
+  "word": "cercano.",
+  "start": 3.449,
+  "end": 4.249
+ }
+]
