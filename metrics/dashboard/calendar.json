@@ -1090,13 +1090,13 @@
    "link": ""
   },
   {
-   "id": "2027-01-26-reel-cuatro-estaciones",
-   "when": "2027-01-26 11:00",
-   "day": "Mar 26/01",
+   "id": "2027-02-02-reel-cuatro-estaciones",
+   "when": "2027-02-02 11:00",
+   "day": "Mar 02/02",
    "time": "11:00",
    "type": "Reel",
    "piece": "reel cuatro estaciones",
-   "iso": "2027-01-26T11:00",
+   "iso": "2027-02-02T11:00",
    "status": "Programado",
    "link": ""
   }
