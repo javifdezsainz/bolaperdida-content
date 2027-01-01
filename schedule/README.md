@@ -85,7 +85,7 @@ Se actualiza solo cada vez que se aprueba o publica algo (`tools/publish.py`). H
 | Jue 31/12 13:30 | 🎬 Reel | reel propositos 2027 | ✅ Publicado  | [ver](https://www.instagram.com/reel/DhnPJ4DuV2w/) | [reels/2026-12-23-propositos-2027](../reels/2026-12-23-propositos-2027) |
 | Jue 31/12 14:00 | 📱 Story | story nuevo reel | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4064298633301765325) | [posts/2026-12-28-plan-semana](../posts/2026-12-28-plan-semana) |
 | Jue 31/12 19:00 | 📱 Story | test major mas antiguo respuesta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4064450417404618181) | [posts/2026-12-26-test-diario](../posts/2026-12-26-test-diario) |
-| Vie 01/01 09:00 | 📸 Carrusel | carousel test semana 3 | ⏳ Programado  |  | [posts/2027-01-01-test-semana-3](../posts/2027-01-01-test-semana-3) |
+| Vie 01/01 09:00 | 📸 Carrusel | carousel test semana 3 | ✅ Publicado  | [ver](https://www.instagram.com/p/DhpVFeBHX2G/) | [posts/2027-01-01-test-semana-3](../posts/2027-01-01-test-semana-3) |
 | Vie 01/01 14:00 | 📱 Story | story primera partida | ⏳ Programado  |  | [posts/2026-12-28-plan-semana](../posts/2026-12-28-plan-semana) |
 | Sáb 02/01 09:00 | 📱 Story | test fuera de limites pregunta | ⏳ Programado  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |
 | Sáb 02/01 18:00 | 📱 Story | story hoyo 12 sin cobertura | ⏳ Programado  |  | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |

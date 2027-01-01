@@ -1625,7 +1625,7 @@
   "type": "carousel",
   "title": "Test de la semana 3: ¿cuántas aciertas? (6 preguntas)",
   "pillar": "know-how",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2027-01-01-test-semana-3",
   "files": [
    "posts/2027-01-01-test-semana-3/output/01.png",
@@ -1644,7 +1644,12 @@
   "queue": [
    "2027-01-01-carousel-test-semana-3"
   ],
-  "next": "2027-01-01 09:00"
+  "published": [
+   {
+    "date": "2027-01-01T08:03:52+0000",
+    "link": "https://www.instagram.com/p/DhpVFeBHX2G/"
+   }
+  ]
  },
  {
   "id": "story-nuevo-reel-perfil-de-busqueda",
