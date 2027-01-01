@@ -1,6 +1,6 @@
 # Post: Instrucciones de seguridad
 
-- Status: vídeo con la música del owner; fecha elegida por el owner; falta su OK al texto y al primer comentario
+- Status: approved · scheduled 2027-01-26 11:00 (vídeo con su música, texto, primer comentario y fecha aprobados por el owner, 2027-01-01)
 - Video: `output/instrucciones-final.mp4` (audio del owner con la imagen de la v2 a 1080×1920)
 - Planned date: mar 26 ene 2027, 11:00 (owner, 2027-01-01; «Cuatro estaciones» pasa al 2 feb). La captura de la app enseña una partida del domingo 21 de febrero de 2027: rehacerla si se publica después del 19 de febrero.
 - Posted: —
@@ -38,5 +38,13 @@ Cada partida, un torneo.
 ¿Alguna pregunta para la azafata? 🙋‍♂️ bolaperdida.es
 ```
 
+### Cover
+- Segundo 2: «ASÍ FUNCIONA BOLA PERDIDA»
+
 ### Link
-https://bolaperdida.es/?utm_source=instagram&utm_medium=reel&utm_campaign=instrucciones-de-seguridad
+- Bio / stories: `bolaperdida.es/?utm_source=instagram&utm_medium=reel&utm_campaign=instrucciones-de-seguridad`
+
+## After posting
+| Date | Views | Avg. watch time | % watched in full | Likes | Comments | Saves | Shares | Sign-ups (UTM) |
+|---|---|---|---|---|---|---|---|---|
+| | | | | | | | | |

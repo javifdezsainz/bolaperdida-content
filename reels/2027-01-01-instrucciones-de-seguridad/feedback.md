@@ -7,4 +7,4 @@
 
 ## Exportación de CapCut con música (owner, 2027-01-01 22:05)
 - Es la v2, a 720×1280. Voz 14,3 dB sobre la música de media (mínimo de la marca: 10): no hace falta tocarla.
-- `output/instrucciones-final.mp4`: su audio tal cual con la imagen de la v2 a 1080×1920. Falta OK explícito a texto, primer comentario y fecha.
+- `output/instrucciones-final.mp4`: su audio tal cual con la imagen de la v2 a 1080×1920. Texto, primer comentario y fecha (26 ene) aprobados a las 22:09.
