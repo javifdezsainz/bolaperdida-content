@@ -109,3 +109,6 @@ Se entrega sin música; el owner la añade en CapCut (propuesta: una nota grave 
 ## Risks / rights
 - No nombrar ni imitar ninguna plataforma ni documental real. Personajes originales.
 - Las imágenes fotorrealistas se parecen a muchos anuncios (learnings, 2026-12-23): aquí el género las pide; la penumbra, los rótulos y los silencios tienen que marcar la diferencia.
+
+## Production notes
+- 2027-01-02 · `01-andres.png` (941×1672) recibida y válida; es la **referencia de Andrés** y del estilo de las entrevistas: sin guante, sin logos, bolsa en penumbra. Montaje: subtítulos sobre el jersey; rótulo del nombre a la derecha del cuello o sobre el pecho; cerrar el plano para «céntrate en el siguiente».
