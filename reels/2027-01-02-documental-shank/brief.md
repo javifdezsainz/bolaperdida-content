@@ -18,7 +18,7 @@ Entrevista a oscuras. Andrés, destrozado: «Estaba a sesenta metros. Con el lob
 | Time | Visual | Voiceover | On-screen text |
 |---|---|---|---|
 | 0–5 s | Img 1: Andrés, entrevista | Andrés: «Estaba a sesenta metros. Con el lob wedge, la distancia justa.» | ANDRÉS · Hándicap 22 |
-| 5–11 s | Img 2: recreación, Andrés detrás de la bola | Andrés: «No hay golpe fácil. Pero ese lo había clavado cientos de veces en el driving range.» | Hoyo 7. 10:42 h. / Recreación de los hechos |
+| 5–11 s | Img 2: recreación, Andrés colocado para golpear; los tres lo miran | Andrés: «No hay golpe fácil. Pero ese lo había clavado cientos de veces en el driving range.» | Hoyo 7. 10:42 h. / Recreación de los hechos |
 | 11–16 s | Img 3: Lucía, entrevista | Lucía: «Ya estábamos diciendo "buena bola".» (silencio) «Y salió hacia el tee del ocho.» | LUCÍA · Testigo |
 | 16–19 s | Img 4: los tres miran a la derecha | Silencio | SHANK: golpe que sale disparado a la derecha. Nadie sabe por qué. |
 | 19–23 s | Img 1, más cerrada; corte a negro | Andrés: «Me dije: céntrate en el siguiente.» | (negro) El siguiente también fue un shank. Y los diez de después. |
@@ -31,7 +31,7 @@ Entrevista a oscuras. Andrés, destrozado: «Estaba a sesenta metros. Con el lob
 
 ## Rigor golfístico
 - Todos diestros: el shank sale a la derecha de la línea de tiro. Las imágenes 2, 4, 6 y 8 se ven **desde detrás de la bola**, con la bandera al fondo, para que la derecha del jugador sea la derecha de la pantalla.
-- Nadie aparece a mitad de swing: imagen de antes, imagen de después. El golpe no se enseña; se entiende por las miradas y por «¡Booola!». Sin efecto de golpe (suena falso).
+- Andrés sale colocado, justo antes del swing, y los compañeros lo miran a él (owner). Nunca a mitad de swing: imagen de antes, imagen de después. El golpe no se enseña; se entiende por las miradas y por «¡Booola!». Sin efecto de golpe (suena falso).
 - Guante solo en la mano izquierda en el campo; en las entrevistas, sin guante.
 - No se enseña a nadie golpeado ni en peligro.
 
@@ -70,7 +70,7 @@ Imagen 1 (vertical 9:16): ENTREVISTA. ANDRÉS, sentado en una silla de madera en
 
 ### 2 · Antes del golpe
 ```
-Imagen 2 (vertical 9:16): RECREACIÓN. Calle de un campo de golf con niebla baja. La cámara está detrás de la bola y mira hacia la bandera, que se ve al fondo, pequeña y centrada, a unos sesenta metros, sobre un green. En el centro, ANDRÉS, de espaldas y de cuerpo entero, está de pie, quieto, un par de pasos por detrás de una bola blanca que descansa en la hierba, y mira a la bandera. Con la mano izquierda, enguantada, sujeta un wedge con la cabeza apoyada en el suelo. Todavía no se ha colocado para golpear. A la izquierda de la imagen, a unos metros y también de espaldas, LUCÍA, TONI y CARMEN esperan con sus bolsas y miran a la bandera. La parte derecha de la imagen está completamente vacía: solo hierba, niebla y unos pinos. Ambiente de calma inquietante.
+Repite la imagen 2 (vertical 9:16). Conserva el mismo campo, la misma niebla, la misma luz y la misma ropa, pero cambia las posturas. En esta imagen ANDRÉS sí está colocado para golpear. RECREACIÓN. La cámara está detrás de la bola, en la línea que va de la bola a la bandera, que se ve pequeña al fondo. ANDRÉS es diestro: está a la izquierda de la bola, de cuerpo entero y de perfil, con el pecho y la cara hacia la derecha de la imagen y el hombro izquierdo apuntando a la bandera. Está en posición de swing, justo antes de empezar el movimiento: pies separados al ancho de los hombros y paralelos a la línea de tiro, rodillas un poco flexionadas, tronco inclinado hacia delante desde la cadera, brazos colgando con naturalidad y las dos manos juntas en la empuñadura del wedge, la izquierda, con guante blanco, por encima de la derecha, sin guante. La cabeza del palo descansa en la hierba justo detrás de la bola blanca, entre la bola y la cámara, con la cara del palo hacia la bandera. ANDRÉS mira la bola, muy concentrado. El palo está quieto y abajo, no levantado. A la izquierda de la imagen, a unos cuatro metros por detrás de la espalda de ANDRÉS y nunca más adelantados que él, LUCÍA, TONI y CARMEN, de pie, quietos y atentos, con el cuerpo y la cara girados hacia ANDRÉS: los tres lo miran a él, no a la bandera. Cada uno tiene su bolsa de palos al lado, tres bolsas en total. La parte derecha de la imagen está completamente vacía: solo hierba, niebla y unos pinos. Ambiente de calma inquietante.
 ```
 
 ### 3 · Lucía, la testigo
@@ -80,7 +80,7 @@ Imagen 3 (vertical 9:16): ENTREVISTA. LUCÍA, sentada en la misma sala casi a os
 
 ### 4 · Hacia el tee del ocho
 ```
-Imagen 4 (vertical 9:16): RECREACIÓN. El mismo sitio y la misma niebla de la imagen 2, unos segundos después. Cámara detrás de LUCÍA, TONI y CARMEN, que se ven de cintura para arriba, muy juntos. Tienen el cuerpo orientado hacia la bandera, que se ve pequeña al fondo, pero los tres han girado la cabeza de golpe hacia la derecha de la imagen, así que les vemos la cara de perfil. Miran a lo lejos, fuera de la imagen por la derecha. TONI tiene la boca entreabierta, LUCÍA se ha llevado la mano derecha a la boca y CARMEN frunce el ceño, incrédula. Expresiones de asombro contenido, creíbles. ANDRÉS no sale en esta imagen. No se ve ninguna bola.
+Imagen 4 (vertical 9:16): RECREACIÓN. El mismo sitio y la misma niebla de la imagen 2, un segundo después del golpe. Plano de LUCÍA, TONI y CARMEN de cintura para arriba, muy juntos, con la bandera pequeña y desenfocada al fondo, en la parte izquierda de la imagen. Estaban mirando a ANDRÉS y ahora los tres siguen con la mirada una bola que se ha ido muy lejos hacia la derecha: tienen la cara de perfil o de tres cuartos, bien visible, y los ojos clavados fuera de la imagen por la derecha, lejos de la bandera. TONI tiene la boca entreabierta, LUCÍA se ha llevado la mano derecha a la boca y CARMEN frunce el ceño, incrédula. Expresiones de asombro contenido, creíbles. ANDRÉS no sale en esta imagen. No se ve ninguna bola.
 ```
 
 ### 5 · Toni, el superviviente
@@ -90,7 +90,7 @@ Imagen 5 (vertical 9:16): ENTREVISTA. TONI, sentado en la misma sala casi a oscu
 
 ### 6 · Todos detrás
 ```
-Imagen 6 (vertical 9:16): RECREACIÓN. Otro hoyo del mismo campo, con más luz y menos niebla. La cámara está detrás del grupo y mira hacia la bandera, que se ve pequeña al fondo. En el centro, a media distancia, ANDRÉS, de espaldas y de cuerpo entero, está de pie, quieto, un par de pasos por detrás de una bola blanca, y mira a la bandera con un wedge en la mano izquierda, enguantada, con la cabeza del palo apoyada en el suelo. En primer término, más cerca de la cámara y todos por detrás de ANDRÉS, LUCÍA, TONI y CARMEN están en fila, hombro con hombro, de cintura para arriba, ligeramente a la izquierda para no taparlo. Los tres tienen el cuerpo orientado hacia la bandera, pero la cabeza girada hacia la derecha de la imagen, así que les vemos la cara de perfil: no miran a ANDRÉS ni a la bandera, sino que ya esperan, muy serios y resignados, ver salir la bola por ese lado. LUCÍA se protege los ojos del sol con la mano derecha para ver más lejos. La parte derecha de la imagen está vacía: hierba y unos pinos lejanos. El contraste tiene que verse de un vistazo: él mira a la bandera y ellos tres, a la derecha.
+Imagen 6 (vertical 9:16): RECREACIÓN. Otro hoyo del mismo campo, con más luz y menos niebla. La cámara está detrás del grupo y mira hacia la bandera, que se ve pequeña al fondo. A media distancia, en el centro, ANDRÉS, de cuerpo entero, está colocado para golpear, exactamente en la misma posición de swing que en la imagen 2 corregida: a la izquierda de la bola, de perfil, con el pecho hacia la derecha de la imagen y el hombro izquierdo apuntando a la bandera, las dos manos en la empuñadura del wedge, la cabeza del palo en la hierba justo detrás de la bola y la mirada en la bola. El palo está quieto y abajo. En primer término, más cerca de la cámara y todos por detrás de ANDRÉS, LUCÍA, TONI y CARMEN están en fila, hombro con hombro, de cintura para arriba, en la parte izquierda de la imagen para no taparlo. Los tres tienen la cabeza girada hacia la derecha de la imagen, así que les vemos la cara de perfil: no miran a ANDRÉS ni a la bandera, sino que ya esperan, muy serios y resignados, ver salir la bola por ese lado. LUCÍA se protege los ojos del sol con la mano derecha para ver más lejos. La parte derecha de la imagen está vacía: hierba y unos pinos lejanos. El contraste tiene que verse de un vistazo: él se concentra en la bola y ellos tres ya miran a la derecha.
 ```
 
 ### 7 · Tres semanas después
@@ -112,4 +112,4 @@ Se entrega sin música; el owner la añade en CapCut (propuesta: una nota grave 
 
 ## Production notes
 - 2027-01-02 · `01-andres.png` (941×1672) recibida y válida; es la **referencia de Andrés** y del estilo de las entrevistas: sin guante, sin logos, bolsa en penumbra. Montaje: subtítulos sobre el jersey; rótulo del nombre a la derecha del cuello o sobre el pecho; cerrar el plano para «céntrate en el siguiente».
-- 2027-01-02 · `02-recreacion.png` recibida y válida: guante en la izquierda, bola y bandera visibles, derecha vacía. Solo se ven dos bolsas para los tres acompañantes (detalle menor, se acepta). Montaje: acercamiento muy lento hacia la bandera; rótulo de hora en el cielo; subtítulos sobre la hierba, por debajo de la bola.
+- 2027-01-02 · Imagen 2 v1 **descartada por Javi** (`provisionales/02-recreacion-v1.png`): los compañeros tienen que mirar cómo ejecuta el golpe y él tiene que estar en posición de swing. Prompts 2, 4 y 6 corregidos.
