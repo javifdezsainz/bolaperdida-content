@@ -3,7 +3,7 @@
 - Date: 2027-01-02
 - Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
-- Target length: ~42 s
+- Target length: ~44 s
 - Status: in production; historia elegida por el owner (2027-01-02), guion v2 con los cambios del owner (2027-01-02), por confirmar las frases de Lucía y Toni
 - Backlog: R2
 - Publicación: sin fecha decidida (primer hueco libre: mar 26 ene 2027, 11:00)
@@ -21,11 +21,12 @@ Entrevista a oscuras. Andrés, destrozado: «Estaba a sesenta metros. Con el lob
 | 5–11 s | Img 2: recreación, Andrés colocado para golpear; los tres lo miran | Andrés: «No hay golpe fácil. Pero ese lo había clavado cientos de veces en el driving range.» | Hoyo 7. 10:42 h. / Recreación de los hechos |
 | 11–16 s | Img 3: Lucía, entrevista | Lucía: «Ya estábamos diciendo "buena bola".» (silencio) «Y salió hacia el tee del ocho.» | LUCÍA · Testigo |
 | 16–19 s | Img 4: los tres miran a la derecha | Silencio | SHANK: golpe que sale disparado a la derecha. Nadie sabe por qué. |
-| 19–23 s | Img 1, más cerrada; corte a negro | Andrés: «Me dije: céntrate en el siguiente.» | (negro) El siguiente también fue un shank. Y los diez de después. |
-| 23–31 s | Img 5: Toni, entrevista. Img 6: todos detrás de él, mirando ya a la derecha | Toni: «Era la primera vez que jugábamos con él. Claro que hemos repetido.» (silencio) «Eso sí: cuando coge el wedge, todos detrás. Y nadie mira a bandera.» | TONI · Superviviente |
-| 31–35 s | App, partidas abiertas | Narrador: «Nadie debería pasar por esto solo. En Bola Perdida encuentras gente de tu nivel con quien jugar.» | — |
-| 35–37 s | End card | Narrador: «Crea tu cuenta gratis en bolaperdida punto es.» | — |
-| 37–42 s | Img 7: Andrés, orgulloso. Img 8: todos miran a la derecha | Andrés: «Llevo tres semanas sin uno.» · Lucía: «¡Booola!» · Andrés: «Bueno… llevaba.» | Tres semanas después |
+| 19–21 s | Img 4b: los mismos tres, disimulando (idea del owner) | Silencio | — |
+| 21–25 s | Img 1, más cerrada; corte a negro | Andrés: «Me dije: céntrate en el siguiente.» | (negro) El siguiente también fue un shank. Y los diez de después. |
+| 25–33 s | Img 5: Toni, entrevista. Img 6: todos detrás de él, mirando ya a la derecha | Toni: «Era la primera vez que jugábamos con él. Claro que hemos repetido.» (silencio) «Eso sí: cuando coge el wedge, todos detrás. Y nadie mira a bandera.» | TONI · Superviviente |
+| 33–37 s | App, partidas abiertas | Narrador: «Nadie debería pasar por esto solo. En Bola Perdida encuentras gente de tu nivel con quien jugar.» | — |
+| 37–39 s | End card | Narrador: «Crea tu cuenta gratis en bolaperdida punto es.» | — |
+| 39–44 s | Img 7: Andrés, orgulloso. Img 8: todos miran a la derecha | Andrés: «Llevo tres semanas sin uno.» · Lucía: «¡Booola!» · Andrés: «Bueno… llevaba.» | Tres semanas después |
 
 **Voces (propuesta):** Andrés = Dani · Lucía = Marta · Toni = Gaspar · narrador = Martin Osborne, sobrio.
 
@@ -81,6 +82,11 @@ Imagen 3 (vertical 9:16): ENTREVISTA. LUCÍA, sentada en la misma sala casi a os
 ### 4 · Hacia el tee del ocho
 ```
 Imagen 4 (vertical 9:16): RECREACIÓN. El mismo sitio y la misma niebla de la imagen 2, un segundo después del golpe. Plano de LUCÍA, TONI y CARMEN de cintura para arriba, muy juntos, con la bandera pequeña y desenfocada al fondo, en la parte izquierda de la imagen. Estaban mirando a ANDRÉS y ahora los tres siguen con la mirada una bola que se ha ido muy lejos hacia la derecha: tienen la cara de perfil o de tres cuartos, bien visible, y los ojos clavados fuera de la imagen por la derecha, lejos de la bandera. TONI tiene la boca entreabierta, LUCÍA se ha llevado la mano derecha a la boca y CARMEN frunce el ceño, incrédula. Expresiones de asombro contenido, creíbles. ANDRÉS no sale en esta imagen. No se ve ninguna bola.
+```
+
+### 4b · Disimulando
+```
+Imagen 4b (vertical 9:16): RECREACIÓN. Exactamente el mismo encuadre, el mismo fondo, la misma niebla y las mismas posiciones que en la imagen 4, unos segundos después. LUCÍA, TONI y CARMEN siguen en el mismo sitio, pero ahora los tres disimulan, como si no hubieran visto nada, para no hacer sentir mal a su compañero. Cada uno mira a un lado distinto y ninguno mira a la derecha: LUCÍA, con los brazos cruzados, baja la cabeza y mira al suelo con los labios apretados; TONI, con las manos en los bolsillos, mira hacia arriba, al cielo, como si le interesara muchísimo el tiempo; CARMEN se mira la cremallera del chaleco y se la sube con una mano, muy concentrada. Nadie lleva guante. Caras serias e incómodas, creíbles, sin muecas ni sonrisas: la gracia está en lo mal que disimulan. Las tres caras se ven bien. ANDRÉS no sale en esta imagen. No se ve ninguna bola.
 ```
 
 ### 5 · Toni, el superviviente
