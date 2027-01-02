@@ -4,9 +4,9 @@
 - Pillar: 2 · How the app works, con humor → core message «jugar acompañado»
 - Platform(s): Instagram Reels (primary)
 - Target length: ~40 s
-- Status: programado para el mar 26 ene 2027, 11:00; vídeo final y textos aprobados (owner, 2027-01-01)
+- Status: programado para el mar 19 ene 2027, 11:00; vídeo final y textos aprobados (owner, 2027-01-01)
 - Backlog: R42
-- Publicación: mar 26 ene 2027, 11:00 (elegida por el owner)
+- Publicación: mar 19 ene 2027, 11:00 (adelantada del 26 ene por el owner, 2027-01-02, para tener reel martes y jueves)
 
 ## Concept
 Parodia de la demostración de seguridad de un avión, pero en el tee del 1: una azafata muy seria explica las seis funciones de la app que pidió el owner. Cada función tiene su chiste y después su pantalla real.

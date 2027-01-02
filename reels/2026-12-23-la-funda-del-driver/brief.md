@@ -4,7 +4,7 @@
 - Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~30 s
-- Status: **ready** (vídeo, música y texto aprobados por el owner, 2026-12-23; para el plan del lunes 4 ene) · `output/la-funda-del-driver-final.mov`
+- Status: programado para el jue 7 ene 2027, 11:00 (vídeo, música y texto aprobados por el owner, 2026-12-23; fecha, 2027-01-02) · `output/la-funda-del-driver-final.mov`
 - Backlog: R28
 - Fecha: sin caducidad. Comparte tema con «Birdie sin testigos» (24 dic): dejar al menos dos semanas entre los dos (a partir del 7 ene).
 

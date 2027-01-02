@@ -4,7 +4,7 @@
 - Pillar: core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~45 s
-- Status: historia elegida por el owner (2026-12-30); guion v3 aprobado por el owner (2026-12-30, 21:15); v6 del vídeo y texto enviados, pendientes de su OK; sin fecha
+- Status: historia elegida por el owner (2026-12-30); guion v3, vídeo final y texto aprobados por el owner (2026-12-30); programado para el jue 21 ene 2027, 11:00
 - Backlog: R36
 
 ## Concept

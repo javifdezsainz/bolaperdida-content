@@ -4,14 +4,14 @@ Todo lo **producido**: lo que está listo para el plan del lunes, lo programado 
 
 🟢 Lista (esperando plan) · ⏳ Programada · ✅ Publicada · ♻️ Reutilizable
 
-## Reels · 1 listos
+## Reels · 0 listos
 
 | Tipo | Pieza | Uso / pilar | Estado | Fecha | Enlace | Carpeta | Notas |
 |---|---|---|---|---|---|---|---|
-| 🎬 Reel | La funda del driver (cómic)  | community | 🟢 Lista |  |  | [reels/2026-12-23-la-funda-del-driver](../reels/2026-12-23-la-funda-del-driver) | Proponer en el plan del lunes 4 ene para el jueves 7 a las 11:00 (no antes: comparte tema con «Birdie sin testigos», del 24 dic). La app enseña partidas del sáb 9 ene: si sale más tarde, cambiar esa pantalla |
-| 🎬 Reel | Cuatro estaciones (animación japonesa en acuarela)  | community | ⏳ Programada | 2027-02-02 11:00 |  | [reels/2026-12-30-cuatro-estaciones](../reels/2026-12-30-cuatro-estaciones) | La app enseña «Sábado 9:00» sin fecha: no caduca |
-| 🎬 Reel | Instrucciones de seguridad (cómo funciona la app)  | app | ⏳ Programada | 2027-01-26 11:00 |  | [reels/2027-01-01-instrucciones-de-seguridad](../reels/2027-01-01-instrucciones-de-seguridad) | La app enseña una partida del dom 21 feb 2027: rehacer la captura si se publica después del 19 feb |
-| 🎬 Reel | Luz hasta el 15 (tráiler falso de los 80)  | humour | ⏳ Programada | 2027-01-19 11:00 |  | [reels/2026-12-30-luz-hasta-el-15](../reels/2026-12-30-luz-hasta-el-15) | La app enseña partidas del sáb 23 ene: rehacer la captura si se publica después del 22 ene |
+| 🎬 Reel | Cuatro estaciones (animación japonesa en acuarela)  | community | ⏳ Programada | 2027-01-21 11:00 |  | [reels/2026-12-30-cuatro-estaciones](../reels/2026-12-30-cuatro-estaciones) | La app enseña «Sábado 9:00» sin fecha: no caduca |
+| 🎬 Reel | Instrucciones de seguridad (cómo funciona la app)  | app | ⏳ Programada | 2027-01-19 11:00 |  | [reels/2027-01-01-instrucciones-de-seguridad](../reels/2027-01-01-instrucciones-de-seguridad) | La app enseña una partida del dom 21 feb 2027: rehacer la captura si se publica después del 19 feb |
+| 🎬 Reel | La funda del driver (cómic)  | community | ⏳ Programada | 2027-01-07 11:00 |  | [reels/2026-12-23-la-funda-del-driver](../reels/2026-12-23-la-funda-del-driver) | La app enseña partidas del sáb 9 ene: rehacer la captura si se publica después del 8 ene |
+| 🎬 Reel | Luz hasta el 15 (tráiler falso de los 80)  | humour | ⏳ Programada | 2027-01-14 11:00 |  | [reels/2026-12-30-luz-hasta-el-15](../reels/2026-12-30-luz-hasta-el-15) | La app enseña partidas del sáb 23 ene: rehacer la captura si se publica después del 22 ene |
 | 🎬 Reel | Modo un jugador (videojuego pixel art)  | humour | ⏳ Programada | 2027-01-05 11:00 |  | [reels/2026-12-29-modo-un-jugador](../reels/2026-12-29-modo-un-jugador) | La app enseña partidas del sáb 9 ene: rehacer la captura si se publica después del 8 ene |
 | 🎬 Reel | Tres minutos (tira cómica en blanco y negro)  | humour | ⏳ Programada | 2027-01-12 11:00 |  | [reels/2026-12-30-tres-minutos](../reels/2026-12-30-tres-minutos) | La app enseña partidas del sáb 16 ene: rehacer la captura si se publica después del 15 ene |
 | 🎬 Reel | Los 7 golfistas que todos conocemos ♻️ | humour | ✅ Publicada | 2026-12-15T10:03 | [ver](https://www.instagram.com/reel/Dg9xPbMPxcT/) | [reels/2026-12-11-7-golfistas](../reels/2026-12-11-7-golfistas) |  |

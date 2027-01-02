@@ -1,8 +1,8 @@
 # Post: Cuatro estaciones
 
-- Status: approved · scheduled 2027-02-02 11:00 (movido del 26 ene por el owner, 2027-01-01; texto, primer comentario, fecha y mezcla de música aprobados por el owner, 2026-12-30)
+- Status: approved · scheduled 2027-01-21 11:00 (adelantado del 2 feb por el owner, 2027-01-02, para tener reel martes y jueves; texto, primer comentario, fecha y mezcla de música aprobados por el owner, 2026-12-30)
 - Video: `output/cuatro-estaciones-final.mp4`: imagen de la v6 a 1080×1920 y música del owner (CapCut), más baja mientras alguien habla. `output/cuatro-estaciones-musica-javi.mp4`: su mezcla sin tocar. `output/cuatro-estaciones-v6.mp4`: máster sin música
-- Planned date: martes 2 feb 2027, 11:00
+- Planned date: jueves 21 ene 2027, 11:00
 - Posted: —
 
 ## Instagram Reels

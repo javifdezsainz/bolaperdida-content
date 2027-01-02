@@ -1788,9 +1788,13 @@
   ],
   "post": "reels/2026-12-23-la-funda-del-driver/post.md",
   "evergreen": false,
-  "status": "ready",
-  "notes": "Proponer en el plan del lunes 4 ene para el jueves 7 a las 11:00 (no antes: comparte tema con «Birdie sin testigos», del 24 dic). La app enseña partidas del sáb 9 ene: si sale más tarde, cambiar esa pantalla",
-  "added": "2026-12-23"
+  "status": "scheduled",
+  "notes": "La app enseña partidas del sáb 9 ene: rehacer la captura si se publica después del 8 ene",
+  "added": "2026-12-23",
+  "queue": [
+   "2027-01-07-reel-la-funda-del-driver"
+  ],
+  "next": "2027-01-07 11:00"
  },
  {
   "id": "story-por-si-te-lo-perdiste-stableford",
@@ -2185,9 +2189,10 @@
   "notes": "La app enseña partidas del sáb 23 ene: rehacer la captura si se publica después del 22 ene",
   "added": "2026-12-30",
   "queue": [
-   "2027-01-19-reel-luz-hasta-el-15"
+   "2027-01-19-reel-luz-hasta-el-15",
+   "2027-01-14-reel-luz-hasta-el-15"
   ],
-  "next": "2027-01-19 11:00"
+  "next": "2027-01-14 11:00"
  },
  {
   "id": "reel-cuatro-estaciones",
@@ -2204,9 +2209,10 @@
   "notes": "La app enseña «Sábado 9:00» sin fecha: no caduca",
   "added": "2026-12-30",
   "queue": [
-   "2027-02-02-reel-cuatro-estaciones"
+   "2027-02-02-reel-cuatro-estaciones",
+   "2027-01-21-reel-cuatro-estaciones"
   ],
-  "next": "2027-02-02 11:00"
+  "next": "2027-01-21 11:00"
  },
  {
   "id": "reel-instrucciones-de-seguridad",
@@ -2223,8 +2229,9 @@
   "notes": "La app enseña una partida del dom 21 feb 2027: rehacer la captura si se publica después del 19 feb",
   "added": "2027-01-01",
   "queue": [
-   "2027-01-26-reel-instrucciones-de-seguridad"
+   "2027-01-26-reel-instrucciones-de-seguridad",
+   "2027-01-19-reel-instrucciones-de-seguridad"
   ],
-  "next": "2027-01-26 11:00"
+  "next": "2027-01-19 11:00"
  }
 ]

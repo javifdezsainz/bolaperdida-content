@@ -1046,6 +1046,17 @@
    "link": ""
   },
   {
+   "id": "2027-01-07-reel-la-funda-del-driver",
+   "when": "2027-01-07 11:00",
+   "day": "Jue 07/01",
+   "time": "11:00",
+   "type": "Reel",
+   "piece": "reel la funda del driver",
+   "iso": "2027-01-07T11:00",
+   "status": "Programado",
+   "link": ""
+  },
+  {
    "id": "2027-01-07-test-tiger-us-open-2000-respuesta",
    "when": "2027-01-07 19:00",
    "day": "Jue 07/01",
@@ -1079,35 +1090,35 @@
    "link": ""
   },
   {
-   "id": "2027-01-19-reel-luz-hasta-el-15",
+   "id": "2027-01-14-reel-luz-hasta-el-15",
+   "when": "2027-01-14 11:00",
+   "day": "Jue 14/01",
+   "time": "11:00",
+   "type": "Reel",
+   "piece": "reel luz hasta el 15",
+   "iso": "2027-01-14T11:00",
+   "status": "Programado",
+   "link": ""
+  },
+  {
+   "id": "2027-01-19-reel-instrucciones-de-seguridad",
    "when": "2027-01-19 11:00",
    "day": "Mar 19/01",
    "time": "11:00",
    "type": "Reel",
-   "piece": "reel luz hasta el 15",
+   "piece": "reel instrucciones de seguridad",
    "iso": "2027-01-19T11:00",
    "status": "Programado",
    "link": ""
   },
   {
-   "id": "2027-01-26-reel-instrucciones-de-seguridad",
-   "when": "2027-01-26 11:00",
-   "day": "Mar 26/01",
-   "time": "11:00",
-   "type": "Reel",
-   "piece": "reel instrucciones de seguridad",
-   "iso": "2027-01-26T11:00",
-   "status": "Programado",
-   "link": ""
-  },
-  {
-   "id": "2027-02-02-reel-cuatro-estaciones",
-   "when": "2027-02-02 11:00",
-   "day": "Mar 02/02",
+   "id": "2027-01-21-reel-cuatro-estaciones",
+   "when": "2027-01-21 11:00",
+   "day": "Jue 21/01",
    "time": "11:00",
    "type": "Reel",
    "piece": "reel cuatro estaciones",
-   "iso": "2027-02-02T11:00",
+   "iso": "2027-01-21T11:00",
    "status": "Programado",
    "link": ""
   }

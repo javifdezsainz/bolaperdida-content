@@ -4,9 +4,9 @@
 - Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
 - Target length: ~35 s
-- Status: programado para el mar 19 ene 2027, 11:00; guion, estilo, vídeo final y texto aprobados (owner, 2026-12-30)
+- Status: programado para el jue 14 ene 2027, 11:00; guion, estilo, vídeo final y texto aprobados (owner, 2026-12-30)
 - Backlog: R37
-- Publicación: mar 19 ene 2027, 11:00 (aprobada). La captura de la app enseña el sábado 23 de enero: no pasar del 22.
+- Publicación: jue 14 ene 2027, 11:00 (adelantada del 19 ene por el owner, 2027-01-02, para tener reel martes y jueves). La captura de la app enseña el sábado 23 de enero: no pasar del 22.
 
 ## Concept
 Tráiler falso de un taquillazo de los ochenta: cuatro amigos salen a las 14:30 en pleno enero e intentan acabar los 18 hoyos antes de que se vaya el sol.

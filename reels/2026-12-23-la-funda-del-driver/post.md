@@ -1,9 +1,9 @@
 # Post: La funda del driver
 
-- Status: approved · video, music and caption approved by the owner (2026-12-23) · ready for the Monday 4 Jan plan
+- Status: approved · video, music and caption approved by the owner (2026-12-23) · scheduled 2027-01-07 11:00 (date approved by the owner, 2027-01-02)
 - **Video to upload: `output/la-funda-del-driver-final.mov`** (owner's CapCut music; +6 dB on the comic pages, untouched under the narrator, black last frame trimmed, 33.8 s)
 - `output/la-funda-del-driver-capcut-original.mov`: owner's export. `output/la-funda-del-driver-v2.mp4`: edit master without music.
-- Planned date: propose Thu 7 Jan 2027 11:00 (the app screen shows rounds for Sat 9 Jan: change it if posted later)
+- Planned date: Thu 7 Jan 2027, 11:00 (the app screen shows rounds for Sat 9 Jan: change it if posted later)
 - Posted: —
 
 ## Instagram Reels
