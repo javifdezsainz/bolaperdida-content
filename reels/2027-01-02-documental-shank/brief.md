@@ -3,8 +3,8 @@
 - Date: 2027-01-02
 - Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
-- Target length: ~38 s
-- Status: in production; historia elegida por el owner (2027-01-02), guion por aprobar
+- Target length: ~42 s
+- Status: in production; historia elegida por el owner (2027-01-02), guion v2 con los cambios del owner (2027-01-02), por confirmar las frases de Lucía y Toni
 - Backlog: R2
 - Publicación: sin fecha decidida (primer hueco libre: mar 26 ene 2027, 11:00)
 
@@ -12,20 +12,20 @@
 Documental dramático, con el lenguaje de los documentales actuales, sobre el día en que a Andrés le salió su primer shank, jugando con tres personas a las que acababa de conocer.
 
 ## Hook (first 1–2 s)
-Entrevista a oscuras. Andrés, destrozado: «Estaba a sesenta metros. Con el wedge bueno.»
+Entrevista a oscuras. Andrés, destrozado: «Estaba a sesenta metros. Con el lob wedge, la distancia justa.»
 
 ## Script / voiceover
 | Time | Visual | Voiceover | On-screen text |
 |---|---|---|---|
-| 0–5 s | Img 1: Andrés, entrevista | Andrés: «Estaba a sesenta metros. Con el wedge bueno.» | ANDRÉS · Hándicap 22 |
-| 5–8 s | Img 2: recreación, Andrés detrás de la bola | Andrés: «Era un golpe fácil.» | Hoyo 7. 10:42 h. / Recreación de los hechos |
-| 8–13 s | Img 3: Lucía, entrevista | Lucía: «Miramos todos a bandera.» (silencio) «La bola no iba a bandera.» | LUCÍA · Testigo |
-| 13–17 s | Img 4: los tres miran a la derecha | Silencio | SHANK: golpe que sale disparado a la derecha. Nadie sabe por qué. |
-| 17–21 s | Img 1, más cerrada; corte a negro | Andrés: «Pensé: bueno, ha sido solo uno.» | (negro) Ese día hubo once más. |
-| 21–27 s | Img 5: Toni, entrevista. Img 6: todos a la izquierda | Toni: «Era la primera vez que jugábamos con él. Claro que hemos repetido.» (silencio) «Eso sí: nadie a su derecha.» | TONI · Superviviente |
-| 27–32 s | App, partidas abiertas | Narrador: «Nadie debería pasar por esto solo. En Bola Perdida encuentras gente de tu nivel con quien jugar.» | — |
-| 32–35 s | End card | Narrador: «Crea tu cuenta gratis en bolaperdida punto es.» | — |
-| 35–40 s | Img 7: Andrés, orgulloso. Img 8: todos miran a la derecha | Andrés: «Llevo tres semanas sin uno.» · Lucía: «¡Booola!» · Andrés: «Bueno… llevaba.» | Tres semanas después |
+| 0–5 s | Img 1: Andrés, entrevista | Andrés: «Estaba a sesenta metros. Con el lob wedge, la distancia justa.» | ANDRÉS · Hándicap 22 |
+| 5–11 s | Img 2: recreación, Andrés detrás de la bola | Andrés: «No hay golpe fácil. Pero ese lo había clavado cientos de veces en el driving range.» | Hoyo 7. 10:42 h. / Recreación de los hechos |
+| 11–16 s | Img 3: Lucía, entrevista | Lucía: «Ya estábamos diciendo "buena bola".» (silencio) «Y salió hacia el tee del ocho.» | LUCÍA · Testigo |
+| 16–19 s | Img 4: los tres miran a la derecha | Silencio | SHANK: golpe que sale disparado a la derecha. Nadie sabe por qué. |
+| 19–23 s | Img 1, más cerrada; corte a negro | Andrés: «Me dije: céntrate en el siguiente.» | (negro) El siguiente también fue un shank. Y los diez de después. |
+| 23–31 s | Img 5: Toni, entrevista. Img 6: todos detrás de él, mirando ya a la derecha | Toni: «Era la primera vez que jugábamos con él. Claro que hemos repetido.» (silencio) «Eso sí: cuando coge el wedge, todos detrás. Y nadie mira a bandera.» | TONI · Superviviente |
+| 31–35 s | App, partidas abiertas | Narrador: «Nadie debería pasar por esto solo. En Bola Perdida encuentras gente de tu nivel con quien jugar.» | — |
+| 35–37 s | End card | Narrador: «Crea tu cuenta gratis en bolaperdida punto es.» | — |
+| 37–42 s | Img 7: Andrés, orgulloso. Img 8: todos miran a la derecha | Andrés: «Llevo tres semanas sin uno.» · Lucía: «¡Booola!» · Andrés: «Bueno… llevaba.» | Tres semanas después |
 
 **Voces (propuesta):** Andrés = Dani · Lucía = Marta · Toni = Gaspar · narrador = Martin Osborne, sobrio.
 
@@ -78,7 +78,7 @@ Imagen 2 (vertical 9:16): RECREACIÓN. Calle de un campo de golf con niebla baja
 Imagen 3 (vertical 9:16): ENTREVISTA. LUCÍA, sentada en la misma sala casi a oscuras que ANDRÉS en la imagen 1, con la misma luz lateral, vista de frente y de cintura para arriba, con la cara en la mitad superior. Mira un poco a un lado de la cámara, con la boca entreabierta, muy seria, como una testigo que mide cada palabra. Tiene las manos alrededor de una taza blanca lisa, sin guante. Detrás, muy desenfocado, un carro de golf plegado en la penumbra.
 ```
 
-### 4 · La bola no iba a bandera
+### 4 · Hacia el tee del ocho
 ```
 Imagen 4 (vertical 9:16): RECREACIÓN. El mismo sitio y la misma niebla de la imagen 2, unos segundos después. Cámara detrás de LUCÍA, TONI y CARMEN, que se ven de cintura para arriba, muy juntos. Tienen el cuerpo orientado hacia la bandera, que se ve pequeña al fondo, pero los tres han girado la cabeza de golpe hacia la derecha de la imagen, así que les vemos la cara de perfil. Miran a lo lejos, fuera de la imagen por la derecha. TONI tiene la boca entreabierta, LUCÍA se ha llevado la mano derecha a la boca y CARMEN frunce el ceño, incrédula. Expresiones de asombro contenido, creíbles. ANDRÉS no sale en esta imagen. No se ve ninguna bola.
 ```
@@ -88,9 +88,9 @@ Imagen 4 (vertical 9:16): RECREACIÓN. El mismo sitio y la misma niebla de la im
 Imagen 5 (vertical 9:16): ENTREVISTA. TONI, sentado en la misma sala casi a oscuras de las imágenes 1 y 3, con la misma luz lateral, visto de frente y de cintura para arriba, con la cara en la mitad superior. Mira un poco a un lado de la cámara, con la boca entreabierta y el gesto sereno y grave de quien ha sobrevivido a algo. Sostiene en la mano derecha una bola de golf blanca lisa, a la altura del pecho, como si fuera una prueba. Sin guante. Detrás, muy desenfocadas, unas fotos clavadas en un corcho, en penumbra.
 ```
 
-### 6 · Nadie a su derecha
+### 6 · Todos detrás
 ```
-Imagen 6 (vertical 9:16): RECREACIÓN. Otro hoyo del mismo campo, con más luz y menos niebla. La cámara está detrás de la bola y mira hacia la bandera, al fondo. En el centro, ANDRÉS, de espaldas y de cuerpo entero, está de pie, quieto, un par de pasos por detrás de una bola blanca, y mira a la bandera con un wedge apoyado en el suelo en la mano izquierda, enguantada. En el lado izquierdo de la imagen, bastante apartados de él, LUCÍA, TONI y CARMEN están apretados uno contra otro detrás de un pino, con sus tres bolsas pegadas a ellos, y asoman la cabeza para mirarlo, con la cara visible y muy seria. Toda la mitad derecha de la imagen está vacía: una calle enorme sin nadie. El contraste entre el lado izquierdo, lleno, y el derecho, desierto, tiene que verse de un vistazo.
+Imagen 6 (vertical 9:16): RECREACIÓN. Otro hoyo del mismo campo, con más luz y menos niebla. La cámara está detrás del grupo y mira hacia la bandera, que se ve pequeña al fondo. En el centro, a media distancia, ANDRÉS, de espaldas y de cuerpo entero, está de pie, quieto, un par de pasos por detrás de una bola blanca, y mira a la bandera con un wedge en la mano izquierda, enguantada, con la cabeza del palo apoyada en el suelo. En primer término, más cerca de la cámara y todos por detrás de ANDRÉS, LUCÍA, TONI y CARMEN están en fila, hombro con hombro, de cintura para arriba, ligeramente a la izquierda para no taparlo. Los tres tienen el cuerpo orientado hacia la bandera, pero la cabeza girada hacia la derecha de la imagen, así que les vemos la cara de perfil: no miran a ANDRÉS ni a la bandera, sino que ya esperan, muy serios y resignados, ver salir la bola por ese lado. LUCÍA se protege los ojos del sol con la mano derecha para ver más lejos. La parte derecha de la imagen está vacía: hierba y unos pinos lejanos. El contraste tiene que verse de un vistazo: él mira a la bandera y ellos tres, a la derecha.
 ```
 
 ### 7 · Tres semanas después
@@ -104,7 +104,7 @@ Imagen 8 (vertical 9:16): el mismo sitio y la misma luz de la imagen 7, un momen
 ```
 
 ## Music / sound
-Se entrega sin música; el owner la añade en CapCut (propuesta: una nota grave de tensión, silencio en «La bola no iba a bandera»).
+Se entrega sin música; el owner la añade en CapCut (propuesta: una nota grave de tensión, silencio antes de «Y salió hacia el tee del ocho»).
 
 ## Risks / rights
 - No nombrar ni imitar ninguna plataforma ni documental real. Personajes originales.
