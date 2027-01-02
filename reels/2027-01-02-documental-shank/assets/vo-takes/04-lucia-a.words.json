@@ -1,0 +1,37 @@
+[
+ {
+  "word": "Y",
+  "start": 0.08,
+  "end": 0.16
+ },
+ {
+  "word": "salió",
+  "start": 0.24,
+  "end": 0.72
+ },
+ {
+  "word": "hacia",
+  "start": 0.96,
+  "end": 1.28
+ },
+ {
+  "word": "el",
+  "start": 1.36,
+  "end": 1.44
+ },
+ {
+  "word": "tee",
+  "start": 1.6,
+  "end": 1.76
+ },
+ {
+  "word": "del",
+  "start": 1.88,
+  "end": 2.0
+ },
+ {
+  "word": "ocho.",
+  "start": 2.08,
+  "end": 2.72
+ }
+]

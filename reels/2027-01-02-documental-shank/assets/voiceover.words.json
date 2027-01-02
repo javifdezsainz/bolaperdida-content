@@ -1,0 +1,487 @@
+[
+ {
+  "word": "Estaba",
+  "start": 0.152,
+  "end": 0.597
+ },
+ {
+  "word": "a",
+  "start": 0.671,
+  "end": 0.745
+ },
+ {
+  "word": "sesenta",
+  "start": 0.856,
+  "end": 1.263
+ },
+ {
+  "word": "metros…",
+  "start": 1.337,
+  "end": 2.263
+ },
+ {
+  "word": "Con",
+  "start": 2.549,
+  "end": 2.579
+ },
+ {
+  "word": "el",
+  "start": 2.653,
+  "end": 2.727
+ },
+ {
+  "word": "lob",
+  "start": 2.801,
+  "end": 2.949
+ },
+ {
+  "word": "wedge,",
+  "start": 3.023,
+  "end": 3.69
+ },
+ {
+  "word": "la",
+  "start": 3.764,
+  "end": 3.838
+ },
+ {
+  "word": "distancia",
+  "start": 3.949,
+  "end": 4.283
+ },
+ {
+  "word": "justa.",
+  "start": 4.357,
+  "end": 4.85
+ },
+ {
+  "word": "No",
+  "start": 5.276,
+  "end": 5.424
+ },
+ {
+  "word": "hay",
+  "start": 5.498,
+  "end": 5.573
+ },
+ {
+  "word": "golpe",
+  "start": 5.647,
+  "end": 5.943
+ },
+ {
+  "word": "fácil.",
+  "start": 5.98,
+  "end": 6.461
+ },
+ {
+  "word": "Pero",
+  "start": 7.051,
+  "end": 7.214
+ },
+ {
+  "word": "ese…",
+  "start": 7.437,
+  "end": 8.029
+ },
+ {
+  "word": "lo",
+  "start": 8.103,
+  "end": 8.177
+ },
+ {
+  "word": "había",
+  "start": 8.214,
+  "end": 8.4
+ },
+ {
+  "word": "clavado",
+  "start": 8.437,
+  "end": 8.77
+ },
+ {
+  "word": "cientos",
+  "start": 8.918,
+  "end": 9.363
+ },
+ {
+  "word": "de",
+  "start": 9.4,
+  "end": 9.437
+ },
+ {
+  "word": "veces",
+  "start": 9.511,
+  "end": 9.733
+ },
+ {
+  "word": "en",
+  "start": 9.807,
+  "end": 9.881
+ },
+ {
+  "word": "el",
+  "start": 9.918,
+  "end": 9.955
+ },
+ {
+  "word": "driving",
+  "start": 9.992,
+  "end": 10.251
+ },
+ {
+  "word": "range.",
+  "start": 10.326,
+  "end": 10.78
+ },
+ {
+  "word": "Ya",
+  "start": 11.188,
+  "end": 11.262
+ },
+ {
+  "word": "estábamos",
+  "start": 11.336,
+  "end": 11.781
+ },
+ {
+  "word": "diciendo",
+  "start": 11.818,
+  "end": 12.373
+ },
+ {
+  "word": "«buena",
+  "start": 12.818,
+  "end": 13.04
+ },
+ {
+  "word": "bola».",
+  "start": 13.114,
+  "end": 13.55
+ },
+ {
+  "word": "Y",
+  "start": 14.374,
+  "end": 14.522
+ },
+ {
+  "word": "salió",
+  "start": 14.559,
+  "end": 14.967
+ },
+ {
+  "word": "hacia",
+  "start": 15.189,
+  "end": 15.485
+ },
+ {
+  "word": "el",
+  "start": 15.596,
+  "end": 15.707
+ },
+ {
+  "word": "tee",
+  "start": 15.781,
+  "end": 15.93
+ },
+ {
+  "word": "del",
+  "start": 16.041,
+  "end": 16.152
+ },
+ {
+  "word": "ocho.",
+  "start": 16.226,
+  "end": 16.72
+ },
+ {
+  "word": "Me",
+  "start": 21.601,
+  "end": 21.626
+ },
+ {
+  "word": "dije…",
+  "start": 21.663,
+  "end": 22.367
+ },
+ {
+  "word": "céntrate",
+  "start": 22.663,
+  "end": 23.108
+ },
+ {
+  "word": "en",
+  "start": 23.145,
+  "end": 23.182
+ },
+ {
+  "word": "el",
+  "start": 23.219,
+  "end": 23.256
+ },
+ {
+  "word": "siguiente.",
+  "start": 23.33,
+  "end": 23.97
+ },
+ {
+  "word": "Era",
+  "start": 25.894,
+  "end": 26.042
+ },
+ {
+  "word": "la",
+  "start": 26.116,
+  "end": 26.19
+ },
+ {
+  "word": "primera",
+  "start": 26.301,
+  "end": 26.561
+ },
+ {
+  "word": "vez",
+  "start": 26.672,
+  "end": 26.783
+ },
+ {
+  "word": "que",
+  "start": 26.857,
+  "end": 26.931
+ },
+ {
+  "word": "jugábamos",
+  "start": 27.042,
+  "end": 27.45
+ },
+ {
+  "word": "con",
+  "start": 27.524,
+  "end": 27.598
+ },
+ {
+  "word": "él.",
+  "start": 27.709,
+  "end": 28.185
+ },
+ {
+  "word": "Claro",
+  "start": 28.464,
+  "end": 28.649
+ },
+ {
+  "word": "que",
+  "start": 28.723,
+  "end": 28.797
+ },
+ {
+  "word": "hemos",
+  "start": 28.871,
+  "end": 29.02
+ },
+ {
+  "word": "repetido.",
+  "start": 29.094,
+  "end": 29.66
+ },
+ {
+  "word": "Eso",
+  "start": 30.524,
+  "end": 30.746
+ },
+ {
+  "word": "sí…",
+  "start": 30.783,
+  "end": 31.191
+ },
+ {
+  "word": "cuando",
+  "start": 31.413,
+  "end": 31.635
+ },
+ {
+  "word": "coge",
+  "start": 31.709,
+  "end": 31.857
+ },
+ {
+  "word": "el",
+  "start": 31.894,
+  "end": 31.931
+ },
+ {
+  "word": "wedge,",
+  "start": 32.005,
+  "end": 32.524
+ },
+ {
+  "word": "nadie",
+  "start": 32.746,
+  "end": 32.968
+ },
+ {
+  "word": "mira",
+  "start": 33.043,
+  "end": 33.191
+ },
+ {
+  "word": "a",
+  "start": 33.216,
+  "end": 33.24
+ },
+ {
+  "word": "bandera.",
+  "start": 33.265,
+  "end": 33.789
+ },
+ {
+  "word": "Nadie",
+  "start": 34.288,
+  "end": 34.584
+ },
+ {
+  "word": "debería",
+  "start": 34.621,
+  "end": 34.954
+ },
+ {
+  "word": "pasar",
+  "start": 35.028,
+  "end": 35.325
+ },
+ {
+  "word": "por",
+  "start": 35.362,
+  "end": 35.399
+ },
+ {
+  "word": "esto",
+  "start": 35.473,
+  "end": 35.695
+ },
+ {
+  "word": "solo.",
+  "start": 35.769,
+  "end": 36.25
+ },
+ {
+  "word": "En",
+  "start": 36.44,
+  "end": 36.514
+ },
+ {
+  "word": "Bola",
+  "start": 36.551,
+  "end": 36.736
+ },
+ {
+  "word": "Perdida",
+  "start": 36.81,
+  "end": 37.106
+ },
+ {
+  "word": "encuentras",
+  "start": 37.18,
+  "end": 37.625
+ },
+ {
+  "word": "gente",
+  "start": 37.699,
+  "end": 37.921
+ },
+ {
+  "word": "de",
+  "start": 37.958,
+  "end": 37.995
+ },
+ {
+  "word": "tu",
+  "start": 38.069,
+  "end": 38.143
+ },
+ {
+  "word": "nivel",
+  "start": 38.292,
+  "end": 38.44
+ },
+ {
+  "word": "con",
+  "start": 38.514,
+  "end": 38.662
+ },
+ {
+  "word": "quien",
+  "start": 38.699,
+  "end": 38.884
+ },
+ {
+  "word": "jugar.",
+  "start": 39.007,
+  "end": 39.379
+ },
+ {
+  "word": "Crea",
+  "start": 39.818,
+  "end": 39.852
+ },
+ {
+  "word": "tu",
+  "start": 39.926,
+  "end": 40.0
+ },
+ {
+  "word": "cuenta",
+  "start": 40.037,
+  "end": 40.296
+ },
+ {
+  "word": "gratis",
+  "start": 40.37,
+  "end": 40.74
+ },
+ {
+  "word": "en",
+  "start": 40.852,
+  "end": 40.963
+ },
+ {
+  "word": "bolaperdida",
+  "start": 41.037,
+  "end": 41.703
+ },
+ {
+  "word": "punto",
+  "start": 41.74,
+  "end": 42.0
+ },
+ {
+  "word": "es.",
+  "start": 42.148,
+  "end": 42.539
+ },
+ {
+  "word": "Llevo",
+  "start": 43.088,
+  "end": 43.384
+ },
+ {
+  "word": "tres",
+  "start": 43.458,
+  "end": 43.68
+ },
+ {
+  "word": "semanas",
+  "start": 43.754,
+  "end": 44.125
+ },
+ {
+  "word": "sin",
+  "start": 44.199,
+  "end": 44.273
+ },
+ {
+  "word": "uno.",
+  "start": 44.347,
+  "end": 44.729
+ }
+]

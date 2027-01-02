@@ -3,8 +3,8 @@
 - Date: 2027-01-02
 - Pillar: 1 · Humour → core message «jugar acompañado» (+ 2 · app: partidas abiertas)
 - Platform(s): Instagram Reels (primary)
-- Target length: ~44 s
-- Status: in production; historia elegida por el owner (2027-01-02), guion v2 con los cambios del owner (2027-01-02), por confirmar las frases de Lucía y Toni
+- Target length: 49 s (v1)
+- Status: in production; historia elegida por el owner (2027-01-02), frases de Lucía, de Toni y final aprobados por el owner (2027-01-02); v1 del vídeo enviada, por aprobar
 - Backlog: R2
 - Publicación: sin fecha decidida (primer hueco libre: mar 26 ene 2027, 11:00)
 
@@ -23,7 +23,7 @@ Entrevista a oscuras. Andrés, destrozado: «Estaba a sesenta metros. Con el lob
 | 16–19 s | Img 4: los tres miran a la derecha | Silencio | Shank: golpe con el cuello del palo. La bola sale disparada a la derecha. Puede pasarle a cualquiera. |
 | 19–21 s | Img 4b: los mismos tres, disimulando (idea del owner) | Silencio | — |
 | 21–25 s | Img 1, más cerrada; corte a negro | Andrés: «Me dije: céntrate en el siguiente.» | (negro) El siguiente también fue un shank. |
-| 25–33 s | Img 5: Toni, entrevista. Img 6: los cuatro caminan juntos, de espaldas | Toni: «Era la primera vez que jugábamos con él. Claro que hemos repetido.» (silencio) «Eso sí: cuando coge el wedge, nadie mira a bandera.» (por aprobar) | TONI · Testigo |
+| 25–33 s | Img 5: Toni, entrevista. Img 6: los cuatro caminan juntos, de espaldas | Toni: «Era la primera vez que jugábamos con él. Claro que hemos repetido.» (silencio) «Eso sí: cuando coge el wedge, nadie mira a bandera.» | TONI · Testigo |
 | 33–37 s | App, partidas abiertas | Narrador: «Nadie debería pasar por esto solo. En Bola Perdida encuentras gente de tu nivel con quien jugar.» | — |
 | 37–39 s | End card | Narrador: «Crea tu cuenta gratis en bolaperdida punto es.» | — |
 | 39–44 s | Img 7: Andrés, orgulloso. Img 8: los cuatro miran a la derecha, en silencio | Andrés: «Llevo tres semanas sin uno.» (silencio) | Tres semanas después / Andrés recayó ese mismo día. |
@@ -127,7 +127,8 @@ Se entrega sin música; el owner la añade en CapCut (propuesta: una nota grave 
 - 2027-01-02 · `05-toni.png` recibida y válida: casa con la 1 y la 3. Montaje: subtítulos sobre el jersey sin tapar la bola de la mano. Prompt 8 corregido con la lógica de la 2: Andrés sigue en el sitio del golpe y los cuatro miran a la derecha.
 - 2027-01-02 · Imagen 6 v1 **descartada por Javi** («no tiene sentido», `provisionales/06-todos-detras-v1.png`): Andrés sale de espaldas y parado, no colocado. El coordinador le ha pasado una corrección y le ha preguntado qué quería decir con la frase de Toni; esperar respuesta antes de tocar el prompt 6.
 - 2027-01-02 · Imagen 6 v2 **descartada por Javi** («¿por qué miran para otro lado? no se entiende», `provisionales/06-todos-detras-v2.png`): Andrés ya sale colocado, pero la idea de mirar a la derecha antes del golpe no se entiende. Propuesta del coordinador, **sin aprobar**: los tres escondidos detrás de un pino, a la espalda de Andrés, asomando la cabeza para mirarlo; frase de Toni: «Eso sí: cuando coge el wedge, todos detrás del pino.» Javi tiene el prompt. Actualizar guion y prompt 6 cuando responda.
-- 2027-01-02 · Imagen 6 v3 (pino) **descartada por Javi** (`provisionales/06-pino-v3.png`): «es un documental, no hay que intentar hacer el chorra, la gracia está en que parezca serio». Propuesta del coordinador, sin aprobar: los cuatro caminan juntos de espaldas. Final, rótulos y prompt 8 reescritos en seco, por aprobar.
+- 2027-01-02 · Imagen 6 v3 (pino) **descartada por Javi** (`provisionales/06-pino-v3.png`): «es un documental, no hay que intentar hacer el chorra, la gracia está en que parezca serio». Propuesta del coordinador, sin aprobar: los cuatro caminan juntos de espaldas. Final, rótulos y prompt 8 reescritos en seco.
 - 2027-01-02 · `06-repetimos.png` (v4) recibida y válida: los cuatro caminan de espaldas, cuatro bolsas, mano de Toni en el hombro de Andrés, sin logos. Montaje: acercamiento muy lento; subtítulos en la hierba, por debajo de los pies (y > 1450 de 1672) o en el cielo.
 - 2027-01-02 · Imagen 7 v1 **descartada por Javi** («no se parece», `provisionales/07-tres-semanas-v1.png`): Andrés no es el de la 1 y los de detrás sonríen demasiado. Prompt nuevo en el chat del proyecto: conversación limpia, con la 1, la 4 y la 6 como referencia y sin afeitarlo.
 - 2027-01-02 · `07-tres-semanas.png` (v2) recibida y válida: Andrés vuelve a ser el de la 1, guante en la izquierda, los tres serios detrás, sin logos. Montaje: subtítulos sobre el jersey; rótulo «Tres semanas después» en el cielo, a la derecha.
+- 2027-01-02 · `08-recaida.png` recibida y válida. v1 montada (49 s, sin música): `stitch_vo.py` (voces), `retocar.py` (quita las franjas de los zapatos de la 2, oscurece cielos, pone 20 FEB en la app) y `montar.py`. Voces: Andrés = Dani, Lucía = Marta, Toni = Gaspar, narrador = Martin Osborne. Sin oír: comprobar con Javi «lob wedge», «driving range» y «Bola Perdida». Si hay que acortar: quitar «Era la primera vez que jugábamos con él» (−2 s).

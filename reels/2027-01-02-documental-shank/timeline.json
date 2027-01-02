@@ -1,0 +1,480 @@
+{
+ "out": "reels/2027-01-02-documental-shank/output/documental-shank-v1.mp4",
+ "voiceover": "reels/2027-01-02-documental-shank/assets/voiceover.mp3",
+ "words": "reels/2027-01-02-documental-shank/assets/voiceover.words.json",
+ "duration": 48.829,
+ "subs": [
+  [
+   0.102,
+   2.499,
+   "Estaba a sesenta metros."
+  ],
+  [
+   2.499,
+   5.1,
+   "Con el lob wedge, la distancia justa."
+  ],
+  [
+   5.226,
+   6.711,
+   "No hay golpe fácil."
+  ],
+  [
+   7.001,
+   11.03,
+   "Pero ese lo había clavado cientos de veces en el driving range."
+  ],
+  [
+   11.138,
+   13.8,
+   "Ya estábamos diciendo «buena bola»."
+  ],
+  [
+   14.324,
+   16.97,
+   "Y salió hacia el tee del ocho."
+  ],
+  [
+   21.551,
+   24.22,
+   "Me dije: céntrate en el siguiente."
+  ],
+  [
+   25.843999999999998,
+   28.413999999999998,
+   "Era la primera vez que jugábamos con él."
+  ],
+  [
+   28.413999999999998,
+   29.91,
+   "Claro que hemos repetido."
+  ],
+  [
+   30.474,
+   34.039,
+   "Eso sí: cuando coge el wedge, nadie mira a bandera."
+  ],
+  [
+   43.038000000000004,
+   44.979,
+   "Llevo tres semanas sin uno."
+  ]
+ ],
+ "subs_style": "doc",
+ "sub_y": 1410,
+ "subs_off": [
+  [
+   34.138,
+   42.788000000000004
+  ]
+ ],
+ "no_captions": [
+  [
+   39.698,
+   42.788000000000004
+  ]
+ ],
+ "shots": [
+  {
+   "src": "reels/2027-01-02-documental-shank/assets/hook/01-andres.png",
+   "start": 0,
+   "end": 5.1259999999999994,
+   "z": [
+    1.0,
+    1.08
+   ],
+   "focus": [
+    0.3,
+    0.35
+   ],
+   "doc": [
+    {
+     "x": 560,
+     "y": 1180,
+     "bar": true,
+     "from": 0.5,
+     "until": 4.826,
+     "fade_out": true,
+     "lines": [
+      [
+       "Andrés",
+       46,
+       700
+      ],
+      [
+       "Hándicap 22",
+       36,
+       400
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "src": "reels/2027-01-02-documental-shank/assets/hook/01-andres.png",
+   "start": 5.1259999999999994,
+   "end": 6.931,
+   "z": [
+    1.3,
+    1.34
+   ],
+   "pan": [
+    [
+     0.38,
+     0.4
+    ],
+    [
+     0.38,
+     0.4
+    ]
+   ]
+  },
+  {
+   "src": "reels/2027-01-02-documental-shank/assets/hook/montaje/02.png",
+   "start": 6.931,
+   "end": 10.938,
+   "z": [
+    1.2,
+    1.25
+   ],
+   "pan": [
+    [
+     0.417,
+     0.583
+    ],
+    [
+     0.43,
+     0.59
+    ]
+   ],
+   "sub_y": 1480,
+   "doc": [
+    {
+     "x": 80,
+     "y": 290,
+     "bar": true,
+     "from": 7.231,
+     "lines": [
+      [
+       "Hoyo 7. 10:42 h",
+       50,
+       600
+      ],
+      [
+       "Recreación de los hechos",
+       36,
+       400
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "src": "reels/2027-01-02-documental-shank/assets/hook/03-lucia.png",
+   "start": 10.938,
+   "end": 17.07,
+   "z": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.35,
+    0.36
+   ],
+   "doc": [
+    {
+     "x": 560,
+     "y": 1180,
+     "bar": true,
+     "from": 11.238000000000001,
+     "until": 16.77,
+     "fade_out": true,
+     "lines": [
+      [
+       "Lucía",
+       46,
+       700
+      ],
+      [
+       "Testigo",
+       36,
+       400
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "src": "reels/2027-01-02-documental-shank/assets/hook/montaje/04.png",
+   "start": 17.07,
+   "end": 20.07,
+   "z": [
+    1.0,
+    1.0
+   ],
+   "doc": [
+    {
+     "x": 80,
+     "y": 280,
+     "from": 17.32,
+     "lines": [
+      [
+       "Shank",
+       80,
+       700
+      ],
+      [
+       "Golpe con el cuello del palo.",
+       44,
+       400
+      ],
+      [
+       "La bola sale disparada a la derecha.",
+       44,
+       400
+      ]
+     ]
+    },
+    {
+     "x": 80,
+     "y": 540,
+     "from": 18.57,
+     "lines": [
+      [
+       "Puede pasarle a cualquiera.",
+       44,
+       600
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "src": "reels/2027-01-02-documental-shank/assets/hook/montaje/04b.png",
+   "start": 20.07,
+   "end": 21.401,
+   "z": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "src": "reels/2027-01-02-documental-shank/assets/hook/01-andres.png",
+   "start": 21.401,
+   "end": 24.169999999999998,
+   "z": [
+    1.45,
+    1.5
+   ],
+   "pan": [
+    [
+     0.36,
+     0.36
+    ],
+    [
+     0.36,
+     0.36
+    ]
+   ]
+  },
+  {
+   "src": "reels/2027-01-02-documental-shank/assets/hook/montaje/negro.png",
+   "start": 24.169999999999998,
+   "end": 25.644,
+   "z": [
+    1.0,
+    1.0
+   ],
+   "doc": [
+    {
+     "y": 880,
+     "align": "center",
+     "from": 24.369999999999997,
+     "lines": [
+      [
+       "El siguiente también",
+       58,
+       500
+      ],
+      [
+       "fue un shank.",
+       58,
+       500
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "src": "reels/2027-01-02-documental-shank/assets/hook/05-toni.png",
+   "start": 25.644,
+   "end": 29.91,
+   "z": [
+    1.0,
+    1.07
+   ],
+   "focus": [
+    0.35,
+    0.36
+   ],
+   "doc": [
+    {
+     "x": 560,
+     "y": 1180,
+     "bar": true,
+     "from": 25.944,
+     "until": 29.61,
+     "fade_out": true,
+     "lines": [
+      [
+       "Toni",
+       46,
+       700
+      ],
+      [
+       "Testigo",
+       36,
+       400
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "src": "reels/2027-01-02-documental-shank/assets/hook/06-repetimos.png",
+   "start": 29.91,
+   "end": 34.138,
+   "z": [
+    1.0,
+    1.1
+   ],
+   "focus": [
+    0.5,
+    0.62
+   ],
+   "sub_y": 1480
+  },
+  {
+   "src": "reels/2027-01-02-documental-shank/assets/app/partidas-20-feb.png",
+   "screen": {
+    "crop_y": [
+     40,
+     40
+    ]
+   },
+   "band": true,
+   "cap_y": 1450,
+   "start": 34.138,
+   "end": 37.08,
+   "spot": {
+    "rect": [
+     306,
+     253,
+     636,
+     341
+    ],
+    "from": 34.638,
+    "ramp": 0.25,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "reels/2027-01-02-documental-shank/assets/app/partidas-20-feb.png",
+   "screen": {
+    "crop_y": [
+     40,
+     40
+    ]
+   },
+   "band": true,
+   "cap_y": 1450,
+   "start": 37.08,
+   "end": 39.698,
+   "spot": {
+    "rect": [
+     32,
+     749,
+     748,
+     963
+    ],
+    "from": 37.08,
+    "ramp": 0.25,
+    "zoom": 1.0
+   }
+  },
+  {
+   "src": "brand/end-card/end-card.png",
+   "start": 39.698,
+   "end": 42.788000000000004,
+   "z": [
+    1.0,
+    1.0
+   ]
+  },
+  {
+   "src": "reels/2027-01-02-documental-shank/assets/hook/montaje/07.png",
+   "start": 42.788000000000004,
+   "end": 45.229,
+   "z": [
+    1.0,
+    1.04
+   ],
+   "focus": [
+    0.35,
+    0.35
+   ],
+   "doc": [
+    {
+     "x": 470,
+     "y": 290,
+     "bar": true,
+     "from": 42.938,
+     "lines": [
+      [
+       "Tres semanas",
+       50,
+       600
+      ],
+      [
+       "después",
+       50,
+       600
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "src": "reels/2027-01-02-documental-shank/assets/hook/montaje/08.png",
+   "start": 45.229,
+   "end": 48.829,
+   "z": [
+    1.0,
+    1.05
+   ],
+   "focus": [
+    0.5,
+    0.5
+   ],
+   "doc": [
+    {
+     "x": 80,
+     "y": 300,
+     "from": 46.329,
+     "lines": [
+      [
+       "Andrés recayó",
+       62,
+       600
+      ],
+      [
+       "ese mismo día.",
+       62,
+       600
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

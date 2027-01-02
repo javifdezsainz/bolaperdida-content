@@ -35,6 +35,10 @@ Timeline JSON:
   (sentence case, Barlow 700 ~60 px, white with dark outline, at "sub_y" (default 1430), wrapped to 2 lines, no lime box);
   per shot "timer": {"t0": 171, "t1": 180, "from": 0, "until": 4.6, "x": 80, "y": 300, "size": 120} draws a ticking
   m:ss stopwatch from t0 to t1 seconds (blinks red once it reaches t1).
+  "subs_off": [[a, b], ...] goes back to the lime word captions in those windows (e.g. the app part); "subs_style": "doc" = sober
+  documentary subtitles (Inter, no outline, soft shadow).
+- "doc": [{"x": 80, "y": 300, "from": s, "until": s, "bar": true, "align": "left", "lines": [["ANDRÉS", 54, 700], ["Hándicap 22", 40, 400]]}]
+  per shot: small sober documentary titles ([text, size, weight] per line) that fade in and out.
 - "talk": {"src": "abierta.jpg", "box": [x0, y0, x1, y1] (px), "from": s, "to": s} makes a puppet talk: "src" of the shot = mouth
   closed, talk.src = same picture with the mouth open; only the box is swapped, following the voice (tools/puppet_talk.py).
 - "stamp": {"ok": false, "at": s} pops a red ✗ / lime ✓ badge at the right end of the tag. "confetti": true = brand confetti.
@@ -407,6 +411,55 @@ def subtitle(f, text, y=1430):
         d.text((x, yy), ln, font=font, fill=WHITE, stroke_width=5, stroke_fill=(7, 20, 15))
 
 
+_inter = {}
+def inter(size, weight):
+    import os
+    if (size, weight) not in _inter:
+        p = "/tmp/inter-wght.ttf"
+        if not os.path.exists(p):
+            from fontTools.ttLib import TTFont
+            ft = TTFont("brand/fonts/inter-latin-wght.woff2"); ft.flavor = None; ft.save(p)
+        fo = ImageFont.truetype(p, size); fo.set_variation_by_axes([weight]); _inter[size, weight] = fo
+    return _inter[size, weight]
+
+
+def _soft(f, draw, k=1.0):
+    """Draw white text through a mask (opacity k) over a soft dark shadow."""
+    m = Image.new("L", (W, H), 0); draw(ImageDraw.Draw(m))
+    bx = m.getbbox()
+    if not bx:
+        return
+    bx = (max(bx[0] - 40, 0), max(bx[1] - 40, 0), min(bx[2] + 40, W), min(bx[3] + 40, H)); m = m.crop(bx)
+    f.paste((0, 0, 0), bx, m.filter(ImageFilter.GaussianBlur(9)).point(lambda v: int(min(v * 1.7, 215) * k)))
+    f.paste((246, 246, 244), bx, m.point(lambda v: int(v * k)))
+
+
+def subtitle_doc(f, text, y=1430):
+    font = inter(50, 500); lines = [""]
+    for w in text.split():
+        if font.getlength((lines[-1] + " " + w).strip()) > 800 and lines[-1]: lines.append(w)
+        else: lines[-1] = (lines[-1] + " " + w).strip()
+    if len(lines) == 2:  # balance the two lines (no orphan word)
+        ws = text.split()
+        lines = min(([" ".join(ws[:k]), " ".join(ws[k:])] for k in range(1, len(ws))), key=lambda p: max(map(font.getlength, p)))
+    _soft(f, lambda d: [d.text((W / 2, y + (i - (len(lines) - 1) / 2) * 66), ln, font=font, fill=255, anchor="mm") for i, ln in enumerate(lines)])
+
+
+def doc_title(f, sp, t, sh):
+    a, b = sp.get("from", sh["start"]), sp.get("until", sh["end"])
+    if not a <= t < b:
+        return
+    k = ease(min((t - a) / .35, 1)) * (ease(min((b - t) / .2, 1)) if sp.get("fade_out") else 1)
+    def draw(d):
+        y = sp["y"]; top = y; mid = sp.get("align") == "center"
+        for txt, size, wt in sp["lines"]:
+            d.text((W / 2 if mid else sp["x"] + (26 if sp.get("bar") else 0), y), txt, font=inter(size, wt), fill=255, anchor="mt" if mid else "lt")
+            y += int(size * 1.36)
+        if sp.get("bar"):
+            d.rectangle((sp["x"], top - 4, sp["x"] + 4, y - 8), fill=255)
+    _soft(f, draw, k)
+
+
 def timer(f, spec, t):
     """Ticking stopwatch m:ss from t0 to t1 over [from, until]; blinks red at t1."""
     a, b = spec.get("from", 0), spec["until"]
@@ -501,12 +554,14 @@ def main():
             timer(f, sh["timer"], t)
         cy = sh.get("cap_y", CAP_Y)
         off = any(a <= t < b for a, b in tl.get("no_captions", []))
-        if "subs" in tl:
+        for sp in sh.get("doc", []):
+            doc_title(f, sp, t, sh)
+        if "subs" in tl and not any(a <= t < b for a, b in tl.get("subs_off", [])):
             for a_, b_, txt in tl["subs"]:
                 if a_ <= t < b_:
                     if sh.get("band"):
                         band(f, sh.get("sub_y", tl.get("sub_y", 1430)))
-                    subtitle(f, txt, sh.get("sub_y", tl.get("sub_y", 1430)))
+                    (subtitle_doc if tl.get("subs_style") == "doc" else subtitle)(f, txt, sh.get("sub_y", tl.get("sub_y", 1430)))
         elif t < tl.get("captions_until", dur) and not off:
             if sh.get("band") and any(c[0]["start"] - 0.05 <= t < c[-1]["end"] + 0.25 for c in chs):
                 band(f, cy)
