@@ -1878,7 +1878,7 @@
   "type": "story",
   "title": "Test del día · Pregunta: «Tu bola se va fuera de límites. ¿Qué haces?»",
   "use": "quiz",
-  "status": "scheduled",
+  "status": "published",
   "folder": "posts/2027-01-02-test-diario",
   "files": [
    "posts/2027-01-02-test-diario/output/01.png"
@@ -1888,7 +1888,12 @@
   "queue": [
    "2027-01-02-test-fuera-de-limites-pregunta"
   ],
-  "next": "2027-01-02 09:00"
+  "published": [
+   {
+    "date": "2027-01-02T08:03:11+0000",
+    "link": "https://www.instagram.com/stories/bolaperdida.golf/4065597232794897593"
+   }
+  ]
  },
  {
   "id": "story-test-fuera-de-limites-respuesta",

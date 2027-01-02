@@ -1237,7 +1237,11 @@
   "files": [
    "posts/2027-01-02-test-diario/output/01.png"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "18006498962825674",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4065597232794897593",
+  "published_at": "2027-01-02T08:03:11+0000",
+  "error": null
  },
  {
   "id": "2027-01-02-story-hoyo-12-sin-cobertura",
