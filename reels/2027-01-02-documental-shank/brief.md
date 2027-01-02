@@ -20,23 +20,24 @@ Entrevista a oscuras. Andrés, destrozado: «Estaba a sesenta metros. Con el lob
 | 0–5 s | Img 1: Andrés, entrevista | Andrés: «Estaba a sesenta metros. Con el lob wedge, la distancia justa.» | ANDRÉS · Hándicap 22 |
 | 5–11 s | Img 2: recreación, Andrés colocado para golpear; los tres lo miran | Andrés: «No hay golpe fácil. Pero ese lo había clavado cientos de veces en el driving range.» | Hoyo 7. 10:42 h. / Recreación de los hechos |
 | 11–16 s | Img 3: Lucía, entrevista | Lucía: «Ya estábamos diciendo "buena bola".» (silencio) «Y salió hacia el tee del ocho.» | LUCÍA · Testigo |
-| 16–19 s | Img 4: los tres miran a la derecha | Silencio | SHANK: golpe que sale disparado a la derecha. Nadie sabe por qué. |
+| 16–19 s | Img 4: los tres miran a la derecha | Silencio | Shank: golpe con el cuello del palo. La bola sale disparada a la derecha. Puede pasarle a cualquiera. |
 | 19–21 s | Img 4b: los mismos tres, disimulando (idea del owner) | Silencio | — |
-| 21–25 s | Img 1, más cerrada; corte a negro | Andrés: «Me dije: céntrate en el siguiente.» | (negro) El siguiente también fue un shank. Y los diez de después. |
-| 25–33 s | Img 5: Toni, entrevista. Img 6: todos detrás de él, mirando ya a la derecha | Toni: «Era la primera vez que jugábamos con él. Claro que hemos repetido.» (silencio) «Eso sí: cuando coge el wedge, todos detrás. Y nadie mira a bandera.» | TONI · Superviviente |
+| 21–25 s | Img 1, más cerrada; corte a negro | Andrés: «Me dije: céntrate en el siguiente.» | (negro) El siguiente también fue un shank. |
+| 25–33 s | Img 5: Toni, entrevista. Img 6 (por aprobar): los cuatro caminan juntos, de espaldas | Toni: «Era la primera vez que jugábamos con él. Claro que hemos repetido.» (silencio) «Eso sí: cuando coge el wedge, nadie mira a bandera.» (por aprobar) | TONI · Testigo |
 | 33–37 s | App, partidas abiertas | Narrador: «Nadie debería pasar por esto solo. En Bola Perdida encuentras gente de tu nivel con quien jugar.» | — |
 | 37–39 s | End card | Narrador: «Crea tu cuenta gratis en bolaperdida punto es.» | — |
-| 39–44 s | Img 7: Andrés, orgulloso. Img 8: todos miran a la derecha | Andrés: «Llevo tres semanas sin uno.» · Lucía: «¡Booola!» · Andrés: «Bueno… llevaba.» | Tres semanas después |
+| 39–44 s | Img 7: Andrés, orgulloso. Img 8: los cuatro miran a la derecha, en silencio | Andrés: «Llevo tres semanas sin uno.» (silencio) | Tres semanas después / Andrés recayó ese mismo día. |
 
 **Voces (propuesta):** Andrés = Dani · Lucía = Marta · Toni = Gaspar · narrador = Martin Osborne, sobrio.
 
 ## Rigor golfístico
 - Todos diestros: el shank sale a la derecha de la línea de tiro. Las imágenes 2, 4, 6 y 8 se ven **desde detrás de la bola**, con la bandera al fondo, para que la derecha del jugador sea la derecha de la pantalla.
-- Andrés sale colocado, justo antes del swing, y los compañeros lo miran a él (owner). Nunca a mitad de swing: imagen de antes, imagen de después. El golpe no se enseña; se entiende por las miradas y por «¡Booola!». Sin efecto de golpe (suena falso).
+- Andrés sale colocado, justo antes del swing, y los compañeros lo miran a él (owner). Nunca a mitad de swing: imagen de antes, imagen de después. El golpe no se enseña; se entiende por las miradas y los rótulos. Sin efecto de golpe (suena falso).
 - Guante solo en la mano izquierda en el campo; en las entrevistas, sin guante.
 - No se enseña a nadie golpeado ni en peligro.
 
 ## Estilo visual
+**Tono (owner, 2027-01-02): documental serio, no paródico. Nada de gags visuales ni gestos de comedia; la gracia está en que se lo toman en serio.**
 Fotografía realista de documental actual: entrevistas en penumbra con una sola luz lateral, recreaciones frías y con niebla, grano fino, rótulos blancos pequeños y sobrios. No nombrar ni imitar plataformas, sus logos, sus sonidos ni documentales existentes. Propuesta: subtítulos blancos sobrios en la parte de documental; la caja lima de la marca vuelve con la app.
 
 ## ChatGPT image prompts
@@ -104,9 +105,9 @@ Imagen 6 (vertical 9:16): RECREACIÓN. Otro hoyo del mismo campo, con más luz y
 Imagen 7 (vertical 9:16): el mismo campo tres semanas después, con sol suave de mañana y sin niebla; colores más cálidos, el mismo aspecto de documental. ANDRÉS, en la calle, de frente y de cintura para arriba, con la cara en la mitad superior, mira un poco a un lado de la cámara. Está recién afeitado, descansado, con una sonrisa pequeña y orgullosa y la boca entreabierta, como si hablara en una entrevista al aire libre. Lleva la misma ropa. Con la mano izquierda, enguantada, sujeta un wedge por la empuñadura, con la cabeza del palo apoyada en el suelo. Detrás, algo desenfocados, LUCÍA, TONI y CARMEN lo miran contentos.
 ```
 
-### 8 · Llevaba
+### 8 · La recaída
 ```
-Imagen 8 (vertical 9:16): el mismo sitio y la misma luz de la imagen 7, justo después de que ANDRÉS haya pegado. La cámara está en la misma posición que en la imagen 2 corregida: detrás de donde estaba la bola, mirando hacia la bandera, que se ve pequeña al fondo. En el centro, ANDRÉS, de cuerpo entero, sigue en el sitio desde el que ha pegado, de perfil, con el pecho hacia la derecha de la imagen y los pies separados. Ya ha terminado el golpe y se ha quedado quieto: está casi erguido, con las dos manos en la empuñadura del wedge y el palo bajo, con la cabeza del palo cerca de la hierba. A sus pies hay una pequeña chuleta en la hierba, donde estaba la bola. Tiene la cabeza levantada y mira muy lejos, hacia la derecha de la imagen, con resignación absoluta. A la izquierda de la imagen, a unos cuatro metros por detrás de la espalda de ANDRÉS y nunca más adelantados que él, LUCÍA, TONI y CARMEN, de pie y juntos, miran también muy lejos hacia la derecha, con la cara bien visible. LUCÍA grita con las dos manos alrededor de la boca, para avisar a alguien que está lejos. TONI se sujeta la cabeza con una mano y CARMEN aguanta la risa. Los cuatro miran hacia el mismo punto, fuera de la imagen por la derecha; nadie mira a la bandera. La parte derecha de la imagen está vacía. No se ve ninguna bola. Zapatos lisos, sin franjas ni logotipos.
+Imagen 8 (vertical 9:16): el mismo sitio y la misma luz de la imagen 7, justo después de que ANDRÉS haya pegado. Fotograma sobrio de documental, sin nada cómico. La cámara está en la misma posición que en la imagen 2 corregida: detrás de donde estaba la bola, mirando hacia la bandera, que se ve pequeña al fondo. En el centro, ANDRÉS, de cuerpo entero, sigue en el sitio desde el que ha pegado, de perfil, con el pecho hacia la derecha de la imagen y los pies separados. Ya ha terminado el golpe y se ha quedado quieto: está casi erguido, con las dos manos en la empuñadura del wedge y el palo bajo, con la cabeza del palo cerca de la hierba. Hay una pequeña chuleta en la hierba, donde estaba la bola. Tiene la cabeza levantada y mira muy lejos, hacia la derecha de la imagen, con la boca cerrada y la cara serena de quien ya sabe lo que ha pasado. A la izquierda de la imagen, a unos cuatro metros por detrás de la espalda de ANDRÉS y nunca más adelantados que él, LUCÍA, TONI y CARMEN, de pie, quietos y con los brazos caídos, miran hacia el mismo punto lejano, a la derecha, con la boca cerrada y la cara seria. Nadie gesticula, nadie grita, nadie sonríe y nadie se lleva las manos a la cara. La parte derecha de la imagen está vacía. Silencio y quietud. No se ve ninguna bola. Zapatos lisos, sin franjas ni logotipos.
 ```
 
 ## Music / sound
@@ -126,3 +127,4 @@ Se entrega sin música; el owner la añade en CapCut (propuesta: una nota grave 
 - 2027-01-02 · `05-toni.png` recibida y válida: casa con la 1 y la 3. Montaje: subtítulos sobre el jersey sin tapar la bola de la mano. Prompt 8 corregido con la lógica de la 2: Andrés sigue en el sitio del golpe y los cuatro miran a la derecha.
 - 2027-01-02 · Imagen 6 v1 **descartada por Javi** («no tiene sentido», `provisionales/06-todos-detras-v1.png`): Andrés sale de espaldas y parado, no colocado. El coordinador le ha pasado una corrección y le ha preguntado qué quería decir con la frase de Toni; esperar respuesta antes de tocar el prompt 6.
 - 2027-01-02 · Imagen 6 v2 **descartada por Javi** («¿por qué miran para otro lado? no se entiende», `provisionales/06-todos-detras-v2.png`): Andrés ya sale colocado, pero la idea de mirar a la derecha antes del golpe no se entiende. Propuesta del coordinador, **sin aprobar**: los tres escondidos detrás de un pino, a la espalda de Andrés, asomando la cabeza para mirarlo; frase de Toni: «Eso sí: cuando coge el wedge, todos detrás del pino.» Javi tiene el prompt. Actualizar guion y prompt 6 cuando responda.
+- 2027-01-02 · Imagen 6 v3 (pino) **descartada por Javi** (`provisionales/06-pino-v3.png`): «es un documental, no hay que intentar hacer el chorra, la gracia está en que parezca serio». Propuesta del coordinador, sin aprobar: los cuatro caminan juntos de espaldas; el prompt 6 de arriba queda anulado. Final, rótulos y prompt 8 reescritos en seco, por aprobar.
