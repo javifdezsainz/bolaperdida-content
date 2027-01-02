@@ -1252,8 +1252,11 @@
    "posts/2026-12-03-banco-stories/output/04.png"
   ],
   "caption": "",
-  "status": "approved",
-  "error": null
+  "status": "published",
+  "error": null,
+  "media_id": "18125426803961114",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4065869071535007455",
+  "published_at": "2027-01-02T17:03:18+0000"
  },
  {
   "id": "2027-01-02-test-fuera-de-limites-respuesta",
