@@ -89,7 +89,7 @@ Se actualiza solo cada vez que se aprueba o publica algo (`tools/publish.py`). H
 | Vie 01/01 14:00 | 📱 Story | story primera partida | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4065023402288464208) | [posts/2026-12-28-plan-semana](../posts/2026-12-28-plan-semana) |
 | Sáb 02/01 09:00 | 📱 Story | test fuera de limites pregunta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4065597232794897593) | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |
 | Sáb 02/01 18:00 | 📱 Story | story hoyo 12 sin cobertura | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4065869071535007455) | [posts/2026-12-03-banco-stories](../posts/2026-12-03-banco-stories) |
-| Sáb 02/01 19:00 | 📱 Story | test fuera de limites respuesta | ⏳ Programado  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |
+| Sáb 02/01 19:00 | 📱 Story | test fuera de limites respuesta | ✅ Publicado  | [ver](https://www.instagram.com/stories/bolaperdida.golf/4065899106190357744) | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |
 | Dom 03/01 09:00 | 📱 Story | test primer major seve pregunta | ⏳ Programado  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |
 | Dom 03/01 19:00 | 📱 Story | test primer major seve respuesta | ⏳ Programado  |  | [posts/2027-01-02-test-diario](../posts/2027-01-02-test-diario) |
 | Dom 03/01 20:30 | 📱 Story | story por si te lo perdiste | ⏳ Programado  |  | [posts/2026-12-28-plan-semana](../posts/2026-12-28-plan-semana) |

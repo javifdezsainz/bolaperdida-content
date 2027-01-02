@@ -1266,7 +1266,11 @@
   "files": [
    "posts/2027-01-02-test-diario/output/02.png"
   ],
-  "status": "approved"
+  "status": "published",
+  "media_id": "18118213420896857",
+  "permalink": "https://www.instagram.com/stories/bolaperdida.golf/4065899106190357744",
+  "published_at": "2027-01-02T18:02:58+0000",
+  "error": null
  },
  {
   "id": "2027-01-03-test-primer-major-seve-pregunta",
