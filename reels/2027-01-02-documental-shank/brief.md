@@ -14,21 +14,24 @@ Documental dramático, con el lenguaje de los documentales actuales, sobre el d�
 ## Hook (first 1–2 s)
 Entrevista a oscuras. Andrés, destrozado: «Estaba a sesenta metros. Con el lob wedge, la distancia justa.»
 
-## Script / voiceover
-| Time | Visual | Voiceover | On-screen text |
-|---|---|---|---|
-| 0–5 s | Img 1: Andrés, entrevista | Andrés: «Estaba a sesenta metros. Con el lob wedge, la distancia justa.» | ANDRÉS · Hándicap 22 |
-| 5–11 s | Img 2: recreación, Andrés colocado para golpear; los tres lo miran | Andrés: «No hay golpe fácil. Pero ese lo había clavado cientos de veces en el driving range.» | Hoyo 7. 10:42 h. / Recreación de los hechos |
-| 11–16 s | Img 3: Lucía, entrevista | Lucía: «Ya estábamos diciendo "buena bola".» (silencio) «Y salió hacia el tee del ocho.» | LUCÍA · Testigo |
-| 16–19 s | Img 4: los tres miran a la derecha | Silencio | Shank: golpe con el cuello del palo. La bola sale disparada a la derecha. Puede pasarle a cualquiera. |
-| 19–21 s | Img 4b: los mismos tres, disimulando (idea del owner) | Silencio | — |
-| 21–25 s | Img 1, más cerrada; corte a negro | Andrés: «Me dije: céntrate en el siguiente.» | (negro) El siguiente también fue un shank. |
-| 25–33 s | Img 5: Toni, entrevista. Img 6: los cuatro caminan juntos, de espaldas | Toni: «Era la primera vez que jugábamos con él. Claro que hemos repetido.» (silencio) «Eso sí: cuando coge el wedge, nadie mira a bandera.» | TONI · Testigo |
-| 33–37 s | App, partidas abiertas | Narrador: «Nadie debería pasar por esto solo. En Bola Perdida encuentras gente de tu nivel con quien jugar.» | — |
-| 37–39 s | End card | Narrador: «Crea tu cuenta gratis en bolaperdida punto es.» | — |
-| 39–44 s | Img 7: Andrés, orgulloso. Img 8: los cuatro miran a la derecha, en silencio | Andrés: «Llevo tres semanas sin uno.» (silencio) | Tres semanas después / Andrés recayó ese mismo día. |
+## Script / voiceover (v2, con los 8 puntos del owner del 2027-01-02)
+Cortes cada 1–2 s, varias cámaras por entrevista; ningún plano largo de una cara. Voz en off sobre imágenes de la partida.
 
-**Voces (propuesta):** Andrés = Dani · Lucía = Marta · Toni = Gaspar · narrador = Martin Osborne, sobrio.
+| Visual | Voiceover | On-screen text |
+|---|---|---|
+| Img 9 (los cuatro disfrutando) → Lucía (11) | Lucía: «El día iba genial. Lo estábamos pasando muy bien.» | Lucía · Testigo |
+| Andrés (1) → 12 (detalle del palo) | Andrés: «Estaba a sesenta metros. Con el lob wedge, la distancia justa.» | Andrés · Hándicap 22 |
+| Andrés (10) → img 2 | Andrés: «No hay golpe fácil. Pero ese lo había clavado cientos de veces en el driving range.» | Hoyo 7. 10:42 h |
+| Img 13 (los tres miran el golpe) | Lucía: «Ya estábamos diciendo "buena bola"…» | — |
+| Img 4 → Lucía (3) | Lucía: «Y le salió un shank.» | — |
+| Img 4b | Silencio | — |
+| Andrés (1, cerrada) → negro | Andrés: «Me dije: céntrate en el siguiente.» | El siguiente también fue un shank. |
+| Toni (14) → img 6 → Toni (5) | Toni: «Claro que hemos repetido.» «Eso sí: cuando coge el wedge, nadie mira a bandera.» | Toni · Testigo |
+| Ráfaga de planos muy cortos | Silencio / música | NUNCA PIENSAS / QUE TE PUEDE / PASAR A TI |
+| App y end card | Narrador: «Nadie debería pasar por esto solo. En Bola Perdida encuentras gente de tu nivel con quien jugar. Crea tu cuenta gratis en bolaperdida punto es.» | — |
+| Img 7 → 8 | Andrés: «Llevo tres semanas sin uno.» · Lucía: «¡Booola!» · Andrés: «Bueno… llevaba.» | Tres semanas después |
+
+**Voces:** Andrés = Dani · Lucía = Marta · Toni = Gaspar · narrador = Martin Osborne, sobrio.
 
 ## Rigor golfístico
 - Todos diestros: el shank sale a la derecha de la línea de tiro. Las imágenes 2, 4, 6 y 8 se ven **desde detrás de la bola**, con la bandera al fondo, para que la derecha del jugador sea la derecha de la pantalla.
@@ -110,6 +113,38 @@ Imagen 7 (vertical 9:16): el mismo campo tres semanas después, con sol suave de
 Imagen 8 (vertical 9:16): el mismo sitio y la misma luz de la imagen 7, justo después de que ANDRÉS haya pegado. Fotograma sobrio de documental, sin nada cómico. La cámara está en la misma posición que en la imagen 2 corregida: detrás de donde estaba la bola, mirando hacia la bandera, que se ve pequeña al fondo. En el centro, ANDRÉS, de cuerpo entero, sigue en el sitio desde el que ha pegado, de perfil, con el pecho hacia la derecha de la imagen y los pies separados. Ya ha terminado el golpe y se ha quedado quieto: está casi erguido, con las dos manos en la empuñadura del wedge y el palo bajo, con la cabeza del palo cerca de la hierba. Hay una pequeña chuleta en la hierba, donde estaba la bola. Tiene la cabeza levantada y mira muy lejos, hacia la derecha de la imagen, con la boca cerrada y la cara serena de quien ya sabe lo que ha pasado. A la izquierda de la imagen, a unos cuatro metros por detrás de la espalda de ANDRÉS y nunca más adelantados que él, LUCÍA, TONI y CARMEN, de pie, quietos y con los brazos caídos, miran hacia el mismo punto lejano, a la derecha, con la boca cerrada y la cara seria. Nadie gesticula, nadie grita, nadie sonríe y nadie se lleva las manos a la cara. La parte derecha de la imagen está vacía. Silencio y quietud. No se ve ninguna bola. Zapatos lisos, sin franjas ni logotipos.
 ```
 
+### Imágenes nuevas para la v2 (conversación limpia, adjuntando 1, 3, 4, 5 y 6)
+
+### 9 · El día iba genial
+```
+Imagen 9 (vertical 9:16): el mismo campo de las imágenes adjuntas, a primera hora, con luz dorada suave y muy poca niebla, antes de que todo se torciera. ANDRÉS, LUCÍA, TONI y CARMEN caminan hacia la cámara por la calle, juntos, con sus bolsas de palos al hombro, charlando. LUCÍA se ríe de algo que acaba de decir TONI; ANDRÉS sonríe, relajado; CARMEN los mira divertida. Momento espontáneo, como captado por una cámara en mano, un poco desde abajo, de cuerpo entero. Las cuatro caras visibles. Nadie mira a la cámara. Guante blanco solo en la mano izquierda. Bolsas, ropa y zapatos lisos, sin franjas ni logotipos.
+```
+
+### 10 · Andrés, segunda cámara
+```
+Imagen 10 (vertical 9:16): la misma entrevista de la imagen adjunta de ANDRÉS, grabada con una segunda cámara más alejada y desde un lado. ANDRÉS, de tres cuartos y de cuerpo entero, sentado en la misma silla de madera, con la misma ropa y sin guante, mira a un entrevistador que no se ve. Explica algo con las dos manos abiertas delante de él. La sala es una nave grande y casi vacía, muy oscura; al fondo, muy desenfocados, unos ventanales altos dejan entrar una luz fría y gris. En primer término, desenfocado y en un lado, el borde de un foco de rodaje sobre su trípode. Ambiente serio, real, sin nada cómico.
+```
+
+### 11 · Lucía, segunda cámara
+```
+Imagen 11 (vertical 9:16): la misma entrevista de la imagen adjunta de LUCÍA, grabada con una segunda cámara desde un lado, en la misma nave grande y oscura de la imagen 10, con los ventanales altos y fríos muy desenfocados al fondo. LUCÍA, de tres cuartos y de rodillas para arriba, sentada, con la misma ropa y sin guante, recuerda algo bueno: mira hacia abajo, a un lado, con una sonrisa pequeña y triste, la boca entreabierta y una mano levantada a media altura. La taza blanca está en el suelo, junto a la silla. Natural y contenida.
+```
+
+### 12 · El palo y la bola
+```
+Imagen 12 (vertical 9:16): plano detalle a ras de hierba, muy cerca. La cabeza de un lob wedge de acero, lisa y sin ninguna inscripción, apoyada en la hierba justo detrás de una bola de golf blanca y lisa, con gotas de rocío. Se ve la parte baja de la varilla, que sale hacia arriba y hacia la izquierda de la imagen. Detrás, muy desenfocados, los zapatos blancos lisos de ANDRÉS y la niebla de la mañana. La bola está quieta, todavía no la ha golpeado. Luz fría, fondo muy desenfocado, mucha tensión.
+```
+
+### 13 · Buena bola
+```
+Imagen 13 (vertical 9:16): el mismo sitio, la misma niebla y las mismas personas de la imagen adjunta de los tres testigos, un segundo antes. LUCÍA, TONI y CARMEN, de pecho para arriba y muy juntos, vistos de tres cuartos, miran el golpe de ANDRÉS, que no sale en la imagen. Los tres miran hacia el mismo punto, a la derecha de la imagen, con atención y confianza, convencidos de que va a ser un buen golpe: TONI, con la boca entreabierta, está a punto de decir «buena bola»; LUCÍA asiente con una sonrisa muy leve; CARMEN mira tranquila. Nadie está sorprendido ni asustado. No se ve ninguna bola.
+```
+
+### 14 · Toni, segunda cámara
+```
+Imagen 14 (vertical 9:16): la misma entrevista de la imagen adjunta de TONI, grabada con una segunda cámara más alejada y desde un lado, en la misma nave grande y oscura de la imagen 10, con los ventanales altos y fríos muy desenfocados al fondo. TONI, de perfil de tres cuartos y de cuerpo entero, sentado, con la misma ropa y sin guante, inclinado hacia delante, con los codos en las rodillas, hace girar una bola de golf blanca y lisa entre los dedos de las dos manos y la mira en silencio. Serio y real, sin nada cómico.
+```
+
 ## Music / sound
 Se entrega sin música; el owner la añade en CapCut (propuesta: una nota grave de tensión, silencio antes de «Y salió hacia el tee del ocho»).
 
@@ -132,3 +167,4 @@ Se entrega sin música; el owner la añade en CapCut (propuesta: una nota grave 
 - 2027-01-02 · Imagen 7 v1 **descartada por Javi** («no se parece», `provisionales/07-tres-semanas-v1.png`): Andrés no es el de la 1 y los de detrás sonríen demasiado. Prompt nuevo en el chat del proyecto: conversación limpia, con la 1, la 4 y la 6 como referencia y sin afeitarlo.
 - 2027-01-02 · `07-tres-semanas.png` (v2) recibida y válida: Andrés vuelve a ser el de la 1, guante en la izquierda, los tres serios detrás, sin logos. Montaje: subtítulos sobre el jersey; rótulo «Tres semanas después» en el cielo, a la derecha.
 - 2027-01-02 · `08-recaida.png` recibida y válida. v1 montada (49 s, sin música): `stitch_vo.py` (voces), `retocar.py` (quita las franjas de los zapatos de la 2, oscurece cielos, pone 20 FEB en la app) y `montar.py`. Voces: Andrés = Dani, Lucía = Marta, Toni = Gaspar, narrador = Martin Osborne. Sin oír: comprobar con Javi «lob wedge», «driving range» y «Bola Perdida». Si hay que acortar: quitar «Era la primera vez que jugábamos con él» (−2 s).
+- 2027-01-02 · **v1 devuelta por Javi, 8 puntos**: no parece un documental (referencia: tráiler https://www.youtube.com/watch?v=uaaC57tcci0); seis segundos seguidos de una cara; fuera «Recreación de los hechos»; Lucía cuenta que el día iba genial; «buena bola» ya con ellos mirando el golpe; no explicar el shank, decir «le salió un shank» en vez del tee del 8; vuelve el final «¡Booola!» / «Bueno… llevaba»; montaje más dinámico. De la referencia solo se han podido ver tres fotogramas y la portada (YouTube pide iniciar sesión): entrevista en plano medio, con gestos, en una sala grande con luz fría desenfocada detrás. Voces 11–16 grabadas.
