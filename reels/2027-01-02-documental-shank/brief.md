@@ -112,3 +112,4 @@ Se entrega sin música; el owner la añade en CapCut (propuesta: una nota grave 
 
 ## Production notes
 - 2027-01-02 · `01-andres.png` (941×1672) recibida y válida; es la **referencia de Andrés** y del estilo de las entrevistas: sin guante, sin logos, bolsa en penumbra. Montaje: subtítulos sobre el jersey; rótulo del nombre a la derecha del cuello o sobre el pecho; cerrar el plano para «céntrate en el siguiente».
+- 2027-01-02 · `02-recreacion.png` recibida y válida: guante en la izquierda, bola y bandera visibles, derecha vacía. Solo se ven dos bolsas para los tres acompañantes (detalle menor, se acepta). Montaje: acercamiento muy lento hacia la bandera; rótulo de hora en el cielo; subtítulos sobre la hierba, por debajo de la bola.
